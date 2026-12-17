@@ -17,6 +17,9 @@
     nav,footer,.index-head,button{font-size:14px}
     h1{font:clamp(38px,6vw,58px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:36px 0 12px}
     .intro{max-width:720px;color:#465952;margin:0 0 22px}
+    .intro p{margin:0 0 12px}
+    .intro strong{color:#193e37}
+    .byline{font-size:14px}
     .viewers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:26px}
     .viewers img{display:block;width:100%;height:clamp(90px,15vw,155px);object-fit:cover;margin-bottom:8px}
     .viewers a{font:19px Georgia,serif}
@@ -51,7 +54,21 @@
   <main>
     <section id="archive">
       <h1>Research archive</h1>
-      <p class="intro">Which places and events might have shaped Plato’s account of Atlantis? These are our studies, maps and source records. No site has been identified as Atlantis.</p>
+      <div class="intro">
+        <p class="byline">Research by Paweł Klimkowski · With the Indiana Jones plugin for Codex</p>
+        <p>Could the memory of a lost Atlantic harbour have reached Plato?
+          I use ancient texts, excavation reports and <a href="plates/reader-agreement/explorer.html">satellite images</a>
+          to test that idea against another possibility: Plato drew on several places and events to tell one story.</p>
+        <p><strong>Where we are.</strong> I haven’t identified Atlantis.
+          In <a href="https://github.com/kits-software/atlantis/blob/main/research/phase2/port-crosscheck.md">Huelva, Spain</a>,
+          archaeologists found a Greek inscription from the time a large building fell out of use.
+          Next door, sand covered a wall. The two finds are close together on the map.
+          We don’t yet know how close they were in time.</p>
+        <p><strong>What’s next.</strong> Can the excavation records tie the sand and the building’s abandonment
+          to the same event? If so, did ships lose access to the harbour, and did anyone leave an account
+          that could have reached Greece? The <a href="https://github.com/kits-software/atlantis/blob/main/research/expedition-journal.md">expedition journal</a>
+          tracks the leads that changed my mind.</p>
+      </div>
       <div class="viewers">
         <a href="plates/reader-agreement/explorer.html"><img src="plates/blind-coasts/C1.png" alt="Loukkos river bend">Satellite viewer ↗</a>
         <a href="plates/blanca17/compare.html"><img src="plates/blanca17/bend.jpg" alt="Annotated aerial comparison">Compare dates ↗</a>
@@ -72,7 +89,7 @@
       <noscript>JavaScript is required for the interactive archive. <a href="https://github.com/kits-software/atlantis">Read the collection on GitHub.</a></noscript>
     </section>
   </main>
-  <footer><span>KITS Software · No fieldwork permission. Contains modified Copernicus Sentinel data 2025, IGN Spain imagery and Natural Earth maps.</span>
+  <footer><span>No fieldwork permission. Contains modified Copernicus Sentinel data 2025, IGN Spain imagery and Natural Earth maps.</span>
     <a href="https://github.com/kits-software/atlantis/blob/main/CREDITS.md">Sources and credits ↗</a>
   </footer>
 </body>
