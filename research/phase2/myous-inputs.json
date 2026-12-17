@@ -1,0 +1,585 @@
+{
+  "caseId": "myous",
+  "asOf": "2026-12-13",
+  "files": {
+    "attic2.pdf": {
+      "bytes": 17061349,
+      "sha256": "186ea83ea831993a0d526b5aec00bdb264d2cdc56356e99aa74eb0a06be150c3",
+      "url": "https://www.geosociety.gr/images/arxeio-teuxwn/GSG_XLIII_1.pdf"
+    },
+    "bafa.pdf": {
+      "bytes": 9784704,
+      "sha256": "bf6d3560114d3e623ada7344d60a4096bcba842c25c7c66d30044af191bb3866",
+      "url": "https://livrepository.liverpool.ac.uk/3084332/1/Redating.pdf"
+    },
+    "broneer.pdf": {
+      "bytes": 31199348,
+      "sha256": "4a771e8680bcbc8282715ad65561816ddf35df06373458333d95e215b0a5173c",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf"
+    },
+    "dig.pdf": {
+      "bytes": 39423544,
+      "sha256": "a9f67f269e07008b6ce902145cc3efcc17ea877661171628fc37c389380a066e",
+      "url": "https://dergipark.org.tr/tr/download/issue-full-file/67121"
+    },
+    "early.pdf": {
+      "bytes": 8614779,
+      "sha256": "792894f1f608a91e688f69c32336c23cc0ee9c9a228699605e1827dc5e89fc43",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130221%2C17arastirma1pdf.pdf?0="
+    },
+    "erol.pdf": {
+      "bytes": 9997648,
+      "sha256": "70451824059c63e970bb632b9a1183ca290d6b1fa839d825590e0aa1b101363d",
+      "url": "https://dergipark.org.tr/tr/download/article-file/56829"
+    },
+    "excav.pdf": {
+      "bytes": 46188696,
+      "sha256": "00a053f829fb94661a3cfe1464799bb5ce46d64fc9089923377eb775213bdb58",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/RedSea/MyosHormos-Peacock%26Blue2011.pdf"
+    },
+    "first.pdf": {
+      "bytes": 8390742,
+      "sha256": "1769b9cb3ca6deb80187d4424ae73507e9b019a2bfbfd91be108144262d4a7ab",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130224%2C18arastirma2pdf.pdf?0="
+    },
+    "kleps.pdf": {
+      "bytes": 14427849,
+      "sha256": "078416c943668620b0cccaf5d45af509930b5bfb00172097a7d9f5d29ee1df0d",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146770.pdf"
+    },
+    "log.pdf": {
+      "bytes": 3897353,
+      "sha256": "08eeb2d7e581c6920bdf295a43961ebadfffd0fbf80441e75d104a224f5a0f57",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130336,17arkeometriukaaspdf.pdf?0"
+    },
+    "mauro.pdf": {
+      "bytes": 3952084,
+      "sha256": "b0ab991e06e81265af8c11b09591f37f627edf9b77f027009aaff8b209b11474",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Mauro/Mauro2022a-AncientPorts.pdf"
+    },
+    "report.pdf": {
+      "bytes": 5521533,
+      "sha256": "8a6c43f6e56820830dd147689fd6c6e036cdf308d9d79690ba5e4ef05bd561df",
+      "url": "https://www.uni-marburg.de/de/fb19/mgg/doc/jahrbuecher/jahrbuch_2004.pdf"
+    },
+    "ucl.pdf": {
+      "bytes": 19941030,
+      "sha256": "5a4459d8a067324b972e3c7c4c8fc836115b953f29e7ebd03d5ac41cd74410e9",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1348908/1/430123.pdf"
+    },
+    "van.pdf": {
+      "bytes": 18664679,
+      "sha256": "81ee179080883ef2dd4070df583baea55c13877734f8ea6bf8e4de52b20f5352",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/189890/8/Regional%2Bvariation%2Bin%2BMycenaean%2Bpottery_I.pdf"
+    },
+    "wells.pdf": {
+      "bytes": 22973320,
+      "sha256": "a4fbbff96e4b6321e3696683facb071c229916c559227b5da8b8420cdec3ceff",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146613.pdf"
+    },
+    "whit.pdf": {
+      "bytes": 2718906,
+      "sha256": "beda46c3027df542e14070e3a0a24f5f7683a048c46e60922a1649ac8e55bccc",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/RedSea/MyosHormos-Whitcomb1996.pdf"
+    },
+    "monograph.pdf": {
+      "bytes": 2081637,
+      "sha256": "0c17daff33bcd09e9c231c534331849e0e518d054570a1a610268d869804ef0f",
+      "url": "https://ciesm.org/online/monographs/full/CIESM_Workshop_Monograph_24.pdf"
+    },
+    "velez.pdf": {
+      "bytes": 33217537,
+      "sha256": "3f5b2be89f67a7b134dd94168e22cc692118611a410aa45d7791b38b6cdb7a70",
+      "url": "https://oai.e-spacio.uned.es/server/api/core/bitstreams/c707668a-7564-4764-8025-f1473e0feedf/content"
+    },
+    "axon.pdf": {
+      "bytes": 701406,
+      "sha256": "b0abe785a8a86c3f31bd688a88590e5ad1233019c3e41663d3545c9c8536b6e2",
+      "url": "https://edizionicafoscari.unive.it/media/pdf/article/axon/2024/1/art-10.30687-Axon-2532-6848-2024-01-005_lWv9Xtx.pdf"
+    },
+    "barca.pdf": {
+      "bytes": 1021566,
+      "sha256": "02f28328e1b88131bcf7e7bf10591b7c92ef4d7c961f7f426d2160a0494b88b5",
+      "url": "https://ciesm.org/online/archives/abstracts/pdf/37/CIESM_Congress_2004_Barcelona_article_0012.pdf"
+    },
+    "ciesm.pdf": {
+      "bytes": 97791,
+      "sha256": "8d6d988ba4952150e810c8b698f130abf61093a100c4a009759b467ec7c046e6",
+      "url": "https://ciesm.org/online/monographs/24/WM_24_51_56.pdf"
+    },
+    "citizen.pdf": {
+      "bytes": 924448,
+      "sha256": "4a4018cf8b2fcc234c85d7b4a93a10ec93e9771a504c1f2822a9118d6ca3c761",
+      "url": "https://publications.dainst.org/journals/aa/article/download/43/4730"
+    },
+    "eirenias.pdf": {
+      "bytes": 410173,
+      "sha256": "2be3dcf5cdab85ef9126b5c228d6d0daafc389f1d689313b5593c075150a125c",
+      "url": "https://phasis.tsu.ge/index.php/PJ/article/download/7869/version/7758/7867/13336"
+    },
+    "tern.pdf": {
+      "bytes": 297484,
+      "sha256": "f057611e0c4ad10d7f9863f60ceceebaebea792475b30c030da983a09b09c757",
+      "url": "https://jmo.org.tr/resimler/ekler/c974ad3e5f9f2cd_ek.pdf"
+    },
+    "arb.html": {
+      "bytes": 12778,
+      "sha256": "5ca86cd086bce7286b62641bbded961791475de9cdd410d5bd1e90548305c287",
+      "url": "https://www.attalus.org/docs/sig2/s679.html"
+    },
+    "axon.html": {
+      "bytes": 78603,
+      "sha256": "fdf9c74e9627f99a982dbb22274318b51adcf945f1d29b767a01e01ecfef3d76",
+      "url": "https://doi.org/10.30687/Axon/2532-6848/2024/01/005"
+    },
+    "ephor.html": {
+      "bytes": 187303,
+      "sha256": "a6092e7bd17d1dfd489fab73857efd3f538d59546303b8bdfd9f67768009cf60",
+      "url": "https://ig.bbaw.de/de/abklatsche/inscriptiones-asiae-minoris"
+    },
+    "eryth.html": {
+      "bytes": 116249,
+      "sha256": "6bf9cf97131106471dff809e83e297a746a77fc9ceba9d7eda86ff8026d0fdc2",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/16D%2A.html"
+    },
+    "eumenes2.html": {
+      "bytes": 4513,
+      "sha256": "b8a25ba8e553797da6114edf43c506091d00081821bb40dfe13496940b87fdce",
+      "url": "https://www.attalus.org/docs/seg/s36_1048.html"
+    },
+    "hdt.html": {
+      "bytes": 69563,
+      "sha256": "a2c94a0406d4c9f94804989e3087cf64b9af945993c398f65e3743ce9a253a42",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/5b%2A.html"
+    },
+    "ionia.html": {
+      "bytes": 105357,
+      "sha256": "ed8db03e137b6f785dcd3316b45ec897c069049c615e023cf40e54edeb98b619",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14A%2A.html"
+    },
+    "milet.html": {
+      "bytes": 190724,
+      "sha256": "6d9a3a4ee69f902199771bfcc8ac22038f3188dde918adb23b9cf071948406d4",
+      "url": "https://reader.humanitext.ai/en/read/urn%3Acts%3AgreekLit%3Atlg0525.tlg001.humanitext-grc2%3A7.2.7-7.2.11"
+    },
+    "myous.html": {
+      "bytes": 20449,
+      "sha256": "fd9062169a99a47d1918243e21be28fd6eb110dabba4d2e4a1a4048e69a87f61",
+      "url": "https://topostext.org/place/376274PMyo"
+    },
+    "ntua.html": {
+      "bytes": 8972,
+      "sha256": "10d85c02f55f9616b0a0b8516ca57ab4712e19d3efe781c1c604b33a6246993e",
+      "url": "https://www.itia.ntua.gr/ahw/work/18/"
+    },
+    "poly.html": {
+      "bytes": 92746,
+      "sha256": "2a8d632074b8759a5662387f59ada16d881c764b83b0f8dbc6f95fcfa3c5a878",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+    },
+    "red.html": {
+      "bytes": 19881,
+      "sha256": "4e03346a886903375418d2589fd087b27784dd395ebc59743668349bf95dcd82",
+      "url": "https://topostext.org/place/262342UMyo"
+    },
+    "settle.html": {
+      "bytes": 25662,
+      "sha256": "18d703f8ba4bed8c3dbfb1814f5a78808a4ca86e84b31aeedd1ca3738ccce75c",
+      "url": "https://doi.org/10.34780/ra6f-d6a1"
+    },
+    "vici.html": {
+      "bytes": 19863,
+      "sha256": "a7f04a5ac6187d7cb91c495bde71a41ab50620119f37e0e88d25a67d597b6716",
+      "url": "https://vici.org/vici/64599/?lang=en"
+    },
+    "vitruv.html": {
+      "bytes": 59225,
+      "sha256": "0759aa347b02ebb12930934c17952a0f12e993a9fce93a79cfca0170dc09cbff",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Vitruvius/4%2A.html"
+    },
+    "theoi.html": {
+      "bytes": 116412,
+      "sha256": "18fda247dd3bfe716fd199ef0b9c33f8424bcaa2947385c4fb46ae01bd4de3a8",
+      "url": "https://www.theoi.com/Text/Pausanias7A.html"
+    },
+    "mylog.png": {
+      "bytes": 540384,
+      "sha256": "50190e41d466a2b8c33f2a9be45d5452ebb060e437705e361af53b14bc3f7bd5",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130336,17arkeometriukaaspdf.pdf?0",
+      "derivedFrom": "log.pdf"
+    },
+    "log-18.pdf": {
+      "bytes": 41407,
+      "sha256": "3ff266e822b4226e62c8c9eac9ca6456829c274dfc93b2e873679fcbe5a74bf3",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130336,17arkeometriukaaspdf.pdf?0",
+      "derivedFrom": "log.pdf"
+    },
+    "log-19.pdf": {
+      "bytes": 44583,
+      "sha256": "c4d4612ff1b4184a75f9f66eca4c9ba1458f4d593057f60c0d171fa83c5052a6",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130336,17arkeometriukaaspdf.pdf?0",
+      "derivedFrom": "log.pdf"
+    },
+    "log-20.pdf": {
+      "bytes": 39566,
+      "sha256": "545d79c0e5b22e473e2e6aec2e785d3956fe871b983351f2f29f2a05b090c9b3",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130336,17arkeometriukaaspdf.pdf?0",
+      "derivedFrom": "log.pdf"
+    },
+    "log-24.pdf": {
+      "bytes": 26049,
+      "sha256": "58852aeddb6a2f317c39b5ed2f2600e35c634261fad1042f286c61f990b1cf6a",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130336,17arkeometriukaaspdf.pdf?0",
+      "derivedFrom": "log.pdf"
+    },
+    "first-8.pdf": {
+      "bytes": 37487,
+      "sha256": "ffa34fcdaa2256425167ab4aedd26651ca0c2856e77c0b4a2a7825c32c7b7f54",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130224%2C18arastirma2pdf.pdf?0=",
+      "derivedFrom": "first.pdf"
+    },
+    "first-10.pdf": {
+      "bytes": 42002,
+      "sha256": "49efb14b104171ef5fd74405a045c67a07dfffd2f313cff1b6ad65fa082a9649",
+      "url": "https://ukaas.ktb.gov.tr/Eklenti/130224%2C18arastirma2pdf.pdf?0=",
+      "derivedFrom": "first.pdf"
+    },
+    "report-227.pdf": {
+      "bytes": 32004,
+      "sha256": "2ee2d111bcdb4577cfc44516cdcba087995c36362b8f92eaa94fd554121b946c",
+      "url": "https://www.uni-marburg.de/de/fb19/mgg/doc/jahrbuecher/jahrbuch_2004.pdf",
+      "derivedFrom": "report.pdf"
+    },
+    "report-229.pdf": {
+      "bytes": 78257,
+      "sha256": "fd028c56819981b320a5e49310f7a5b1b7445783826ddfbc08f2d5b7556744b4",
+      "url": "https://www.uni-marburg.de/de/fb19/mgg/doc/jahrbuecher/jahrbuch_2004.pdf",
+      "derivedFrom": "report.pdf"
+    },
+    "broneer-9.pdf": {
+      "bytes": 152030,
+      "sha256": "54ccb3d787f6864741f8e590b590c31c82d3e0ed5f5aebc6d357179618481bb0",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-30.pdf": {
+      "bytes": 151327,
+      "sha256": "dbe3d4862e7eee7ba9403bc75753038d4a1e01d95ea9f5b2f2e2f9e2bc2944f6",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-31.pdf": {
+      "bytes": 413658,
+      "sha256": "7021a7e62296a25aa0ecf31ee6748d11bda63387f9592fdbd647172a0572d0c9",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-51.pdf": {
+      "bytes": 201434,
+      "sha256": "ffa7cc8397c90f24404d5afe5767d9821c445c1cc3e3e060448921c6b7e5b3df",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-79.pdf": {
+      "bytes": 132568,
+      "sha256": "8b5a93f9ffcb6921f262bcd597323d07ff5242c3ab1e3316a28d1f924d143246",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-83.pdf": {
+      "bytes": 339433,
+      "sha256": "6b27c9fb3e8aed0a3c6d710e5c936be13823e4f375fa9cd1ba3f9ec0bf25a9b6",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-112.pdf": {
+      "bytes": 146286,
+      "sha256": "315d630cb45e49afc33561419fad668d3b0a830cdfbbca6690cb714cafa196dd",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-113.pdf": {
+      "bytes": 163052,
+      "sha256": "6ff6f1dc194a071d828a6b0f38d900ef3d3005624278f96d4554d0eb9eecdba9",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-115.pdf": {
+      "bytes": 90096,
+      "sha256": "34be71d508937f47ac6c686dff227d7f02d0731e1e79077e8a45b2a0433b6931",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "broneer-116.pdf": {
+      "bytes": 87759,
+      "sha256": "8784ffb114f73c73524f9601b8ecbdda4d087b41606cef03404e514fab263eb4",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf",
+      "derivedFrom": "broneer.pdf"
+    },
+    "kleps-16.pdf": {
+      "bytes": 175024,
+      "sha256": "b97909373be72bfbf211c67648497e7440412a9ecbd66610321868e5e339a422",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146770.pdf",
+      "derivedFrom": "kleps.pdf"
+    },
+    "attic2-150.pdf": {
+      "bytes": 101557,
+      "sha256": "7a56dbc47165c44f4a30ce6f183fbd87bec420763b5870d02f9654e695130964",
+      "url": "https://www.geosociety.gr/images/arxeio-teuxwn/GSG_XLIII_1.pdf",
+      "derivedFrom": "attic2.pdf"
+    },
+    "atlas-1283.pdf": {
+      "bytes": 154207,
+      "sha256": "d240709795f7c7de7753a84d7f42c53e773053d1a48d0665593180ed3790cfe9",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques.pdf",
+      "derivedFrom": "atlas.pdf"
+    },
+    "klep.html": {
+      "bytes": 20076,
+      "sha256": "691ab8d3c3c1ccc4d147629b3e5294be108dbfaa288deb248c2c651e117550ab",
+      "url": "https://topostext.org/place/380237WKle"
+    },
+    "ask.html": {
+      "bytes": 32408,
+      "sha256": "764ffad9149710db6bc33861b719248709af3ad9032a96251bd368b94d271d6b",
+      "url": "https://topostext.org/place/380237SAsk"
+    },
+    "archive.html": {
+      "bytes": 279432,
+      "sha256": "aad6b089c1680b2c6df641b1fa413e44315c13b58ee3b10ffe274fb643155e38",
+      "url": "https://ascsa.edu.gr/index.php/archives/oscar-broneer-papers"
+    },
+    "main.html": {
+      "bytes": 160288,
+      "sha256": "cfcf86421ade54181c936d0eb53a233b1e658791b62d52a12c143b7cfd3d7e43",
+      "url": "https://www.juntadeandalucia.es/boja/2008/229/25"
+    },
+    "carson.html": {
+      "bytes": 8040,
+      "sha256": "11568228b80f0b6f77d6fe74fdf41b2d160c84a5977a22dd25232fd39a3efed6",
+      "url": "https://www.attalus.org/docs/arbitration.html"
+    },
+    "geo.html": {
+      "bytes": 98268,
+      "sha256": "a0e55b0aaee89d1578c38929ec5e526cd2a9262bd646cb0d2b96327ff4e5a185",
+      "url": "https://www.attalus.org/translate/pliny_hn5b.html"
+    },
+    "tgn.html": {
+      "bytes": 3921,
+      "sha256": "27436a076faa44144063037a684b8f1e483050d34814c6e4bc613c53afba8156",
+      "url": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=bern&nation=switzerland&place=&subjectid=8723802"
+    },
+    "report-228.pdf": {
+      "url": "https://www.uni-marburg.de/de/fb19/mgg/doc/jahrbuecher/jahrbuch_2004.pdf",
+      "bytes": 32159,
+      "sha256": "86bd05a3ebd91933af1ea67fc96bcbb2ed323d3eb7d9b0cf0e0c9567c520b4ea",
+      "derivedFrom": "report.pdf"
+    }
+  },
+  "innerRockM": [
+    [
+      "MYU 2",
+      -0.45
+    ],
+    [
+      "MYU 4",
+      -1.35
+    ]
+  ],
+  "olderWater": [
+    [
+      "Archaic",
+      -1
+    ],
+    [
+      "Classical-Hellenistic",
+      -0.5
+    ]
+  ],
+  "depths": [
+    [
+      "MYU 1",
+      7.85,
+      10.15,
+      -2.3,
+      "marine-worked bedrock"
+    ],
+    [
+      "MYU 1",
+      7.85,
+      8.55,
+      -0.7,
+      "debris top"
+    ],
+    [
+      "MYU 1",
+      7.85,
+      4.45,
+      3.4,
+      "alluvium base"
+    ],
+    [
+      "MYU 3",
+      7.85,
+      9,
+      -1.15,
+      "shallow marine sand top"
+    ],
+    [
+      "MYU 3",
+      7.85,
+      5.35,
+      2.5,
+      "brackish influence top"
+    ]
+  ],
+  "ages": [
+    [
+      "MYU 1",
+      "charcoal",
+      -789,
+      -555
+    ],
+    [
+      "MYU 2",
+      "charcoal",
+      -516,
+      -401
+    ],
+    [
+      "MYU 7",
+      "plant",
+      69,
+      128
+    ],
+    [
+      "MYU 3",
+      "plant",
+      1643,
+      1788
+    ]
+  ],
+  "bafa": [
+    [
+      "AA91152",
+      88,
+      1745,
+      35,
+      "bivalve"
+    ],
+    [
+      "Beta-466075",
+      138,
+      2610,
+      30,
+      "bivalve"
+    ],
+    [
+      "Beta-470525",
+      139,
+      1240,
+      30,
+      "seed"
+    ],
+    [
+      "AA91151",
+      145,
+      3005,
+      35,
+      "bivalve"
+    ],
+    [
+      "Beta-466076",
+      186,
+      2390,
+      30,
+      "coral"
+    ],
+    [
+      "Beta-498189",
+      189,
+      2310,
+      30,
+      "ostracods"
+    ],
+    [
+      "AA91153",
+      240,
+      5165,
+      40,
+      "bivalve"
+    ],
+    [
+      "Beta-470524",
+      298,
+      7900,
+      30,
+      "twig"
+    ],
+    [
+      "Beta-466077",
+      298,
+      7600,
+      30,
+      "bivalve"
+    ]
+  ],
+  "wells": {
+    "vessels": [
+      [
+        "44b",
+        2557,
+        "deep bowl"
+      ],
+      [
+        "81b",
+        2574,
+        "tripod cooking pot"
+      ],
+      [
+        "74a",
+        2578,
+        "amphora"
+      ],
+      [
+        "74b",
+        2577,
+        "amphora"
+      ],
+      [
+        "58b",
+        2549,
+        "kylix"
+      ],
+      [
+        "76b",
+        2579,
+        "amphora near shaft bottom"
+      ]
+    ],
+    "june1938": [
+      21,
+      112.15
+    ],
+    "containers": [
+      5,
+      0.227
+    ],
+    "relativeToFlowingM": [
+      4,
+      5
+    ]
+  },
+  "observations": {
+    "source": "Site and comparison labels only. No present or ancient access implied.",
+    "lagoonEndBafa": [
+      -205,
+      176
+    ],
+    "Eirenias": [
+      -160,
+      -159
+    ],
+    "deltaMPerKy": 0.7
+  }
+}

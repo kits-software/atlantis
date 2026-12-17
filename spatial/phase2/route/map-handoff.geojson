@@ -1,0 +1,76 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          36.7142,
+          45.219
+        ],
+        "type": "Point"
+      },
+      "id": "tam",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=45.219000%2C36.714200",
+        "locationClass": "known-public",
+        "name": "Taman / Hermonassa \u00b7 Regional reference at the approach to Maeotis; not the Tuzla borehole or an ancient sailing line.",
+        "observation": "Regional reference at the approach to Maeotis; not the Tuzla borehole or an ancient sailing line.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 452367UHer",
+        "sourceUrl": "https://topostext.org/place/452367UHer"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          20.717,
+          38.81
+        ],
+        "type": "Point"
+      },
+      "id": "leu",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.810000%2C20.717000",
+        "locationClass": "known-public",
+        "name": "Leucas \u00b7 Polis locator, not the cut, its date or the course of the portage.",
+        "observation": "Polis locator, not the cut, its date or the course of the portage.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 387207PLeu",
+        "sourceUrl": "https://topostext.org/place/387207PLeu"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.5989,
+          43.6544
+        ],
+        "type": "Point"
+      },
+      "id": "rho",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=43.654400%2C4.598900",
+        "locationClass": "known-public",
+        "name": "Lower Rh\u00f4ne \u00b7 Modern river reference; not the Massaliotic entrance or a Roman canal identification.",
+        "observation": "Modern river reference; not the Massaliotic entrance or a Roman canal identification.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 437046WRho",
+        "sourceUrl": "https://topostext.org/place/437046WRho"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

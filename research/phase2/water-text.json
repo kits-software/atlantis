@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "text": {
+    "Critias": {
+      "edition": "John Burnet, Platonis Opera IV, 1905, Perseus grc2 encoding",
+      "perseusCommit": "790c84289edbdbe289dd7b752bfea29f0af4299d",
+      "path": "data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml",
+      "fileSha256": "381a66b13e409af620225f86f57c04b919cdd5856c6d931243522dc30911291e",
+      "checks": {
+        "112c–d": {
+          "reading": "Athens has one Acropolis spring, equable in winter and summer. The story attributes its loss to earthquakes.",
+          "anchors": [
+            "κρήνη δʼ ἦν μία",
+            "τῆς νῦν ἀκροπόλεως τόπον",
+            "ἀποσβεσθείσης ὑπὸ τῶν σεισμῶν",
+            "ἄφθονον ῥεῦμα",
+            "εὐκρὰς οὖσα πρὸς χειμῶνά τε καὶ θέρος"
+          ],
+          "startTokens0": [
+            57,
+            63,
+            68,
+            83,
+            85
+          ],
+          "textSha256": "945853d8df2911b1f537bda4b7675386ee3a1f7f13284e570707323b68d75761"
+        },
+        "113c": {
+          "reading": "The low hill is about 50 stades away in this passage, distinct from the sea cut and the wall offset.",
+          "anchors": [
+            "πρὸς θαλάττης μέν",
+            "μέσον πάσης πεδίον ἦν",
+            "σταδίους ὡς πεντήκοντα ἀφεστὸς",
+            "ὄρος βραχὺ"
+          ],
+          "startTokens0": [
+            32,
+            37,
+            58,
+            63
+          ],
+          "textSha256": "0788eff95c9ace352372c7194554070959303eb619bfdfe6559aed2b097c2900"
+        },
+        "113d–e": {
+          "reading": "Two land rings and three sea rings alternate. The central island receives two spring waters, one hot and one cold.",
+          "anchors": [
+            "θαλάττης γῆς τε ἐναλλὰξ",
+            "δύο μὲν γῆς θαλάττης δὲ τρεῖς",
+            "ἐν μέσῳ νῆσον",
+            "ὕδατα μὲν διττὰ ὑπὸ γῆς ἄνω πηγαῖα",
+            "τὸ μὲν θερμόν",
+            "ψυχρὸν δὲ ἐκ κρήνης ἀπορρέον ἕτερον"
+          ],
+          "startTokens0": [
+            47,
+            58,
+            89,
+            97,
+            105,
+            108
+          ],
+          "textSha256": "9316f3eec7552517d7d78ee663761b3c955c026a4c1c21e9fa2f4763ad85945b"
+        },
+        "115d": {
+          "reading": "A ship channel leads from the sea to the outermost ring: 3 plethra wide, 100 feet deep and 50 stades long.",
+          "anchors": [
+            "διώρυχα μὲν γὰρ ἐκ τῆς θαλάττης",
+            "τρίπλεθρον τὸ πλάτος",
+            "ἑκατὸν δὲ ποδῶν βάθος",
+            "μῆκος δὲ πεντήκοντα σταδίων",
+            "τὸν ἐξωτάτω τροχὸν",
+            "ναυσὶν ταῖς μεγίσταις ἱκανὸν εἰσπλεῖν"
+          ],
+          "startTokens0": [
+            17,
+            24,
+            27,
+            31,
+            36,
+            55
+          ],
+          "textSha256": "1b1519c5f7f1bbc20bcf932e97b31ceb8ed3b77ac165c9b1fa2479a91753a226"
+        },
+        "115e–116a": {
+          "reading": "From the outside inward: 3 stades of water, 3 of land, 2 of water, 2 of land, 1 of water; the central island is 5 stades in diameter.",
+          "anchors": [
+            "εἰς ὃν ἡ θάλαττα συνετέτρητο τριστάδιος τὸ πλάτος",
+            "τῆς γῆς ἴσος ἐκείνῳ",
+            "ὁ μὲν ὑγρὸς δυοῖν σταδίοιν πλάτος",
+            "ὁ δὲ ξηρὸς ἴσος αὖ πάλιν τῷ πρόσθεν ὑγρῷ",
+            "σταδίου δὲ ὁ περὶ αὐτὴν τὴν ἐν μέσῳ νῆσον περιθέων",
+            "πέντε σταδίων τὴν διάμετρον"
+          ],
+          "startTokens0": [
+            41,
+            52,
+            59,
+            65,
+            74,
+            93
+          ],
+          "textSha256": "235f41020a63c8950549ab43a559368d23ba63000ee87b74de42592e032155d1"
+        },
+        "117a–c": {
+          "reading": "Cold and hot springs supply open-air reservoirs and covered winter baths. Facilities are separate for royal, private, women's and animal use. Outflow reaches Poseidon's grove and the outer rings via conduits along the bridges.",
+          "anchors": [
+            "κρήναις τῇ τοῦ ψυχροῦ καὶ τῇ τοῦ θερμοῦ νάματος",
+            "δεξαμενάς τε αὖ τὰς μὲν ὑπαιθρίους",
+            "τὰς δὲ χειμερινὰς τοῖς θερμοῖς λουτροῖς ὑποστέγους",
+            "χωρὶς μὲν βασιλικάς χωρὶς δὲ ἰδιωτικάς",
+            "γυναιξὶν ἄλλας",
+            "ἑτέρας ἵπποις καὶ τοῖς ἄλλοις ὑποζυγίοις",
+            "ἀπορρέον ἦγον ἐπὶ τὸ τοῦ Ποσειδῶνος ἄλσος",
+            "ἐπὶ τοὺς ἔξω κύκλους διʼ ὀχετῶν κατὰ τὰς γεφύρας ἐπωχέτευον"
+          ],
+          "startTokens0": [
+            35,
+            68,
+            74,
+            82,
+            90,
+            93,
+            107,
+            126
+          ],
+          "textSha256": "9ab14f0197d48226a088efa98fba52c9ab1f95fd86633e4fbd2685131f9d8916"
+        },
+        "117e": {
+          "reading": "The circular wall stands 50 stades from the largest ring and harbor all around, closing at the seaward channel mouth.",
+          "anchors": [
+            "ἐν κύκλῳ τεῖχος",
+            "πεντήκοντα σταδίους τοῦ μεγίστου τροχοῦ τε καὶ λιμένος ἀπέχον πανταχῇ",
+            "τῆς διώρυχος στόμα τὸ πρὸς θαλάττης"
+          ],
+          "startTokens0": [
+            3,
+            6,
+            22
+          ],
+          "textSha256": "01a2ea82bb4da1f2d9f2ff9632c7b802794ffc7ee0c1933992ec4ccc373d5cdf"
+        },
+        "118d–e": {
+          "reading": "The plain has a drainage ditch and cross-channels. The harvests use winter rainwater and summer canal water.",
+          "anchors": [
+            "ἐκ τῶν ὀρῶν καταβαίνοντα ὑποδεχομένη ῥεύματα",
+            "πρὸς θάλατταν μεθεῖτο ἐκρεῖν",
+            "διώρυχες εὐθεῖαι τετμημέναι κατὰ τὸ πεδίον",
+            "δὶς δὴ τοῦ ἐνιαυτοῦ τὴν γῆν ἐκαρποῦντο",
+            "χειμῶνος μὲν τοῖς ἐκ Διὸς ὕδασι χρώμενοι",
+            "θέρους",
+            "ἐκ τῶν διωρύχων ἐπάγοντες νάματα"
+          ],
+          "startTokens0": [
+            14,
+            34,
+            47,
+            101,
+            108,
+            115,
+            121
+          ],
+          "textSha256": "89cd0f38e5aa913ca0aed21ed0cd91e70eb615ad1037a37fe3e329d01ba6b6e2"
+        }
+      },
+      "freezePath": "research/phase2/plato-target-freeze.json",
+      "freezeSha256": "f4c9d4f55f94b316402a4a714ba6c09b00b2af6c7d6711014ca0bcd11315f087"
+    },
+    "Iliad": {
+      "edition": "D. B. Monro and T. W. Allen, Homeri Opera, 3rd ed., 1908–1920",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml",
+      "fileSha256": "ebbdfdd7b6ebd52c4ecdfdb92c17cef4447ccbb5114f7fb00cd34f434dd8521b",
+      "checks": {
+        "22.147–156": {
+          "reading": "Two Scamander sources: warm water likened to smoking fire, and water like hail or snow in summer. Nearby stone basins are for washing clothes.",
+          "anchors": [
+            "πηγαὶ δοιαὶ",
+            "Σκαμάνδρου δινήεντος",
+            "ὕδατι λιαρῷ ῥέει",
+            "καπνὸς γίγνεται",
+            "ἑτέρη θέρεϊ προρέει",
+            "χιόνι ψυχρῇ",
+            "πλυνοὶ εὐρέες",
+            "λαΐνεοι",
+            "πλύνεσκον Τρώων"
+          ],
+          "startTokens0": [
+            6,
+            9,
+            15,
+            20,
+            30,
+            36,
+            46,
+            51,
+            55
+          ],
+          "textSha256": "4d893433b22dc417fd01c6036254310be8dba2bd5c7fe654fe85bdb628ec5948"
+        }
+      }
+    },
+    "Odyssey": {
+      "edition": "A. T. Murray, The Odyssey, 1919",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+      "fileSha256": "184fa4fc598f0cd9d2964b17eaabe36bd9c61d44c2eae264c4b016feacf28530",
+      "checks": {
+        "7.129–132": {
+          "reading": "Two springs at Alcinous's estate: one waters the garden and the other supplies water for townspeople.",
+          "anchors": [
+            "δύω κρῆναι",
+            "ἀνὰ κῆπον ἅπαντα σκίδναται",
+            "ἡ δʼ ἑτέρωθεν",
+            "ὑδρεύοντο πολῖται",
+            "Ἀλκινόοιο"
+          ],
+          "startTokens0": [
+            2,
+            7,
+            11,
+            22,
+            27
+          ],
+          "textSha256": "4d2e6775ed8e71eed42d5c2e923297107a6b39982116e70b210c39369852bbad"
+        }
+      }
+    },
+    "Herodotus": {
+      "edition": "A. D. Godley, Herodotus, 1920–1925",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+      "fileSha256": "03836a4c33ad93a72391bac4bb945137752fefd2a3ae2e954b631f1ee1f39ada",
+      "checks": {
+        "4.181": {
+          "reading": "The Ammonians' Spring of the Sun is said to change temperature through the day. The gardens are watered when it is cold at noon. This is one varying spring, not a hot/cold pair.",
+          "anchors": [
+            "Ἀμμώνιοι",
+            "ἄλλο σφι ὕδωρ κρηναῖον",
+            "ὄρθρον γίνεται χλιαρόν",
+            "μεσαμβρίη",
+            "κάρτα γίνεται ψυχρόν",
+            "ἄρδουσι τοὺς κήπους",
+            "ὕδωρ γίνεται χλιαρόν",
+            "μέσας νύκτας",
+            "ζέει ἀμβολάδην",
+            "κρήνη καλέεται ἡλίου"
+          ],
+          "startTokens0": [
+            86,
+            112,
+            120,
+            127,
+            132,
+            137,
+            155,
+            166,
+            171,
+            186
+          ],
+          "textSha256": "cdde67f0435cfe49524f7f5cadeee811fd8fbd4337cad61f925d36d400fc7525"
+        }
+      }
+    },
+    "Strabo": {
+      "edition": "August Meinecke, Strabonis Geographica, 1877",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+      "fileSha256": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a",
+      "checks": {
+        "3.5.7": {
+          "reading": "At Gades, Polybius reports a drinking source that varies inversely with the tide; Artemidorus objects. Posidonius names two wells at the temple and a third in town, and relates refill to drawdown and rest.",
+          "anchors": [
+            "Πολύβιος κρήνην ἐν τῷ Ἡρακλείῳ",
+            "ἣν ταῖς παλιρροίαις τῆς θαλάττης ἀντιπαθεῖν",
+            "τὰς πλήμας ἐκλείπουσαν",
+            "τὰς ἀμπώτεις πληρουμένην",
+            "Ἀρτεμίδωρος δὲ ἀντειπὼν",
+            "Ποσειδώνιος δὲ ψευδῆ λέγων",
+            "δύο φησὶν εἶναι φρέατα ἐν τῷ Ἡρακλείῳ καὶ τρίτον ἐν τῇ πόλει",
+            "διαλειπόντων τῆς ὑδρείας πληροῦσθαι πάλιν"
+          ],
+          "startTokens0": [
+            3,
+            20,
+            28,
+            33,
+            92,
+            126,
+            134,
+            160
+          ],
+          "textSha256": "16c28a9694cbb8a4e58a03f206d4eaa1938b8873eb4d5807d0fe2b101e45d01a"
+        },
+        "13.1.43": {
+          "reading": "Strabo quotes the Iliad's two sources but says hot waters are not found there in his account and describes the Scamander's mountain source as one, not two. The quotation is not a second witness to the Iliad detail.",
+          "anchors": [
+            "φησὶν ὁ ποιητής",
+            "πηγαὶ δοιαὶ ἀναΐσσουσι Σκαμάνδρου",
+            "ὕδατι λιαρῷ ῥέει",
+            "ἑτέρη θέρεϊ προρέει",
+            "χιόνι ψυχρῇ",
+            "οὔτε γὰρ θερμὰ νῦν ἐν τῷ τόπῳ εὑρίσκεται",
+            "ἐν τῷ ὄρει καὶ μία ἀλλʼ οὐ δύο"
+          ],
+          "startTokens0": [
+            120,
+            129,
+            138,
+            156,
+            162,
+            164,
+            179
+          ],
+          "textSha256": "3d61bdd2c0f17149ff6687cc4ff12f1df3b6970b79d5a33ccd8f26bfb08726b3"
+        }
+      }
+    }
+  },
+  "sensitivity": "public",
+  "geometry": {
+    "inputs": {
+      "115dSeaChannel": {
+        "lengthStades": 50,
+        "widthPlethra": 3,
+        "depthFeet": 100
+      },
+      "115e–116aCenterDiameterStades": 5,
+      "115e–116aRadialRingsFromCenter": {
+        "columns": [
+          "material",
+          "widthStades"
+        ],
+        "rows": [
+          [
+            "sea",
+            1
+          ],
+          [
+            "land",
+            2
+          ],
+          [
+            "sea",
+            2
+          ],
+          [
+            "land",
+            3
+          ],
+          [
+            "sea",
+            3
+          ]
+        ]
+      },
+      "117eWallOffsetStades": 50,
+      "feetPerStade": 600,
+      "feetPerPlethron": 100,
+      "stadesSource": "research/phase2/marcellus-inputs.json",
+      "stadesSourceSha256": "3b971ecfc81aa30d537354d3fd5cc3ac00502ca90e70e65858a47e6286273ff7"
+    },
+    "scaleAssumptions": "The concentric model measures the wall offset from the outer ring edge; the sea cut is treated as straight and radial. Land-to-land spans the outer land ring's far edges including the intervening rings, but excludes the outer sea ring. The approximate 113c distance is not used. These are unit scenarios, not a selection of the historical stade.",
+    "spansStades": {
+      "landToLandDiameter": 21,
+      "wholeRingFootprintDiameter": 27,
+      "concentricWallSpan": 127,
+      "radialSeaToCenter": 63.5
+    },
+    "comparisonWidthsKm": [
+      1.2,
+      2.2,
+      2.5
+    ],
+    "marginDefinition": "Modeled span minus comparison width, in listed width order. Scalar comparisons only.",
+    "scenarios": [
+      {
+        "metresPerStade": 157.5,
+        "spansKm": {
+          "landToLandDiameter": 3.3075,
+          "wholeRingFootprintDiameter": 4.2525,
+          "concentricWallSpan": 20.0025,
+          "radialSeaToCenter": 10.00125
+        },
+        "marginKmBySpan": {
+          "landToLandDiameter": [
+            2.1075,
+            1.1075,
+            0.8075
+          ],
+          "wholeRingFootprintDiameter": [
+            3.0525,
+            2.0525,
+            1.7525
+          ],
+          "concentricWallSpan": [
+            18.8025,
+            17.8025,
+            17.5025
+          ],
+          "radialSeaToCenter": [
+            8.80125,
+            7.80125,
+            7.50125
+          ]
+        },
+        "seaChannel": {
+          "lengthKm": 7.875,
+          "widthMetres": 78.75,
+          "depthMetres": 26.25
+        }
+      },
+      {
+        "metresPerStade": 177,
+        "spansKm": {
+          "landToLandDiameter": 3.717,
+          "wholeRingFootprintDiameter": 4.779,
+          "concentricWallSpan": 22.479,
+          "radialSeaToCenter": 11.2395
+        },
+        "marginKmBySpan": {
+          "landToLandDiameter": [
+            2.517,
+            1.517,
+            1.217
+          ],
+          "wholeRingFootprintDiameter": [
+            3.579,
+            2.579,
+            2.279
+          ],
+          "concentricWallSpan": [
+            21.279,
+            20.279,
+            19.979
+          ],
+          "radialSeaToCenter": [
+            10.0395,
+            9.0395,
+            8.7395
+          ]
+        },
+        "seaChannel": {
+          "lengthKm": 8.85,
+          "widthMetres": 88.5,
+          "depthMetres": 29.5
+        }
+      },
+      {
+        "metresPerStade": 185,
+        "spansKm": {
+          "landToLandDiameter": 3.885,
+          "wholeRingFootprintDiameter": 4.995,
+          "concentricWallSpan": 23.495,
+          "radialSeaToCenter": 11.7475
+        },
+        "marginKmBySpan": {
+          "landToLandDiameter": [
+            2.685,
+            1.685,
+            1.385
+          ],
+          "wholeRingFootprintDiameter": [
+            3.795,
+            2.795,
+            2.495
+          ],
+          "concentricWallSpan": [
+            22.295,
+            21.295,
+            20.995
+          ],
+          "radialSeaToCenter": [
+            10.5475,
+            9.5475,
+            9.2475
+          ]
+        },
+        "seaChannel": {
+          "lengthKm": 9.25,
+          "widthMetres": 92.5,
+          "depthMetres": 30.833333
+        }
+      },
+      {
+        "metresPerStade": 210,
+        "spansKm": {
+          "landToLandDiameter": 4.41,
+          "wholeRingFootprintDiameter": 5.67,
+          "concentricWallSpan": 26.67,
+          "radialSeaToCenter": 13.335
+        },
+        "marginKmBySpan": {
+          "landToLandDiameter": [
+            3.21,
+            2.21,
+            1.91
+          ],
+          "wholeRingFootprintDiameter": [
+            4.47,
+            3.47,
+            3.17
+          ],
+          "concentricWallSpan": [
+            25.47,
+            24.47,
+            24.17
+          ],
+          "radialSeaToCenter": [
+            12.135,
+            11.135,
+            10.835
+          ]
+        },
+        "seaChannel": {
+          "lengthKm": 10.5,
+          "widthMetres": 105.0,
+          "depthMetres": 35.0
+        }
+      }
+    ]
+  },
+  "limits": [
+    "Ordered anchors and token hashes of bounded Greek passages; accents, case and final sigma are folded. Editorial notes and apparatus are not evidence here. No variant-edition survey was performed.",
+    "These are textual descriptions, not modern hydraulic or archaeological observations. The checks do not test the rarity or independence of motifs, literary borrowing, historical validity or a location match."
+  ]
+}

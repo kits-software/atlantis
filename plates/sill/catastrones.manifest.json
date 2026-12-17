@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "catastrones.json",
+    "sha256": "5dc03f00f3b4aa0108ed60a69ab5828b21078a1d16b9ffaa83ee2ab3482e38b8",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "catastrones.png",
+    "height": 2048,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "80d6bc62dc76a77d18e90fcb352032fed90984c425928298019cfc95faffe7fe",
+    "width": 3144
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "Sheet 1033, date unresolved",
+    "attribution": "\u00a9 Instituto Geogr\u00e1fico Nacional de Espa\u00f1a \u00b7 ign.es",
+    "imageFileName": "catastrones.png",
+    "imageSha256": "23edebc5d8cdf75249d53e6816caaea6ac2d0e88796c14467d6b145f12111c00",
+    "license": "CC BY 4.0",
+    "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "product": "catastrones",
+    "provider": "IGN Spain",
+    "resolution": "1:25,000 working sheet for MTN50",
+    "sensor": "Cartographic scan",
+    "sourceId": "sill-catastrones",
+    "sourceRole": "analysis"
+  },
+  "title": "Drafting changes the well position"
+}

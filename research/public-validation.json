@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "3.0",
+  "validatedAt": "2026-12-17",
+  "artifactCount": 1092,
+  "jsonArtifactCount": 560,
+  "phase2FeatureCount": 23,
+  "goalStatus": "active",
+  "goalComplete": false,
+  "spatialEvidencePolicy": "Declared coordinates, map links, points, and AOIs are intentional public research evidence. Every phase-two feature exposes a clickable Google Maps link and explicitly denies fieldwork authorization.",
+  "claimBoundary": "Validation checks syntax, links, hashes, line limits, public spatial metadata, active-goal state, and a hash-bound strict epistemic gate. It does not prove Atlantis.",
+  "status": "pass",
+  "issues": []
+}

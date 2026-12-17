@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0.0",
+  "asOf": "2026-08-23",
+  "baseline": "2026-08-13",
+  "authorization": "Anonymous public read-only routes only; no registration, form, request, contact, authentication, restricted access, or fieldwork.",
+  "claimBoundary": "Public silence is catalogue and route coverage, not evidence that a survey, record, site, object, or archaeology is absent.",
+  "stateInterpretation": {
+    "changedSource": "NOAA/NCEI EW0107",
+    "change": "An exact anonymous raw route was newly located and decoded.",
+    "newlyLocatedNotProvenNewlyReleased": true,
+    "releaseDateEstablished": false
+  },
+  "spartel": {
+    "aoi": {
+      "centerLongitude": -5.966667,
+      "centerLatitude": 35.916667,
+      "radiusKm": 5.0
+    },
+    "sources": [
+    {
+      "id": "NOAA-NCEI-EW0107-D194",
+        "status": "changed_finding_newly_located_public_route",
+        "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/maurice_ewing/EW0107/multibeam/data/version1/MB/0107hs.d194.mb21.gz",
+        "access": "anonymous public file",
+        "format": "MB-System 21 MBF_HSATLRAW, 59 hard beams",
+        "sha256": "6c4c68e9f8dab055b15013137b4329315f6b9a08b7b950dfd7c55df6c93481f6",
+        "finding": "Navigation and actual beam depths decode for a southern AOI strip; the nominated center and summit are not sampled.",
+        "artifact": "research/phase2/spartel-ew0107-raw-aoi-audit.json",
+        "newlyLocatedNotProvenNewlyReleased": true,
+      "releaseDateEstablished": false
+    },
+    {
+      "id": "PANGAEA-SO175-EM120",
+      "status": "changed_finding_newly_located_independent_summit_measurement",
+      "rawDoi": "https://doi.org/10.1594/PANGAEA.905699",
+      "processedDoi": "https://doi.org/10.1594/PANGAEA.905700",
+      "processedV2Doi": "https://doi.org/10.1594/PANGAEA.921872",
+      "access": "anonymous direct raw and processed bytes under CC BY 4.0",
+      "originFamily": "SO175-RV-Sonne-EM120-2003",
+      "finding": "Checksum-valid raw soundings cross the frozen summit envelope. V1 has 0/1/17 cells at -55/-60/-65 m; modeled-tide v2 has 0/1/15, moves the singleton, and neither version has a complete 3x3 -65 m core.",
+      "limits": "No trustworthy absolute vertical datum or TPU is published; v2 modeled tide does not close the raw height or datum chain; all raw and processed products count as one vote; acquisition is independent but interpretation is not blind.",
+      "artifact": "research/phase2/spartel-so175-independent-summit-audit.json",
+      "verticalReferenceArtifact": "research/phase2/spartel-so175-vertical-reference-audit-2026-08-23.json"
+    },
+    {
+      "id": "MGDS-RC2911",
+      "status": "corrected_finding_generalized_geometry_false_positive",
+      "url": "https://www.marine-geo.org/tools/search/Files.php?data_set_uid=15259",
+      "doi": "https://doi.org/10.1594/IEDA/315259",
+      "access": "metadata and generalized geometry public; NCEI source bytes require an email-backed order and MGDS bytes require terms-and-purpose acceptance; neither route was used",
+      "finding": "The official NCEI catalogue returns zero RC2911 points in the rectangle enclosing the frozen one-kilometre summit circle. The earlier 126.32-m crossing was a sparse display-geometry false positive.",
+      "limit": "Route-bounded current-catalogue non-observation only; RC2911 remains a wider-AOI control, not a summit sounding or seabed-absence result.",
+      "artifact": "research/phase2/spartel-rc2911-summit-catalogue-audit-2026-08-23.json"
+    },
+      {
+        "id": "TV-GIB-3020070",
+        "status": "unchanged",
+        "url": "https://campagnes.flotteoceanographique.fr/campagnes/3020070/",
+        "doi": "https://doi.org/10.17600/3020070",
+        "publicAccess": "navigation under CC BY 4.0",
+        "rawAccess": "Tv-Gib.mbg remains restricted; no request submitted",
+        "aoiCapability": "track crosses AOI, but track alone does not establish complete swath coverage"
+      },
+      {
+        "id": "SEADATANET-CDI-3342709",
+        "status": "unchanged",
+        "url": "https://cdi.seadatanet.org/report/3342709",
+        "metadataXml": "https://cdi.seadatanet.org/report/3342709/v0/xml",
+        "access": "XYZ web access with registration",
+        "aoiIntersection": false,
+        "soundingCountScope": "1,398,471 for the survey-wide record, not the AOI",
+        "historicalTarget": {
+          "id": "540-S200801600-3",
+          "url": "https://cdi-bathymetry.seadatanet.org/report/edmo/540/540-S200801600-3",
+          "currentStatus": 404,
+          "identity": "unresolved historical metadata, not current AOI corroboration"
+        }
+      },
+      {
+        "id": "SHOM-S200801600",
+        "status": "unchanged",
+        "metadata": "https://services.data.shom.fr/geonetwork/WS/api/records/S200801600_LEVE_BATHY",
+        "package": "https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/LEVES_BATHY_APRES_2005_PACK_DL/prepackage/S200801600/file/S200801600.7z",
+        "rights": "Etalab Open Licence 2.0",
+        "packageSoundingCount": 1398471,
+        "aoiSoundingCount": 0,
+        "limit": "Package coverage, not seabed absence; same measurement family as SeaDataNet CDI 3342709."
+      },
+      {
+        "id": "IEO-EMODNET-353-291711",
+        "status": "unchanged",
+        "url": "https://sextant.ifremer.fr/geonetwork/srv/api/records/SDN_CPRD_353_291711/formatters/xml",
+        "access": "metadata and rendered context public; numeric composite contact-restricted",
+        "anonymousHighResolutionAoiGridFound": false,
+        "legacyIeoSheetAndCatalogueStatus": 404,
+        "lineage": "composite IEO family; not an independent measurement vote"
+      },
+      {
+        "id": "SEANOE-RAS-SPARTEL",
+        "status": "unchanged",
+        "datasets": [
+          {
+            "url": "https://doi.org/10.17882/109440",
+            "description": "15 m DTM south and west of the target summit"
+          },
+          {
+            "url": "https://doi.org/10.17882/109442",
+            "description": "Sparker profiles south and west of the target summit"
+          }
+        ],
+        "newAnonymousHighResolutionAoiPackageFound": false,
+        "limit": "Exact identifier and place-search coverage only."
+      }
+    ],
+  "lineage": {
+    "ew0107IndependentOfTvGib": true,
+    "ew0107IndependentOfProductsUsingEw0107": false,
+    "so175IndependentOfEw0107Gmrt": true,
+    "so175IndependentOfTvGib": true,
+    "so175RawAndProcessedOneOriginFamily": true,
+    "rc2911IndependentCandidateNotMeasurement": true,
+    "seaDataNet3342709AndShomS200801600SameFamily": true
+    }
+  },
+  "hinojos": {
+    "status": "unchanged_public_access_gap",
+    "archivaWeb": {
+      "url": "https://ws096.juntadeandalucia.es/archivaWeb/searchSimple",
+      "anonymousExactZeroResultQueries": [
+        "Catalogo de Proteccion del Patrimonio Historico de Donana",
+        "Hinojos arqueologia",
+        "Hinojos yacimientos",
+        "11/05/PU/HU",
+        "07/PU/HU/07",
+        "EBD 18/2009",
+        "Carrizosa-Vetalarena",
+        "B-287646",
+        "CV1 Hinojos",
+        "S6 Hinojos",
+        "Proyecto Hinojos 17/2005",
+        "Wickboldt-Kuhne 17/2005"
+      ],
+      "ambiguousQuery": {
+        "query": "17/2005",
+        "resultCount": 8,
+        "relevance": "unrelated generic records"
+      },
+      "limit": "The public finding aid is selective and growing; zero results are not archival or archaeological absence."
+    },
+    "csicBibliography": {
+      "url": "https://illa.csic.es/sites/default/files/2023-07/VillariasRobles_TodasLasPublicaciones_04jul2023.pdf",
+      "sha256": "70b27e4e915d26bb040bd9a1ccf8e126f24ce1d09f0270e5027270aae3a1da1a",
+      "byteIdenticalToPriorOfficialCopy": true,
+      "restrictedReports": [
+        "2010 EBD 18/2009; IDPH.CJ EXPTE. 07/PU/HU/07",
+        "2009 Proyecto Hinojos 17/2005",
+        "2007 IDPH.EN 11/05/PU/HU",
+        "2006 IDPH.EN 11/05/PU/HU"
+      ],
+      "publicFullCopiesFound": false
+    },
+    "iaph": {
+      "url": "https://www.juntadeandalucia.es/datosabiertos/portal/dataset/patrimonio-inmueble-de-andalucia",
+      "totalBasicRecords": 30027,
+      "hinojosRecords": 11,
+      "archaeologicalHinojosRecords": 1,
+      "publicArchaeologicalRecord": "La Alqueria",
+      "publicPeriod": "Middle Ages",
+      "exactRepositorySearchFound": {
+        "restrictedReports": false,
+        "protectionCatalogue": false,
+        "originalSiteCards": false,
+        "B-287646": false,
+        "CV1": false,
+        "S6": false
+      },
+      "limit": "Public catalogue scope is not a complete inventory of buried, protected, unindexed, or non-public archaeology."
+    },
+    "datasetRegistries": {
+      "crossref": [
+        {
+          "doi": "10.1016/j.geomorph.2014.05.004",
+          "url": "https://api.crossref.org/works/10.1016%2Fj.geomorph.2014.05.004",
+          "relationCount": 0
+        },
+        {
+          "doi": "10.1016/j.yqres.2014.08.005",
+          "url": "https://api.crossref.org/works/10.1016%2Fj.yqres.2014.08.005",
+          "relationCount": 0
+        }
+      ],
+      "dataCiteExactTitleAndPhraseResults": 0,
+      "zenodoExactTitleAndPhraseResults": 0,
+      "limit": "Registry silence does not exclude an unregistered, unpublished, restricted, differently titled, or separately curated dataset."
+    },
+    "gateChangingPublicRecordFound": false
+  },
+  "decisions": {
+    "anonymousPublicRawSpartelAoiMeasurementFound": true,
+    "independentPublicSpartelSummitMeasurementFound": true,
+    "exactSpartelSummitResolved": false,
+    "hinojosPublicCatalogueGapClosed": false,
+    "archaeologyEstablished": false,
+    "atlantisEstablished": false
+  }
+}

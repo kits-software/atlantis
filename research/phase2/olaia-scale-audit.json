@@ -1,0 +1,43 @@
+{
+  "question": "Does the SO-03 to SO-02 spacing agree between plan and section within every graphical tolerance?",
+  "target": "03-02",
+  "testedCount": 5,
+  "classification": "model-sensitive",
+  "gate": "pass",
+  "declared": "model-sensitive",
+  "targetFitChanges": true,
+  "targetAloneChanges": false,
+  "runs": [
+    {
+      "id": "px-4",
+      "targetFits": false,
+      "rivalFits": [
+        "06-04",
+        "06-edge"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "px-8",
+      "targetFits": true,
+      "rivalFits": [
+        "06-04",
+        "06-edge"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "px-16",
+      "targetFits": true,
+      "rivalFits": [
+        "06-04",
+        "06-edge"
+      ],
+      "noFit": false
+    }
+  ],
+  "limitations": "Exploratory drawing checks on one survey. Alternatives are comparison spans, not hypotheses about the site. No bound on drafting or station error.",
+  "designSha256": "423ea7830e5aac13b76940b357f62c971f287e57296b907771685e84d32a29df",
+  "resultSha256": "b2b7d55093655aca8f0268b9e23c644b56203fbfe148a942d24fb6f3fcbe7af6",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

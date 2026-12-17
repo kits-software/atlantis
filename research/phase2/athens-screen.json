@@ -1,0 +1,48 @@
+{
+  "design": "Exploratory: two passages known before the word families were chosen. This measures lexical opportunities for an intratextual echo; it cannot detect influence, prove a historical event, or estimate chance. No blind scorer or pre-registered target.",
+  "inventory": "The same 62 + 36 + 2 + 155 Greek edition files, including later authors and disputed works. Match within a file only. Inspect actors, meaning and order separately.",
+  "seed": "Timaeus 25b–c and Menexenus 243b–c. Also inspect the direct Greek of Xenophon Hellenica 1.6–7, Pindar Pythian 1.71–80, Thucydides 6.78, Lysias 33 and alternatives.",
+  "families": {
+    "virtue": "αρετ(?:η|ην|ησ|αι|ασ|ων|αισ|ησι|ησιν)",
+    "force": "ρωμ(?:η|ησ|ην|αι|ασ|ων|αισ)",
+    "city": "πολεωσ",
+    "manifest": "(?:εκ|δια|εμ|ανα|περι)?φαν(?:ησ|η|εσ|εισ|ουσ|ων|εσιν|εσι|ωσ)",
+    "became": "(?:εγενετο|εγενοντο|γιγνεται|γινονται|γιγνονται)",
+    "gather": "(?:συναθρο|ξυναθρο|συνηθρο|ξυνηθρο)[α-ω]*"
+  },
+  "limits": [
+    12,
+    25,
+    60,
+    125,
+    250
+  ],
+  "keys": [
+    [
+      "virtue",
+      "force"
+    ],
+    [
+      "virtue",
+      "force",
+      "city"
+    ],
+    [
+      "virtue",
+      "force",
+      "city",
+      "manifest",
+      "became"
+    ],
+    [
+      "virtue",
+      "force",
+      "city",
+      "manifest",
+      "became",
+      "gather"
+    ]
+  ],
+  "method": "Minimal inclusive token spans in either order. The city term is only the shared genitive. The forms are deliberately partial and can collide (e.g. Rome). Recheck the 6-family result with each one group removed. Report every virtue-force pair within 25 and every full match; audit actual syntax rather than assuming it. Compare narrower vs expanded manifest forms, pair without city, and 250-token accidental unions.",
+  "interpretation": "A lexical hit only. Clause boundaries not enforced; the two different grammatical subjects (the city’s power vs its strength and courage) must be recorded. Lack of hits does not exclude other versions."
+}

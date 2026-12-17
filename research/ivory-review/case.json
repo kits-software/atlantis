@@ -1,0 +1,238 @@
+{
+  "authorization": {
+    "authenticatedPlatforms": [],
+    "fieldActions": false,
+    "publicWeb": true,
+    "writeActions": false
+  },
+  "candidates": [],
+  "caseId": "ij_952aeeccb343",
+  "claims": [
+    {
+      "id": "counts",
+      "state": "supported",
+      "proposition": "The intact seven-group model gives one allocation in 128 matching both rows. All ten early Asian entries are in IES and PP4.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "chips",
+      "state": "supported",
+      "proposition": "Two chips in feature 402/403 yield T values of 2.1, 15.1 and 10.9 for age, carbon and nitrogen respectively.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "number",
+      "state": "unknown",
+      "proposition": "The dated fragments came from two different tusks.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "asian",
+      "state": "unknown",
+      "proposition": "Asian elephant ivory was worked locally in the sampled pit assemblage.",
+      "ledger": "epistemic-ledger.json"
+    }
+  ],
+  "createdAt": "2026-12-12T08:49:45Z",
+  "decisionLog": [
+    {
+      "stage": "interpretation",
+      "choice": "Preserve printed labels and count groups before splitting.",
+      "rationale": "Exploratory evaluation of how specimen dependence affects the published regional result.",
+      "alternativesConsidered": [
+        "A mistaken species assignment, or debris moved from elsewhere."
+      ],
+      "targetLabelsState": "visible"
+    },
+    {
+      "stage": "custody follow-up",
+      "choice": "See custody/README.md for the fate of loose samples and correction to the La Beleña count.",
+      "rationale": "Thesis note 89 and both specimen spreadsheets are more specific than the earlier summaries.",
+      "targetLabelsState": "visible"
+    }
+  ],
+  "derivedArtifacts": [
+    {
+      "path": "README.md",
+      "sha256": "ce4dd76468e85044b2f8f5591f42abf990e81269c537cdd0cd35e7ace98e9484"
+    },
+    {
+      "path": "counts.json",
+      "sha256": "930eec2255527cd58b05b35e3cb8adaf45df3590fa3771a424c112066234b869"
+    },
+    {
+      "path": "test_counts.py",
+      "sha256": "fe0770c4b0120dc7abb56cc1f73ce15a9f059031f116789ec6e5a0176a87ac6d"
+    },
+    {
+      "path": "plot.py",
+      "sha256": "ef92694a470f4794476a949d0cfbb5d6553d0601845124ac5b338d79bb151e6c"
+    },
+    {
+      "path": "ivory.svg",
+      "sha256": "9c9cdab77fca13e089c25aa7a6df8311b0858583a67690b78bd16f64364b4937"
+    },
+    {
+      "path": "ivory.png",
+      "sha256": "addff6d0fc34ebc96b1b425020b31450fc2fd32f8cdc6553f468a527d00a2c1e"
+    },
+    {
+      "path": "table3-page25.png",
+      "sha256": "2a743ca04d98536bd4c1ff292f0d7bca4e7c89e96bd7bf1cfe9e2887e7a2e579"
+    }
+  ],
+  "missingEvidence": [
+    "Original concordance",
+    "Preservation and custody",
+    "Species, individuals, routes and transaction counts"
+  ],
+  "question": "Can two groups explain all Asian ivory entries in the early Guadalquivir row?",
+  "rejectedExplanations": [],
+  "researchFrame": {
+    "alternativeExplanations": [
+      "Mixed periods within a group or a different specimen pool"
+    ],
+    "decisionRule": "Test every assignment of intact groups, then allow splitting",
+    "expectedProxy": "Regional totals agree",
+    "falsifier": "Multiple group assignments or conflicting catalogue",
+    "interpretivePrior": "Exploratory count match",
+    "targetScale": "Published sample entries",
+    "visibilityConditions": [
+      "Consistent row units"
+    ]
+  },
+  "schemaVersion": "1.1",
+  "scope": {
+    "disclosure": "public",
+    "intent": "known-site reinterpretation",
+    "publicPrecision": "Public reference point only. Academic groups and published stratigraphic levels are the units under study.",
+    "studyArea": "Published groups from Guadalquivir and Cadiz"
+  },
+  "sources": [
+    {
+      "sourceId": "GS13",
+      "kind": "García Sanjuán et al. 2013, European Journal of Archaeology",
+      "locator": "https://doi.org/10.1179/1461957113Y.0000000037",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Iberian-ivory-2013",
+      "role": "analysis",
+      "notes": "Tables 1–4, pp. 623–627"
+    },
+    {
+      "sourceId": "MS",
+      "kind": "Southampton author manuscript",
+      "locator": "https://eprints.soton.ac.uk/353784/1/Garc%25C3%25ADa%2520Sanju%25C3%25A1n%2520et%2520al.pdf",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Iberian-ivory-2013",
+      "role": "analysis",
+      "notes": "Table 2, Table 4 and discussion"
+    },
+    {
+      "sourceId": "SX",
+      "kind": "Schuhmacher synthesis",
+      "locator": "https://publications.dainst.org/books/dai/catalog/view/2087/2780/5011",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Iberian-ivory-2013",
+      "role": "corroboration",
+      "notes": "Scientific Analysis, PDF p. 21"
+    },
+    {
+      "sourceId": "D18",
+      "kind": "García Sanjuán et al. 2018",
+      "locator": "https://dspace.stir.ac.uk/retrieve/de7b61da-36a0-4d9d-9acb-7fbf0bc666e4/GarciaSanjuan_etal_JWorldPrehist_2018.pdf",
+      "license": "CC BY 4.0",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Oxford-402",
+      "role": "analysis",
+      "notes": "Table 3 PDF p. 25, IES Figs. 11–12"
+    },
+    {
+      "sourceId": "CRAFT",
+      "kind": "Luciañez-Triviño et al., Cambridge Archaeological Journal",
+      "locator": "https://doi.org/10.1017/S0959774321000287",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Valencina-objects",
+      "role": "negative-control",
+      "notes": "IES and interpretation of debris"
+    },
+    {
+      "sourceId": "LH",
+      "kind": "Legarra Herrero, Complutum",
+      "locator": "https://discovery.ucl.ac.uk/id/eprint/10220214/1/Legarra%20Herrero%202026%20complutum.pdf",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "interpretive-review",
+      "role": "negative-control",
+      "notes": "pp. 431–432 §2.2"
+    },
+    {
+      "sourceId": "LB",
+      "kind": "Navero Rosales et al. 2026",
+      "locator": "https://www.nature.com/articles/s41598-026-44569-3",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "La-Belena",
+      "role": "negative-control",
+      "notes": "Figs. 7, 9–10 and Discussion"
+    },
+    {
+      "sourceId": "Q",
+      "kind": "Microchemical Journal, 2026",
+      "locator": "https://doi.org/10.1016/j.microc.2026.119956",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Palace-Museum",
+      "role": "negative-control",
+      "notes": "Abstract, ten dowels"
+    },
+    {
+      "sourceId": "BJ",
+      "kind": "de Flamingh et al. 2021 supplement",
+      "locator": "https://repository.up.ac.za/bitstream/handle/2263/86399/DeFlamingh_SourcingSupplInfo_2021.pdf?sequence=2",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Bom-Jesus",
+      "role": "negative-control",
+      "notes": "Table S4, B6082, 6 and 14 mm"
+    },
+    {
+      "sourceId": "MAP",
+      "kind": "Provincial visitor resource",
+      "locator": "https://patricia.dipusevilla.es/ver-punto/es/01972037-d764-7c70-ad6f-fd6b1fca3122",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Sevilla-guide",
+      "role": "manual-reference",
+      "notes": "Public map and displays"
+    }
+  ],
+  "status": "bounded desk review",
+  "title": "The Valencina ivory counts",
+  "queryRecord": {
+    "date": "2026-12-12",
+    "source": "Public web search and original publications, English and Spanish",
+    "terms": [
+      "Valencina Elephas ZooMS",
+      "Elf 766 and Elf 770",
+      "Guadalquivir Table 4",
+      "OxA-28285 OxA-30382",
+      "Matarrubilla chronology",
+      "B6082 Table S4"
+    ],
+    "limits": "Targeted review. No access to private catalogues or sample registers. Search retrieval failures do not establish absence."
+  }
+}

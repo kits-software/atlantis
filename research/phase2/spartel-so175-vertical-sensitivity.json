@@ -1,0 +1,610 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-08-23T18:30:00Z",
+  "status": "summit_real_threshold_emergence_morphologically_and_vertically_fragile",
+  "question": "Do the SO175 -55/-60/-65 m emergence results survive simple morphology controls and uniform metre-scale vertical shifts?",
+  "claimBoundary": "The controls diagnose dependence on a single processed grid. They do not calibrate its datum, estimate its uncertainty, reconstruct a palaeocoast, establish habitability, or provide archaeological evidence.",
+  "sources": {
+    "coreAudit": {
+      "path": "research/phase2/spartel-so175-independent-summit-audit.json",
+      "sha256": "ea83d232e637fd8324f0c9669f225be0e3eef873c4846b642ab04bba51eb1769"
+    },
+    "processedGridRanges": {
+      "coordinate": {
+        "start": 0,
+        "end": 325751,
+        "sha256": "8831024eb669260b3e5e8fa8f2fa9c265aede7153fbb6f0e6922961b73866023"
+      },
+      "rows": {
+        "start": 482637312,
+        "end": 496856855,
+        "sha256": "6dbe4b3ee15f77b730d280e3bfe9368fec3062efeb0f9f31fce74202a7092936"
+      }
+    },
+    "meteorologicalResidual": {
+      "url": "https://opendap.puertos.es/thredds/fileServer/nivmar_large_nivmar/2003/12/RES-20031215-HC.nc",
+      "catalog": "https://opendap.puertos.es/thredds/catalog/nivmar_large_nivmar/2003/12/catalog.xml",
+      "sha256": "d5ade98a49da7ec8b302b8ab2170e5aeaea634a1b668bb2817fb94ae3806b4b1"
+    },
+    "tarifaObservedSeaLevelCatalogue": {
+      "yearCatalog": "https://opendap.puertos.es/thredds/catalog/tidegauge_tari/2003/catalog.xml",
+      "januaryCatalog": "https://opendap.puertos.es/thredds/catalog/tidegauge_tari/2003/01/catalog.xml",
+      "datasetMetadata": "https://opendap.puertos.es/thredds/dodsC/tidegauge_tari/2003/01/MIR2Z_Tarifa_Tari_3540_20030101.nc4.das",
+      "sha256": [
+        "60bb9de86e51f72ed4f58db829d144f94e45b0def8e0ec62db51a60fba5db956",
+        "c6023eae333f10714003fb3dece993f5515be82ea2021cc27cb1eeed48237da0",
+        "4fbfbec5a582aca3df688662070a7339d46dce9853b26f3753f6c706e529f8f9"
+      ]
+    },
+    "cruiseReport": {
+      "url": "https://elib.suub.uni-bremen.de/ip/docs/ELibD1195_228.pdf",
+      "sha256": "c1edd9caeabcf7fbc5607fec2c3c83dd93aee876576254012912fcfd02801825",
+      "relevantPages": [
+        22,
+        23,
+        142,
+        143,
+        203
+      ]
+    }
+  },
+  "denominator": {
+    "rawAndComponent": {
+      "unit": "finite 40 m processed-grid node",
+      "radiusM": 1000.0,
+      "total": 712,
+      "searched": 712,
+      "failed": 0,
+      "inaccessible": 0,
+      "unsearchable": 0
+    },
+    "completeThreeByThree": {
+      "unit": "finite AOI node with a complete finite 3x3 source neighborhood",
+      "radiusM": 1000.0,
+      "total": 712,
+      "searched": 621,
+      "failed": 0,
+      "inaccessible": 0,
+      "unsearchable": 91,
+      "unsearchableCenterMaximumElevationM": -74.09375,
+      "rawNegativeAcrossDeclaredMatrix": true,
+      "missingRule": "No-data neighbors are never imputed or counted negative; raw center values are reported only as a missingness diagnostic."
+    }
+  },
+  "controlDeclaration": {
+    "timing": "Controls were fixed after the original three threshold counts were known, but before this offset/morphology matrix was computed; they are sensitivity analyses, not an independent preregistration.",
+    "uniformOffsetsM": [
+      -5.0,
+      -4.0,
+      -3.0,
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "thresholdsM": [
+      -55.0,
+      -60.0,
+      -65.0
+    ],
+    "positiveOffsetMeaning": "add metres to every grid elevation, making the seabed uniformly shallower",
+    "morphology": {
+      "minimumTwoCellComponent": "retain threshold components with at least two eight-connected 40 m nodes",
+      "minimumFourCellComponent": "retain threshold components with at least four eight-connected 40 m nodes; repeat with four-neighbor connectivity as a topology sensitivity",
+      "fullThreeByThreeMedian": "replace the center by the median of a complete finite 3x3 neighborhood, then threshold",
+      "fullThreeByThreeCore": "retain a center only when all nine cells in its complete finite 3x3 neighborhood meet the threshold",
+      "boundaryRule": "Compute with the validated finite raster halo, then clip output centers to the frozen one-kilometre circle so the AOI edge is not treated as seabed no-data."
+    },
+    "offsetBoundary": "The plus/minus 5 m bracket is diagnostic and is not asserted to be a calibrated uncertainty interval."
+  },
+  "maximumProcessedElevationM": -57.9375,
+  "strongestSupportedElevationByControlM": {
+    "rawCell": -57.9375,
+    "componentAtLeastTwo8Neighbor": -60.07861328125,
+    "componentAtLeastFour8Neighbor": -61.13998794555664,
+    "componentAtLeastFour4Neighbor": -62.62978744506836,
+    "fullThreeByThreeMedian": -62.62978744506836,
+    "fullThreeByThreeCore": -65.0727310180664
+  },
+  "criticalUniformOffsetByControlM": {
+    "rawCell": {
+      "-55": 2.9375,
+      "-60": -2.0625,
+      "-65": -7.0625
+    },
+    "componentAtLeastTwo8Neighbor": {
+      "-55": 5.07861328125,
+      "-60": 0.07861328125,
+      "-65": -4.92138671875
+    },
+    "componentAtLeastFour8Neighbor": {
+      "-55": 6.139987945556641,
+      "-60": 1.1399879455566406,
+      "-65": -3.8600120544433594
+    },
+    "componentAtLeastFour4Neighbor": {
+      "-55": 7.629787445068359,
+      "-60": 2.6297874450683594,
+      "-65": -2.3702125549316406
+    },
+    "fullThreeByThreeMedian": {
+      "-55": 7.629787445068359,
+      "-60": 2.6297874450683594,
+      "-65": -2.3702125549316406
+    },
+    "fullThreeByThreeCore": {
+      "-55": 10.072731018066406,
+      "-60": 5.072731018066406,
+      "-65": 0.07273101806640625
+    }
+  },
+  "zeroOffsetMorphology": [
+    {
+      "relativeSeaLevelM": -55.0,
+      "uniformVerticalOffsetM": 0.0,
+      "rawThreshold": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "componentCount4Neighbor": 0,
+        "componentNodeCounts4Neighbor": [],
+        "cellAreaM2": 0
+      },
+      "minimumTwoCellComponent": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      },
+      "minimumFourCellComponent": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      },
+      "fullThreeByThreeMedian": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      },
+      "fullThreeByThreeCore": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      }
+    },
+    {
+      "relativeSeaLevelM": -60.0,
+      "uniformVerticalOffsetM": 0.0,
+      "rawThreshold": {
+        "nodeCount": 1,
+        "componentCount8Neighbor": 1,
+        "componentNodeCounts": [
+          1
+        ],
+        "componentCount4Neighbor": 1,
+        "componentNodeCounts4Neighbor": [
+          1
+        ],
+        "cellAreaM2": 1603.4555155936932
+      },
+      "minimumTwoCellComponent": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      },
+      "minimumFourCellComponent": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      },
+      "fullThreeByThreeMedian": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      },
+      "fullThreeByThreeCore": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      }
+    },
+    {
+      "relativeSeaLevelM": -65.0,
+      "uniformVerticalOffsetM": 0.0,
+      "rawThreshold": {
+        "nodeCount": 17,
+        "componentCount8Neighbor": 3,
+        "componentNodeCounts": [
+          11,
+          5,
+          1
+        ],
+        "componentCount4Neighbor": 3,
+        "componentNodeCounts4Neighbor": [
+          11,
+          5,
+          1
+        ],
+        "cellAreaM2": 27258.94469761854
+      },
+      "minimumTwoCellComponent": {
+        "nodeCount": 16,
+        "componentCount8Neighbor": 2,
+        "componentNodeCounts": [
+          11,
+          5
+        ],
+        "cellAreaM2": 25655.496358199543
+      },
+      "minimumFourCellComponent": {
+        "nodeCount": 16,
+        "componentCount8Neighbor": 2,
+        "componentNodeCounts": [
+          11,
+          5
+        ],
+        "cellAreaM2": 25655.496358199543
+      },
+      "fullThreeByThreeMedian": {
+        "nodeCount": 11,
+        "componentCount8Neighbor": 2,
+        "componentNodeCounts": [
+          9,
+          2
+        ],
+        "cellAreaM2": 17638.118314282652
+      },
+      "fullThreeByThreeCore": {
+        "nodeCount": 0,
+        "componentCount8Neighbor": 0,
+        "componentNodeCounts": [],
+        "cellAreaM2": 0
+      }
+    }
+  ],
+  "offsetMatrix": {
+    "rowOrder": "offset-major, then threshold-major using controlDeclaration.uniformOffsetsM and thresholdsM",
+    "rawNodeCount": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      3,
+      0,
+      0,
+      4,
+      0,
+      1,
+      6,
+      0,
+      1,
+      10,
+      0,
+      1,
+      17,
+      0,
+      3,
+      19,
+      0,
+      4,
+      26,
+      1,
+      6,
+      30,
+      1,
+      10,
+      36,
+      1,
+      17,
+      53
+    ],
+    "rawComponentCount8Neighbor": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      0,
+      1,
+      2,
+      0,
+      1,
+      3,
+      1,
+      2,
+      2,
+      1,
+      3,
+      2,
+      1,
+      3,
+      2
+    ],
+    "rawComponentCount4Neighbor": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      0,
+      2,
+      2,
+      0,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      3,
+      2,
+      1,
+      3,
+      3
+    ],
+    "minimumTwoCellNodeCount": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      4,
+      0,
+      0,
+      5,
+      0,
+      0,
+      8,
+      0,
+      0,
+      16,
+      0,
+      3,
+      19,
+      0,
+      4,
+      25,
+      0,
+      5,
+      29,
+      0,
+      8,
+      35,
+      0,
+      16,
+      53
+    ],
+    "minimumFourCellNodeCount": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      5,
+      0,
+      0,
+      8,
+      0,
+      0,
+      16,
+      0,
+      0,
+      19,
+      0,
+      4,
+      25,
+      0,
+      5,
+      29,
+      0,
+      8,
+      35,
+      0,
+      16,
+      53
+    ],
+    "fullThreeByThreeMedianNodeCount": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      5,
+      0,
+      0,
+      11,
+      0,
+      0,
+      13,
+      0,
+      0,
+      19,
+      0,
+      1,
+      23,
+      0,
+      5,
+      32,
+      0,
+      11,
+      45
+    ],
+    "fullThreeByThreeCoreNodeCount": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      4,
+      0,
+      0,
+      5,
+      0,
+      0,
+      5,
+      0,
+      0,
+      12
+    ]
+  },
+  "meteorologicalResidual": {
+    "fileSizeBytes": 944394,
+    "sha256": "d5ade98a49da7ec8b302b8ab2170e5aeaea634a1b668bb2817fb94ae3806b4b1",
+    "standardName": "sea_surface_height_correction_due_to_air_pressure_and_wind_at_high_frequency",
+    "institution": "IMEDEA (UIB-CSIC)",
+    "source": "CLIMATE HAMSOM MODEL",
+    "grid": {
+      "latitudeCount": 97,
+      "longitudeCount": 201,
+      "timeCount": 24,
+      "boundingLatitude": [
+        36.0,
+        35.83333
+      ],
+      "boundingLongitude": [
+        -6.0,
+        -5.75
+      ],
+      "spatialInterpolation": "bilinear on the four bounding model nodes",
+      "temporalInterpolation": "linear between hourly model values"
+    },
+    "dailyTargetRangeM": {
+      "minimum": -0.07767102946062734,
+      "maximum": -0.027643440207626567
+    },
+    "targetValuesM": {
+      "rawFileStart": -0.056281209496228536,
+      "nearestNavigationFix": -0.05690646065266234,
+      "nearestInterpolatedBeam": -0.05794599947409185,
+      "rawFileEndSensitivity": -0.05835936401263405
+    },
+    "claimBoundary": "This is a coarse meteorological residual only. It is not astronomical tide, observed sea level, chart datum, a total water-level correction, or an uncertainty interval for SO175."
+  },
+  "observedSeaLevelAvailability": {
+    "station": "Tarifa Tari 3540",
+    "stationCoordinates": {
+      "lat": 36.00646,
+      "lon": -5.60351
+    },
+    "public2003MonthEntries": [
+      "01"
+    ],
+    "public2003DatasetEntries": [
+      "MIR2Z_Tarifa_Tari_3540_20030101.nc4"
+    ],
+    "exposedTimeCoverage": {
+      "start": "2003-01-01T00:00:00Z",
+      "end": "2003-01-01T23:59:59.500000Z"
+    },
+    "seaLevelDatum": "Harbour Local Datum",
+    "december15ObservedRecordFound": false,
+    "catalogueDenominator": {
+      "calendarMonths": 12,
+      "listed": 1,
+      "notListed": 11,
+      "decemberListed": false
+    },
+    "claimBoundary": "This is a current-public-route non-observation: the official Tarifa 2003 THREDDS catalogue exposes only 1 January. It does not prove no 15 December observation, prediction, harmonic constants, or private/archive record exists elsewhere, and the exposed local harbour datum is not the SO175 grid datum."
+  },
+  "documentAudit": {
+    "instrumentProcessing": "The cruise report states that EM120 beams were corrected for ray bending with CTD sound-speed profiles and ship motion, then stored with GPS position; the report does not state a tide correction, normalized vertical datum, or propagated uncertainty for this downloaded 40 m product.",
+    "versionDiscrepancy": "The grid header records mbgrid and MB-System 5.5.2334, while the PANGAEA processing record says MB-System 5.6. Both are preserved; neither resolves the vertical reference.",
+    "summitContext": "The report describes a roughly 50-51 m shoal and an OFOS start near 60 m, but says the July 2003 TV-GIB map guided the December work; those figures are context, not a second datum-compatible surface."
+  },
+  "decision": {
+    "physicalShoalIndependentlyMeasured": true,
+    "minus55RawEmergenceAtZeroOffset": false,
+    "minus60RawEmergenceAtZeroOffset": true,
+    "minus60SurvivesTwoCellControlAtZeroOffset": false,
+    "minus65RawEmergenceAtZeroOffset": true,
+    "minus65SurvivesThreeByThreeMedianAtZeroOffset": true,
+    "minus65SurvivesThreeByThreeCoreAtZeroOffset": false,
+    "absoluteThresholdClassificationResolved": false,
+    "publicTarifaObservedSeaLevelForPassageFound": false,
+    "habitableIslandEstablished": false,
+    "archaeologyEstablished": false,
+    "atlantisEstablished": false
+  },
+  "interpretation": "SO175 confirms a real rugged shoal, but the -60 m result is one unsupported 40 m cell and disappears under every declared shape control. The -65 m patch has multi-cell support and survives a 3x3 median, yet has no full 3x3 core at zero offset. A uniform +2.9375 m shift creates one raw -55 m cell, while a shift below -2.0625 m removes the lone -60 m cell. The available 2003 HAMSOM field contributes only centimetre-scale meteorological residual and cannot supply the missing astronomical tide or datum. Spartel therefore remains a palaeogeographic branch-closure candidate, not an Atlantis identification.",
+  "alternatives": [
+    "a vertical-reference or installation offset changes all threshold labels",
+    "manual cleaning or 40 m gridding creates or suppresses the isolated summit cell",
+    "the frozen published arrow marks a nearby high rather than the exact shallowest TV-GIB cell",
+    "the shoal was briefly emergent but too small and wave-swept for durable occupation"
+  ],
+  "whatWouldChange": "Obtain installation/reference files and astronomical tide for datum-resolved SO175 reprocessing, or recover an independently datum-resolved TV-GIB/RC2911 summit surface with stated uncertainty."
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>POS482 · navigation controls only</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="route">
+      <name>POS482 · closest published fix</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.770081%2C-6.549917">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Navigation only, not a ping.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.54991667,36.77008100,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="corner">
+      <name>Chart frame · southwest</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.774068%2C-6.411592">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Corner of the analysis crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.41159166,36.77406832,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cast">
+      <name>GeoB19520-3</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.708583%2C-6.569183">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Nearest listed deployment to frame, not a shore contact.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.56918333,36.70858333,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,59 @@
+{
+  "question": "Does Marine13 uniquely approximate the printed shell envelopes given the stated pair of corrections?",
+  "artifact": "cartare-dates.json",
+  "sha256": "1c32f2e88a0184be36870fa7549c6758209b229429e0f93f1156f0a6783380f9",
+  "target": "Marine13",
+  "alternatives": [
+    "Marine04",
+    "Marine13",
+    "Marine20"
+  ],
+  "runs": [
+    {
+      "id": "all3",
+      "basis": "All 14 published samples: maximum endpoint difference 3 years; allow two misses.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fitsAllowingTwoMisses",
+        "all3"
+      ]
+    },
+    {
+      "id": "all10",
+      "basis": "All 14 published samples: maximum endpoint difference 10 years; allow two misses.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fitsAllowingTwoMisses",
+        "all10"
+      ]
+    },
+    {
+      "id": "new3",
+      "basis": "Only the eight new A1 and A2 rows: maximum endpoint difference 3 years; allow two misses.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fitsAllowingTwoMisses",
+        "new3"
+      ]
+    },
+    {
+      "id": "new10",
+      "basis": "Only the eight new A1 and A2 rows: maximum endpoint difference 10 years; allow two misses.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fitsAllowingTwoMisses",
+        "new10"
+      ]
+    }
+  ],
+  "declared": "compatible-not-unique",
+  "limitations": "Exploratory tolerance change with two fitted corrections per row and up to two failures. No inference about an original CALIB file, local date accuracy or event probability."
+}

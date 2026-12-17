@@ -1,0 +1,19 @@
+{
+  "id": "D002",
+  "frozenUTC": "2026-12-13 02:59:55 UTC",
+  "stage": "exploratory",
+  "inclusion": "Eight purposively chosen western estuary, barrier and harbour settings without a dedicated place report in phase2. Different sites and inlets may share coastal processes. Not an exhaustive or representative sample. Freeze before any new searches or draw.",
+  "prompt": "Find the strongest excavated occupation context linked to a water change before 347 BCE, its best competing explanation and an early route into Greek knowledge. Preserve failed searches; no shape-only matches.",
+  "pool": [
+    "Portugal: Santa Olaia and the Mondego estuary",
+    "Portugal: Abul and the Sado estuary",
+    "Portugal: Castro Marim and the Guadiana mouth",
+    "Portugal: Quinta do Almaraz and the Tagus estuary",
+    "Portugal: Tavira and the Gilão inlet",
+    "Spain: La Fonteta and the Segura mouth",
+    "Spain: Sa Caleta and its coastal approaches",
+    "Morocco: Banasa and the Sebou tidal plain"
+  ],
+  "seedRule": "After writing this file, draw exactly once with openssl rand -hex 8; unsigned big-endian value modulo eight. Save seed, digest and zero-based selection. No substitution.",
+  "independence": "Fresh explorer with no preferred candidate or old notes. Investigator checks sources separately. Discovery is not confirmation."
+}

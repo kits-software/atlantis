@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "water",
+  "question": "Do marine access, vessel depths, springs and loss coincide at a dated settlement?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"plato","originFamily":"text:Critias","originKeys":["text:Critias"],"kind":"research record","capability":"direct","locator":"https://classics.mit.edu/Plato/critias.html","accessedAt":"2026-12-12","coverage":{"spatial":"Imagined capital","temporal":"Fourth century BCE","collection":"112c–118e, checked against pinned Greek","completeness":"Named entries, dates or passages only."},"limitations":["Narrative, not a local survey."]},
+    {"id":"calcs","originFamily":"text:Critias","originKeys":["text:Critias"],"kind":"research record","capability":"direct","locator":"research/phase2/water-text.json","accessedAt":"2026-12-12","coverage":{"spatial":"Imagined capital","temporal":"Fourth century BCE","collection":"Greek anchors and conditional geometry","completeness":"Named entries, dates or passages only."},"limitations":["Variants and shore position not resolved."]},
+    {"id":"homer","originFamily":"text:Iliad","originKeys":["text:Iliad"],"kind":"research record","capability":"direct","locator":"https://dcc.dickinson.edu/ar/homer-iliad/homer-iliad-xxii-131-176","accessedAt":"2026-12-12","coverage":{"spatial":"Trojan setting","temporal":"Epic tradition","collection":"22.147–156","completeness":"Named entries, dates or passages only."},"limitations":["Not a hydraulic measurement."]},
+    {"id":"quote","originFamily":"text:Iliad","originKeys":["text:Iliad","author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13A2%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Troad","temporal":"Early empire","collection":"Strabo 13.1.43","completeness":"Named entries, dates or passages only."},"limitations":["Quotation dependent on epic."]},
+    {"id":"odyssey","originFamily":"text:Odyssey","originKeys":["text:Odyssey"],"kind":"research record","capability":"direct","locator":"https://www.theoi.com/Text/HomerOdyssey7.html","accessedAt":"2026-12-12","coverage":{"spatial":"Scheria","temporal":"Epic tradition","collection":"7.129–132","completeness":"Named entries, dates or passages only."},"limitations":["Functions not temperatures."]},
+    {"id":"gad","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/3e%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Gades","temporal":"Greco-Roman","collection":"3.5.7","completeness":"Named entries, dates or passages only."},"limitations":["Mediated contradictory reports."]},
+    {"id":"cores","originFamily":"study:algaida23","originKeys":["study:algaida23"],"kind":"research record","capability":"direct","locator":"https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Lines 141–144, Table 1, sections 6.2–3","completeness":"Named entries, dates or passages only."},"limitations":["Modern width, A4 undated."]},
+    {"id":"abr","originFamily":"model:Abril","originKeys":["model:Abril"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Abril2013.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"4502, 4505–6 and Fig. 7","completeness":"Named entries, dates or passages only."},"limitations":["Two models; no archaeological soundings."]},
+    {"id":"plot","originFamily":"model:Abril","originKeys":["model:Abril"],"kind":"research record","capability":"direct","locator":"research/phase2/water-tides.json","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Height, speed, scenario grid","completeness":"Named entries, dates or passages only."},"limitations":["Same model family as printed curves."]},
+    {"id":"boat","originFamily":"model:Mazarron2","originKeys":["model:Mazarron2"],"kind":"research record","capability":"direct","locator":"https://www.cultura.gob.es/dam/jcr%3Af0114dd3-368e-4803-aef3-ef2709f53116/nans2023-a1-n10.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Mazarrón","temporal":"Iron Age","collection":"Casabán p. 12","completeness":"Named entries, dates or passages only."},"limitations":["Reconstruction only."]},
+    {"id":"station","originFamily":"register:Bonanza","originKeys":["register:Bonanza"],"kind":"research record","capability":"direct","locator":"https://www.puertodesevilla.com/images/mareas/Bonanza_Predc_anuario2026.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Bonanza","temporal":"2026 annual","collection":"IHM p. 1 post offsets","completeness":"Named entries, dates or passages only."},"limitations":["Modern only."]},
+    {"id":"bay","originFamily":"series:CadizS15","originKeys":["series:CadizS15"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/33771/OA_2024_0740.pdf?sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Bay of Cádiz","temporal":"Later Holocene","collection":"Table 3 S15_a2","completeness":"Named entries, dates or passages only."},"limitations":["Another basin."]},
+    {"id":"ig","originFamily":"register:IGME","originKeys":["register:IGME"],"kind":"research record","capability":"direct","locator":"https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_AguasMineralesAndalucia/MapServer/0/query?where=1%3D1&outFields=OBJECTID%2CCodigo_Ca%2CDec_AGMA%2CDES_NAT%2CDES_PRO%2CMunicipio%2CDES_UTI&returnGeometry=false&f=json","accessedAt":"2026-12-12","coverage":{"spatial":"Andalusia","temporal":"Modern register","collection":"All declaration rows and joined attributes","completeness":"Named entries, dates or passages only."},"limitations":["Not a census of past springs."]},
+    {"id":"cnt","originFamily":"register:IGME","originKeys":["register:IGME"],"kind":"research record","capability":"direct","locator":"research/phase2/water-inventory.json","accessedAt":"2026-12-12","coverage":{"spatial":"Andalusia","temporal":"Modern register","collection":"Service count, controls and join","completeness":"Named entries, dates or passages only."},"limitations":["Current administrative categories."]},
+    {"id":"pond","originFamily":"report:Tarelo","originKeys":["report:Tarelo"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/medioambiente/web/Bloques_Tematicos/Estado_Y_Calidad_De_Los_Recursos_Naturales/Ecosistemas/Humedales/Red_Control_%20Zonas_Humedas_Andalucia/Fichas_humedales/Ficha_Humedal_577CA.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Wetland sheet geological context","completeness":"Named entries, dates or passages only."},"limitations":["Modern artificial lagoon."]},
+    {"id":"peat","originFamily":"core:DN4","originKeys":["core:DN4"],"kind":"research record","capability":"direct","locator":"https://estudiosgeol.revistas.csic.es/index.php/estudiosgeol/article/download/981/1198/2790","accessedAt":"2026-12-12","coverage":{"spatial":"Doñana","temporal":"Later Holocene","collection":"Table 1 and FA-2","completeness":"Named entries, dates or passages only."},"limitations":["Western coast, upper sample."]},
+    {"id":"field","originFamily":"field:Villar","originKeys":["field:Villar"],"kind":"research record","capability":"direct","locator":"https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Cerro del Villar","temporal":"Iron Age","collection":"Chapter 8 tables 8.1–2 and trench","completeness":"Named entries, dates or passages only."},"limitations":["Geological and archaeological numbering differ."]},
+    {"id":"dates","originFamily":"field:Villar","originKeys":["field:Villar"],"kind":"research record","capability":"direct","locator":"https://idus.us.es/server/api/core/bitstreams/eac32cb4-9328-4843-a998-a8432d33f6a9/content","accessedAt":"2026-12-12","coverage":{"spatial":"Cerro del Villar","temporal":"Iron Age","collection":"2025 Table 6, pp. 52, 60","completeness":"Named entries, dates or passages only."},"limitations":["Same trench; attribution varies."]},
+    {"id":"wares","originFamily":"field:Villar","originKeys":["field:Villar"],"kind":"research record","capability":"direct","locator":"https://www.exofficinahispana.org/wp-content/uploads/2026/03/editorial_secah_16.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cerro del Villar","temporal":"Iron Age","collection":"PGI pottery analysis pp. 5–6","completeness":"Named entries, dates or passages only."},"limitations":["Later activity is not a continuous sequence."]},
+    {"id":"campaign","originFamily":"field:Villar","originKeys":["field:Villar"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36785/1/AAA_2023_460_suarezpadilla_cerrovillar_malaga.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cerro del Villar","temporal":"Iron Age","collection":"2021 trench and 2022 drilling","completeness":"Named entries, dates or passages only."},"limitations":["Campaign summary, not lab tables."]}
+  ],
+  "claims": [
+    {
+      "id": "distance",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 50-stade channel runs from sea to outer circle, a different relationship from the earlier approximate hill distance.",
+      "scope": {"spatial":"Narrative landscape","temporal":"Fourth century BCE","population":"Three distances","source":["plato","calcs"]},
+      "evidence": [
+        {"sourceId":"plato","locator":"113c, 115d, 117e","note":"Sea and outer circle explicit at 115d.","relation":"supports"},
+        {"sourceId":"calcs","locator":"Critias anchors","note":"Separate wall offset.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The earlier location may also imply a coastal distance."
+      ],
+      "alternatives": [
+        "Approximate descriptions of a changing shore."
+      ],
+      "whatWouldChange": "Textual variant naming the earlier reference.",
+      "unsearched": [
+        "Full manuscript collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep points and units distinct."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "width",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The modern spit is wide enough for the entire 21-stade outer land span at a tested scale.",
+      "scope": {"spatial":"La Algaida","temporal":"Modern","population":"Four scales","source":["calcs","cores"]},
+      "evidence": [
+        {"sourceId":"calcs","locator":"geometry.scenarios","note":"Minimum 3.3075 km.","relation":"contradicts"},
+        {"sourceId":"cores","locator":"143","note":"Maximum reported width 2.2 km.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "The earlier shore is not this width measurement."
+      ],
+      "alternatives": [
+        "Lost or artificial ground, or literary geometry."
+      ],
+      "whatWouldChange": "Independent larger width or justified shorter unit.",
+      "unsearched": [
+        "Buried edges."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Also test generous 2.5 km."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "epic",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The two Scamander sources contrast warm and very cold water in the epic.",
+      "scope": {"spatial":"Trojan setting","temporal":"Epic tradition","population":"Iliad and later quotation","source":["homer","quote"]},
+      "evidence": [
+        {"sourceId":"homer","locator":"22.147–156","note":"Two sources and washing basins.","relation":"supports"},
+        {"sourceId":"quote","locator":"13.1.43","note":"Quotes the comparison; disputes physical fit.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The later author did not find two such local sources."
+      ],
+      "alternatives": [
+        "Simile or literary geography."
+      ],
+      "whatWouldChange": "Different primary reading.",
+      "unsearched": [
+        "Variant traditions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Count a quotation only once."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "thermal",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The temperature pair alone identifies a unique Atlantic source.",
+      "scope": {"spatial":"Literary and geographic controls","temporal":"Ancient","population":"Contrasting water traditions","source":["plato","homer","odyssey","gad"]},
+      "evidence": [
+        {"sourceId":"plato","locator":"113e and 117a–c","note":"Baths and distribution.","relation":"context"},
+        {"sourceId":"homer","locator":"22.147–156","note":"Contrasted sources.","relation":"context"},
+        {"sourceId":"odyssey","locator":"7.129–132","note":"Garden and civic water.","relation":"context"},
+        {"sourceId":"gad","locator":"3.5.7","note":"Tides and drawdown instead.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The full use pattern differs across texts."
+      ],
+      "alternatives": [
+        "Composite or independent invention."
+      ],
+      "whatWouldChange": "Earlier witness to the same diagnostic installation.",
+      "unsearched": [
+        "Unpublished western sources."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish supply from bathing."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Contrasting water traditions",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "tide",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "At 0.25 m assumed depth both curves permit some 0.60 m draft intervals and no 1.50 m interval.",
+      "scope": {"spatial":"La Algaida","temporal":"Two model epochs","population":"Ten plotted days","source":["plot","abr","boat"]},
+      "evidence": [
+        {"sourceId":"plot","locator":"models / sillM / 0.25","note":"27.85 to 31.99 percent versus zero.","relation":"supports"},
+        {"sourceId":"abr","locator":"Fig. 7","note":"Plotted heights.","relation":"supports"},
+        {"sourceId":"boat","locator":"12","note":"Small draft comparator.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "At 0.75 m both drafts pass at some point."
+      ],
+      "alternatives": [
+        "Different channel floor or datum."
+      ],
+      "whatWouldChange": "Changed extraction or calibrated bathymetry.",
+      "unsearched": [
+        "Solver files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Repeat at two sample intervals."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "access",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A continuously water-connected route allowed deep transport in the target centuries.",
+      "scope": {"spatial":"La Algaida","temporal":"800–350 BCE","population":"Possible eastern inlet","source":["cores","abr","station","bay"]},
+      "evidence": [
+        {"sourceId":"cores","locator":"A4","note":"Facies not tied to local channel age.","relation":"context"},
+        {"sourceId":"abr","locator":"Fig. 7","note":"Neither model is a period measurement.","relation":"context"},
+        {"sourceId":"station","locator":"CN-BON","note":"Modern only.","relation":"context"},
+        {"sourceId":"bay","locator":"S15_a2","note":"Wrong basin.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Starts, closures and high-water access need separate tests."
+      ],
+      "alternatives": [
+        "Intermittent channel or dry connection."
+      ],
+      "whatWouldChange": "Contemporary calibrated cross-section and limiting depth.",
+      "unsearched": [
+        "Surveyed floor and local tide range."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import a nearby water level."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Possible eastern inlet",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "modern",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Modern local mean is 1.489 m above chart zero at Bonanza.",
+      "scope": {"spatial":"Bonanza","temporal":"Modern","population":"CN-BON","source":["station"]},
+      "evidence": [
+        {"sourceId":"station","locator":"p. 1","note":"4.282 minus 2.793.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The gauge zero differs."
+      ],
+      "alternatives": [
+        "Offsets confused with absolute heights."
+      ],
+      "whatWouldChange": "Revised station datum ties.",
+      "unsearched": [
+        "Original observations."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check Alicante and gauge zero separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "inventory",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The Sanlúcar subset of this register returned no thermal declaration.",
+      "scope": {"spatial":"Sanlúcar de Barrameda","temporal":"Modern register","population":"581 administrative entries","source":["ig","cnt"]},
+      "evidence": [
+        {"sourceId":"ig","locator":"Municipio and Dec_AGMA","note":"Two MI records only.","relation":"fails-to-find"},
+        {"sourceId":"cnt","locator":"positiveControls","note":"Thermal well and spring elsewhere.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both entries are called springs."
+      ],
+      "alternatives": [
+        "Industrial reporting selects for salt operations."
+      ],
+      "whatWouldChange": "A thermal label in this subset.",
+      "unsearched": [
+        "Unregistered and historical waters."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require MM + T recovery for both source types."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A T token in a municipal declaration",
+        "expectationBasis": "A surviving registered thermal label is searchable; former sources need not be registered.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different municipal boundary",
+          "No declaration",
+          "Flow changed"
+        ],
+        "attempts": [
+          {
+            "sourceId": "ig",
+            "date": "2026-12-12",
+            "operation": "Join both queries by OBJECTID, match exact Municipio and inspect every declaration including prefixed labels.",
+            "coverage": "581 returned; two Sanlúcar records.",
+            "result": "no-match",
+            "outcome": "no-match",
+            "limitations": "Neither measurements nor an inventory of former springs."
+          }
+        ],
+        "contrast": {
+          "target": "Ancient thermal pair",
+          "rival": "No such ancient pair",
+          "ifTarget": "Both old outlets might be omitted.",
+          "ifRival": "Neither outlet would be listed.",
+          "opportunity": "Only recent registered waters.",
+          "basis": "Different era and registration criteria.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "supply",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A productive hot and cold pair served this settlement in antiquity.",
+      "scope": {"spatial":"La Algaida","temporal":"Iron Age","population":"Local sources","source":["pond","ig","peat"]},
+      "evidence": [
+        {"sourceId":"pond","locator":"Geology","note":"Perched groundwater proposed.","relation":"context"},
+        {"sourceId":"ig","locator":"11-032","note":"Industrial.","relation":"context"},
+        {"sourceId":"peat","locator":"FA-2","note":"Freshwater elsewhere.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Modern pond is artificial."
+      ],
+      "alternatives": [
+        "Wells, imports or seasonal groundwater."
+      ],
+      "whatWouldChange": "Two period sources with contrasting thermal evidence and uses.",
+      "unsearched": [
+        "Ancient hydrochemistry, yields and original well record."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not equate any pair of wells to thermal springs."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Local sources",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "dates",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The two new Corte 5 assays are assigned to stratum IV.",
+      "scope": {"spatial":"Cerro del Villar","temporal":"Iron Age","population":"Two Beta codes","source":["dates","campaign"]},
+      "evidence": [
+        {"sourceId":"dates","locator":"pp. 52, 60 and Table 6","note":"VIIa, VIIa/VIIb or VIII, not IV.","relation":"contradicts"},
+        {"sourceId":"campaign","locator":"2021","note":"Reopening of old trench.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The lower contexts have inconsistent labels."
+      ],
+      "alternatives": [
+        "Samples from preceding occupation."
+      ],
+      "whatWouldChange": "Original context log and corrected assignments.",
+      "unsearched": [
+        "Laboratory submissions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read the table and prose."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "event",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The Málaga sand in IV and E1 are independently dated to a single event that permanently ended activity.",
+      "scope": {"spatial":"Cerro del Villar","temporal":"Iron Age","population":"Corte 5, two cores and later workshops","source":["field","dates","wares"]},
+      "evidence": [
+        {"sourceId":"field","locator":"pp. 187–194","note":"E1 is in MAL-CV-1, two ages in MAL-CV-2.","relation":"context"},
+        {"sourceId":"dates","locator":"Table 6","note":"Lower occupation.","relation":"context"},
+        {"sourceId":"wares","locator":"5–6","note":"Later artisan activity.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Workshops do not show continuous urban life."
+      ],
+      "alternatives": [
+        "Separate storm, river and reoccupation histories."
+      ],
+      "whatWouldChange": "Dated correlations and occupational hiatus.",
+      "unsearched": [
+        "2022 core table."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test earlier fluvial layers separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Corte 5, two cores and later workshops",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "same-event",
+          "state": "not-supported"
+        },
+        {
+          "id": "terminal-loss",
+          "state": "not-supported"
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The water system identifies La Algaida as the place behind Atlantis.",
+      "scope": {"spatial":"La Algaida","temporal":"Later Holocene","population":"Geography, date and transmission","source":["plato","cores","ig"]},
+      "evidence": [
+        {"sourceId":"plato","locator":"113–118","note":"Narrative constraints.","relation":"context"},
+        {"sourceId":"cores","locator":"Table 1","note":"Unresolved inlet.","relation":"context"},
+        {"sourceId":"ig","locator":"Municipal records","note":"Not ancient supply.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Missing same-period chain and insufficient modern width."
+      ],
+      "alternatives": [
+        "Several historical inputs or literary design."
+      ],
+      "whatWouldChange": "Dated landscape, occupation and prior identifying witness.",
+      "unsearched": [
+        "Original sections and archives."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not substitute proximity for association."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Geography, date and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "habitation",
+          "state": "not-supported"
+        },
+        {
+          "id": "water",
+          "state": "not-supported"
+        },
+        {
+          "id": "loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Sill height",
+    "Period water level",
+    "Ancient yield and temperatures",
+    "Source transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

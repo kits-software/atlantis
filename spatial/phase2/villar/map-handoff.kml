@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Cerro del Villar cores and Sa Caleta discovery control</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="MAL-CV-1">
+      <name>MAL-CV-1 · off-site geological core</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.670181%2C-4.465245">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1<br/>Image source: villar-core-logs<br/>Image caption: Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator.<br/>Observation: E1 reported.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.46524500,36.67018083,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="MAL-CV-2">
+      <name>MAL-CV-2 · off-site geological core</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.670036%2C-4.465121">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1<br/>Image source: villar-core-logs<br/>Image caption: Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator.<br/>Observation: Source of the two published core dates.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.46512111,36.67003556,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="sa-caleta">
+      <name>Sa Caleta · public heritage locator</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.867008%2C1.334785">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Reference for discovery draw 002. Not the trench, a find or an ancient shoreline.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>1.33478500,38.86700800,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

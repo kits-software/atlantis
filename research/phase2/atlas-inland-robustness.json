@@ -1,0 +1,31 @@
+{
+  "question": "Does Canaria alone fit the most permissive radial setting when switching the coordinate reading at the Mandron midpoint?",
+  "target": "L100",
+  "testedCount": 9,
+  "classification": "compatible-not-unique",
+  "gate": "pass",
+  "declared": "compatible-not-unique",
+  "targetFitChanges": false,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "one",
+      "targetFits": true,
+      "rivalFits": [
+        "L101",
+        "L99"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "mixed",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    }
+  ],
+  "limitations": "Post-selection stress test of two coordinate traditions under an expansive inland interpretation that the ancient text does not specify. These are entries, not independently fixed islands. Other speeds or a fixed radius remove all fits.",
+  "designSha256": "6fe5e27bb7ab79ee66b224d3b837b8964dbceb298dae31a5b1bbb0ee563a3bd5",
+  "resultSha256": "bf694e478c6182e68a259be9aad0c26f387c041a7f7089261003e274122a4b41",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "question": "Does evidence independent of Plato corroborate the Egyptian-Solon transmission chain for Atlantis?",
+  "chain": [
+    "Egyptian record",
+    "priest at Sais",
+    "Solon",
+    "unfinished poem or notes",
+    "Dropides",
+    "elder Critias",
+    "Plato's speaker"
+  ],
+  "rules": [
+    "Plato is the claim under test, not independent corroboration.",
+    "Later authors explicitly relying on Plato are derivative.",
+    "Epigraphy requires an identifiable object, provenance, text, edition, and custody history.",
+    "Absence from fragmentary Solonian poetry is bounded negative evidence."
+  ],
+  "links": [
+    {
+      "id": "solon-travelled-to-egypt",
+      "independent_support": "partial",
+      "decision": "plausible_itinerary_uncertain",
+      "evidence": [
+        "Herodotus 1.29–30 (explicitly 1.30.1) places Solon with Amasis",
+        "Solon fragment 28 West, later quoted by Plutarch, places the speaker near the Canopic mouth"
+      ],
+      "control": "A post-legislation visit around 590 BCE conflicts with Amasis' accession in 570 BCE; a later visit remains possible."
+    },
+    {
+      "id": "solon-learned-from-egypt",
+      "independent_support": "general_only",
+      "decision": "retain_contact_motif",
+      "evidence": ["Herodotus 2.177 says Solon adopted an Egyptian livelihood law"],
+      "control": "The passage does not mention Sais or Atlantis."
+    },
+    {
+      "id": "sais-priest-meeting",
+      "independent_support": "none_found",
+      "decision": "uncorroborated",
+      "evidence": ["Plato Timaeus 21e-23d"],
+      "control": "The detail first appears inside the target narrative."
+    },
+    {
+      "id": "egyptian-atlantis-account",
+      "independent_support": "none_found",
+      "decision": "uncorroborated",
+      "evidence": ["Plato Timaeus 23d-25d"],
+      "control": "No reviewed pre-Platonic witness or identifiable Egyptian object repeats the diagnostic narrative."
+    },
+    {
+      "id": "sacred-writings-and-deep-chronology",
+      "independent_support": "none_found",
+      "decision": "uncorroborated_literal_date_rejected",
+      "evidence": ["Plato Timaeus 23e-24a"],
+      "control": "No object, Egyptian title, text, findspot, or edition is supplied; the literal date fails the independent date gate."
+    },
+    {
+      "id": "solon-atlantis-poem",
+      "independent_support": "none_found",
+      "decision": "uncorroborated_bounded_absence",
+      "evidence": ["Plato Timaeus 21c-d", "Plato Critias 113a-b"],
+      "control": "No surviving Solonian fragment contains Atlantis, but Solon's corpus is fragmentary."
+    },
+    {
+      "id": "dropides-critias-custody",
+      "independent_support": "none_found",
+      "decision": "internal_claim",
+      "evidence": ["Plato Timaeus 20d-21e", "Plato Critias 113b"],
+      "control": "No independently datable copy, quotation, or catalogue entry has been identified."
+    },
+    {
+      "id": "named-priests",
+      "independent_support": "derivative",
+      "decision": "not_corroboration",
+      "evidence": ["Plutarch Life of Solon 26"],
+      "control": "Plutarch explicitly attributes the Atlantis learning claim to Plato."
+    },
+    {
+      "id": "crantor-proclus-pillars",
+      "independent_support": "ambiguous_post_platonic",
+      "decision": "not_objectual_corroboration",
+      "evidence": ["Proclus In Timaeum 1.76", "Vassallo 2025 chapter 8"],
+      "control": "Crantor's work is lost, Proclus is late, the grammatical subject is disputed, and no monument or inscription is identified."
+    }
+  ],
+  "sais_archaeology_control": {
+    "site_status": "E4 real Saite capital and Neith cult centre",
+    "public_program": "Egypt Exploration Society-Durham survey, coring, and excavation since 1997",
+    "observations": [
+      "Deep cultural deposits and monumental building debris are documented.",
+      "Ancient sandy gezira and river channels could make the settlement almost island-like inside the Nile floodplain.",
+      "Greek pottery supports ordinary eastern Mediterranean contact."
+    ],
+    "diagnostic_result": "No reviewed project output supplies a catalogued Egyptian text containing Plato's Atlantis package.",
+    "bounded_absence_warning": "Burial, destruction, dispersal, and difficult excavation mean this is a documentary null test, not proof that no lost text ever existed.",
+    "coordinate": {
+      "longitude": 30.7693,
+      "latitude": 30.9666,
+      "precision": "ToposText high-confidence public site point"
+    }
+  },
+  "result": {
+    "solon_egypt_visit": "plausible_but_not_content_validation",
+    "sais_atlantis_transmission": "not_independently_corroborated",
+    "egyptian_atlantis_inscription": "reject_on_current_evidence",
+    "composite_source_model_effect": "advances",
+    "single_historical_archive_model_effect": "strongly_demoted",
+    "goal_status": "active"
+  },
+  "reversal_evidence": [
+    "Securely provenanced pre-Platonic Egyptian text containing multiple diagnostic Atlantis features",
+    "Pre-Platonic quotation of Solon's alleged Atlantis poem",
+    "Catalogued pillar with published text, date, findspot, and custody history",
+    "Independent pre-Platonic Greek witness to the Sais-Solon-Atlantis chain"
+  ],
+  "sources": [
+    "https://scaife-reader.perseus.tufts.edu/reader/urn:cts:greekLit:tlg0059.tlg031.perseus-eng2:20/?right=perseus-eng2",
+    "https://scaife-reader.perseus.tufts.edu/reader/urn:cts:greekLit:tlg0059.tlg031.perseus-eng2:22-26/",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Criti.+108",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0180:text=Criti.:page=113",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=30",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2",
+    "https://sais.webspace.durham.ac.uk/overview/",
+    "https://sais.webspace.durham.ac.uk/3c1999/",
+    "https://topostext.org/place/309307USai",
+    "https://penelope.uchicago.edu/thayer/e/roman/texts/plutarch/lives/solon%2A.html",
+    "https://doi.org/10.1017/S0009838800034315",
+    "https://iris.unito.it/retrieve/6e60dff7-92a4-4ff4-9909-b7be9ec61fc2/Brill%E2%80%99s%20Companion%20to%20Crantor%20of%20Soli%2C%20BCAP%209%2C%20Leidein-Boston%202025.pdf",
+    "https://discovery.ucl.ac.uk/1382236/1/392223.pdf"
+  ]
+}

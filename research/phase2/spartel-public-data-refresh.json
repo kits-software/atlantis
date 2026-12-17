@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-07-30",
+  "corrected_by": "research/phase2/spartel-high-resolution-source-lineage-audit.json",
+  "correction_as_of": "2026-08-13",
+  "correction": "The live official record does not corroborate 540-S200801600-3 as a current target-AOI subset. Current CDI 3342709 is survey-wide S200801600 and its official footprint misses the AOI; the old target route returns 404. Preserve the 13,202-point description as historical unresolved metadata, not current coverage.",
+  "goal_status": "active",
+  "goal_complete": false,
+  "atlantis_found": false,
+  "fieldwork_authorized": false,
+  "access_request_submitted": false,
+  "question": "Do additional public bathymetric sources independently establish an emergent and plausibly habitable Spartel/Majuan landmass at relative sea levels of -55, -60, or -65 m?",
+  "claim_boundary": "This is a public palaeogeographic falsification control. Coarse-grid non-emergence is not proof of seabed absence, and a palaeoisland would not establish occupation or Atlantis.",
+  "spatial_handoff": {
+    "feature_id": "aoi-spartel",
+    "feature_source": "spatial/atlantis-aoi-features.geojson",
+    "feature_role": "research-aoi",
+    "center_longitude": -5.966667,
+    "center_latitude": 35.916667,
+    "radius_km": 5.0,
+    "google_maps_link": "https://www.google.com/maps/@35.916667,-5.966667,13z"
+  },
+  "locally_analyzed": [
+    {
+      "id": "GMRT-2026-07-30",
+      "url": "https://www.gmrt.org/services/GridServer?north=35.97&west=-6.04&east=-5.90&south=35.86&layer=topo-mask&format=geotiff&mresolution=100",
+      "rights": "CC BY 4.0",
+      "dimensions": [257, 248],
+      "reported_resolution_m_per_node": 61.15,
+      "vertical_datum": "not stated",
+      "sha256": "33d4252d1d060c91fdc6df19115218c60735f8e7cb9ae83c87575ebe3e52cd0d",
+      "shallowest_m": -71.462,
+      "emergent_cells": {
+        "-55": 0,
+        "-60": 0,
+        "-65": 0
+      },
+      "lineage": "Summit area attributed to EW0107 broad Hydrosweep transit."
+    },
+    {
+      "id": "GEBCO-2026-SUBSET",
+      "url": "https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2026-grid",
+      "rights": "public domain with acknowledgement",
+      "resolution": "15 arc-second, approximately 375 by 463 m at the AOI",
+      "vertical_datum": "heterogeneous inputs treated as mean sea level; shallow-water exceptions documented by GEBCO",
+      "sha256": "ccbc1e71a8852b4d1fc58ecdf0ee88136016478907a4fb23439e420dcc647c8f",
+      "shallowest_m": -80,
+      "emergent_cells": {
+        "-55": 0,
+        "-60": 0,
+        "-65": 0,
+        "-70": 0,
+        "-75": 0
+      },
+      "limit": "Too coarse to resolve the published 5 m-grid summit."
+    },
+    {
+      "id": "SHOM-S200801600-PUBLIC-PACKAGE",
+      "url": "https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/LEVES_BATHY_APRES_2005_PACK_DL/prepackage/S200801600/file/S200801600.7z",
+      "rights": "Open Licence v2.0",
+      "bytes": 16321577,
+      "sha256": "b9b1aacf268e3add335c7af50b2425b9b6a6ca8914fde824fb81f0e1610390",
+      "sounding_count": 1398471,
+      "vertical_datum": "LAT",
+      "target_aoi_sounding_count": 0,
+      "limit": "Does not contain the separately catalogued SeaDataNet target subset."
+    }
+  ],
+  "prior_emodnet_result": {
+    "artifact": "research/phase2/spartel-sensitivity.json",
+    "resolution": "1/16 arc-minute, about 115 m",
+    "vertical_datum": "LAT",
+    "shallowest_m": -71.817,
+    "emergent_cells": {
+      "-55": 0,
+      "-60": 0,
+      "-65": 0
+    }
+  },
+  "catalogue_only_targets": [
+    {
+      "id": "EW0107-MGDS",
+      "url": "https://www.marine-geo.org/tools/datasets/5679",
+      "instrument": "Hydrosweep DS2",
+      "role": "target-crossing transit-line cross-check",
+      "access": "download requires terms acceptance and purpose form; not submitted"
+    },
+    {
+      "id": "SEADATANET-540-S200801600-3",
+      "url": "https://cdi-bathymetry.seadatanet.org/report/edmo/540/540-S200801600-3",
+      "instrument": "EM120 and EM1002S",
+      "sounding_count": 13202,
+      "date": "2008-01-06",
+      "bbox_wgs84": [-6.40429, 35.88377, -5.89694, 35.933449],
+      "access": "historical metadata only; current identity, geometry, and access unresolved; old route now 404",
+      "current_record": "CDI 3342709 is the survey-wide S200801600 record; its official footprint does not intersect the AOI"
+    },
+    {
+      "id": "TV-GIB",
+      "url": "https://doi.org/10.17600/3020070",
+      "instrument": "EM300 multibeam, backscatter, chirp, and magnetics",
+      "access": "raw multibeam restricted; no request submitted",
+      "published_derivative": "Gutscher 2005, DOI 10.1130/G21597.1, 5 m grid, approximately -52 m summit"
+    }
+  ],
+  "decision": {
+    "coarse_public_grids_agree_no_emergence_at_tested_levels": true,
+    "independence_complete": false,
+    "published_high_resolution_summit_resolved": false,
+    "habitable_island_at_literal_date": "strongly_disfavored_not_fully_falsified_by_public_grids",
+    "archaeology_found": false
+  },
+  "next_test": "Treat current SeaDataNet CDI 3342709 as a documented AOI non-match and historical 540-S200801600-3 as an unresolved identifier; lawfully obtain TV-GIB 5 m or raw EM300 data plus a genuinely independent target-AOI sounding family, normalize datums, publish coverage masks, and compute connected emergent area at -55, -60, and -65 m."
+}

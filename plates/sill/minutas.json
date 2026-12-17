@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "title": "A named well before the agricultural colony",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "sill-minutas",
+    "provider": "IGN Spain",
+    "product": "minutas",
+    "sensor": "Cartographic scan",
+    "acquiredAt": "1874-01-15",
+    "resolution": "1:25,000 sheet; survey detail about 1:50,000",
+    "license": "IGN planimetry WMS attribution terms",
+    "attribution": "© Instituto Geográfico Nacional de España · ign.es",
+    "locator": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "publicLocator": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "derived-visualization",
+    "orientation": "Grid north up",
+    "locationLabel": "La Algaida | ETRS89 / UTM 30N | x 202400–205400 m, y 4079950–4082950 m",
+    "processing": [
+      "IGN WMS derivative, 2 m output pixels, unmodified left frame",
+      "Right: hand annotation, not a feature boundary or dating test"
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "ellipse",
+      "points": [
+        [
+          605,
+          566
+        ],
+        [
+          645,
+          606
+        ]
+      ],
+      "label": "Pozo de la Viuda",
+      "observation": "Ring left of the lettering on the manuscript map. Location is approximate.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#d44322"
+    }
+  ]
+}

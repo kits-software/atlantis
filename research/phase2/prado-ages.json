@@ -1,0 +1,34 @@
+{
+  "inputSha256": "83021d271502fc932931f5b5f2a155a4a1604ffdbd691836c4c3a825e900509f",
+  "pair": {"IDs": ["87/68", "87/16"], "plantMinusOysterBP": 2660, "differenceSigmaIfIndependent": 246.22, "equalLevelNotSameAge": true},
+  "curves": {
+    "IntCal20": {"file": "ic20.14c", "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/intcal20.14c", "pin_register": "research/phase2/gades-inputs.json"},
+    "Marine20": {"file": "intcal-marine20.14c", "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/marine20.14c", "pin_register": "scripts/donana_calibration.py"}
+  },
+  "conditional": "BP treated as conventional and uncorrected; normalization and prior adjustments unverified. Printed half widths interpreted as 2 SD per p. 20. No measured local offset.",
+  "unit": "Signed inclusive calendar labels (negative BCE; no year zero). Mass before 347 BCE excludes that year.",
+  "cutoffCalBP": 2296.5,
+  "scenarios": {
+    "guadiaro": ["Marine20", -160, 25, "Published for the neighbouring Guadiaro, not measured for Guadarranque."],
+    "global": ["Marine20", 0, 0, "Global curve, sensitivity only."],
+    "andalusian_all": ["Marine20", -216, 38, "Soares & Valério 2025, Table 1, all paired-context offsets"],
+    "andalusian_low": ["Marine20", -270, 43, "Soares & Valério 2025, Table 1, low-offset subset"],
+    "andalusian_high": ["Marine20", -23, 81, "Soares & Valério 2025, Table 1, high-offset subset"]
+  },
+  "shells": {
+    "87/16": {
+      "guadiaro": {"labSD": 100.0, "years95_45": [[-142, 428]], "olderThan347Mass": 0.00034477644, "annualCheckDelta": 6.86e-08},
+      "global": {"labSD": 100.0, "years95_45": [[75, 603]], "olderThan347Mass": 7.5663141e-07, "annualCheckDelta": 3.58e-10},
+      "andalusian_all": {"labSD": 100.0, "years95_45": [[-214, 388]], "olderThan347Mass": 0.0021221675, "annualCheckDelta": 2.66e-07},
+      "andalusian_low": {"labSD": 100.0, "years95_45": [[-315, 306]], "olderThan347Mass": 0.0081884717, "annualCheckDelta": 6.67e-07},
+      "andalusian_high": {"labSD": 100.0, "years95_45": [[-18, 626]], "olderThan347Mass": 6.9614547e-05, "annualCheckDelta": 1.22e-08}
+    },
+    "87/12": {"guadiaro": {"labSD": 140.0, "years95_45": [[-3948, -3253]], "olderThan347Mass": 1.0, "annualCheckDelta": 0.0}, "global": {"labSD": 140.0, "years95_45": [[-3744, -3017]], "olderThan347Mass": 1.0, "annualCheckDelta": 0.0}},
+    "87/13": {"guadiaro": {"labSD": 175.0, "years95_45": [[-5542, -4759]], "olderThan347Mass": 1.0, "annualCheckDelta": 0.0}, "global": {"labSD": 175.0, "years95_45": [[-5390, -4581]], "olderThan347Mass": 1.0, "annualCheckDelta": 1.11e-16}}
+  },
+  "sensitivityOnly": {
+    "misreadAs1SD": {"labSD": 200, "years95_45": [[-359, 615]], "olderThan347Mass": 0.027682774, "annualCheckDelta": 4.42e-07},
+    "atmosphericEndpointOnly": {"labSD": 100.0, "years95_45": [[-456, -443], [-417, 34], [36, 61]], "olderThan347Mass": 0.16473203, "annualCheckDelta": 2.95e-06}
+  },
+  "eventAgeDetermined": false
+}

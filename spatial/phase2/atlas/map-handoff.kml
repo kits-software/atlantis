@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Atlas source comparisons · modern references only</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="lobos">
+      <name>Lobos</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.750218%2C-13.820524">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image URL: https://science.nasa.gov/photojournal/multi-angle-view-of-the-canary-islands/<br/>Image source: NASA-PIA02602<br/>Image caption: NASA/GSFC/JPL MISR Team, 29 February 2000, regional context only; no artefact visibility inferred.<br/>Observation: Roman workshop evidence; island reference only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.82052400,28.75021800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="lanzarote">
+      <name>Lanzarote</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=29.010000%2C-13.641000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image URL: https://science.nasa.gov/photojournal/multi-angle-view-of-the-canary-islands/<br/>Image source: NASA-PIA02602<br/>Image caption: NASA/GSFC/JPL MISR Team, 29 February 2000, regional context only; no artefact visibility inferred.<br/>Observation: Buenavista dating comparison; island reference only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.64100000,29.01000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="graciosa">
+      <name>La Graciosa</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=29.249618%2C-13.510536">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image URL: https://science.nasa.gov/photojournal/multi-angle-view-of-the-canary-islands/<br/>Image source: NASA-PIA02602<br/>Image caption: NASA/GSFC/JPL MISR Team, 29 February 2000, regional context only; no artefact visibility inferred.<br/>Observation: Beachrock pottery comparison; island reference only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.51053600,29.24961800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cameroon">
+      <name>Mount Cameroon</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=4.203000%2C9.170000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image URL: https://volcano.si.edu/volcano.cfm?vn=224010<br/>Image source: GVP-224010<br/>Image caption: Smithsonian GVP catalogue context; not a new image observation.<br/>Observation: GVP 224010 catalogue point, not a dated deposit or a demonstrated ancient waypoint.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>9.17000000,4.20300000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

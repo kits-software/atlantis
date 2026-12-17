@@ -1,0 +1,617 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "motya",
+  "question": "Do defeat, a submerged road and lagoon change establish a named loss before Plato?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"25c–d","completeness":"Named entries, dates or passages only."},"limitations":["No interval in years."]},
+    {"id":"phil","originFamily":"fragment:Philistus","originKeys":["fragment:Philistus"],"kind":"research record","capability":"direct","locator":"https://www.dfhg-project.org/DFHG/digger.php?onoffswitch=on&what%5B%5D=author%7CPHILISTUS","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"FHG I no. 24","completeness":"Named entries, dates or passages only."},"limitations":["Preserved in a later compilation."]},
+    {"id":"steph","originFamily":"fragment:Philistus","originKeys":["fragment:Philistus"],"kind":"research record","capability":"direct","locator":"https://ancientlibrary.net/stephanus-of-byzantium-ethnica-epitome/6/","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"Motye and Motylai","completeness":"Named entries, dates or passages only."},"limitations":["Not two independent copies."]},
+    {"id":"coin","originFamily":"object:HCR42702","originKeys":["object:HCR42702"],"kind":"research record","capability":"direct","locator":"https://hcr.ashmus.ox.ac.uk/coin/hcr42702","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"HCR42702","completeness":"Named entries, dates or passages only."},"limitations":["Mint attribution, no sealed context."]},
+    {"id":"honour","originFamily":"inscription:IGII18","originKeys":["inscription:IGII18"],"kind":"research record","capability":"direct","locator":"https://www.atticinscriptions.com/inscription/IGII2/18","accessedAt":"2026-12-13","coverage":{"spatial":"Athens","temporal":"394/3 BCE","collection":"IG II² 18","completeness":"Named entries, dates or passages only."},"limitations":["Athens honours; not a voyage."]},
+    {"id":"dio","originFamily":"tradition:Motya","originKeys":["tradition:Motya"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/14D%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"14.48–55","completeness":"Named entries, dates or passages only."},"limitations":["Late narrative, possible shared dependencies."]},
+    {"id":"pole","originFamily":"tradition:Motya","originKeys":["tradition:Motya"],"kind":"research record","capability":"direct","locator":"https://www.attalus.org/greek/polyaenus5A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"5.2.6","completeness":"Named entries, dates or passages only."},"limitations":["Later narrative, sources not named."]},
+    {"id":"lineage","originFamily":"tradition:Motya","originKeys":["tradition:Motya"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/bub_gb_mcANAAAAYAAJ_2/bub_gb_mcANAAAAYAAJ_djvu.txt","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 498–499","completeness":"Named entries, dates or passages only."},"limitations":["Modern inference about the lost sources."]},
+    {"id":"fort","originFamily":"excavation:ZoneF","originKeys":["excavation:ZoneF"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/1177936/Mozia_XIII_Zona_F_La_Porta_Ovest_e_la_Fortezza_Occidentale_Rapporto_preliminare_delle_campagne_di_scavi_XXIII_XXVII_2003_2007_condotte_congiuntamente_con_il_Servizio_Beni_Archeologici_della_Soprintendenza_Regionale_per_i_Beni_Culturali_e_Ambientali_di_Trapani_Quaderni_di_Archeologia_Fenicio_Punica_VI_Roma_2011","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"Mozia XIII pp. 40–43, 76–82, 393","completeness":"Named entries, dates or passages only."},"limitations":["Phases do not date unloading."]},
+    {"id":"zone","originFamily":"excavation:ZoneE","originKeys":["excavation:ZoneE"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/31169833/M_L_Fam%C3%A0_M_P_Toti_Materiali_dalla_Zona_E_dell_abitato_di_Mozia_Prime_considerazioni_in_Terze_Giornate_Internazionali_di_Studi_sull_Area_Elima_Gibellina_Erice_Contessa_Entellina_23_26_ottobre_1997_Atti_Pisa_Gibellina_2000_pp_471_478","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 451–452 and 466","completeness":"Named entries, dates or passages only."},"limitations":["Ceramic dating of an occupation phase."]},
+    {"id":"island","originFamily":"survey:Motya","originKeys":["survey:Motya"],"kind":"research record","capability":"direct","locator":"https://open.rstfen.cnr.it/index.php/rsf/article/download/267/121/1212","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 101–102","completeness":"Named entries, dates or passages only."},"limitations":["Unsealed surface collection; recaps excavations."]},
+    {"id":"temple","originFamily":"campaign:Kothon","originKeys":["campaign:Kothon"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/329646E6561765FD30A9D6EC5FD5B6CB/S0003598X22000084a.pdf/div-class-title-the-sacred-pool-of-ba-al-a-reinterpretation-of-the-kothon-at-motya-div.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 360–361","completeness":"Named entries, dates or passages only."},"limitations":["Published interpretation of sacred pool and wall."]},
+    {"id":"road","originFamily":"survey:road","originKeys":["survey:road"],"kind":"research record","capability":"direct","locator":"https://www2.regione.sicilia.it/beniculturali/archeologiasottomarina/photo/Mozia.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 2–4","completeness":"Named entries, dates or passages only."},"limitations":["No continuous elevation or common datum."]},
+    {"id":"oldroad","originFamily":"survey:Isserlin","originKeys":["survey:Isserlin"],"kind":"research record","capability":"direct","locator":"https://www.trapaninostra.it/libri/Ente_Provinciale_Turismo_Trapani/Sicilia_Archeologica_1991_76-77_Dicembre/Sicilia_Archeologica_1991_76-77_Dicembre-04.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 78–79","completeness":"Named entries, dates or passages only."},"limitations":["Depth affected by weather."]},
+    {"id":"survey","originFamily":"team:BGfU","originKeys":["team:BGfU"],"kind":"research record","capability":"direct","locator":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2019/","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"Trench 1 and Planum 3","completeness":"Named entries, dates or passages only."},"limitations":["Sampling is not an age determination."]},
+    {"id":"new","originFamily":"team:BGfU","originKeys":["team:BGfU"],"kind":"research record","capability":"direct","locator":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2024/","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"M2024 records and caveats","completeness":"Named entries, dates or passages only."},"limitations":["Modern disturbance."]},
+    {"id":"south","originFamily":"team:BGfU","originKeys":["team:BGfU"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Sicily-Malta/Motye/Mozia-Peukert2022.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 14–16 and 21","completeness":"Named entries, dates or passages only."},"limitations":["Rate arithmetic is not an independent chronology."]},
+    {"id":"side","originFamily":"team:BGfU","originKeys":["team:BGfU"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/37201815/Underwaterarchaeological_report_on_Mozia_Sicily_2017_Skyllis_17","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"figs. 4–7","completeness":"Named entries, dates or passages only."},"limitations":["Partial side scan and visual survey."]},
+    {"id":"tower","originFamily":"team:BGfU","originKeys":["team:BGfU"],"kind":"research record","capability":"direct","locator":"https://www.researchgate.net/publication/375916209_PRIME_EVIDENZE_DI_STRUTTURE_PORTUALI_FENICIE_SUL_VERSANTE_ORIENTALE_DI_MOZIA_IN_ROBERTO_LA_ROCCA_a_cura_di_ATTI_DEL_VI_CONVEGNO_NAZIONALE_DI_ARCHEOLOGIA_SUBACQUEA_10-12_OTTOBRE_2019_PALAZZO_CIAMPOLI_-","accessedAt":"2026-12-13","coverage":{"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","collection":"pp. 276–278","completeness":"Named entries, dates or passages only."},"limitations":["Hypothetical pavement."]},
+    {"id":"basin","originFamily":"cores:Basso","originKeys":["cores:Basso"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.2112/05-0619.1","accessedAt":"2026-12-13","coverage":{"spatial":"Stagnone lagoon","temporal":"Holocene","collection":"Tables 1–2 and figs. 4, 8","completeness":"Named entries, dates or passages only."},"limitations":["Single dates and assumed rates."]},
+    {"id":"text","originFamily":"cores:Basso","originKeys":["cores:Basso"],"kind":"research record","capability":"direct","locator":"https://www.researchgate.net/publication/236656870_Environmental_Evolution_of_the_Marsala_Sound_Sicily_during_the_Last_6000_Years","accessedAt":"2026-12-13","coverage":{"spatial":"Stagnone lagoon","temporal":"Holocene","collection":"pp. 179–187","completeness":"Named entries, dates or passages only."},"limitations":["Same publication indexed as text."]},
+    {"id":"copy","originFamily":"cores:Basso","originKeys":["cores:Basso"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/3406703/Environmental_Evolution_of_the_Marsala_Sound_Sicily_during_the_Last_6000_Years","accessedAt":"2026-12-13","coverage":{"spatial":"Stagnone lagoon","temporal":"Holocene","collection":"Alternate table rendering","completeness":"Named entries, dates or passages only."},"limitations":["Not a second data series."]},
+    {"id":"shell","originFamily":"sample:Ly6863","originKeys":["sample:Ly6863"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2709E9A687381A495ADA692FB2970522/S0033822200059075a.pdf/radiocarbon-reservoir-ages-in-the-mediterranean-sea-and-black-sea.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Sicily","temporal":"1900","collection":"Table 1 no. 24","completeness":"Named entries, dates or passages only."},"limitations":["Sicily, no evidence of local lagoon collection."]},
+    {"id":"m20","originFamily":"model:Marine20","originKeys":["model:Marine20"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/journals/radiocarbon/article/marine20the-marine-radiocarbon-age-calibration-curve-055000-cal-bp/B3013899914A3198D4B884B7B6E5CE66","accessedAt":"2026-12-13","coverage":{"spatial":"Stagnone lagoon","temporal":"Holocene","collection":"Marine20","completeness":"Named entries, dates or passages only."},"limitations":["Global baseline not a local reservoir correction."]},
+    {"id":"image","originFamily":"sensor:Sentinel2","originKeys":["sensor:Sentinel2"],"kind":"research record","capability":"direct","locator":"https://registry.opendata.aws/sentinel-2-l2a-cogs/","accessedAt":"2026-12-13","coverage":{"spatial":"Stagnone lagoon","temporal":"2024","collection":"Sentinel-2 32SQH, 25 and 30 January, 22 August 2024","completeness":"Named entries, dates or passages only."},"limitations":["Check on modern water only."]},
+    {"id":"fig","originFamily":"project:EauMaghreb","originKeys":["project:EauMaghreb"],"kind":"research record","capability":"direct","locator":"https://shs.hal.science/halshs-02068624/document","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Sebou","temporal":"Holocene","collection":"p. 112 fig. 8","completeness":"Named entries, dates or passages only."},"limitations":["Generalized map symbols."]},
+    {"id":"sebou","originFamily":"project:EauMaghreb","originKeys":["project:EauMaghreb"],"kind":"research record","capability":"direct","locator":"https://shs.hal.science/halshs-02068650/document","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Sebou","temporal":"Holocene","collection":"pp. 122–126, 134–135","completeness":"Named entries, dates or passages only."},"limitations":["Bank, not a town-wide destruction layer."]},
+    {"id":"wall","originFamily":"excavation:Thamusida","originKeys":["excavation:Thamusida"],"kind":"research record","capability":"direct","locator":"https://www.persee.fr/doc/crai_0065-0536_2010_num_154_1_92841","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Sebou","temporal":"Roman era","collection":"pp. 541–542","completeness":"Named entries, dates or passages only."},"limitations":["Later wall history."]},
+    {"id":"early","originFamily":"excavation:Morel","originKeys":["excavation:Morel"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/99690463/The_emporion_in_the_Ancient_Western_Mediterranean_Trade_and_Colonial_Encounters_from_the_Archaic_to_the_Hellenistic_Period","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Sebou","temporal":"First millennium BCE and later accounts","collection":"p. 59","completeness":"Named entries, dates or passages only."},"limitations":["Review of ceramics, not the field sheets."]},
+    {"id":"workshop","originFamily":"excavation:BanasaIX","originKeys":["excavation:BanasaIX"],"kind":"research record","capability":"direct","locator":"https://iris.uniss.it/retrieve/e1dc1a2d-0ad1-1507-e053-3a05fe0ac7a3/Akerraz_A_Africa_romana_2006_4.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Sebou","temporal":"First millennium BCE and later accounts","collection":"pp.2154–2156","completeness":"Named entries, dates or passages only."},"limitations":["Indexed pages and relative dates only."]}
+  ],
+  "claims": [
+    {
+      "id": "name",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The transmitted Philistus excerpt calls Motya a coastal fortification; Motylai is a separate entry.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Geographical excerpts","source":["phil","steph"]},
+      "evidence": [
+        {"sourceId":"phil","locator":"FHG I no. 24","note":"Coastal description.","relation":"supports"},
+        {"sourceId":"steph","locator":"Motye and Motylai","note":"Different names.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both grouped by the modern editor."
+      ],
+      "alternatives": [
+        "Later epitome of an unpreserved account."
+      ],
+      "whatWouldChange": "An earlier explicit campaign passage.",
+      "unsearched": [
+        "Lost books."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read the book assignment separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "contact",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A Motyan coin and an Athenian decree record different forms of contemporary evidence.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Two records","source":["coin","honour"]},
+      "evidence": [
+        {"sourceId":"coin","locator":"HCR42702","note":"Crab and lettering.","relation":"supports"},
+        {"sourceId":"honour","locator":"394/3","note":"Named ruler and Leptines.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No evidence that the object reached Athens."
+      ],
+      "alternatives": [
+        "Independent mint and political activity."
+      ],
+      "whatWouldChange": "Reattributed mint or inscription.",
+      "unsearched": [
+        "Securely linked find context."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not use the coin to date an occupation break."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "order",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "In Diodorus the interrupted causeway and harbour precede the capture.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Sequence","source":["dio","pole"]},
+      "evidence": [
+        {"sourceId":"dio","locator":"14.48,50,53,55","note":"Severed road and naval interference before capture.","relation":"supports"},
+        {"sourceId":"pole","locator":"5.2.6","note":"Parallel obstruction.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Accounts differ and are late."
+      ],
+      "alternatives": [
+        "Shared lost account."
+      ],
+      "whatWouldChange": "Early independent narrative in different order.",
+      "unsearched": [
+        "Source history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare a geological closure after a victory."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "transmission",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Philistus supplied the harbour episode to the later accounts.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Transmission","source":["phil","lineage","pole"]},
+      "evidence": [
+        {"sourceId":"phil","locator":"fr.24","note":"Name only.","relation":"context"},
+        {"sourceId":"lineage","locator":"pp.498–499","note":"Proposed routes.","relation":"context"},
+        {"sourceId":"pole","locator":"5.2.6","note":"No source name.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Attribution is reconstructed."
+      ],
+      "alternatives": [
+        "Indirect borrowing or a different source."
+      ],
+      "whatWouldChange": "A named fragment recounting the event.",
+      "unsearched": [
+        "Complete early account."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not shift later troop estimates to earlier events."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "rebuilding",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Excavators document renewed occupation following the phase attributed to the siege.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"Fourth century BCE","population":"Excavation groups","source":["fort","zone","island"]},
+      "evidence": [
+        {"sourceId":"fort","locator":"Phase 5","note":"New surfaces and courtyard.","relation":"supports"},
+        {"sourceId":"zone","locator":"Period IV","note":"Remodelled houses and fish plate.","relation":"supports"},
+        {"sourceId":"island","locator":"pp.101–102","note":"Surface survey.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The attribution of a precise year is not independent."
+      ],
+      "alternatives": [
+        "Reduced settlement and reuse."
+      ],
+      "whatWouldChange": "Revised stratigraphy of the later floors.",
+      "unsearched": [
+        "Dating of each floor seal."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the later fire."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "berth",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A Motya landing continued in service without interruption until 347 BCE.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Landing contexts","source":["fort","new","survey"]},
+      "evidence": [
+        {"sourceId":"fort","locator":"D.1288","note":"Reused transport vessel.","relation":"context"},
+        {"sourceId":"new","locator":"M2024-02","note":"Broad dates and disturbance.","relation":"context"},
+        {"sourceId":"survey","locator":"Planum 3","note":"Wood sampled.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Material could have been reused or redeposited."
+      ],
+      "alternatives": [
+        "Shift to another landing."
+      ],
+      "whatWouldChange": "A sealed quay repair and use horizon above the sack.",
+      "unsearched": [
+        "Wood certificate and object register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not infer continuous access from pottery."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Landing contexts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "pool",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Nigro places the small channel connecting the pool to the lagoon after the destruction.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Pool","source":["temple","side"]},
+      "evidence": [
+        {"sourceId":"temple","locator":"pp.360–361","note":"Wall removal and changed use.","relation":"supports"},
+        {"sourceId":"side","locator":"figs.6–7","note":"Southern seabed evidence.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Older harbour interpretation."
+      ],
+      "alternatives": [
+        "Freshwater ritual pool with later reuse."
+      ],
+      "whatWouldChange": "Sealed earlier inlet through the wall.",
+      "unsearched": [
+        "Complete channel section."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate from the southern activity layer."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "detector",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The 2017 inspections did not establish the proposed ancient southern channels.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Published survey","source":["side","south"]},
+      "evidence": [
+        {"sourceId":"side","locator":"figs.6–7","note":"Rock and vegetation on inspection.","relation":"fails-to-find"},
+        {"sourceId":"south","locator":"figs.2–3","note":"Later buried relief in another test.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Submerged sedimentary relief may exist."
+      ],
+      "alternatives": [
+        "Natural ridges or buried work."
+      ],
+      "whatWouldChange": "Dated continuous cut under cover.",
+      "unsearched": [
+        "Areas below seagrass."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Northern road seen in the same programme."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A visible surface cut might remain where an entrance was maintained.",
+        "expectationBasis": "A known submerged road appeared in the northern survey.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Seagrass cover",
+          "Buried deposits",
+          "Sediment removal"
+        ],
+        "attempts": [
+          {
+            "sourceId": "side",
+            "date": "2026-12-13",
+            "operation": "Check the southern survey conclusions",
+            "coverage": "Published inspected sector only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Visibility below cover not tested."
+          }
+        ],
+        "contrast": {
+          "target": "Ancient channel",
+          "rival": "Natural relief",
+          "ifTarget": "Buried or vegetated channel possible.",
+          "ifRival": "Exposed natural relief visible.",
+          "opportunity": "Limited by vegetation and burial.",
+          "basis": "Different preservation of a northern embankment.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "columns",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "A matching profile position on each transect reproduces both reported residual depths from the plotted rates.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"18 profile columns","source":["south"]},
+      "evidence": [
+        {"sourceId":"south","locator":"figs.2–3 and p.21","note":"West 191 and east 168.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Prose prints east 128 cm."
+      ],
+      "alternatives": [
+        "Typo, different level or undocumented position."
+      ],
+      "whatWouldChange": "Original linked measurement sheets.",
+      "unsearched": [
+        "Column to trench tie."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Retain both readings; do not infer whole-route clearance."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "level",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 15 cm gate reading would leave that section 50 cm above water under the minus 65 cm scenario.",
+      "scope": {"spatial":"Stagnone lagoon","temporal":"Holocene","population":"Road measurements","source":["text","oldroad","tower"]},
+      "evidence": [
+        {"sourceId":"text","locator":"pp.179–180,186","note":"Depth and relative sea level.","relation":"supports"},
+        {"sourceId":"oldroad","locator":"p.78","note":"Other depths and weather.","relation":"context"},
+        {"sourceId":"tower","locator":"pp.276–277","note":"Mean depth.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Heights lack common datum."
+      ],
+      "alternatives": [
+        "A lost low section elsewhere or altered paving."
+      ],
+      "whatWouldChange": "Common datum and minimum crest survey.",
+      "unsearched": [
+        "Paving loss."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare 30, 50 and 60 cm without averaging."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "st2",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Seven of eight central ages and rates imply depths within the sample intervals; ST2 is the exception.",
+      "scope": {"spatial":"Stagnone lagoon","temporal":"Holocene","population":"Eight dated cores","source":["basin","text","copy"]},
+      "evidence": [
+        {"sourceId":"basin","locator":"tables 1–2","note":"Intervals and rates.","relation":"supports"},
+        {"sourceId":"text","locator":"pp.181–184","note":"Basal characterization.","relation":"supports"},
+        {"sourceId":"copy","locator":"table 2","note":"Same tabulation.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both other depth and age differences occur."
+      ],
+      "alternatives": [
+        "Table or plot transcription mismatch."
+      ],
+      "whatWouldChange": "OZE614 submission record.",
+      "unsearched": [
+        "Labelled core photo."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check each other dated level including ST10."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "st8",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The ST8 shell is above or at the upper edge of the mixed band, not a direct date on an inundated road.",
+      "scope": {"spatial":"Stagnone lagoon","temporal":"Holocene","population":"ST8 and ST12","source":["basin","text"]},
+      "evidence": [
+        {"sourceId":"basin","locator":"table 2, ST8","note":"11–18 cm.","relation":"supports"},
+        {"sourceId":"text","locator":"pp.183–186","note":"18–21 cm transition and reconstructed timing.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "An age model can supply an estimate."
+      ],
+      "alternatives": [
+        "Nonconstant accumulation or mixing."
+      ],
+      "whatWouldChange": "Independent bracketing ages at the band.",
+      "unsearched": [
+        "Basal dates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["ST12 has a separate mixed interval."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "clock",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The regional offset scenario puts OZE611 and OZE609 well after the siege.",
+      "scope": {"spatial":"Stagnone lagoon","temporal":"Holocene","population":"Modelled shells","source":["basin","shell","m20"]},
+      "evidence": [
+        {"sourceId":"basin","locator":"table 2","note":"Age inputs.","relation":"supports"},
+        {"sourceId":"shell","locator":"no.24","note":"Sicilian historical comparison.","relation":"supports"},
+        {"sourceId":"m20","locator":"Marine20","note":"Global baseline.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Lagoon carbon sources are not directly measured."
+      ],
+      "alternatives": [
+        "Mixed carbon, reworked or intrusive shell."
+      ],
+      "whatWouldChange": "Paired local terrestrial and marine ages.",
+      "unsearched": [
+        "Local time-dependent offset."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Vary offsets and retain sensitive ST7."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "opening",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The study interprets the later northern change as improved marine exchange rather than closure.",
+      "scope": {"spatial":"Stagnone lagoon","temporal":"Holocene","population":"Reconstructed environments","source":["basin","text"]},
+      "evidence": [
+        {"sourceId":"basin","locator":"fig. 8","note":"Multiple interpreted levels.","relation":"supports"},
+        {"sourceId":"text","locator":"pp.186–187","note":"Later saltworks distinct.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Restricted intervals also occur."
+      ],
+      "alternatives": [
+        "Wind and exchange through another inlet."
+      ],
+      "whatWouldChange": "Replicated passage sections and dated hydrology.",
+      "unsearched": [
+        "Hydraulic sill elevations."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep the excluded cluster samples visible."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "water",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Submergence of the road ended harbour access after the capture.",
+      "scope": {"spatial":"Motya, Sicily","temporal":"First millennium BCE and later accounts","population":"Passage histories","source":["basin","road","south"]},
+      "evidence": [
+        {"sourceId":"basin","locator":"fig. 8","note":"Opening interpretation.","relation":"context"},
+        {"sourceId":"road","locator":"pp. 2–4","note":"Uncertain original height.","relation":"context"},
+        {"sourceId":"south","locator":"p. 21","note":"Local depth scenarios.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Neither complete closure nor contemporary seal established."
+      ],
+      "alternatives": [
+        "Improved circulation and local shifts."
+      ],
+      "whatWouldChange": "An early dated blockage across the last usable passage.",
+      "unsearched": [
+        "Independent minimum-depth profile."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish carts from ships."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Passage histories",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "grid",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "All twelve core centres are classified as water on two clear dates.",
+      "scope": {"spatial":"Stagnone lagoon","temporal":"2024","population":"Twelve core positions","source":["image","basin"]},
+      "evidence": [
+        {"sourceId":"image","locator":"32SQH","note":"SCL on three dates.","relation":"supports"},
+        {"sourceId":"basin","locator":"table 1","note":"Decimal-minute reading.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Six winter centres obscured on 25 January."
+      ],
+      "alternatives": [
+        "Shoreline change and positional error."
+      ],
+      "whatWouldChange": "Original GPS file or revised scene metadata.",
+      "unsearched": [
+        "Local tide."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Island centre is land on both clear dates."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "duplicate",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The repeated Sebou coordinate fits the PS3 map symbol much better than PB1.",
+      "scope": {"spatial":"Lower Sebou","temporal":"Holocene","population":"Eight map positions","source":["fig","sebou"]},
+      "evidence": [
+        {"sourceId":"fig","locator":"p.112 fig.8","note":"Separate symbols.","relation":"supports"},
+        {"sourceId":"sebou","locator":"pp.125–126","note":"Repeated grid pair.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The direction in prose disagrees."
+      ],
+      "alternatives": [
+        "A copied coordinate or swapped site reference."
+      ],
+      "whatWouldChange": "Original GPS logs.",
+      "unsearched": [
+        "PB1b surveyed point."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare six other positions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "thamusida",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The right-bank section dates pre-347 BCE damage at Thamusida.",
+      "scope": {"spatial":"Lower Sebou","temporal":"First millennium BCE and later accounts","population":"THA and town","source":["sebou","early","wall"]},
+      "evidence": [
+        {"sourceId":"sebou","locator":"fig.1c and p.134","note":"Bank, broad range.","relation":"context"},
+        {"sourceId":"early","locator":"p.59","note":"Early occupation.","relation":"context"},
+        {"sourceId":"wall","locator":"pp.541–542","note":"Later damage.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The dates do not fix a town event."
+      ],
+      "alternatives": [
+        "Normal overbank sedimentation."
+      ],
+      "whatWouldChange": "Paired town and bank horizons with age control.",
+      "unsearched": [
+        "Morel II register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Wrong-bank and age checks."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "THA and town",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "pottery",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Workshop 2 has reported burned debris and probable later flood burial at Banasa.",
+      "scope": {"spatial":"Lower Sebou","temporal":"First millennium BCE and later accounts","population":"Workshop 2","source":["workshop"]},
+      "evidence": [
+        {"sourceId":"workshop","locator":"phase IX fig.6","note":"Floor sequence.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The fill containing the dating sherd is ambiguous."
+      ],
+      "alternatives": [
+        "Craft fire and ordinary flooding."
+      ],
+      "whatWouldChange": "Detailed context attribution.",
+      "unsearched": [
+        "Sampling records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep Workshop 1 and phase X separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "banasa",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The Banasa workshop disruption occurred before 347 BCE.",
+      "scope": {"spatial":"Lower Sebou","temporal":"First millennium BCE and later accounts","population":"Workshop and bank","source":["workshop","sebou"]},
+      "evidence": [
+        {"sourceId":"workshop","locator":"pp.2154–2156","note":"Broad ring parallels.","relation":"context"},
+        {"sourceId":"sebou","locator":"fig.1b and p.124","note":"Riverside series.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The ring type continues later."
+      ],
+      "alternatives": [
+        "Later destruction or deposition."
+      ],
+      "whatWouldChange": "Sealed dated material in the burned floor.",
+      "unsearched": [
+        "District-to-bank cross-section."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check separation of the two stations."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Workshop and bank",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "These records identify the historical location of Atlantis.",
+      "scope": {"spatial":"Sicily and the Atlantic comparison","temporal":"First millennium BCE and later accounts","population":"Island loss narratives","source":["tim","dio","basin","workshop"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"25c–d","note":"Later obstruction.","relation":"context"},
+        {"sourceId":"dio","locator":"14.48–55","note":"Earlier interruptions.","relation":"context"},
+        {"sourceId":"basin","locator":"fig. 8","note":"Changed circulation.","relation":"context"},
+        {"sourceId":"workshop","locator":"phase IX","note":"Unlinked river site.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Geography, order and physical consequences fail to cohere."
+      ],
+      "alternatives": [
+        "Separate local histories and a literary construction."
+      ],
+      "whatWouldChange": "Independent early account tied to matched settlement and passage loss.",
+      "unsearched": [
+        "Named western witness."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not join unrelated places."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Island loss narratives",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Sill and crest history",
+    "ANSTO sample depth",
+    "East Tower post age",
+    "PS3 GPS",
+    "Workshop chronology"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

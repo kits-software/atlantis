@@ -1,0 +1,31 @@
+{
+  "01": [
+    [[165, 151, 208, 206], "Short dark cross-lines divide a pale patch into small, fairly regular cells inside the river bend.", "A grid of drained or cultivated plots.", "The larger divisions should stay put, but individual cells may change contrast unevenly."]
+  ],
+  "02": [
+    [[350, 68, 412, 106], "A pale wedge in dark cover has a nearly horizontal lower edge and a much steeper right edge.", "A clearing bounded by tracks.", "The track junctions should remain in place even if the pale interior darkens."]
+  ],
+  "03": [
+    [[133, 16, 275, 123], "One hairline runs remarkably straight across open water from a small bright fleck toward the opposite point.", "A vessel wake.", "A wake should vanish or move; recurrence between the same endpoints would argue against it."]
+  ],
+  "04": [],
+  "05": [
+    [[335, 30, 351, 45], "A tiny pale oval with a darker middle stands out inside an otherwise dark field strip.", "A small farm tank or watering installation.", "If fixed, its center and diameter should survive a change of crop color."]
+  ],
+  "06": [
+    [[213, 155, 330, 302], "A broad pale band with a dark rim makes several tight lobes around a central brown patch; adjoining field edges are much straighter.", "A former stream course with contrasting soils or vegetation.", "The lobes should recur at the same bends; after rain the dark margin may be more continuous."],
+    [[42, 149, 239, 187], "A long, nearly straight greenish strip has parallel sides and a blunt western end amid brown fields.", "A narrow separately worked field parcel.", "Its ends and edges should remain fixed, but its interior tone may change with planting."]
+  ],
+  "07": [
+    [[213, 232, 261, 270], "A compact group of close parallel stripes fans around a bend, in contrast to the larger straight-sided fields above.", "Narrow cultivation beds following a bank.", "The enclosing bend should persist even on a date when the contrast between individual stripes is weak."]
+  ],
+  "08": [
+    [[144, 268, 166, 292], "A small, intensely green angular patch has a straight upper edge and a mottled interior against a much darker field.", "A separately planted or irrigated plot.", "Its footprint should persist, but its unusually bright color need not."]
+  ],
+  "09": [
+    [[503, 89, 520, 111], "A dark oval has a conspicuously bright rim beside several much larger angular patches at the right edge.", "A lined pond or tank.", "The rim should recur at the same size even if the interior brightness changes."]
+  ],
+  "10": [
+    [[326, 226, 383, 322], "Fine parallel strips fill an angular enclosure; they change direction in groups along an internal dividing line.", "An array of shallow managed ponds or beds.", "The dividing line and strip spacing should persist while colors may change separately between groups."]
+  ]
+}

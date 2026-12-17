@@ -1,0 +1,469 @@
+{
+  "areaCount": 1,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 25,
+  "features": [
+    {
+      "featureId": "motya",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.4701,
+          37.8698
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.869800%2C12.470100",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Motya \u00b7 San Pantaleo"
+    },
+    {
+      "featureId": "ST0",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.45616667,
+          37.90516667
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.905167%2C12.456167",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST0"
+    },
+    {
+      "featureId": "ST1",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.45716667,
+          37.89366667
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.893667%2C12.457167",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST1"
+    },
+    {
+      "featureId": "ST2",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.46066667,
+          37.886
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.886000%2C12.460667",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST2"
+    },
+    {
+      "featureId": "ST3",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.44733333,
+          37.89
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.890000%2C12.447333",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST3"
+    },
+    {
+      "featureId": "ST6",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.4745,
+          37.852
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.852000%2C12.474500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST6"
+    },
+    {
+      "featureId": "ST7",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.46616667,
+          37.8945
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.894500%2C12.466167",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST7"
+    },
+    {
+      "featureId": "ST8",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.48233333,
+          37.88016667
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.880167%2C12.482333",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST8"
+    },
+    {
+      "featureId": "ST9",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.47483333,
+          37.8575
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.857500%2C12.474833",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST9"
+    },
+    {
+      "featureId": "ST10",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.452,
+          37.84933333
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.849333%2C12.452000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST10"
+    },
+    {
+      "featureId": "ST11",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.4515,
+          37.871
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.871000%2C12.451500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST11"
+    },
+    {
+      "featureId": "ST12",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.46416667,
+          37.87833333
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.878333%2C12.464167",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST12"
+    },
+    {
+      "featureId": "ST13",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          12.47366667,
+          37.86816667
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.868167%2C12.473667",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Marsala ST13"
+    },
+    {
+      "featureId": "thamusida",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.490348,
+          34.335249
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.335249%2C-6.490348",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Thamusida"
+    },
+    {
+      "featureId": "banasa",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.1154,
+          34.6019
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.601900%2C-6.115400",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Banasa"
+    },
+    {
+      "featureId": "THAM",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.501463,
+          34.345194
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.345194%2C-6.501463",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 THAM"
+    },
+    {
+      "featureId": "PS3",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.438791,
+          34.32258
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.322580%2C-6.438791",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 PS3"
+    },
+    {
+      "featureId": "BAN",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.113055,
+          34.602992
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.602992%2C-6.113055",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 BAN"
+    },
+    {
+      "featureId": "PB1",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.279924,
+          34.470674
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.470674%2C-6.279924",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 PB1"
+    },
+    {
+      "featureId": "PB2",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.263593,
+          34.407347
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.407347%2C-6.263593",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 PB2"
+    },
+    {
+      "featureId": "SJH",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -5.920361,
+          34.470995
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.470995%2C-5.920361",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 SJH"
+    },
+    {
+      "featureId": "OM",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -5.896445,
+          34.509139
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.509139%2C-5.896445",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 OM"
+    },
+    {
+      "featureId": "PS1a",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.071945,
+          34.50022
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.500220%2C-6.071945",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 PS1a"
+    },
+    {
+      "featureId": "BANQS",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.117196,
+          34.600047
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.600047%2C-6.117196",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 BANQS"
+    },
+    {
+      "featureId": "scene",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              12.4136318,
+              37.81588824
+            ],
+            [
+              12.50435632,
+              37.81322095
+            ],
+            [
+              12.50916238,
+              37.91451804
+            ],
+            [
+              12.41831403,
+              37.91719502
+            ],
+            [
+              12.4136318,
+              37.81588824
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@37.865208,12.461397,12z",
+      "image": {
+        "imageCaption": "2024 modern classification check only.",
+        "imagePath": "plates/motya/lagoon.png",
+        "imageSourceId": "32SQH-20240125-20240130-20240822"
+      },
+      "locationClass": "ordinary",
+      "name": "Stagnone \u00b7 Sentinel-2 analysis window"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.869800%2C12.470100",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=37.869800%2C12.470100",
+    "https://www.google.com/maps/search/?api=1&query=37.905167%2C12.456167",
+    "https://www.google.com/maps/search/?api=1&query=37.893667%2C12.457167",
+    "https://www.google.com/maps/search/?api=1&query=37.886000%2C12.460667",
+    "https://www.google.com/maps/search/?api=1&query=37.890000%2C12.447333",
+    "https://www.google.com/maps/search/?api=1&query=37.852000%2C12.474500",
+    "https://www.google.com/maps/search/?api=1&query=37.894500%2C12.466167",
+    "https://www.google.com/maps/search/?api=1&query=37.880167%2C12.482333",
+    "https://www.google.com/maps/search/?api=1&query=37.857500%2C12.474833",
+    "https://www.google.com/maps/search/?api=1&query=37.849333%2C12.452000",
+    "https://www.google.com/maps/search/?api=1&query=37.871000%2C12.451500",
+    "https://www.google.com/maps/search/?api=1&query=37.878333%2C12.464167",
+    "https://www.google.com/maps/search/?api=1&query=37.868167%2C12.473667",
+    "https://www.google.com/maps/search/?api=1&query=34.335249%2C-6.490348",
+    "https://www.google.com/maps/search/?api=1&query=34.601900%2C-6.115400",
+    "https://www.google.com/maps/search/?api=1&query=34.345194%2C-6.501463",
+    "https://www.google.com/maps/search/?api=1&query=34.322580%2C-6.438791",
+    "https://www.google.com/maps/search/?api=1&query=34.602992%2C-6.113055",
+    "https://www.google.com/maps/search/?api=1&query=34.470674%2C-6.279924",
+    "https://www.google.com/maps/search/?api=1&query=34.407347%2C-6.263593",
+    "https://www.google.com/maps/search/?api=1&query=34.470995%2C-5.920361",
+    "https://www.google.com/maps/search/?api=1&query=34.509139%2C-5.896445",
+    "https://www.google.com/maps/search/?api=1&query=34.500220%2C-6.071945",
+    "https://www.google.com/maps/search/?api=1&query=34.600047%2C-6.117196",
+    "https://www.google.com/maps/@37.865208,12.461397,12z"
+  ],
+  "imageLinkedFeatureCount": 1,
+  "kml": "map-handoff.kml",
+  "pointCount": 24,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Motya and the Sebou: water and sediment controls"
+}

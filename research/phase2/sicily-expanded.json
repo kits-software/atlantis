@@ -1,0 +1,245 @@
+{
+  "settings": "11fe6fa46050b394985b17564a9e97d8a5bb04507cd4483abb90efae41e941a5",
+  "extensionTreeSha256": "0d1518dc3e76081bf9cf356a099b3773fc10d87efed52db191b78cdedebb8716",
+  "baseResultSha256": "59ac8e0b7594f69490b96d435f30f7e07d04c895a821b2b9f4aef2035aa21a6c",
+  "rowFormat": [
+    "edition",
+    "index0",
+    "ref",
+    "form",
+    "cuesAndDistances",
+    "narrowAnywhere",
+    "justiceWords",
+    "becomeWords",
+    "betterWords"
+  ],
+  "panels": {
+    "comparison": {
+      "files": 62,
+      "words": 890907,
+      "initialBroadWithPurpose": 1,
+      "initialNarrowWithPurpose": 1,
+      "containsBroad": 9,
+      "containsNarrow": 1,
+      "broadCueHits": 2,
+      "narrowCueHits": 1,
+      "review": [
+        [
+          "tlg0003.tlg001.perseus-grc2.xml",
+          109611,
+          "6.78.2",
+          "σωφρονισθωμεν",
+          [
+            [
+              "ινα",
+              1
+            ]
+          ],
+          true,
+          [],
+          [],
+          []
+        ],
+        [
+          "tlg0003.tlg001.perseus-grc2.xml",
+          110996,
+          "6.87.3",
+          "σωφρονισται",
+          [
+            [
+              "ωσ",
+              8
+            ],
+            [
+              "ωσ",
+              1
+            ]
+          ],
+          false,
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    "platonic": {
+      "files": 36,
+      "words": 574550,
+      "initialBroadWithPurpose": 1,
+      "initialNarrowWithPurpose": 1,
+      "containsBroad": 25,
+      "containsNarrow": 3,
+      "broadCueHits": 4,
+      "narrowCueHits": 1,
+      "review": [
+        [
+          "tlg0059.tlg004.perseus-grc2.xml",
+          4194,
+          "69a",
+          "σεσωφρονισθαι",
+          [],
+          true,
+          [],
+          [],
+          []
+        ],
+        [
+          "tlg0059.tlg008.perseus-grc2.xml",
+          16768,
+          "307a",
+          "σωφρονικα",
+          [
+            [
+              "ωσ",
+              6
+            ]
+          ],
+          false,
+          [],
+          [],
+          []
+        ],
+        [
+          "tlg0059.tlg030.perseus-grc2.xml",
+          44103,
+          "471a",
+          "σωφρονιουσιν",
+          [
+            [
+              "ωσ",
+              9
+            ]
+          ],
+          false,
+          [],
+          [],
+          []
+        ],
+        [
+          "tlg0059.tlg032.perseus-grc2.xml",
+          4948,
+          "121c",
+          "σωφρονισθεντεσ",
+          [
+            [
+              "ινα",
+              3
+            ]
+          ],
+          true,
+          [
+            "δικην"
+          ],
+          [
+            "γενοιντο"
+          ],
+          [
+            "εμμελεστεροι"
+          ]
+        ],
+        [
+          "tlg0059.tlg034.perseus-grc2.xml",
+          33248,
+          "734a",
+          "σωφρονι",
+          [
+            [
+              "ωσ",
+              10
+            ]
+          ],
+          false,
+          [],
+          [],
+          []
+        ],
+        [
+          "tlg0059.tlg034.perseus-grc2.xml",
+          69221,
+          "854d",
+          "σωφρονισθεισ",
+          [],
+          true,
+          [
+            "δικην",
+            "δικη",
+            "δικην"
+          ],
+          [
+            "γενοιτ"
+          ],
+          [
+            "βελτιων",
+            "βελτιονα"
+          ]
+        ]
+      ]
+    },
+    "additional": {
+      "files": 2,
+      "words": 66961,
+      "initialBroadWithPurpose": 0,
+      "initialNarrowWithPurpose": 0,
+      "containsBroad": 2,
+      "containsNarrow": 0,
+      "broadCueHits": 0,
+      "narrowCueHits": 0,
+      "review": []
+    },
+    "extension": {
+      "files": 155,
+      "words": 1096891,
+      "initialBroadWithPurpose": 0,
+      "initialNarrowWithPurpose": 0,
+      "containsBroad": 29,
+      "containsNarrow": 2,
+      "broadCueHits": 1,
+      "narrowCueHits": 0,
+      "review": [
+        [
+          "tlg0032.tlg006.perseus-grc2.xml",
+          40455,
+          "6.1.28",
+          "σωφρονισθειην",
+          [],
+          true,
+          [],
+          [],
+          []
+        ],
+        [
+          "tlg0032.tlg007.perseus-grc2.xml",
+          21290,
+          "3.1.19",
+          "σεσωφρονισθαι",
+          [],
+          true,
+          [],
+          [],
+          []
+        ],
+        [
+          "tlg0032.tlg007.perseus-grc2.xml",
+          21512,
+          "3.1.22",
+          "σωφρονιζει",
+          [
+            [
+              "ωσ",
+              6
+            ]
+          ],
+          false,
+          [
+            "δικην"
+          ],
+          [],
+          [
+            "βελτιονασ",
+            "βελτιονων"
+          ]
+        ]
+      ]
+    }
+  }
+}

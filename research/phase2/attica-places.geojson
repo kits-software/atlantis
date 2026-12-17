@@ -1,0 +1,396 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "g",
+      "geometry": {"type":"Point","coordinates":[23.721801,37.975852]},
+      "properties": {
+        "name": "G 6:3 · The published upper fill, not a rim elevation.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.975852%2C23.721801",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "The published upper fill, not a rim elevation.",
+        "sourceCredit": "ASCSA shaft",
+        "sourceUrl": "https://agora.ascsa-net.gr/id/agora/deposit/g%206%3a3",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "n",
+      "geometry": {"type":"Point","coordinates":[23.723583,37.975671]},
+      "properties": {
+        "name": "N 7:3 · P 21992 and the different P 21937 share the well.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.975671%2C23.723583",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "P 21992 and the different P 21937 share the well.",
+        "sourceCredit": "ASCSA well",
+        "sourceUrl": "https://agora.ascsa-net.gr/id/agora/deposit/n%207%3a3",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h",
+      "geometry": {"type":"Point","coordinates":[23.722148,37.976167]},
+      "properties": {
+        "name": "H 4:5 · P 31689. Pit below later building.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.976167%2C23.722148",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "P 31689. Pit below later building.",
+        "sourceCredit": "ASCSA pit",
+        "sourceUrl": "https://agora.ascsa-net.gr/id/agora/deposit/h%204%3a5",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "piraeus",
+      "geometry": {"type":"Point","coordinates":[23.6448,37.9394]},
+      "properties": {
+        "name": "Piraeus · Separate port and web-coverage control.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.939400%2C23.644800",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Separate port and web-coverage control.",
+        "sourceCredit": "ToposText 379236HPei",
+        "sourceUrl": "https://topostext.org/place/379236HPei",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kommos",
+      "geometry": {"type":"Point","coordinates":[24.761,35.013]},
+      "properties": {
+        "name": "Kommos · Positive GREPURE publication control only.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.013000%2C24.761000",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Positive GREPURE publication control only.",
+        "sourceCredit": "ToposText 350248UAmy",
+        "sourceUrl": "https://topostext.org/place/350248UAmy",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "naupaktos",
+      "geometry": {"type":"Point","coordinates":[21.8313,38.3997]},
+      "properties": {
+        "name": "Naupaktos · City reference, not a measured patrol limit.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.399700%2C21.831300",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "City reference, not a measured patrol limit.",
+        "sourceCredit": "ToposText 384218UNau",
+        "sourceUrl": "https://topostext.org/place/384218UNau",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "delos",
+      "geometry": {"type":"Point","coordinates":[25.267,37.398]},
+      "properties": {
+        "name": "Delos · City reference, not an ancient berth.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.398000%2C25.267000",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "City reference, not an ancient berth.",
+        "sourceCredit": "ToposText 374253PDel",
+        "sourceUrl": "https://topostext.org/place/374253PDel",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "samos",
+      "geometry": {"type":"Point","coordinates":[26.81956,37.724986]},
+      "properties": {
+        "name": "Samos · Island reference, not the Greek fleet's position.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.724986%2C26.819560",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Island reference, not the Greek fleet's position.",
+        "sourceCredit": "GSHHG 524 · see marcellus-controls",
+        "sourceUrl": "https://github.com/GenericMappingTools/gshhg-gmt/releases",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gadir",
+      "geometry": {"type":"Point","coordinates":[-6.266,36.499]},
+      "properties": {
+        "name": "Gadeira · City reference, not a workshop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.499000%2C-6.266000",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "City reference, not a workshop.",
+        "sourceCredit": "ToposText 365-063PGad",
+        "sourceUrl": "https://topostext.org/place/365-063PGad",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pab",
+      "geometry": {"type":"Point","coordinates":[22.879222,37.904694]},
+      "properties": {
+        "name": "Corinth · Punic Amphora Building · Published building point, not jar-level coordinates.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.904694%2C22.879222",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Published building point, not jar-level coordinates.",
+        "sourceCredit": "Fantuzzi et al. S1 row 15",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref1",
+      "geometry": {"type":"Point","coordinates":[-6.212306,36.450028]},
+      "properties": {
+        "name": "Camposoto · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.450028%2C-6.212306",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 20",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref2",
+      "geometry": {"type":"Point","coordinates":[-6.216333,36.454972]},
+      "properties": {
+        "name": "Villa Maruja - Janer · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.454972%2C-6.216333",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 21",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref3",
+      "geometry": {"type":"Point","coordinates":[-6.210194,36.445611]},
+      "properties": {
+        "name": "Campo de Hockey · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.445611%2C-6.210194",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 22",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref4",
+      "geometry": {"type":"Point","coordinates":[-6.211333,36.446056]},
+      "properties": {
+        "name": "Retamarillo · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.446056%2C-6.211333",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 23",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref5",
+      "geometry": {"type":"Point","coordinates":[-6.205861,36.461167]},
+      "properties": {
+        "name": "Torre Alta · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.461167%2C-6.205861",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 24",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref6",
+      "geometry": {"type":"Point","coordinates":[-6.209972,36.461056]},
+      "properties": {
+        "name": "Pery Junquera · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.461056%2C-6.209972",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 25",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref7",
+      "geometry": {"type":"Point","coordinates":[-6.206417,36.457194]},
+      "properties": {
+        "name": "Calle Real · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.457194%2C-6.206417",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 26",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref8",
+      "geometry": {"type":"Point","coordinates":[-6.212028,36.438417]},
+      "properties": {
+        "name": "Gallineras · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.438417%2C-6.212028",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 27",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref9",
+      "geometry": {"type":"Point","coordinates":[-6.226139,36.443944]},
+      "properties": {
+        "name": "Eucaliptos · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.443944%2C-6.226139",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 28",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref10",
+      "geometry": {"type":"Point","coordinates":[-6.210694,36.441944]},
+      "properties": {
+        "name": "Res. La Ermita · Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.441944%2C-6.210694",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Bay of Cádiz kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 29",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref11",
+      "geometry": {"type":"Point","coordinates":[-4.418806,36.720889]},
+      "properties": {
+        "name": "Císter-San Agustín · Málaga kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.720889%2C-4.418806",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Málaga kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 30",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref12",
+      "geometry": {"type":"Point","coordinates":[-4.4275,36.729056]},
+      "properties": {
+        "name": "Martiricos · Málaga kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.729056%2C-4.427500",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Málaga kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 31",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ref13",
+      "geometry": {"type":"Point","coordinates":[-4.445222,36.711444]},
+      "properties": {
+        "name": "Juan XXIII · Málaga kiln reference, not a known source of any Attic find.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.711444%2C-4.445222",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published or computed reference only. Decimal digits do not indicate survey accuracy.",
+        "observation": "Málaga kiln reference, not a known source of any Attic find.",
+        "sourceCredit": "Fantuzzi et al. S1 row 32",
+        "sourceUrl": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls",
+        "fieldwork_authorized": false
+      }
+    }
+  ]
+}

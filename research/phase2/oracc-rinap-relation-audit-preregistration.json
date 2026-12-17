@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-08-13",
+  "timezone": "Europe/Warsaw",
+  "goalStatus": "active",
+  "title": "ORACC RINAP pre-Platonic relation-join audit preregistration",
+  "question": "Does any English-indexed RINAP royal inscription join outer-west or offshore geography, an engineered water-linked center or plain, imperial war, natural marine or flood loss, and durable record transmission around one polity and a compatible event chain?",
+  "claimBoundary": "This audit can locate or fail to locate analogous relation bundles in one curated Neo-Assyrian corpus. It cannot establish Atlantis, Plato's access, direct borrowing, historical identity, or absence from lost, broken, untranslated, differently worded, or unsearched texts.",
+  "authorization": {
+    "access": "public unauthenticated official ORACC open-data downloads only",
+    "mode": "read-only",
+    "output": "public corpus-bounded audit with short candidate paraphrases and official locators",
+    "restrictions": [
+      "no authenticated sources",
+      "no access-control circumvention",
+      "no bulk capture outside the official JSON download route"
+    ]
+  },
+  "corpus": {
+    "project": "Royal Inscriptions of the Neo-Assyrian Period",
+    "umbrella": "https://oracc.museum.upenn.edu/json/rinap.zip",
+    "subprojects": [
+      {
+        "id": "rinap1",
+        "url": "https://oracc.museum.upenn.edu/json/rinap-rinap1.zip",
+        "cohort": "held_out"
+      },
+      {
+        "id": "rinap2",
+        "url": "https://oracc.museum.upenn.edu/json/rinap-rinap2.zip",
+        "cohort": "development"
+      },
+      {
+        "id": "rinap3",
+        "url": "https://oracc.museum.upenn.edu/json/rinap-rinap3.zip",
+        "cohort": "development"
+      },
+      {
+        "id": "rinap4",
+        "url": "https://oracc.museum.upenn.edu/json/rinap-rinap4.zip",
+        "cohort": "held_out"
+      },
+      {
+        "id": "rinap5",
+        "url": "https://oracc.museum.upenn.edu/json/rinap-rinap5.zip",
+        "cohort": "held_out"
+      }
+    ],
+    "chronology": "RINAP covers Neo-Assyrian kings from 744 to 612 BCE, securely before Plato's Atlantis dialogues.",
+    "unit": "ORACC Q-number composite text; exemplars and duplicate publications do not become independent observations",
+    "languageSurface": "ORACC English translation index, followed by official text-page review",
+    "licenseExpectation": "Verify the license embedded in every downloaded archive; do not infer all subprojects from the umbrella metadata."
+  },
+  "selectionDisclosure": {
+    "status": "partly informed and exploratory",
+    "knownBeforeSeal": [
+      "Sennacherib 223 in RINAP 3 is a same-document motif-union false positive.",
+      "Sargon II 103 in RINAP 2 joins Western Sea geography and future-reader commemoration but lacks the full dossier."
+    ],
+    "controlUse": "RINAP 2 and 3 test retrieval sensitivity and typed-join rejection; they are not independent validation.",
+    "heldOutUse": "RINAP 1, 4, and 5 are not inspected for target relations until this preregistration is hash-sealed."
+  },
+  "diagnosticFamilies": [
+    {
+      "id": "R1_OUTER_OFFSHORE",
+      "concept": "outer-west or offshore geography",
+      "terms": ["west", "western", "sunset", "upper sea", "lower sea", "island", "islands", "middle of the sea", "distant sea", "sea coast", "seashore"]
+    },
+    {
+      "id": "R2_ENGINEERED_WATER_CENTER",
+      "concept": "engineered water-linked center or plain",
+      "waterTerms": ["canal", "moat", "dock", "harbor", "harbour", "quay", "embankment", "dam", "trench", "ditch", "irrigation", "watercourse", "river channel"],
+      "builtTerms": ["city", "capital", "palace", "wall", "plain", "field", "district", "center", "centre", "gate"]
+    },
+    {
+      "id": "R3_IMPERIAL_WAR",
+      "concept": "imperial war or attempted subjugation",
+      "terms": ["conquer", "battle", "defeat", "destroy", "capture", "siege", "army", "armies", "campaign", "subjugate", "plunder"]
+    },
+    {
+      "id": "R4_NATURAL_WATER_LOSS",
+      "concept": "natural marine, flood, or water loss",
+      "specificTerms": ["drown", "submerge", "sink", "flood", "deluge", "inundate", "wave", "engulf"],
+      "waterTerms": ["sea", "water", "river", "canal"],
+      "lossTerms": ["destroy", "erase", "dissolve", "overwhelm", "wash away", "disappear", "unrecognizable"]
+    },
+    {
+      "id": "R5_DURABLE_TRANSMISSION",
+      "concept": "durable inscription, archive, or future-reader transmission",
+      "carrierTerms": ["inscription", "stela", "stele", "tablet", "document", "writing", "engrave"],
+      "custodyTerms": ["read", "copy", "preserve", "deposit", "future", "later king", "later prince", "offspring", "descendant"]
+    }
+  ],
+  "retrievalRule": {
+    "normalization": "Unicode casefold; hyphen and punctuation become spaces; English suffix variants use deterministic prefix matching only where declared by the implementation.",
+    "familyRules": {
+      "R1_OUTER_OFFSHORE": "any declared term",
+      "R2_ENGINEERED_WATER_CENTER": "at least one water term and one built term in the same Q-number text",
+      "R3_IMPERIAL_WAR": "any declared term",
+      "R4_NATURAL_WATER_LOSS": "a specific term, or at least one water term and one loss term in the same Q-number text",
+      "R5_DURABLE_TRANSMISSION": "at least one carrier term and one custody term in the same Q-number text"
+    },
+    "reviewThreshold": "Manually review every text matching at least three families, every text matching R4, and the two named development controls.",
+    "ranking": "Descending family count, then Q-number. The rank is a review scheduler, never a probability."
+  },
+  "manualJoinGates": [
+    "The outer or offshore geography belongs to the same polity or route as the dossier rather than an unrelated imperial horizon.",
+    "The engineered water landscape belongs to that polity's center or productive plain.",
+    "The war concerns that polity as aggressor, target, or defeated power rather than an unrelated campaign in the same inscription.",
+    "The loss is a natural marine, flood, earthquake-water, or comparable catastrophe; deliberate hydraulic demolition and poetic military hyperbole fail this gate.",
+    "The destruction follows or is explicitly related to the relevant war in a compatible event chain.",
+    "The durable record preserves or transmits the same dossier; generic monument publication is not automatically a custody chain.",
+    "Broken, restored, or uncertain language remains marked and cannot silently satisfy a necessary gate."
+  ],
+  "outcomeRules": {
+    "instrumentFailure": "If either known development control is not retrieved for its expected relation families, do not interpret held-out silence.",
+    "joinedHeldOutCandidate": "Supports the existence of a structurally analogous pre-Platonic Assyrian dossier; remains only a transmission lead and does not identify Atlantis or establish Plato's access.",
+    "motifUnionOnly": "Supports the adversarial conclusion that document-level motif union overstates resemblance; typed joins control the result.",
+    "noJoinedCandidate": "Supports only a bounded non-observation in the indexed RINAP English translations. Wider Egyptian, Phoenician, Mesopotamian, lost-text, and transmission questions remain unknown.",
+    "postSealSynonymHit": "Any query expansion after the primary run is a labelled sensitivity result and cannot replace the primary outcome."
+  },
+  "silentDog": {
+    "expectation": "A complete explicit dossier in a substantially preserved English-translated RINAP text should usually produce several declared diagnostic terms.",
+    "basis": "The required relations concern overt geography, hydraulic construction, warfare, catastrophic loss, and writing or custody, all normally lexicalized in translation.",
+    "preservation": "Variable; many inscriptions are broken, duplicate, formulaic, or known only from incomplete exemplars.",
+    "detectability": "Partial; translation vocabulary, implicit relations, proper names, and index stemming can evade the lexicons.",
+    "coverageAndAccess": "All five official RINAP subproject archives and every English-indexed Q-number are in scope; exact counts and failures must be reported.",
+    "missingness": ["broken text", "lost inscriptions", "untranslated text", "translation synonymy", "implicit relation", "catalogue or index omission", "duplicate or conflated composites"],
+    "maximumClaimedStrength": "moderate within the indexed RINAP translation corpus; weak for the wider pre-Platonic Near East"
+  },
+  "stoppingRule": [
+    "Process each of the five frozen archive URLs once and record its hash, embedded timestamp, license, and English-index coverage.",
+    "Review every primary-threshold candidate, every R4 hit, and both named development controls.",
+    "Freeze the primary machine result before any synonym expansion.",
+    "Stop the primary audit after all declared reviews are recorded; do not search until a favorable result appears."
+  ]
+}

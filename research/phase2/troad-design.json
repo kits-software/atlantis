@@ -1,0 +1,71 @@
+{
+  "caseId": "troad",
+  "status": "exploratory; not a preregistration",
+  "date": "2026-12-13",
+  "panel": "Reuse sybaris-inputs.json corpus.panelSha256, 255 selected Greek editions. Same author, work, passage and later excerpt are not separate independent witnesses. No census of ancient writing.",
+  "knownBeforeRun": "Phaedo and both target dialogues inspected before the 255-work comparison. Plato/Iliad matches already piloted. No holdout claim; no inheritance-rate estimate.",
+  "normalization": "helike_names.read_text, lower-case, accents folded, punctuation and editorial notes omitted; Greek token offsets start at zero. Retain the supplied comparison panel as-is.",
+  "probes": {
+    "P": [
+      "ηρακλ",
+      "στηλ",
+      4
+    ],
+    "I": [
+      "νησ",
+      "ηπειρ",
+      15
+    ],
+    "T": [
+      "θερμ",
+      "ψυχρ",
+      10
+    ],
+    "W": [
+      "υδα",
+      "ναμα",
+      "πηγ",
+      "κρην"
+    ],
+    "G": [
+      "αλσοσ",
+      "αλση",
+      "αλσουσ",
+      "αλσει",
+      "αλσων",
+      "αλσεσι",
+      "αλσεσιν"
+    ],
+    "M": [
+      "πηλοσ",
+      "πηλον",
+      "πηλου",
+      "πηλω",
+      "πηλοι",
+      "πηλουσ",
+      "πηλων",
+      "πηλοισ",
+      "πηλοισι",
+      "πηλοισιν"
+    ]
+  },
+  "definition": "P: Heracles and pillar stems, I: island and mainland stems, T: hot and cold stems; either order, inclusive position difference at most the third item. H requires T plus W within 15 tokens of both adjectives. G and M are exact grove and mud forms, not automatic senses. Never join separate works in the panel. Separate target union for narrative reference only.",
+  "windows": [
+    250,
+    500,
+    1000,
+    2000,
+    4000
+  ],
+  "sets": [
+    "PI",
+    "HM",
+    "IHM",
+    "PIHM",
+    "PIHMG",
+    "PITMG"
+  ],
+  "query": "Report all qualifying works and shortest inclusive span per set with references; inspect ambiguous senses. No minimum match requirement for a historical lead. Explicitly test what this misses in the target.",
+  "quote": "Iliad vs each of 36 Platonic-collection works. All maximal exact contiguous strings length at least 4; sensitivity at 5, 6, 8, 12. Count aligned runs not independent quotations. Keep repeated formulae and test against known paraphrase and book mislocation.",
+  "limits": "Cannot detect translation, oral transmission or paraphrase comprehensively. Cluster is generic until causal order, actors and functions are independently checked."
+}

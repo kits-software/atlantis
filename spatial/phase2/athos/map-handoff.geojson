@@ -1,0 +1,25 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          23.92,
+          40.37
+        ],
+        "type": "Point"
+      },
+      "id": "feature-001",
+      "properties": {
+        "featureRole": "control",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.370000%2C23.920000",
+        "locationClass": "known-public",
+        "name": "Athos crossing \u00b7 regional reference Q974205, 0.01 degree rounding, not a surveyed axis",
+        "sensitivity": "public"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

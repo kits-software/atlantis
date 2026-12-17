@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "accessed_at": "2026-07-24",
+  "goal_status": "active",
+  "atlantis_found": false,
+  "fieldwork_authorized": false,
+  "claim": {
+    "source": "Kuhne 2004 Antiquity Project Gallery",
+    "supplement_2026_12_12": {
+      "source_datum": null,
+      "plus_minus_arcsec_lat_lon": [6, 8],
+      "earlier_wgs84_mapping": "assumed_nominal_only",
+      "later_source_position": "2011, different from nominal, within printed tolerance",
+      "test": "research/phase2/hinojos-relief.json",
+      "result": "Recurring terrain and optical patch at the later WGS84 reading. No secure shape, age or origin."
+    },
+    "rectangle": {
+      "published_center_wgs84": {
+        "latitude": 36.956944,
+        "longitude": -6.382778
+      },
+      "claimed_size_m": [
+        230,
+        140
+      ]
+    },
+    "quadratic": {
+      "source_statement": "center 500 m southwest of the rectangle center",
+      "published_coordinate": false,
+      "analyst_locator_wgs84": {
+        "latitude": 36.953765,
+        "longitude": -6.386757
+      },
+      "derivation": "500 m destination at bearing 225 degrees on a spherical Earth",
+      "role": "reproducibility_aid_not_source_coordinate",
+      "claimed_size_m": [
+        280,
+        240
+      ]
+    },
+    "public_wider_bbox_wgs84": [
+      -6.394444,
+      36.940278,
+      -6.3625,
+      36.961111
+    ]
+  },
+  "source_family": {
+    "id": "OF-IB-PNOA-HIST",
+    "independent_of_hinojos_claim_family": true,
+    "underlying_1956_flight_predates_candidate_selection": true
+  },
+  "wms": {
+    "endpoint": "https://www.ign.es/wms/pnoa-historico",
+    "capabilities_url": "https://www.ign.es/wms/pnoa-historico?Request=GetCapabilities&Service=WMS",
+    "title": "Ortofotos historicas de Espana y PNOA anual",
+    "version": "1.3.0",
+    "update_sequence": "2619",
+    "access_constraints": "CC BY 4.0 scne.es",
+    "max_width": 4096,
+    "max_height": 4096,
+    "capabilities_sha256": "1a0fede7e1d1bfd2746656b7b2e731df6376e5c42f55d8f7c70cf3b1b5e9c8e8",
+    "getmap_parameters": {
+      "service": "WMS",
+      "version": "1.3.0",
+      "request": "GetMap",
+      "crs": "CRS:84",
+      "bbox": [
+        -6.395,
+        36.947,
+        -6.37,
+        36.963
+      ],
+      "width": 4096,
+      "height": 3277,
+      "format": "image/png",
+      "transparent": false
+    }
+  },
+  "inspected_layers": [
+    {
+      "layer": "AMS_1956-1957",
+      "feature_info_date": "1956-1957",
+      "nominal_resolution_m": 1.0,
+      "png_sha256": "b8b3caf0023717ca95995f9e2b20b7c92ccc10eb0f95bc979f0fbad5907a3308"
+    },
+    {
+      "layer": "Nacional_1981-1986",
+      "feature_info_date": "1981-11-30",
+      "nominal_resolution_m": null,
+      "png_sha256": "e083a7e584a7c7d9286f2b59c3e9814a8af8c83125226a30cfee5dabfd6b7f82"
+    },
+    {
+      "layer": "SIGPAC",
+      "feature_info_date": "2002",
+      "nominal_resolution_m": 0.5,
+      "png_sha256": "10331acc99951080bc36e7e8c5adbb0568a4a71fdd524d7f43a4510c59edd5ed"
+    },
+    {
+      "layer": "PNOA2004",
+      "feature_info_date": "2004",
+      "nominal_resolution_m": 0.5,
+      "png_sha256": "41304c30e5490a40afcc88739e7883bbf7e9c043509175926366b84d4dde8914"
+    },
+    {
+      "layer": "PNOA2010",
+      "feature_info_date": "2010",
+      "nominal_resolution_m": 0.5,
+      "png_sha256": "168063ce9f7ef4fa722cf1dcf43f4425217dd8c0a63eaefce8719a6604376e24"
+    },
+    {
+      "layer": "PNOA2022",
+      "feature_info_date": "2022",
+      "nominal_resolution_m": 0.22,
+      "png_sha256": "6cc8307e392352a7bc252a74d0b41f070742fd7454d52ecf136e1ff8d5fc71cc"
+    }
+  ],
+  "excluded_layer": {
+    "layer": "PNOA2024",
+    "reason": "blank response at the AOI despite a broad advertised layer extent",
+    "absence_inference_allowed": false
+  },
+  "observations": {
+    "rectangle_center": [
+      "The point lies at a vegetation and wetness boundary beside irregular lobate basins.",
+      "Tonal boundaries and nearby water or vegetation expression vary materially through the series.",
+      "No stable 230 by 140 m rectilinear foundation is reproduced at the published center.",
+      "No construction edges, corners, wall shadows, rectangular platform, or centered concentric system are visible."
+    ],
+    "quadratic_locator": [
+      "The analyst-derived point falls within another vegetated wetland lobe.",
+      "Outline, moisture, and vegetation change markedly through the series.",
+      "No stable 280 by 240 m quadrilateral is reproduced."
+    ],
+    "wider_aoi": [
+      "Large palaeochannel, marsh-edge, and dune or interdune outlines persist.",
+      "Wetness, vegetation, margins, tracks, and drainage expression change.",
+      "Persistent landform structure plus variable surface expression can generate apparently deliberate low-resolution geometry."
+    ]
+  },
+  "evidence_decision": {
+    "official_dated_imagery": "E3_established",
+    "formation_process_inference": "E2_supported",
+    "stable_ancient_foundations": "E0_not_reproduced",
+    "visible_ancient_ring_capital": "E0_rejected",
+    "different_buried_primary_context": "open_not_tested",
+    "atlantis_identity": "E0"
+  },
+  "reopening_rule": "Require the original georeferenced IRS frame, control points, processing history, and raw geophysical grids to reproduce a cross-modal structure tied to stratified independently dated archaeology.",
+  "limitations": [
+    "The WMS products are orthorectified derivatives rather than the original IRS frame.",
+    "Dates, seasons, sensors, resampling, and radiometry differ.",
+    "Visual absence cannot rule out deeply buried archaeology.",
+    "The second center is analyst-derived from an imprecise southwest relation.",
+    "No new field observation, geophysics, coring, collection, or excavation was performed.",
+    "The unauthorized signed Google Earth session was not used."
+  ],
+  "sources": [
+    {
+      "id": "KUHNE_2004",
+      "url": "https://doi.org/10.15184/S2978855200905171"
+    },
+    {
+      "id": "PNOA_HISTORICAL",
+      "url": "https://pnoa.ign.es/pnoa-imagen/fotogramas-y-ortofotos-historicas"
+    },
+    {
+      "id": "PNOA_WMS",
+      "url": "https://www.ign.es/wms/pnoa-historico?Request=GetCapabilities&Service=WMS"
+    },
+    {
+      "id": "HINOJOS_RETROSPECTIVE",
+      "url": "https://proyectohinojos.es/wp-content/uploads/2018/01/RodriguezVillarias_Longhand_11Jan2018.pdf"
+    },
+    {
+      "id": "IGME_1017",
+      "url": "https://info.igme.es/cartografiadigital/datos/geomorfologico50/memorias/MMagna1017.pdf"
+    },
+    {
+      "id": "ABALARIO_DRAINAGE_1998",
+      "url": "https://doi.org/10.17811/er.0.1998.165-182"
+    }
+  ]
+}

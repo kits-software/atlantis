@@ -1,0 +1,202 @@
+{
+  "sources": {
+    "tableI": {
+      "path": "sources/cache/open-data/hinojos-csic/igt.pdf",
+      "url": "https://digital.csic.es/bitstream/10261/395714/1/2_IGT_INFORME_DEFINITIVO_2006.pdf",
+      "sha256": "20b53bc68b02baca48f74c15894dd479e642d1aa8506e6ef75260e1e7ef56b91",
+      "pdfPage": 26,
+      "printedPage": 23,
+      "locator": "Tabla I: Resumen de las medidas realizadas con cada uno de los métodos y en cada zona"
+    },
+    "plano1": {
+      "path": "sources/cache/open-data/hinojos-csic/plan1.pdf",
+      "url": "https://digital.csic.es/bitstream/10261/395714/2/2_IGT_PLANO1_PACILDELMALTIEMPO_2006.pdf",
+      "sha256": "ae968eeaee843f2b3809580c030d39e937a1febfac1dd6dcb08d01464672072f",
+      "pdfPage": 1,
+      "sheet": "1 de 2",
+      "zone": "Pacil del Mal Tiempo",
+      "locator": "Sección de resistividad del Perfil; Esquema de situación de los perfiles medidos"
+    },
+    "plano2": {
+      "path": "sources/cache/open-data/hinojos-csic/plan2.pdf",
+      "url": "https://digital.csic.es/bitstream/10261/395714/3/2_IGT_PLANO2_PACILDECARDALES_2006.pdf",
+      "sha256": "72f61be280c94453880c7fd370a67ea49e8c6cc3d2db577ec70bff28200b0698",
+      "pdfPage": 1,
+      "sheet": "2 de 2",
+      "zone": "Pacil de Cardales",
+      "locator": "Sección de resistividad del Perfil; Esquema de situación de los perfiles medidos"
+    }
+  },
+  "scope": "Transcription and arithmetic from Table I; electrical ID comparison with Plano 1 and Plano 2 only.",
+  "claimBoundary": "The plans' plot axes were not measured. Label agreement does not explain the subtotal discrepancy, establish coverage, or show whether other profiles existed.",
+  "profileCount": 16,
+  "profiles": [
+    {
+      "id": "GR-1",
+      "method": "georadar",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 48
+    },
+    {
+      "id": "GR-2",
+      "method": "georadar",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 47
+    },
+    {
+      "id": "GR-3",
+      "method": "georadar",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 52
+    },
+    {
+      "id": "GR-4",
+      "method": "georadar",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 50
+    },
+    {
+      "id": "GR-7",
+      "method": "georadar",
+      "zone": "Pacil de Cardales",
+      "lengthM": 220
+    },
+    {
+      "id": "GR-8",
+      "method": "georadar",
+      "zone": "Pacil de Cardales",
+      "lengthM": 220
+    },
+    {
+      "id": "TE-1",
+      "method": "electricalTomography",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 54
+    },
+    {
+      "id": "TE-2",
+      "method": "electricalTomography",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 54
+    },
+    {
+      "id": "TE-5",
+      "method": "electricalTomography",
+      "zone": "Pacil de Cardales",
+      "lengthM": 72
+    },
+    {
+      "id": "TE-6",
+      "method": "electricalTomography",
+      "zone": "Pacil de Cardales",
+      "lengthM": 72
+    },
+    {
+      "id": "MG-1",
+      "method": "magnetometry",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 52
+    },
+    {
+      "id": "MG-2",
+      "method": "magnetometry",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 52
+    },
+    {
+      "id": "MG-3",
+      "method": "magnetometry",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 52
+    },
+    {
+      "id": "MG-4",
+      "method": "magnetometry",
+      "zone": "Pacil del Mal Tiempo",
+      "lengthM": 50
+    },
+    {
+      "id": "MG-7",
+      "method": "magnetometry",
+      "zone": "Pacil de Cardales",
+      "lengthM": 220
+    },
+    {
+      "id": "MG-8",
+      "method": "magnetometry",
+      "zone": "Pacil de Cardales",
+      "lengthM": 210
+    }
+  ],
+  "methodTotals": {
+    "georadar": {
+      "publishedLabel": "TOTAL GEORADAR",
+      "profileCount": 6,
+      "publishedTotalM": 637,
+      "listedProfileSumM": 637,
+      "publishedMinusListedM": 0
+    },
+    "electricalTomography": {
+      "publishedLabel": "TOTAL TOMOGRAFÍA ELÉCTRICA",
+      "profileCount": 4,
+      "publishedTotalM": 414,
+      "listedProfileSumM": 252,
+      "publishedMinusListedM": 162
+    },
+    "magnetometry": {
+      "publishedLabel": "TOTAL MAGNETOMETRÍA",
+      "profileCount": 6,
+      "publishedTotalM": 636,
+      "listedProfileSumM": 636,
+      "publishedMinusListedM": 0
+    }
+  },
+  "electricalPlanReconciliation": {
+    "plano1": {
+      "zone": "Pacil del Mal Tiempo",
+      "tableIIds": [
+        "TE-1",
+        "TE-2"
+      ],
+      "resistivitySectionTitles": {
+        "ids": [
+          "TE-1",
+          "TE-2"
+        ],
+        "tableOnlyIds": [],
+        "planOnlyIds": []
+      },
+      "otherPlanTextLabels": {
+        "ids": [
+          "TE-1",
+          "TE-2"
+        ],
+        "tableOnlyIds": [],
+        "planOnlyIds": []
+      }
+    },
+    "plano2": {
+      "zone": "Pacil de Cardales",
+      "tableIIds": [
+        "TE-5",
+        "TE-6"
+      ],
+      "resistivitySectionTitles": {
+        "ids": [
+          "TE-5",
+          "TE-6"
+        ],
+        "tableOnlyIds": [],
+        "planOnlyIds": []
+      },
+      "otherPlanTextLabels": {
+        "ids": [
+          "TE-5",
+          "TE-6"
+        ],
+        "tableOnlyIds": [],
+        "planOnlyIds": []
+      }
+    }
+  }
+}

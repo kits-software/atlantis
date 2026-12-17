@@ -1,0 +1,122 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 6,
+  "features": [
+    {
+      "featureId": "troy",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          26.2389,
+          39.9575
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.957500%2C26.238900",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Troy \u00b7 Ilion"
+    },
+    {
+      "featureId": "pinar",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          26.2725,
+          39.8889
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.888900%2C26.272500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "P\u0131narba\u015f\u0131"
+    },
+    {
+      "featureId": "dumrek",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          26.3382,
+          39.9758
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.975800%2C26.338200",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "D\u00fcmrek"
+    },
+    {
+      "featureId": "yeni",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          26.1642,
+          39.9342
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.934200%2C26.164200",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Yenik\u00f6y"
+    },
+    {
+      "featureId": "ach",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          26.1525,
+          39.915
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.915000%2C26.152500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Achilleion"
+    },
+    {
+      "featureId": "kestan",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          26.18891,
+          39.74252
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.742520%2C26.188910",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Kestanbol"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.957500%2C26.238900",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=39.957500%2C26.238900",
+    "https://www.google.com/maps/search/?api=1&query=39.888900%2C26.272500",
+    "https://www.google.com/maps/search/?api=1&query=39.975800%2C26.338200",
+    "https://www.google.com/maps/search/?api=1&query=39.934200%2C26.164200",
+    "https://www.google.com/maps/search/?api=1&query=39.915000%2C26.152500",
+    "https://www.google.com/maps/search/?api=1&query=39.742520%2C26.188910"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 6,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Troy: springs and ridge comparisons"
+}

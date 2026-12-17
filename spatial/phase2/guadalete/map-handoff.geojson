@@ -1,0 +1,329 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -6.18771,
+          36.5973
+        ],
+        "type": "Point"
+      },
+      "id": "PSM102",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.597300%2C-6.187710",
+        "locationClass": "known-public",
+        "name": "PSM102 \u00b7 Database locator; field coordinates unverified.",
+        "observation": "Database locator; field coordinates unverified.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 585, 586",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.18227,
+          36.5905
+        ],
+        "type": "Point"
+      },
+      "id": "PSM104",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.590500%2C-6.182270",
+        "locationClass": "known-public",
+        "name": "PSM104 \u00b7 Database locator; field coordinates unverified.",
+        "observation": "Database locator; field coordinates unverified.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 571, 572, 573, 574, 582, 583, 584",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.18489,
+          36.562
+        ],
+        "type": "Point"
+      },
+      "id": "PSM106",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.562000%2C-6.184890",
+        "locationClass": "known-public",
+        "name": "PSM106 \u00b7 Database locator; field coordinates unverified.",
+        "observation": "Database locator; field coordinates unverified.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 587",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.19946,
+          36.5645
+        ],
+        "type": "Point"
+      },
+      "id": "PSM107",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.564500%2C-6.199460",
+        "locationClass": "known-public",
+        "name": "PSM107 \u00b7 Duplicate position in database, separate on original plan.",
+        "observation": "Duplicate position in database, separate on original plan.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 588",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.20083,
+          36.5613
+        ],
+        "type": "Point"
+      },
+      "id": "PSM108",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.561300%2C-6.200830",
+        "locationClass": "known-public",
+        "name": "PSM108 \u00b7 Age comparison, not a dated outlet.",
+        "observation": "Age comparison, not a dated outlet.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 589",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.19946,
+          36.5645
+        ],
+        "type": "Point"
+      },
+      "id": "PSM109",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.564500%2C-6.199460",
+        "locationClass": "known-public",
+        "name": "PSM109 \u00b7 Duplicate position in database, separate on original plan.",
+        "observation": "Duplicate position in database, separate on original plan.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 590, 591",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.17738,
+          36.5517
+        ],
+        "type": "Point"
+      },
+      "id": "PSM110",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.551700%2C-6.177380",
+        "locationClass": "known-public",
+        "name": "PSM110 \u00b7 Database locator; field coordinates unverified.",
+        "observation": "Database locator; field coordinates unverified.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 592, 593",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.20513,
+          36.5688
+        ],
+        "type": "Point"
+      },
+      "id": "S1",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.568800%2C-6.205130",
+        "locationClass": "known-public",
+        "name": "S1 \u00b7 Database locator; field coordinates unverified.",
+        "observation": "Database locator; field coordinates unverified.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 553",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.20785,
+          36.5853
+        ],
+        "type": "Point"
+      },
+      "id": "S4",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.585300%2C-6.207850",
+        "locationClass": "known-public",
+        "name": "S4 \u00b7 Database locator; field coordinates unverified.",
+        "observation": "Database locator; field coordinates unverified.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 556, 557",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.19496,
+          36.5581
+        ],
+        "type": "Point"
+      },
+      "id": "S5",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.558100%2C-6.194960",
+        "locationClass": "known-public",
+        "name": "S5 \u00b7 Database locator; field coordinates unverified.",
+        "observation": "Database locator; field coordinates unverified.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "SeaProxy 558",
+        "sourceUrl": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.266,
+          36.499
+        ],
+        "type": "Point"
+      },
+      "id": "gadir",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.499000%2C-6.266000",
+        "locationClass": "known-public",
+        "name": "Gadeira \u00b7 City reference, not a production site.",
+        "observation": "City reference, not a production site.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 365-063PGad",
+        "sourceUrl": "https://topostext.org/place/365-063PGad"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.8802,
+          37.9054
+        ],
+        "type": "Point"
+      },
+      "id": "kor",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.905400%2C22.880200",
+        "locationClass": "known-public",
+        "name": "Corinth \u00b7 City reference, not the amphora building.",
+        "observation": "City reference, not the amphora building.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 379229PKor",
+        "sourceUrl": "https://topostext.org/place/379229PKor"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.72793,
+          37.9718
+        ],
+        "type": "Point"
+      },
+      "id": "ath",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.971800%2C23.727930",
+        "locationClass": "known-public",
+        "name": "Athens \u00b7 City reference, not a performance site.",
+        "observation": "City reference, not a performance site.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 380237PAth",
+        "sourceUrl": "https://topostext.org/place/380237PAth"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.161250482,
+          36.62710848
+        ],
+        "type": "Point"
+      },
+      "id": "db",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.627108%2C-6.161250",
+        "locationClass": "known-public",
+        "name": "Castillo de Do\u00f1a Blanca \u00b7 Site label, not a trench, borehole or the La Martela anomaly.",
+        "observation": "Site label, not a trench, borehole or the La Martela anomaly.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "Public monument locator, Spanish Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Do%C3%B1a_Blanca"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

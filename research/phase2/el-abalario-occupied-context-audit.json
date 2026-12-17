@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-12",
+  "goal_status": "active",
+  "goal_complete": false,
+  "aoi": {
+    "id": "el-abalario-carrizosa-vetalarena",
+    "role": "priority_provenance_and_primary_context_test_within_western_source_complex",
+    "identity_status": "not_atlantis",
+    "public_locator": {
+      "name": "Carrizosa-Vetalarena published S6 sediment core",
+      "latitude": 36.975833,
+      "longitude": -6.411389,
+      "precision": "published S6 DMS core coordinate, not a CV1 coordinate, item-level sherd coordinate or archaeological-site boundary",
+      "desk_radius_m": 500
+    }
+  },
+  "event_a": {
+    "published_synthesis_range_cal_bp": [
+      4200,
+      3800
+    ],
+    "approximate_average_cal_bp": 4000,
+    "within_program_spatial_replication": true,
+    "evidence_grade": "E2_hinojos_family_correlated_event_interpretation",
+    "parent_origin_family": "OF-IB-HINOJOS",
+    "independent_for_atlantis_corroboration": false,
+    "reported_extent": "approximately 10 km toward the inner estuary",
+    "dated_contexts": [
+      {
+        "id": "S7",
+        "calibrated_2sigma_cal_bp": [
+          4231,
+          3635
+        ],
+        "limit": "The B-285002 certificate and field log support 800 cm within the sands; the shell's residence before deposition is unknown."
+      },
+      {
+        "id": "S9",
+        "calibrated_2sigma_cal_bp": [
+          4410,
+          3832
+        ],
+        "limit": "The B-285004 certificate and field log support 600 cm within the 580-630 cm sandy unit."
+      },
+      {
+        "id": "S11",
+        "calibrated_2sigma_cal_bp": [
+          4510,
+          3931
+        ],
+        "limit": "D-AMS 001538 is at the layer's upper contact in the project table. Possible reworking may bias the age older. Distinct Beta assays with overlapping collection labels cannot replace it."
+      },
+      {
+        "id": "PN",
+        "calibrated_2sigma_cal_bp": [
+          4269,
+          3665
+        ],
+        "limit": "2015 calibration; later publications recalibrate the same shell sample"
+      },
+      {
+        "id": "ML",
+        "calibrated_2sigma_cal_bp": [
+          4066,
+          3473
+        ],
+        "limit": "Reported as CX-238339 in 2015 and GX-238339 earlier. The matching assay values do not establish specimen-level connection to an erosive contact or verified raw age."
+      }
+    ],
+    "chronology_limit": "The five printed envelopes share 4066-3931 cal BP, younger than Valencina's 4249-4149 cal BP decline window. The common-age test with laboratory errors and a single reservoir offset fits poorly; neither an envelope intersection nor the assay scatter dates or counts events.",
+    "date_comparison": "research/phase2/event-a-dates.json",
+    "source": "https://doi.org/10.1016/j.yqres.2014.08.005"
+  },
+  "shared_assay": {
+    "sample_id": "B-287646",
+    "laboratory_submission_label": "S6",
+    "laboratory_submission_depth_cm": 500,
+    "published_2014_label": "S6",
+    "published_2014_depth_cm": 50,
+    "published_2015_label": "CV1",
+    "published_2015_depth_cm": 50,
+    "resolved_depth_cm": null,
+    "physical_context_equivalence": false,
+    "dates_pottery": false,
+    "artifact": "research/phase2/hinojos-source-lineage-audit.json"
+  },
+  "archaeological_signal": {
+    "landscape": "El Abalario dunes and Carrizosa-Vetalarena chenier",
+    "evidence": [
+      "widely dispersed Neolithic and Copper Age artifacts",
+      "small Neolithic and Copper Age pottery sherds at CV1",
+      "CV1 sherds explicitly described as highly reworked and transported",
+      "2016 group photograph of Veta de Carrizosa material, without an item key, depths or an assay link"
+    ],
+    "carrizosa_group_photo_published": true,
+    "item_level_catalogue_found": false,
+    "authors_inference": "the marine transgression destroyed at least some settlements and spread their remains",
+    "primary_occupation_surface_found": false,
+    "site_level_destruction_found": false,
+    "limit": "Displaced material identifies an affected archaeological landscape, not the original settlement, shell association, date of transport or destruction horizon."
+  },
+  "regional_transition": {
+    "signal": "decline in coastal settlement and human-impact proxies near the Chalcolithic-Early Bronze Age transition",
+    "causal_status": "multi_causal_unresolved",
+    "alternatives": [
+      "4.2 ka aridification",
+      "population mobility",
+      "political reorganization",
+      "gradual estuarine change"
+    ],
+    "source": "https://doi.org/10.1016/j.jasrep.2018.09.014"
+  },
+  "gate_results": {
+    "coeval_regional_event": "temporal_compatibility_only_not_event_synchronization",
+    "archaeology_in_affected_landscape": "pass",
+    "primary_occupation_context": "fail",
+    "site_level_destruction": "fail",
+    "settlement_scale_and_polity": "unresolved",
+    "same_event_as_barbate_zahara": "unresolved",
+    "preplatonic_transmission": "fail"
+  },
+  "decision": {
+    "status": "elevate_to_priority_one_provenance_and_primary_context_test_not_identity_candidate",
+    "atlantis_found": false,
+    "reason": "Hinojos-family multi-core event interpretation and transported Copper Age material identify the best current provenance test. The task is to constrain possible source areas, transport mechanisms, and mixing histories, then test whether any primary occupied context survives; no intact settlement, primary destruction horizon, polity, or transmission link has been found."
+  },
+  "next_tests": [
+    "Reconcile the recovered Hinojos field logs and lab labels using the submission form, sample-bag ID, box and subsampling sheet, and CV1 shallow log. Obtain the Merida item catalogue and key to the group photograph.",
+    "Reconstruct pre-event palaeosurfaces and transport vectors to distinguish possible source areas from chenier sinks.",
+    "Test existing lawful heritage and archival survey records to constrain source areas, transport mechanisms, and mixing histories.",
+    "Require a primary occupation surface with an independently constrained spatial and chronological relation to Event A.",
+    "Test event loss against aridification, mobility, political reorganization, and gradual estuarine change."
+  ],
+  "fieldwork_authorized": false
+}

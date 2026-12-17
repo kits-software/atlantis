@@ -1,0 +1,241 @@
+{
+  "areaCount": 2,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 7,
+  "features": [
+    {
+      "featureId": "A1",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.31068611,
+          36.86190278
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.861903%2C-6.310686",
+      "image": {
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageSourceId": "cartare-transect"
+      },
+      "locationClass": "ordinary",
+      "name": "A1 · geological core",
+      "observation": "2021 core; dates of shells only.",
+      "precision": "Published geographic numbers interpreted as WGS84. No findspot inferred.",
+      "sensitivity": "public",
+      "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf"
+    },
+    {
+      "featureId": "A2",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.29111111,
+          36.87416667
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.874167%2C-6.291111",
+      "image": {
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageSourceId": "cartare-transect"
+      },
+      "locationClass": "ordinary",
+      "name": "A2 · geological core",
+      "observation": "2021 core; dates of shells only.",
+      "precision": "Published geographic numbers interpreted as WGS84. No findspot inferred.",
+      "sensitivity": "public",
+      "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf"
+    },
+    {
+      "featureId": "A3",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.28244167,
+          36.88259444
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.882594%2C-6.282442",
+      "image": {
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageSourceId": "cartare-transect"
+      },
+      "locationClass": "ordinary",
+      "name": "A3 · geological core",
+      "observation": "Geotechnical control, no direct age in Table 1.",
+      "precision": "Published geographic numbers interpreted as WGS84. No findspot inferred.",
+      "sensitivity": "public",
+      "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf"
+    },
+    {
+      "featureId": "A4",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.32015556,
+          36.83084722
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.830847%2C-6.320156",
+      "image": {
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageSourceId": "cartare-transect"
+      },
+      "locationClass": "ordinary",
+      "name": "A4 · geological core",
+      "observation": "Geotechnical reference; west assumed for unsigned longitude.",
+      "precision": "Published geographic numbers interpreted as WGS84. No findspot inferred.",
+      "sensitivity": "public",
+      "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf"
+    },
+    {
+      "featureId": "T5",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.30683333,
+          36.8555
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.855500%2C-6.306833",
+      "image": {
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageSourceId": "cartare-transect"
+      },
+      "locationClass": "ordinary",
+      "name": "T5 · model reference",
+      "observation": "Map-constrained correction, not a confirmed solver location.",
+      "precision": "Published geographic numbers interpreted as WGS84. No findspot inferred.",
+      "sensitivity": "public",
+      "sourceRecord": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Abril2013.pdf"
+    },
+    {
+      "featureId": "old",
+      "featureRole": "research-aoi",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.3208,
+              36.8106
+            ],
+            [
+              -6.2929,
+              36.8106
+            ],
+            [
+              -6.2929,
+              36.9004
+            ],
+            [
+              -6.3208,
+              36.9004
+            ],
+            [
+              -6.3208,
+              36.8106
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.855500,-6.306850,16z",
+      "image": {
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageSourceId": "cartare-transect"
+      },
+      "locationClass": "ordinary",
+      "name": "Original comparison",
+      "observation": "Analyst box, not the whole sand barrier.",
+      "precision": "Axis aligned, approximate.",
+      "sensitivity": "public",
+      "sourceRecord": "research/atlantis-aoi-report.md"
+    },
+    {
+      "featureId": "expanded",
+      "featureRole": "research-aoi",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.325,
+              36.8106
+            ],
+            [
+              -6.278,
+              36.8106
+            ],
+            [
+              -6.278,
+              36.9004
+            ],
+            [
+              -6.325,
+              36.9004
+            ],
+            [
+              -6.325,
+              36.8106
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.855500,-6.301500,16z",
+      "image": {
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageSourceId": "cartare-transect"
+      },
+      "locationClass": "ordinary",
+      "name": "Borehole comparison",
+      "observation": "Expanded east and west to include all four published geological references.",
+      "precision": "Analyst envelope, not an ancient footprint.",
+      "sensitivity": "public",
+      "sourceRecord": "research/phase2/cartare-map.json"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.861903%2C-6.310686",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.861903%2C-6.310686",
+    "https://www.google.com/maps/search/?api=1&query=36.874167%2C-6.291111",
+    "https://www.google.com/maps/search/?api=1&query=36.882594%2C-6.282442",
+    "https://www.google.com/maps/search/?api=1&query=36.830847%2C-6.320156",
+    "https://www.google.com/maps/search/?api=1&query=36.855500%2C-6.306833",
+    "https://www.google.com/maps/@36.855500,-6.306850,16z",
+    "https://www.google.com/maps/@36.855500,-6.301500,16z"
+  ],
+  "imageLinkedFeatureCount": 7,
+  "kml": "map-handoff.kml",
+  "pointCount": 5,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "La Algaida borehole comparison · modern references only"
+}

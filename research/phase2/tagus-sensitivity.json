@@ -1,0 +1,74 @@
+{
+  "question": "Does the 7 February unmarked Tapada patch stay enclosed and at least 1 km² as flood edges change?",
+  "artifact": "tagus-bounds.json",
+  "sha256": "36e8fea09ca26ee0056aec5796dab03055bd82bc905cce7ab9c59ff39acfdf65",
+  "target": "Tapada",
+  "alternatives": [
+    "Tapada",
+    "NE-control"
+  ],
+  "runs": [
+    {
+      "id": "trial-0",
+      "basis": "-20 m four-connected operation on observed flood only; 50% long-term river proxy held fixed.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "trial-0",
+        "eligible"
+      ]
+    },
+    {
+      "id": "trial-1",
+      "basis": "-10 m four-connected operation on observed flood only; 50% long-term river proxy held fixed.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "trial-1",
+        "eligible"
+      ]
+    },
+    {
+      "id": "trial-2",
+      "basis": "0 m four-connected operation on observed flood only; 50% long-term river proxy held fixed.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "trial-2",
+        "eligible"
+      ]
+    },
+    {
+      "id": "trial-3",
+      "basis": "10 m four-connected operation on observed flood only; 50% long-term river proxy held fixed.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "trial-3",
+        "eligible"
+      ]
+    },
+    {
+      "id": "trial-4",
+      "basis": "20 m four-connected operation on observed flood only; 50% long-term river proxy held fixed.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "trial-4",
+        "eligible"
+      ]
+    }
+  ],
+  "declared": "model-sensitive",
+  "limitations": "Exploratory; NE-control is the other bounded large component in the northeast. This tests delineation sensitivity only, not historical identity."
+}

@@ -1,0 +1,130 @@
+{
+  "caseId": "atlas-notice",
+  "date": "2026-12-12",
+  "scope": "Historical comparison. No modern coordinates inferred. Exploratory, not preregistered.",
+  "files": {
+    "mela.html": {
+      "url": "https://www.thelatinlibrary.com/pomponius3.html",
+      "sha256": "23124e617d9565e928f4493b178386a94ccac5b952388218f90af8d1132d077c"
+    },
+    "horn.pdf": {
+      "url": "https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf",
+      "sha256": "d6e73d8bab26e2ff937a60edcff812f87ef87c14c11b3ddcfd432489329af634"
+    },
+    "ptolemy.html": {
+      "url": "https://topostext.org/work/209",
+      "sha256": "7b34fa5999fe6eaa7b2d25b68e665ad050c1dfb409da823a7afff02c94c47a12"
+    },
+    "nobbe1843.pdf": {
+      "url": "https://archive.org/download/claudiiptolemaei01ptol/claudiiptolemaei01ptol.pdf",
+      "sha256": "ba07aa96ab006319c973895c8790daf2faec7daf4dfef4f8b6fb97e40e228a19"
+    },
+    "fortunes.pdf": {
+      "url": "https://static.canarias7.es/www/multimedia/202207/02/media/Historia%20de%20Plinio.pdf",
+      "sha256": "b121febe0186971fbdbc892e564fdf05520ab7c2138f9bf19954d570aa60b00c"
+    },
+    "marin.pdf": {
+      "url": "https://revistas.usal.es/uno/index.php/0213-2052/es/article/download/8807/9896/34815",
+      "sha256": "4411387c688fcff8386979ecf0ac7c2c5b7cb41993764d1563ca7ad350157d7b"
+    },
+    "graciosa.pdf": {
+      "url": "https://www.museosdetenerife.org/assets/downloads/publication-91c7e7adaf.pdf",
+      "sha256": "e857a728354baef65d91cba0f82255ed130206dcd993eea8bc98eb9052a2caf3"
+    },
+    "buena.pdf": {
+      "url": "https://revistas.uam.es/cupauam/article/download/18496/16758",
+      "sha256": "34a5a605059020e887074a4fb71778b571651b88087fc7fa57760905060d074c"
+    },
+    "santana-si.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.sapp.pdf",
+      "sha256": "e101d1a0b3d465ab50aaaeea8fefc757b3c4c7e83d7791fcff1c6b292bb8c7bc"
+    },
+    "santana-si.xlsx": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.sd01.xlsx",
+      "sha256": "be8e8363fc9a894d9a1a9c6f735c9bdab7edf697f5e9639c957e728b2470c574"
+    },
+    "santana-2024-main.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.pdf",
+      "sha256": "a6dd55ff232a815c6ce194fd5383173faaa7792ef45f1eb31831df7a46571b1c"
+    },
+    "soares-2025.pdf": {
+      "url": "https://revistas.uam.es/cupauam/article/download/23219/20305",
+      "sha256": "91126c6f5a58cf4c910b20d74e2f8cdbaff9be57791f06a06855faa9ec277231"
+    },
+    "mayhoff-alt.pdf": {
+      "sha256": "8749b0e579425dec2015ad51399ba03df0edd33f3e4f997009c0a1c4b311c481",
+      "url": "https://archive.org/download/cplinisecundina20plingoog/cplinisecundina20plingoog.pdf"
+    }
+  },
+  "record": "Brady Kiesling, ToposText 209. L and M labels cross-reference Marx 2016, Tables 1–3. One L95: duplicate coordinate under alternate name. Nobbe pp. 223–224, 266–267, 274. These are edition readings, not modern geography. M44, L26 and L27 are inland proxies, not entries bearing the name Atlas.",
+  "columns": [
+    "key",
+    "section",
+    "anchor",
+    "ancientLongitudeDegrees",
+    "minutesLon",
+    "ancientLatitudeDegrees",
+    "minutesLat"
+  ],
+  "positions": [
+    ["M9","4.1.2","Lesser Atlas Mt.",6,0,33,10],
+    ["M24","4.1.4","Greater Atlas Mt.",8,0,26,30],
+    ["M44","4.1.12","Durda or Durdus, at",10,0,29,30],
+    ["L26","4.6.8","river, the Massa river and those between, midpoint",14,0,19,0],
+    ["L27","4.6.8","Subos river flows, midpoint",20,20,22,0],
+    ["L2","4.6.3","Great Bay, at",14,0,4,0],
+    ["L22","4.6.7","Nias river mouth",13,30,9,0],
+    ["L23","4.6.7","Hesperou Keras promontory",13,0,8,0],
+    ["L24","4.6.7","Masitholos river mouth",14,0,6,40],
+    ["L25","4.6.7","Hypodromos Aithiopians",14,0,5,15],
+    ["L29","4.6.9","Massitholus river flows",19,0,5,0],
+    ["M68","4.1.16","Paena island",5,0,32,0],
+    ["M69","4.1.16","Erythia island",6,0,29,0],
+    ["L94","4.6.33","Kerne",5,0,25,40],
+    ["L95","4.6.33","Hera or Helios or Autolala island",8,0,23,50],
+    ["L96","4.6.34","Aprositos island",1,0,16,0],
+    ["L97","4.6.34","Hera island",1,0,15,15],
+    ["L98","4.6.34","Pluvialia (Pluitala)",1,0,14,15],
+    ["L99","4.6.34","Kaspeira (Capraria?) island",1,0,12,30],
+    ["L100","4.6.34","Canaria island",1,0,11,0],
+    ["L101","4.6.34","Centuria or Pintuaria island",1,0,10,30],
+    ["Gad","2.4.12","Gadeira",5,40,36,30]
+  ],
+  "marxGades": [
+    5,
+    10,
+    36,
+    10
+  ],
+  "zeroLongitude": [
+    "L96",
+    "L98",
+    "L99",
+    "L101"
+  ],
+  "basis": "Marx 2016 pp. 29–34 and 45, 500 stadia per degree. Four zero-longitudes toggle specified entries only, not a change of origin. Gades from §3.2.2 tested separately.",
+  "thresholds": {
+    "days": [
+      2,
+      5
+    ],
+    "speeds": [
+      500,
+      800,
+      896,
+      1000,
+      1300
+    ],
+    "nearFactor": [
+      1,
+      2
+    ],
+    "uncertainty": "Intervals are sensitivity scenarios, not a distribution. 500 = separate daytime unit; 800/896/1000 = ancient conversions in Marx Table 4; 1300 = estimated southward day-night speed, deliberately favorable."
+  },
+  "verifyControls": [
+    ["GadMarx","L95",6287],
+    ["L95","L98",5820],
+    ["L98","L101",1875],
+    ["L95","L96",5113]
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "question": "Does Herné minimize the absolute kilometre gap among three published alternatives across the selected distance readings?",
+  "target": "herne",
+  "testedCount": 3,
+  "classification": "model-sensitive",
+  "gate": "pass",
+  "declared": "model-sensitive",
+  "targetFitChanges": true,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "direct-europa-ratio",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "direct-spartel-ratio",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-europa-ratio",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-spartel-ratio",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "direct-europa-equal",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "direct-europa-Skylax1",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "direct-europa-Skylax2",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "direct-europa-Herodotus1",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "direct-europa-Herodotus2",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "direct-spartel-equal",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "direct-spartel-Skylax1",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "direct-spartel-Skylax2",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "direct-spartel-Herodotus1",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "direct-spartel-Herodotus2",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-europa-equal",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-europa-Skylax1",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "shore-europa-Skylax2",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "shore-europa-Herodotus1",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-europa-Herodotus2",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-spartel-equal",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-spartel-Skylax1",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "shore-spartel-Skylax2",
+      "targetFits": false,
+      "rivalFits": [
+        "mogador"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "shore-spartel-Herodotus1",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "shore-spartel-Herodotus2",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    }
+  ],
+  "limitations": "Compatible means closest, not acceptable. The measures test different readings, not independent samples. Modern coast vs geodesic; no fitted ancient leg or weather. The Herodotus conversion is a nonlocal control.",
+  "designSha256": "e0e7b1d5ef359becfe92784162059ecb7d03a1630bf1daa0b4fcaff9d0ce03a1",
+  "resultSha256": "82444d0ee62e364b6e89339c24573d679f9ebb4838349d9b893f3b4bd2ee62ab",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

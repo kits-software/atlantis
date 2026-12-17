@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Santa Olaia: the eastern waterway</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="ola">
+      <name>Santa Olaia · CNS 118</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.170567%2C-8.721267">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Mondego lead]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.72126720,40.17056750,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="neck">
+      <name>Modern limiting cell</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.171355%2C-8.718983">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern model cell, not a historic channel or an archaeological feature.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71898342,40.17135524,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="exclude">
+      <name>First 4-neighbour alternative after road buffer</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.170817%2C-8.718509">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern model cell, not a historic channel or an archaeological feature.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71850920,40.17081729,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="centre">
+      <name>Chapel roof reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.170753%2C-8.720457">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern visual check.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.72045743,40.17075338,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="bend">
+      <name>Western access bend</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.171075%2C-8.721341">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern visual check.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.72134069,40.17107536,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rescue">
+      <name>North slope · area reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.171293%2C-8.720992">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Representative point only, not a specimen location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.72099235,40.17129254,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="axis">
+      <name>Proposed 1969 alignment</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.171333%2C-8.718851">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Estimated line crossing a drawn water strip; no surviving bridge identification.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71885150,40.17133349,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="upper">
+      <name>Broad curved crossing</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.171131%2C-8.718832">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Estimated line crossing a drawn water strip; no surviving bridge identification.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71883183,40.17113091,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="lower">
+      <name>Southern return crossing</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.170876%2C-8.718608">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Estimated line crossing a drawn water strip; no surviving bridge identification.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71860777,40.17087637,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="log20">
+      <name>Verride 1</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.132279%2C-8.709583">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Regional catalogue control, not a local section.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.70958305,40.13227917,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="log21">
+      <name>Verride 2</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.145004%2C-8.730214">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Regional catalogue control, not a local section.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.73021384,40.14500418,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="log3031">
+      <name>Montemor-o-Velho 1 (MoV-1)</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.185030%2C-8.677708">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Regional catalogue control, not a local section.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.67770800,40.18503000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="log3044">
+      <name>Brenha 1 (Bre-1)</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.198064%2C-8.833123">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Regional catalogue control, not a local section.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.83312300,40.19806400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="log3048">
+      <name>Brenha 2 (Bre-2)</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.198028%2C-8.833028">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Regional catalogue control, not a local section.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.83302800,40.19802800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="frame">
+      <name>Santa Olaia · 1995 / 2025 paired imagery</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.170674,-8.720093,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/olaia/crossings.png<br/>Image source: DGT-1995-2025<br/>Image caption: Road corridor and estimated crossing tests.<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.72476891,40.16839891,0
+              -8.71537794,40.16844652,0
+              -8.71541642,40.17294926,0
+              -8.72480802,40.17290164,0
+              -8.72476891,40.16839891,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="detail">
+      <name>Santa Olaia · Chapel and bend</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.170943,-8.720330,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.72173241,40.17021556,0
+              -8.71891504,40.17022985,0
+              -8.71892743,40.17167073,0
+              -8.72174486,40.17165644,0
+              -8.72173241,40.17021556,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="close">
+      <name>Santa Olaia · Quarter-metre check</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.170674,-8.720093,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.72242896,40.16931143,0
+              -8.71773341,40.16933524,0
+              -8.71775659,40.17203688,0
+              -8.72245233,40.17201307,0
+              -8.72242896,40.16931143,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="landmarks">
+      <name>Santa Olaia · Half-metre landmarks</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.170767,-8.719507,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.72242740,40.16913132,0
+              -8.71655798,40.16916105,0
+              -8.71658574,40.17240302,0
+              -8.72245544,40.17237329,0
+              -8.72242740,40.16913132,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="west">
+      <name>Santa Olaia · Western context</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.162910,-8.739993,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.77969269,40.14198822,0
+              -8.69990038,40.14240627,0
+              -8.70024500,40.18383158,0
+              -8.78008581,40.18341293,0
+              -8.77969269,40.14198822,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="link">
+      <name>Santa Olaia · A14 / A17 comparison</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.154690,-8.761051,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.80772958,40.12922005,0
+              -8.71387416,40.12972876,0
+              -8.71430393,40.18015952,0
+              -8.80822879,40.17964991,0
+              -8.80772958,40.12922005,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="bounds">
+      <name>Santa Olaia · Crossing sensitivity envelope</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.171063,-8.718846,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.71915315,40.17061590,0
+              -8.71853098,40.17061905,0
+              -8.71853864,40.17151059,0
+              -8.71916082,40.17150744,0
+              -8.71915315,40.17061590,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="geology">
+      <name>Santa Olaia · Geological map window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.171500,-8.720000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.74600000,40.15700000,0
+              -8.69400000,40.15700000,0
+              -8.69400000,40.18600000,0
+              -8.74600000,40.18600000,0
+              -8.74600000,40.15700000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="near">
+      <name>Santa Olaia · Local borehole query</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.170500,-8.719500,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.73200000,40.16000000,0
+              -8.70700000,40.16000000,0
+              -8.70700000,40.18100000,0
+              -8.73200000,40.18100000,0
+              -8.73200000,40.16000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="region">
+      <name>Santa Olaia · Regional borehole query</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.175000,-8.725000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study extent only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.85000000,40.10000000,0
+              -8.60000000,40.10000000,0
+              -8.60000000,40.25000000,0
+              -8.85000000,40.25000000,0
+              -8.85000000,40.10000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

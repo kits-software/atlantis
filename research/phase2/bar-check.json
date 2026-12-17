@@ -1,0 +1,31 @@
+{
+  "modernMidpoints": [[-6.40278333, 36.77699167], [-6.39111666, 36.78059167], [-6.38213333, 36.78340833], [-6.37338333, 36.786125], [-6.36344166, 36.789225]],
+  "modernMaxResidualM": 3.06,
+  "alignments": {
+    "bon": {
+      "metresPerPx": 1.50931,
+      "omittedLamp": "jer",
+      "omittedMissM": 110.1,
+      "gates": {
+        "G1": {"old": [-6.40255726, 36.77859865], "projection": [-6.40191453, 36.77726201], "crossM": 159.1, "alongM": 83.2, "oldGrid": {"ij": [112, 68], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}, "coarseAndFineSource": ["SPAIHM_MDT_ATSHUES", "SPAIHM_MDT_ATSHUES"]}, "projectionGrid": {"ij": [113, 69], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}, "coarseAndFineSource": ["SPAIHM_MDT_ATSHUES", "SPAIHM_MDT_ATSHUES"]}},
+        "G2": {"old": [-6.39527894, 36.78305227], "projection": [-6.39372077, 36.77981121], "crossM": 385.7, "alongM": 867.6, "oldGrid": {"ij": [119, 64], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}, "coarseAndFineSource": ["SPAIHM_MDT_ATSHUES", "SPAIHM_MDT_ATSHUES"]}, "projectionGrid": {"ij": [121, 67], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}, "coarseAndFineSource": ["SPAIHM_MDT_ATSHUES", "SPAIHM_MDT_ATSHUES"]}},
+        "G3": {"old": [-6.38893963, 36.78697403], "projection": [-6.38656628, 36.78203646], "crossM": 587.6, "alongM": 1552.6, "oldGrid": {"ij": [125, 60], "positiveDownCentreAndMedian3": {"mean": [4.57, 4.3], "mean_2022": [4.4, 4.4], "mean_2018": [5.03, 5.01]}, "coarseAndFineSource": ["GEBCO2024", "GEBCO2024"]}, "projectionGrid": {"ij": [127, 65], "positiveDownCentreAndMedian3": {"mean": [5.6, 5.43], "mean_2022": [5.6, 5.38], "mean_2018": [5.6, 5.56]}, "coarseAndFineSource": ["GEBCO2024", "SPAIHM_MDT_ATSHUES"]}},
+        "G4": {"old": [-6.38128151, 36.79357152], "projection": [-6.37714578, 36.78496565], "crossM": 1024.2, "alongM": 2454.4, "oldGrid": {"ij": [132, 54], "positiveDownCentreAndMedian3": {"mean": [-2.09, -1.84], "mean_2022": [1.39, 1.39], "mean_2018": [4.71, 4.71]}, "coarseAndFineSource": ["GEBCO2024", null]}, "projectionGrid": {"ij": [136, 62], "positiveDownCentreAndMedian3": {"mean": [5.2, 5.2], "mean_2022": [5.2, 5.2], "mean_2018": [5.2, 5.2]}, "coarseAndFineSource": ["SPAIHM_MDT_ATSHUES", "SPAIHM_MDT_ATSHUES"]}}
+      }
+    },
+    "jer": {
+      "metresPerPx": 1.52054,
+      "omittedLamp": "bon",
+      "omittedMissM": 103.5,
+      "gates": {
+        "G1": {"old": [-6.40249118, 36.77904507], "projection": [-6.40167033, 36.77733799], "crossM": 203.2, "alongM": 106.6, "oldGrid": {"ij": [112, 68], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}}, "projectionGrid": {"ij": [113, 69], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}}},
+        "G2": {"old": [-6.39518375, 36.78355825], "projection": [-6.39342636, 36.77990279], "crossM": 435.1, "alongM": 895.8, "oldGrid": {"ij": [119, 63], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}}, "projectionGrid": {"ij": [121, 67], "positiveDownCentreAndMedian3": {"mean": [5.0, 5.0], "mean_2022": [5.0, 5.0], "mean_2018": [5.0, 5.0]}}},
+        "G3": {"old": [-6.38881932, 36.7875322], "projection": [-6.38622822, 36.7821416], "crossM": 641.5, "alongM": 1584.9, "oldGrid": {"ij": [125, 59], "positiveDownCentreAndMedian3": {"mean": [3.61, 3.61], "mean_2022": [3.95, 3.87], "mean_2018": [4.98, 4.98]}}, "projectionGrid": {"ij": [128, 65], "positiveDownCentreAndMedian3": {"mean": [5.6, 5.6], "mean_2022": [5.6, 5.6], "mean_2018": [5.6, 5.6]}}},
+        "G4": {"old": [-6.38114129, 36.79420654], "projection": [-6.37675829, 36.78508611], "crossM": 1085.4, "alongM": 2491.4, "oldGrid": {"ij": [133, 53], "positiveDownCentreAndMedian3": {"mean": [-2.55, -2.55], "mean_2022": [0.88, 0.88], "mean_2018": [4.58, 4.58]}}, "projectionGrid": {"ij": [137, 62], "positiveDownCentreAndMedian3": {"mean": [5.1, 5.0], "mean_2022": [5.05, 5.0], "mean_2018": [5.0, 5.0]}}}
+      }
+    }
+  },
+  "chartWindow": [[-6.41188305, 36.79609443], [-6.36539192, 36.79648298], [-6.36511387, 36.77445729], [-6.41159166, 36.77406832]],
+  "inputSha256": "7dc072966e0f940e66ed1b1d5ca0e89714bd0629b7811cbc39c8b89dba5c9af5",
+  "scope": "Digitized chart marks versus 2021 pairs, not channels in antiquity. Positive down models are not soundings or repeated acquisitions."
+}

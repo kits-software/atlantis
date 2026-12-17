@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "journal": {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-026-44569-3/MediaObjects/41598_2026_44569_MOESM2_ESM.xlsx",
+      "sha256": "ef3ade527ec5183d52fcce9c8622c61aa9042ec6f21dbe7fdf47936470312e81",
+      "hashInput": "raw bytes"
+    },
+    "zenodo": {
+      "url": "https://zenodo.org/api/records/16885952/files/Tab.S.xlsx/content",
+      "sha256": "2b803b4b87140bfb7e4b9fa52a6d743c6f8240c79fd5934c42c610f22b53681f",
+      "hashInput": "raw bytes"
+    },
+    "ENA": {
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB95946&result=read_run&fields=study_title,sample_alias,sample_title&format=tsv",
+      "sha256": "83cb909a5e189659ff62c84faa908a18534ad8787edde65c9166074c397575c4",
+      "hashInput": "sorted lines joined with LF"
+    }
+  },
+  "Valencina": {
+    "cataloguedIvoryRows": 12,
+    "totalGrams": "35.5",
+    "strictWasteRows": 8,
+    "strictWasteGrams": "6.5",
+    "caution": "Table 1 only. One roughout is separately labelled waste in the individual catalogue. No Elf link inferred."
+  },
+  "LaBelena": {
+    "records": 19,
+    "Loxodonta": 15,
+    "failed": [
+      "001-1b",
+      "0468-5",
+      "5134",
+      "8551"
+    ],
+    "sameClassificationsInJournalAndZenodo": true,
+    "ENAruns": 50,
+    "ENAsampleAliases": 25,
+    "caution": "Different site. DNA run aliases and protein sample IDs are separate lists."
+  }
+}

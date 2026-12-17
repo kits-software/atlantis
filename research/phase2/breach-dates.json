@@ -1,0 +1,562 @@
+{
+  "scope": "Five shell assays in Ruiz 2004 Table 1 reused in Rodríguez-Ramírez 2016, not five breach-event dates.",
+  "source_paths_relative_to": "sources/cache/open-data",
+  "sources": {
+    "ruiz_2004": {
+      "file": "sill/ruiz04.pdf",
+      "url": "https://idus.us.es/server/api/core/bitstreams/1ef5fa05-a558-477d-8066-e70f4c026aa9/content",
+      "sha256": "fe70da84646ad432a9f0664f4a4ceb69398a9fef0d7692aed65d07571a157870",
+      "pdf_pages_1_based": {"5": "p. 51, §3.4 dating", "6": "p. 52, Table 1 and §4.2.1", "9": "p. 55, §4.4 core A/B dates", "11": "p. 57, §4.4 C date, §5.2 phase 2", "13": "p. 59, §6 phase 2 interpretation"}
+    },
+    "rodriguez_2016": {
+      "file": "cartare/legacy.pdf",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/41bf1c20-c4a9-4304-ba34-ac328555996b/content",
+      "sha256": "083ddc3900fec019a070d1ab0e741f642a6ea609394c341e5194c72b7235d113",
+      "pdf_pages_1_based": {"8": "accepted manuscript p. 7, dating methods", "41": "p. 40, Table 1 caption", "42": "p. 41, Table 1 source footnotes", "51": "p. 50, Table 1"}
+    },
+    "lario_2002": {"file": "huelva/lario.pdf", "url": "https://doi.org/10.1016/S1040-6182(02)00015-0", "sha256": "e12b3fc8679ab96016d5e8abb140eb532fa7c26ccdd04aabaec19fd78e51191b", "pdf_pages_1_based": {"2": "p. 172, UtC-4028 and UtC-4031 reservoir pair"}},
+    "soares_valerio_2025": {
+      "file": "cartare/soares.pdf",
+      "url": "https://doi.org/10.17735/cyg.v39i3-4.117029",
+      "sha256": "9eafcc1368c42bb61ae1055b6bfbe710c6e0c2fb9a243b0da26eac79dcc8b0d3",
+      "pdf_pages_1_based": {"6": "p. 60, Table 1 Marine20 regional paired-context offsets"}
+    }
+  },
+  "curve_sources": {
+    "Marine13": {"file": "intcal-marine13.14c", "sha256": "28f520cbc5d5ff882b4f27cf2d925cce534d7d6cb4434193c9a06cc25627fb17", "url": "https://intcal.org/curves/marine13.14c"},
+    "Marine20": {"file": "intcal-marine20.14c", "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168", "url": "https://intcal.org/curves/marine20.14c"},
+    "IntCal20": {"file": "gades/ic20.14c", "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/intcal20.14c"}
+  },
+  "published_method_and_labels": {
+    "ruiz_2004": {
+      "label": "Table 1: Max. age / Highest probability age / Min. age, all cal. yr BP; methods say 2σ",
+      "calibration": "CALIB 4.3, Stuiver et al. (1998); curve branch and numerical inputs not verified.",
+      "reservoir_text_as_transcribed": "3440 Q 85 yr (garbled printed symbols; no literal 3440-year model)",
+      "related_total_reservoir_evidence": "Lario 2002 same-depth UtC-4028 plant 2490±60 and UtC-4031 shell 2930±60; difference +440±84.85 radiocarbon years if independent. This is shell minus plant, not marine-curve ΔR.",
+      "replay_limit": "Original dated material records, CALIB inputs and exact 1998 curve file not in the supplied evidence; modern total-reservoir proxy does not reconstruct the published ages."
+    },
+    "rodriguez_2016": {
+      "label": "Table 1: 14C cal yr 2σ (BC-AD); no point estimate in these rows",
+      "calibration": "CALIB 7.0 and Marine13. Methods state regional recommendation ΔR −108±31 14C yr; no per-row settings.",
+      "lineage": "Table flags the two VL1 samples (a) to Rodríguez-Ramírez et al. 1996, and the LV and BT matches (d) to Ruiz 2004; they are not new assays."
+    }
+  },
+  "context_limits": {
+    "A": "Vetalengua: the two reported core depths differ by 62 cm; the shallower conventional age and 2004 central age are older. Ruiz describes the upper 80 cm as sand; the 20 cm sample is within that interval and the 82 cm sample sits just below it. Neither is established as in situ at the mapped opening contact.",
+    "B": "Las Nuevas chenier comparison: two separate shell assays, not a second direct age for the Vetalengua breach.",
+    "C": "Inner-lagoon core at 95 cm: Ruiz correlates this age with A and describes reworked marine fauna in middle C1. Exact shell/event association is not established; cross-core depth ordering is invalid.",
+    "depth": "Compare the absolute printed depth magnitudes only; a common surface datum or a rounding rule is not established.",
+    "event": "Ruiz interprets washover and reworked fauna as a possible storm or tsunami breach and assigns phase 2 a broad age. This test neither dates the opening nor chooses its cause.",
+    "next_test": "Recover original assay/calibration sheets, shell identifications and exact contact logs; seek independently paired short-lived terrestrial material bracketing the mapped breach or washover contact."
+  },
+  "model": {
+    "windows_cal_bp_old_to_young": {"800–350 BCE": [2749.5, 2298.5], "2400–2200 cal BP (Ruiz phase 2)": [2400, 2200]},
+    "calendar_convention": "BP relative to CE 1950; no historical year zero. Inclusive BCE year labels use full year bins; numeric cal BP endpoints are direct. Printed interval endpoint shifts compare year centres.",
+    "offset_convention": "All offset means/SDs are radiocarbon years. Expected conventional assay = curve(cal BP) + offset. A total shell–atmosphere reservoir offset is not a marine-curve ΔR.",
+    "density": "Gaussian lab errors (reported errors treated as 1σ) and marginal curve uncertainties. Single-date models analytically marginalize a normal offset by adding its variance. Normalize over the full pinned curve domain under a flat calendar-age prior, no extrapolation or event/stratigraphic prior.",
+    "paired": "P(shallow cal BP > deep cal BP) in one core only. At a fixed common offset the draw uses independent lab and pointwise curve errors; the shared-offset calculation integrates one common normal nuisance parameter using the pair's calendar evidence. Spatial/species differences, reworking and cross-time curve covariance are not modeled.",
+    "step_cal_yr_fine_coarse": [0.25, 1.0],
+    "shared_offset_gauss_hermite_nodes_fine_coarse": [40, 24],
+    "hpd_target_mass": 0.9544997361036416,
+    "scenarios": {
+      "marine13_2016_named": {"curve": "Marine13", "offset_kind": "marine_delta_r", "offset_mean_sd_c14_yr": [-108, 31], "basis": "2016 reported regional recommendation. Actual per-assay CALIB inputs are not archived here."},
+      "marine20_regional_all": {"curve": "Marine20", "offset_kind": "marine_delta_r", "offset_mean_sd_c14_yr": [-216, 38], "basis": "Soares and Valério Table 1, all pairs. Regional sensitivity, not a local measurement for these shells."},
+      "marine20_regional_low": {"curve": "Marine20", "offset_kind": "marine_delta_r", "offset_mean_sd_c14_yr": [-270, 43], "basis": "Soares and Valério Table 1, low-offset subset. Not a site- or time-specific estimate."},
+      "marine20_regional_high": {"curve": "Marine20", "offset_kind": "marine_delta_r", "offset_mean_sd_c14_yr": [-23, 81], "basis": "Soares and Valério Table 1, high-offset subset. Sensitivity stress case, not a time-matched estimate."},
+      "marine20_global_only": {"curve": "Marine20", "offset_kind": "marine_delta_r", "offset_mean_sd_c14_yr": [0, 0], "basis": "Global marine curve alone; no local ΔR. This is not a no-reservoir model."},
+      "intcal20_total_reservoir_proxy": {
+        "curve": "IntCal20",
+        "offset_kind": "total_shell_minus_atmosphere",
+        "offset_mean_sd_c14_yr": [440, 85],
+        "basis": "Subtract the Lario pair's total reservoir estimate before atmospheric calibration. Modern sensitivity proxy, not a replay of CALIB 4.3."
+      },
+      "intcal20_uncorrected_control": {"curve": "IntCal20", "offset_kind": "none_counterfactual", "offset_mean_sd_c14_yr": [0, 0], "basis": "Treat raw shell assay as atmospheric to show the effect of omitting the reservoir. Not a valid general shell calibration."}
+    }
+  },
+  "assays": {
+    "R-2283": {
+      "age_c14_bp": 2171,
+      "assay_error_c14_yr": 36,
+      "ruiz_2004": {
+        "core": "A",
+        "depth_cm_below_surface": 82,
+        "material": "Mollusc",
+        "section_4_4_material": "Cardium edule",
+        "bounds_cal_bp_old_to_young": [2511, 2056],
+        "highest_probability_age_cal_bp": 2304,
+        "source_row": "A 82 R-2283 Mollusc 2171 36 2511 2304 2056"
+      },
+      "rodriguez_2016": {
+        "location_with_source_footnote": "VL1(a)",
+        "depth_m_as_printed": -0.8,
+        "material_as_printed": "Cerastoderma sp",
+        "delta13c_permil_as_printed": "--",
+        "bounds_bc_ad_as_printed": ["73 BC", "188 AD"],
+        "bounds_cal_bp_old_to_young": [2022, 1762],
+        "source_row": "VL1(a) R-2283 -0.8 Cerastoderma sp 2171±36 -- 73 BC - 188 AD"
+      },
+      "2016_minus_2004_bounds_cal_yr_old_to_young": [-489, -294],
+      "2016_minus_2004_depth_magnitude_cm": -2.0,
+      "material_note": "Core A prose says Cardium edule; later Cerastoderma sp is compatible with a genus-level label, not a species confirmation."
+    },
+    "B-88016": {
+      "age_c14_bp": 2230,
+      "assay_error_c14_yr": 60,
+      "ruiz_2004": {
+        "core": "A",
+        "depth_cm_below_surface": 20,
+        "material": "Mollusc",
+        "section_4_4_material": "Cardium edule",
+        "bounds_cal_bp_old_to_young": [2696, 2108],
+        "highest_probability_age_cal_bp": 2336,
+        "source_row": "A 20 B-88016 Mollusc 2230 60 2696 2336 2108"
+      },
+      "rodriguez_2016": {
+        "location_with_source_footnote": "VL1(a)",
+        "depth_m_as_printed": -0.25,
+        "material_as_printed": "Glycimeris sp.",
+        "delta13c_permil_as_printed": "--",
+        "bounds_bc_ad_as_printed": ["187 BC", "152 AD"],
+        "bounds_cal_bp_old_to_young": [2136, 1798],
+        "source_row": "VL1(a) B-88016 -0.25 Glycimeris sp. 2230±60 -- 187 BC - 152 AD"
+      },
+      "2016_minus_2004_bounds_cal_yr_old_to_young": [-560, -310],
+      "2016_minus_2004_depth_magnitude_cm": 5.0,
+      "material_note": "Core A prose says Cardium edule; later Table 1 says Glycimeris sp. Conflict unresolved."
+    },
+    "B-154079": {
+      "age_c14_bp": 1960,
+      "assay_error_c14_yr": 40,
+      "ruiz_2004": {
+        "core": "B",
+        "depth_cm_below_surface": 90,
+        "material": "Mollusc",
+        "section_4_4_material": null,
+        "bounds_cal_bp_old_to_young": [2293, 1813],
+        "highest_probability_age_cal_bp": 2020,
+        "source_row": "B 90 B-154079 Mollusc 1960 40 2293 2020 1813"
+      },
+      "rodriguez_2016": {
+        "location_with_source_footnote": "LV(d)",
+        "depth_m_as_printed": -0.9,
+        "material_as_printed": "Cerastoderma sp.",
+        "delta13c_permil_as_printed": "-0.9",
+        "bounds_bc_ad_as_printed": ["169 AD", "429 AD"],
+        "bounds_cal_bp_old_to_young": [1781, 1521],
+        "source_row": "LV(d) B-154079 -0.9 Cerastoderma sp. 1960±40 -0.9 169 AD - 429 AD"
+      },
+      "2016_minus_2004_bounds_cal_yr_old_to_young": [-512, -292],
+      "2016_minus_2004_depth_magnitude_cm": 0.0,
+      "material_note": "Ruiz gives Mollusc; later genus does not establish a conflict or original shell condition."
+    },
+    "B-154082": {
+      "age_c14_bp": 1940,
+      "assay_error_c14_yr": 60,
+      "ruiz_2004": {
+        "core": "B",
+        "depth_cm_below_surface": 31,
+        "material": "Mollusc",
+        "section_4_4_material": null,
+        "bounds_cal_bp_old_to_young": [2294, 1766],
+        "highest_probability_age_cal_bp": 1990,
+        "source_row": "B 31 B-154082 Mollusc 1940 60 2294 1990 1766"
+      },
+      "rodriguez_2016": {
+        "location_with_source_footnote": "LV(d)",
+        "depth_m_as_printed": -0.3,
+        "material_as_printed": "Cerastoderma sp.",
+        "delta13c_permil_as_printed": "-0.8",
+        "bounds_bc_ad_as_printed": ["146 AD", "492 AD"],
+        "bounds_cal_bp_old_to_young": [1804, 1458],
+        "source_row": "LV(d) B-154082 -0.3 Cerastoderma sp. 1940±60 -0.8 146 AD – 492 AD"
+      },
+      "2016_minus_2004_bounds_cal_yr_old_to_young": [-490, -308],
+      "2016_minus_2004_depth_magnitude_cm": -1.0,
+      "material_note": "Ruiz gives Mollusc; later genus does not establish a conflict or original shell condition."
+    },
+    "B-145203": {
+      "age_c14_bp": 2140,
+      "assay_error_c14_yr": 70,
+      "ruiz_2004": {
+        "core": "C",
+        "depth_cm_below_surface": 95,
+        "material": "Mollusc",
+        "section_4_4_material": null,
+        "bounds_cal_bp_old_to_young": [2593, 1975],
+        "highest_probability_age_cal_bp": 2288,
+        "source_row": "C 95 B-145203 Mollusc 2140 70 2593 2288 1975"
+      },
+      "rodriguez_2016": {
+        "location_with_source_footnote": "BT(d)",
+        "depth_m_as_printed": -0.9,
+        "material_as_printed": "Solen sp.",
+        "delta13c_permil_as_printed": "-2.0",
+        "bounds_bc_ad_as_printed": ["105 BC", "292 AD"],
+        "bounds_cal_bp_old_to_young": [2054, 1658],
+        "source_row": "BT(d) B-145203 -0.9 Solen sp. 2140±70 -2.0 105 BC – 292 AD"
+      },
+      "2016_minus_2004_bounds_cal_yr_old_to_young": [-539, -317],
+      "2016_minus_2004_depth_magnitude_cm": -5.0,
+      "material_note": "Ruiz gives Mollusc; later genus does not establish a conflict or original shell condition."
+    }
+  },
+  "order_diagnostics": {
+    "A": {
+      "shallow": "B-88016",
+      "deep": "R-2283",
+      "shallow_minus_deep_conventional_age_c14_yr": 59,
+      "independent_lab_difference_sigma_c14_yr": 69.97142,
+      "lab_only_normal_probability_difference_positive": 0.800442086,
+      "2004_highest_probability_ages_shallow_minus_deep_cal_yr": 32,
+      "calendar_probability_shallow_older": {
+        "marine13_2016_named": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.782403917, 0.784337181, 0.785970898], "marginal_over_one_shared_offset": 0.783433311, "coarse_grid_and_quadrature_abs_diff": 1.89597223e-06},
+        "marine20_regional_all": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.713782544, 0.71193267, 0.710032577], "marginal_over_one_shared_offset": 0.712032831, "coarse_grid_and_quadrature_abs_diff": 7.36327588e-07},
+        "marine20_regional_low": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.714127976, 0.714138434, 0.712566287], "marginal_over_one_shared_offset": 0.713461541, "coarse_grid_and_quadrature_abs_diff": 7.82379524e-07},
+        "marine20_regional_high": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.714832441, 0.708049791, 0.712351287], "marginal_over_one_shared_offset": 0.710777539, "coarse_grid_and_quadrature_abs_diff": 7.54411087e-07},
+        "marine20_global_only": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.705138086, 0.705138086, 0.705138086], "marginal_over_one_shared_offset": 0.705138086, "coarse_grid_and_quadrature_abs_diff": 5.61729495e-07}
+      }
+    },
+    "B": {
+      "shallow": "B-154082",
+      "deep": "B-154079",
+      "shallow_minus_deep_conventional_age_c14_yr": -20,
+      "independent_lab_difference_sigma_c14_yr": 72.11103,
+      "lab_only_normal_probability_difference_positive": 0.390755647,
+      "2004_highest_probability_ages_shallow_minus_deep_cal_yr": -30,
+      "calendar_probability_shallow_older": {
+        "marine13_2016_named": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.415123231, 0.419621817, 0.408353166], "marginal_over_one_shared_offset": 0.413435008, "coarse_grid_and_quadrature_abs_diff": 3.4905545e-07},
+        "marine20_regional_all": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.429742544, 0.426317583, 0.428169186], "marginal_over_one_shared_offset": 0.428365554, "coarse_grid_and_quadrature_abs_diff": 3.26535053e-07},
+        "marine20_regional_low": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.428328221, 0.430634087, 0.427115611], "marginal_over_one_shared_offset": 0.428810825, "coarse_grid_and_quadrature_abs_diff": 2.57725988e-07},
+        "marine20_regional_high": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.440645296, 0.435818708, 0.42189581], "marginal_over_one_shared_offset": 0.433400525, "coarse_grid_and_quadrature_abs_diff": 3.21909513e-07},
+        "marine20_global_only": {"at_common_offset_minus_sigma_mean_plus_sigma": [0.431751208, 0.431751208, 0.431751208], "marginal_over_one_shared_offset": 0.431751208, "coarse_grid_and_quadrature_abs_diff": 3.56402584e-07}
+      }
+    }
+  },
+  "sample_models": {
+    "R-2283": {
+      "marine13_2016_named": {
+        "median_cal_bp": 1888.823,
+        "hpd_cal_bp_old_to_young": [[2023.0, 1761.5]],
+        "hpd_achieved_mass": 0.954631349,
+        "window_mass": {"800–350 BCE": 8.12684169e-10, "2400–2200 cal BP (Ruiz phase 2)": 3.99875109e-06},
+        "window_mass_max_abs_diff_on_coarse_grid": 2.21194782e-10,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-488.0, -294.5], "rodriguez_2016": [1.0, -0.5]},
+        "median_minus_named_marine13_cal_yr": 0.0
+      },
+      "marine20_regional_all": {
+        "median_cal_bp": 1841.0749,
+        "hpd_cal_bp_old_to_young": [[2039.0, 1658.0]],
+        "hpd_achieved_mass": 0.954596558,
+        "window_mass": {"800–350 BCE": 2.16977749e-06, "2400–2200 cal BP (Ruiz phase 2)": 0.000208363631},
+        "window_mass_max_abs_diff_on_coarse_grid": 6.30163626e-09,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-472.0, -398.0], "rodriguez_2016": [17.0, -104.0]},
+        "median_minus_named_marine13_cal_yr": -47.7481
+      },
+      "marine20_regional_low": {
+        "median_cal_bp": 1907.2296,
+        "hpd_cal_bp_old_to_young": [[2104.5, 1714.75]],
+        "hpd_achieved_mass": 0.954551373,
+        "window_mass": {"800–350 BCE": 6.82026425e-05, "2400–2200 cal BP (Ruiz phase 2)": 0.00314716258},
+        "window_mass_max_abs_diff_on_coarse_grid": 7.30643676e-08,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-406.5, -341.25], "rodriguez_2016": [82.5, -47.25]},
+        "median_minus_named_marine13_cal_yr": 18.4066
+      },
+      "marine20_regional_high": {
+        "median_cal_bp": 1612.0877,
+        "hpd_cal_bp_old_to_young": [[1858.5, 1369.0]],
+        "hpd_achieved_mass": 0.954573916,
+        "window_mass": {"800–350 BCE": 8.84515367e-08, "2400–2200 cal BP (Ruiz phase 2)": 5.16732665e-06},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.40866224e-10,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-652.5, -687.0], "rodriguez_2016": [-163.5, -393.0]},
+        "median_minus_named_marine13_cal_yr": -276.7353
+      },
+      "marine20_global_only": {
+        "median_cal_bp": 1585.2173,
+        "hpd_cal_bp_old_to_young": [[1731.25, 1415.5]],
+        "hpd_achieved_mass": 0.954582255,
+        "window_mass": {"800–350 BCE": 5.16161055e-17, "2400–2200 cal BP (Ruiz phase 2)": 1.43662608e-13},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.48016361e-17,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-779.75, -640.5], "rodriguez_2016": [-290.75, -346.5]},
+        "median_minus_named_marine13_cal_yr": -303.6057
+      },
+      "intcal20_total_reservoir_proxy": {
+        "median_cal_bp": 1621.6137,
+        "hpd_cal_bp_old_to_young": [[1825.75, 1407.25]],
+        "hpd_achieved_mass": 0.954537599,
+        "window_mass": {"800–350 BCE": 5.23972644e-08, "2400–2200 cal BP (Ruiz phase 2)": 2.28226654e-06},
+        "window_mass_max_abs_diff_on_coarse_grid": 9.84207267e-10,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-685.25, -648.75], "rodriguez_2016": [-196.25, -354.75]},
+        "median_minus_named_marine13_cal_yr": -267.2093
+      },
+      "intcal20_uncorrected_control": {
+        "median_cal_bp": 2178.1628,
+        "hpd_cal_bp_old_to_young": [[2310.0, 2189.75], [2184.75, 2050.0], [2016.0, 2008.0]],
+        "hpd_achieved_mass": 0.954533031,
+        "window_mass": {"800–350 BCE": 0.0431670569, "2400–2200 cal BP (Ruiz phase 2)": 0.460927268},
+        "window_mass_max_abs_diff_on_coarse_grid": 4.19696727e-05,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-201.0, -48.0], "rodriguez_2016": [288.0, 246.0]},
+        "median_minus_named_marine13_cal_yr": 289.3398
+      }
+    },
+    "B-88016": {
+      "marine13_2016_named": {
+        "median_cal_bp": 1959.696,
+        "hpd_cal_bp_old_to_young": [[2136.75, 1797.25]],
+        "hpd_achieved_mass": 0.954560721,
+        "window_mass": {"800–350 BCE": 7.40476397e-05, "2400–2200 cal BP (Ruiz phase 2)": 0.00705202204},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.77074215e-07,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-559.25, -310.75], "rodriguez_2016": [0.75, -0.75]},
+        "median_minus_named_marine13_cal_yr": 0.0
+      },
+      "marine20_regional_all": {
+        "median_cal_bp": 1914.2508,
+        "hpd_cal_bp_old_to_young": [[2140.25, 1696.25]],
+        "hpd_achieved_mass": 0.954571669,
+        "window_mass": {"800–350 BCE": 0.000420904901, "2400–2200 cal BP (Ruiz phase 2)": 0.00959143401},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.64259471e-07,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-555.75, -411.75], "rodriguez_2016": [4.25, -101.75]},
+        "median_minus_named_marine13_cal_yr": -45.4452
+      },
+      "marine20_regional_low": {
+        "median_cal_bp": 1982.6489,
+        "hpd_cal_bp_old_to_young": [[2231.75, 1744.0]],
+        "hpd_achieved_mass": 0.954558886,
+        "window_mass": {"800–350 BCE": 0.00325457629, "2400–2200 cal BP (Ruiz phase 2)": 0.0425834795},
+        "window_mass_max_abs_diff_on_coarse_grid": 6.37504929e-07,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-464.25, -364.0], "rodriguez_2016": [95.75, -54.0]},
+        "median_minus_named_marine13_cal_yr": 22.9529
+      },
+      "marine20_regional_high": {
+        "median_cal_bp": 1681.3871,
+        "hpd_cal_bp_old_to_young": [[1955.25, 1404.25]],
+        "hpd_achieved_mass": 0.954504727,
+        "window_mass": {"800–350 BCE": 9.33003171e-06, "2400–2200 cal BP (Ruiz phase 2)": 0.000234479505},
+        "window_mass_max_abs_diff_on_coarse_grid": 4.54836503e-09,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-740.75, -703.75], "rodriguez_2016": [-180.75, -393.75]},
+        "median_minus_named_marine13_cal_yr": -278.3089
+      },
+      "marine20_global_only": {
+        "median_cal_bp": 1651.7117,
+        "hpd_cal_bp_old_to_young": [[1857.25, 1460.5]],
+        "hpd_achieved_mass": 0.954502109,
+        "window_mass": {"800–350 BCE": 3.95140779e-10, "2400–2200 cal BP (Ruiz phase 2)": 9.61050023e-08},
+        "window_mass_max_abs_diff_on_coarse_grid": 4.08444217e-12,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-838.75, -647.5], "rodriguez_2016": [-278.75, -337.5]},
+        "median_minus_named_marine13_cal_yr": -307.9843
+      },
+      "intcal20_total_reservoir_proxy": {
+        "median_cal_bp": 1687.3853,
+        "hpd_cal_bp_old_to_young": [[1933.75, 1508.25], [1501.25, 1471.25], [1455.75, 1414.5]],
+        "hpd_achieved_mass": 0.954504765,
+        "window_mass": {"800–350 BCE": 1.17855818e-05, "2400–2200 cal BP (Ruiz phase 2)": 0.000213790996},
+        "window_mass_max_abs_diff_on_coarse_grid": 4.5382033e-08,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-762.25, -693.5], "rodriguez_2016": [-202.25, -383.5]},
+        "median_minus_named_marine13_cal_yr": -272.3107
+      },
+      "intcal20_uncorrected_control": {
+        "median_cal_bp": 2224.3729,
+        "hpd_cal_bp_old_to_young": [[2349.75, 2097.75], [2083.0, 2064.0], [2063.25, 2062.0]],
+        "hpd_achieved_mass": 0.954584907,
+        "window_mass": {"800–350 BCE": 0.20244882, "2400–2200 cal BP (Ruiz phase 2)": 0.613571273},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.87519778e-05,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-346.25, -46.0], "rodriguez_2016": [213.75, 264.0]},
+        "median_minus_named_marine13_cal_yr": 264.6769
+      }
+    },
+    "B-154079": {
+      "marine13_2016_named": {
+        "median_cal_bp": 1640.5314,
+        "hpd_cal_bp_old_to_young": [[1781.75, 1520.0]],
+        "hpd_achieved_mass": 0.954661819,
+        "window_mass": {"800–350 BCE": 2.09822379e-21, "2400–2200 cal BP (Ruiz phase 2)": 4.33058356e-16},
+        "window_mass_max_abs_diff_on_coarse_grid": 6.62840166e-20,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-511.25, -293.0], "rodriguez_2016": [0.75, -1.0]},
+        "median_minus_named_marine13_cal_yr": 0.0
+      },
+      "marine20_regional_all": {
+        "median_cal_bp": 1590.6827,
+        "hpd_cal_bp_old_to_young": [[1772.5, 1398.5]],
+        "hpd_achieved_mass": 0.954598918,
+        "window_mass": {"800–350 BCE": 8.39165986e-13, "2400–2200 cal BP (Ruiz phase 2)": 4.54744215e-10},
+        "window_mass_max_abs_diff_on_coarse_grid": 2.48380247e-14,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-520.5, -414.5], "rodriguez_2016": [-8.5, -122.5]},
+        "median_minus_named_marine13_cal_yr": -49.8487
+      },
+      "marine20_regional_low": {
+        "median_cal_bp": 1651.6456,
+        "hpd_cal_bp_old_to_young": [[1854.5, 1462.5]],
+        "hpd_achieved_mass": 0.954508876,
+        "window_mass": {"800–350 BCE": 2.61644754e-10, "2400–2200 cal BP (Ruiz phase 2)": 6.95156508e-08},
+        "window_mass_max_abs_diff_on_coarse_grid": 3.03268637e-12,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-438.5, -350.5], "rodriguez_2016": [73.5, -58.5]},
+        "median_minus_named_marine13_cal_yr": 11.1142
+      },
+      "marine20_regional_high": {
+        "median_cal_bp": 1384.3032,
+        "hpd_cal_bp_old_to_young": [[1619.5, 1162.25]],
+        "hpd_achieved_mass": 0.954507009,
+        "window_mass": {"800–350 BCE": 7.77253136e-13, "2400–2200 cal BP (Ruiz phase 2)": 1.30251089e-10},
+        "window_mass_max_abs_diff_on_coarse_grid": 5.06132115e-15,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-673.5, -650.75], "rodriguez_2016": [-161.5, -358.75]},
+        "median_minus_named_marine13_cal_yr": -256.2282
+      },
+      "marine20_global_only": {
+        "median_cal_bp": 1354.3061,
+        "hpd_cal_bp_old_to_young": [[1514.5, 1226.75]],
+        "hpd_achieved_mass": 0.954615687,
+        "window_mass": {"800–350 BCE": 2.50628772e-28, "2400–2200 cal BP (Ruiz phase 2)": 3.51450946e-24},
+        "window_mass_max_abs_diff_on_coarse_grid": 8.7841351e-28,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-778.5, -586.25], "rodriguez_2016": [-266.5, -294.25]},
+        "median_minus_named_marine13_cal_yr": -286.2253
+      },
+      "intcal20_total_reservoir_proxy": {
+        "median_cal_bp": 1414.7418,
+        "hpd_cal_bp_old_to_young": [[1687.25, 1675.0], [1602.75, 1280.0]],
+        "hpd_achieved_mass": 0.954549747,
+        "window_mass": {"800–350 BCE": 8.11277867e-14, "2400–2200 cal BP (Ruiz phase 2)": 1.13321274e-11},
+        "window_mass_max_abs_diff_on_coarse_grid": 8.94171156e-15,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-605.75, -533.0], "rodriguez_2016": [-93.75, -241.0]},
+        "median_minus_named_marine13_cal_yr": -225.7896
+      },
+      "intcal20_uncorrected_control": {
+        "median_cal_bp": 1886.6546,
+        "hpd_cal_bp_old_to_young": [[1992.5, 1817.0], [1813.0, 1783.75], [1763.5, 1747.25]],
+        "hpd_achieved_mass": 0.954518618,
+        "window_mass": {"800–350 BCE": 5.67775609e-10, "2400–2200 cal BP (Ruiz phase 2)": 1.50158496e-06},
+        "window_mass_max_abs_diff_on_coarse_grid": 2.52354933e-09,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-300.5, -65.75], "rodriguez_2016": [211.5, 226.25]},
+        "median_minus_named_marine13_cal_yr": 246.1232
+      }
+    },
+    "B-154082": {
+      "marine13_2016_named": {
+        "median_cal_bp": 1619.9359,
+        "hpd_cal_bp_old_to_young": [[1804.0, 1457.75], [1452.5, 1447.5]],
+        "hpd_achieved_mass": 0.954574912,
+        "window_mass": {"800–350 BCE": 5.84716964e-15, "2400–2200 cal BP (Ruiz phase 2)": 2.81066094e-11},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.70197119e-15,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-490.0, -318.5], "rodriguez_2016": [0.0, -10.5]},
+        "median_minus_named_marine13_cal_yr": 0.0
+      },
+      "marine20_regional_all": {
+        "median_cal_bp": 1567.6858,
+        "hpd_cal_bp_old_to_young": [[1776.25, 1357.5]],
+        "hpd_achieved_mass": 0.954628238,
+        "window_mass": {"800–350 BCE": 7.4964681e-11, "2400–2200 cal BP (Ruiz phase 2)": 1.51045375e-08},
+        "window_mass_max_abs_diff_on_coarse_grid": 6.09701528e-13,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-517.75, -408.5], "rodriguez_2016": [-27.75, -100.5]},
+        "median_minus_named_marine13_cal_yr": -52.2501
+      },
+      "marine20_regional_low": {
+        "median_cal_bp": 1629.7295,
+        "hpd_cal_bp_old_to_young": [[1847.25, 1404.75]],
+        "hpd_achieved_mass": 0.954603093,
+        "window_mass": {"800–350 BCE": 6.04994308e-09, "2400–2200 cal BP (Ruiz phase 2)": 7.06063678e-07},
+        "window_mass_max_abs_diff_on_coarse_grid": 2.41314396e-11,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-446.75, -361.25], "rodriguez_2016": [43.25, -53.25]},
+        "median_minus_named_marine13_cal_yr": 9.7936
+      },
+      "marine20_regional_high": {
+        "median_cal_bp": 1364.5048,
+        "hpd_cal_bp_old_to_young": [[1618.0, 1116.25]],
+        "hpd_achieved_mass": 0.954501397,
+        "window_mass": {"800–350 BCE": 1.00383622e-11, "2400–2200 cal BP (Ruiz phase 2)": 1.03720007e-09},
+        "window_mass_max_abs_diff_on_coarse_grid": 3.493427e-14,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-676.0, -649.75], "rodriguez_2016": [-186.0, -341.75]},
+        "median_minus_named_marine13_cal_yr": -255.4311
+      },
+      "marine20_global_only": {
+        "median_cal_bp": 1336.8021,
+        "hpd_cal_bp_old_to_young": [[1516.25, 1172.0]],
+        "hpd_achieved_mass": 0.954639506,
+        "window_mass": {"800–350 BCE": 6.90282894e-22, "2400–2200 cal BP (Ruiz phase 2)": 1.49206038e-18},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.459971e-22,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-777.75, -594.0], "rodriguez_2016": [-287.75, -286.0]},
+        "median_minus_named_marine13_cal_yr": -283.1338
+      },
+      "intcal20_total_reservoir_proxy": {
+        "median_cal_bp": 1398.9556,
+        "hpd_cal_bp_old_to_young": [[1687.75, 1674.5], [1603.75, 1258.0], [1255.75, 1246.5], [1209.75, 1177.5]],
+        "hpd_achieved_mass": 0.95459242,
+        "window_mass": {"800–350 BCE": 3.1170064e-12, "2400–2200 cal BP (Ruiz phase 2)": 2.28889451e-10},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.32827724e-13,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-606.25, -588.5], "rodriguez_2016": [-116.25, -280.5]},
+        "median_minus_named_marine13_cal_yr": -220.9803
+      },
+      "intcal20_uncorrected_control": {
+        "median_cal_bp": 1860.7474,
+        "hpd_cal_bp_old_to_young": [[1994.25, 1719.5]],
+        "hpd_achieved_mass": 0.954569352,
+        "window_mass": {"800–350 BCE": 1.81194129e-06, "2400–2200 cal BP (Ruiz phase 2)": 0.000169857689},
+        "window_mass_max_abs_diff_on_coarse_grid": 9.95758319e-08,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-299.75, -46.5], "rodriguez_2016": [190.25, 261.5]},
+        "median_minus_named_marine13_cal_yr": 240.8115
+      }
+    },
+    "B-145203": {
+      "marine13_2016_named": {
+        "median_cal_bp": 1852.1255,
+        "hpd_cal_bp_old_to_young": [[2054.75, 1656.75]],
+        "hpd_achieved_mass": 0.954587243,
+        "window_mass": {"800–350 BCE": 3.52159563e-06, "2400–2200 cal BP (Ruiz phase 2)": 0.000466878533},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.34344437e-08,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-538.25, -318.25], "rodriguez_2016": [0.75, -1.25]},
+        "median_minus_named_marine13_cal_yr": 0.0
+      },
+      "marine20_regional_all": {
+        "median_cal_bp": 1804.8515,
+        "hpd_cal_bp_old_to_young": [[2043.75, 1565.5]],
+        "hpd_achieved_mass": 0.954500515,
+        "window_mass": {"800–350 BCE": 3.15751541e-05, "2400–2200 cal BP (Ruiz phase 2)": 0.000997291661},
+        "window_mass_max_abs_diff_on_coarse_grid": 2.05643322e-08,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-549.25, -409.5], "rodriguez_2016": [-10.25, -92.5]},
+        "median_minus_named_marine13_cal_yr": -47.274
+      },
+      "marine20_regional_low": {
+        "median_cal_bp": 1870.585,
+        "hpd_cal_bp_old_to_young": [[2118.0, 1624.75]],
+        "hpd_achieved_mass": 0.954598963,
+        "window_mass": {"800–350 BCE": 0.000326326596, "2400–2200 cal BP (Ruiz phase 2)": 0.00636607861},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.02634894e-07,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-475.0, -350.25], "rodriguez_2016": [64.0, -33.25]},
+        "median_minus_named_marine13_cal_yr": 18.4595
+      },
+      "marine20_regional_high": {
+        "median_cal_bp": 1578.1129,
+        "hpd_cal_bp_old_to_young": [[1853.0, 1309.0]],
+        "hpd_achieved_mass": 0.954553446,
+        "window_mass": {"800–350 BCE": 7.32326522e-07, "2400–2200 cal BP (Ruiz phase 2)": 2.26815754e-05},
+        "window_mass_max_abs_diff_on_coarse_grid": 4.85300646e-10,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-740.0, -666.0], "rodriguez_2016": [-201.0, -349.0]},
+        "median_minus_named_marine13_cal_yr": -274.0126
+      },
+      "marine20_global_only": {
+        "median_cal_bp": 1549.0218,
+        "hpd_cal_bp_old_to_young": [[1750.25, 1342.0]],
+        "hpd_achieved_mass": 0.954534304,
+        "window_mass": {"800–350 BCE": 1.65975353e-11, "2400–2200 cal BP (Ruiz phase 2)": 3.99915671e-09},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.70338477e-13,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-842.75, -633.0], "rodriguez_2016": [-303.75, -316.0]},
+        "median_minus_named_marine13_cal_yr": -303.1037
+      },
+      "intcal20_total_reservoir_proxy": {
+        "median_cal_bp": 1590.4826,
+        "hpd_cal_bp_old_to_young": [[1827.25, 1357.5]],
+        "hpd_achieved_mass": 0.954526604,
+        "window_mass": {"800–350 BCE": 8.22385833e-07, "2400–2200 cal BP (Ruiz phase 2)": 1.770032e-05},
+        "window_mass_max_abs_diff_on_coarse_grid": 4.57769205e-09,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-765.75, -617.5], "rodriguez_2016": [-226.75, -300.5]},
+        "median_minus_named_marine13_cal_yr": -261.6429
+      },
+      "intcal20_uncorrected_control": {
+        "median_cal_bp": 2123.2229,
+        "hpd_cal_bp_old_to_young": [[2330.5, 1982.0], [1965.0, 1943.75]],
+        "hpd_achieved_mass": 0.95465067,
+        "window_mass": {"800–350 BCE": 0.0499352586, "2400–2200 cal BP (Ruiz phase 2)": 0.296682675},
+        "window_mass_max_abs_diff_on_coarse_grid": 1.21083319e-05,
+        "hpd_envelope_minus_published_cal_yr_old_to_young": {"ruiz_2004": [-262.5, -31.25], "rodriguez_2016": [276.5, 285.75]},
+        "median_minus_named_marine13_cal_yr": 271.0974
+      }
+    }
+  }
+}

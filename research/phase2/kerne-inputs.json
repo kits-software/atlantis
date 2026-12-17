@@ -1,0 +1,187 @@
+{
+  "caseId": "kerne",
+  "asOf": "2026-12-12",
+  "design": "Exploratory comparison of three published alternatives, not an exhaustive search, route reconstruction or preregistration.",
+  "files": {
+    "hanno.xml": {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0064/tlg001/tlg0064.tlg001.1st1K-grc1.xml",
+      "sha256": "7f6d230b1fd8d12f249528c8c07804a26f347365723cd37c15e01d190835c92e"
+    },
+    "scylax.xml": {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0065/tlg001/tlg0065.tlg001.1st1K-grc1.xml",
+      "sha256": "c4ad2e89a4583397a7cf5c78c871cf4c29428866ed760af1a8c06e7f0c635efc"
+    },
+    "mayhoff.xml": {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+      "sha256": "113b3df1fa7efe9fbb337fac01aec07cee474ca533386c1b6f3332fd34251c37"
+    },
+    "diod.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/H/Roman/Texts/Diodorus_Siculus/3D%2A.html",
+      "sha256": "bfc939c52e52611a9787cbcff0d67852bc38e967e39460e08017d4886e56c4e9"
+    },
+    "palae.html": {
+      "url": "https://dcc.dickinson.edu/palaephatus/daughters-phorcys",
+      "sha256": "74eb92b5615a2feb3cc44a15bd8276206161538faed9f7b7c4179c2496a70304"
+    },
+    "poly.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/34%2A.html",
+      "sha256": "8378f38c6be20d686e40b887fc41f384e650b0fdf516e45b0dc436a160489916"
+    },
+    "pliny6.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/6%2A.html",
+      "sha256": "b11b08a0a068a13e7943e1963af5a054b5e8be930d7bfdeb1322c5f6ad2384d4"
+    },
+    "plinyen.html": {
+      "url": "https://www.attalus.org/pliny/hn6c.html",
+      "sha256": "f355cff3cda3debfac94576daeb369bfc7129c94362a2227d8c82f7a58056382"
+    },
+    "muller.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Geographi_graeci_minores.E_codicibus_recognovit_prolegomenis_annotatione_..._%28IA_geographigraeci00unkngoog%29.pdf",
+      "sha256": "966993f23f707da52d0151d423599cc1b9e89df42968b6e17f91a036f23111a9"
+    },
+    "schoff.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/The_Periplus_of_Hanno%3B_a_voyage_of_discovery_down_the_west_African_coast_%28IA_cu31924031441847%29.pdf",
+      "sha256": "a5bb22ff7afc6cc845ddeaf0b00d1e4c8f55d8cb8559121fd0d961674db43f61"
+    },
+    "mare.pdf": {
+      "url": "https://eum.unimc.it/it/file/get?code=bd3fba28-444c-4366-be15-e78801487910",
+      "sha256": "a173b6ea0eaef2ee75e16cc20e2c4f39487bccc9d13f934ce86165e5d2aa0753"
+    },
+    "cnr.pdf": {
+      "url": "https://ancientmines.ispc.cnr.it/wp-content/uploads/2025/06/Mediterraneo-punico-2024_compressed.pdf",
+      "sha256": "6a2b9a7a720800f7a04e4dd45d84ab067612b60d185c0b4a33b7d080d20a5355"
+    }
+  },
+  "land": {
+    "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip",
+    "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+    "version": "4.1.0",
+    "scale": "1:50 million, public domain modern land; not palaeogeography"
+  },
+  "pointFields": [
+    "label",
+    "lat",
+    "lon",
+    "source",
+    "precisionAndRole"
+  ],
+  "points": {
+    "carthage": [
+      "Carthage",
+      36.85,
+      10.32,
+      "https://topostext.org/place/369103PCar",
+      "ToposText 369103PCar. City reference, not a berth."
+    ],
+    "europa": [
+      "Europa Point",
+      36.10966,
+      -5.34484,
+      "https://www.geonames.org/9855505/europa-point-lighthouse.html",
+      "GeoNames 9855505. Modern lighthouse, eastern strait proxy."
+    ],
+    "spartel": [
+      "Cap Spartel",
+      35.791078,
+      -5.92389,
+      "https://www.marineregions.org/gazetteer.php?id=24723&p=details",
+      "Marine Regions 24723. Modern lighthouse, western gate sensitivity."
+    ],
+    "lixus": [
+      "Lixus",
+      35.1997,
+      -6.111,
+      "https://topostext.org/place/352001ULix",
+      "ToposText 352001ULix. Settlement proxy for lower Loukkos; not the ancient mouth."
+    ],
+    "draa": [
+      "Lower Drâa",
+      28.681,
+      -11.117,
+      "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=rodi&nation=&place=island&subjectid=1111146",
+      "Getty TGN 1111146. Modern watercourse point near the mouth, alternate Lixos."
+    ],
+    "mogador": [
+      "Mogador",
+      31.49512,
+      -9.78519,
+      "https://www.tandfonline.com/doi/full/10.1080/15564894.2025.2485939",
+      "Lehmann et al., Fig. 1. Island reference, not an ancient footprint. Marine Regions 14819 has 2 km precision."
+    ],
+    "herne": [
+      "Herné",
+      23.87093,
+      -15.7859,
+      "https://mapcarta.com/17270898",
+      "Mapcarta 17270898; Dakhla Bay islet. Modern feature reference."
+    ],
+    "arguin": [
+      "Arguin",
+      20.59744,
+      -16.46267,
+      "https://www.geonames.org/2381426/ile-d-arguin.html",
+      "GeoNames 2381426. Island reference; not all islets in Arguin Bay."
+    ]
+  },
+  "ancient": {
+    "stadeM": [
+      177.6,
+      185
+    ],
+    "stadeBasis": "Illustrations in De Ponti, pp. 38–39. Not recovered Carthaginian units.",
+    "herodotus": {
+      "day": 700,
+      "night": 600,
+      "lengthKyrauis": 200
+    },
+    "skylax": {
+      "day": 500,
+      "inside": [
+        7,
+        7
+      ],
+      "outside": [
+        2,
+        3,
+        7
+      ],
+      "total": 12
+    },
+    "hanno": {
+      "southDays": [
+        2,
+        12
+      ],
+      "eastDays": 1,
+      "circuit": [
+        5,
+        15
+      ],
+      "onwardDays": 12,
+      "order": [
+        "thymiaterion",
+        "soloeis",
+        "lixus",
+        "kerne"
+      ]
+    },
+    "skylaxOrder": [
+      "lixus",
+      "thymiaterion",
+      "soloeis",
+      "kerne"
+    ],
+    "pliny": {
+      "atlasHalf": [
+        10,
+        10
+      ],
+      "islandDays": [
+        5,
+        2
+      ],
+      "kerneOffshoreStades": 8
+    }
+  },
+  "limits": "Stades in Herodotus equal 100 fathoms in the same reckoning. Test transfer only; §§69 and 111 of Pseudo-Skylax give a separate convention. Durations do not specify an average physical speed."
+}

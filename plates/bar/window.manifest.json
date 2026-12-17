@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 5,
+    "fileName": "window.json",
+    "sha256": "101285c97484688fc583c2d259065253d8752e99c6183bb5a162279805c7dc55",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "window.png",
+    "height": 1594,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "d264f464b78f6b3f8e7c32699e3053fc0417e7b21cf31833735ef59512468fb9",
+    "width": 2880
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "Survey 1923 \u00b7 chart 1925 \u00b7 print 1942",
+    "attribution": "Obra derivada de S1-35-N-28 1942 CC-BY 4.0 Instituto Geogr\u00e1fico Nacional de Espa\u00f1a \u00b7 Comisi\u00f3n Hidrogr\u00e1fica",
+    "imageFileName": "window.png",
+    "imageSha256": "67897ad4a532865c508642513d550f96eb4ccf1654ce83738675e756a8ddb606",
+    "license": "CC BY 4.0",
+    "locator": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html",
+    "product": "S1-35-N-28",
+    "provider": "IGN Spain",
+    "resolution": "1:15,000 \u00b7 displayed at half scan size",
+    "sensor": "Nautical chart scan",
+    "sourceId": "bar-window",
+    "sourceRole": "analysis"
+  },
+  "title": "Two marked approaches to Sanl\u00facar \u00b7 not a navigational chart"
+}

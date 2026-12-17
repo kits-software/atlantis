@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "scope": "Independent numerical sensitivity of one CAR21 shell determination, with an unpooled CAR19 shell as a settings cross-check. Not a date on deposition, a wave, or occupation, and not a reproduction of the original calibration runs.",
+  "samples": {
+    "CAR21": {
+      "lab_id": "Beta-412221",
+      "age_c14_bp": 3200,
+      "lab_sigma_c14_yr": 30,
+      "elevation_m_asl": -0.1
+    },
+    "CAR19": {
+      "lab_id": "Beta-412800",
+      "age_c14_bp": 5510,
+      "lab_sigma_c14_yr": 30,
+      "elevation_m_asl": 0.4
+    }
+  },
+  "sources": {
+    "estuary/barragan.pdf": {
+      "sha256": "e23066f8cc4684398362e9c2cbe54c6046e98041abfab71695f10a31e0432d72",
+      "pdf_pages": [
+        153,
+        158,
+        159,
+        290
+      ]
+    },
+    "estuary/b24.pdf": {
+      "sha256": "fbcc3f026ccd996ef29fbdf5b0c5dab3c88067046efdeb492c693ad67c5602a4",
+      "pdf_pages": [
+        8,
+        35,
+        36
+      ]
+    }
+  },
+  "publications": {
+    "thesis": {
+      "source": "estuary/barragan.pdf",
+      "locator": "Printed pp. 152, 157–158 (PDF pp. 153, 158–159); CAR19 also printed p. 289 (PDF p. 290)",
+      "curve_label": "Marine13",
+      "curve_label_scope": "Marine13 is stated for CAR19; the same ΔR is then stated for CAR21.",
+      "software_label": null,
+      "delta_r_mean_sigma_c14_yr": [
+        228,
+        142
+      ],
+      "range_label": "CAR21 95% probability as printed; CAR19 endpoints as stated in prose",
+      "CAR21": {
+        "bounds_cal_bce_as_printed": [
+          1140,
+          395
+        ],
+        "bounds_cal_bp_from_bce": [
+          3089,
+          2344
+        ],
+        "bounds_cal_bp_as_printed": [
+          3090,
+          2345
+        ],
+        "printed_bp_minus_bce_conversion_yr": [
+          1,
+          1
+        ],
+        "intercept": {
+          "cal_bce_as_printed": 790,
+          "cal_bp_from_bce": 2739,
+          "cal_bp_as_printed": 2740,
+          "printed_bp_minus_bce_conversion_yr": 1
+        }
+      },
+      "CAR19": {
+        "bounds_cal_bce_as_printed": [
+          3990,
+          3360
+        ],
+        "bounds_cal_bp_from_bce": [
+          5939,
+          5309
+        ]
+      }
+    },
+    "article_2024": {
+      "source": "estuary/b24.pdf",
+      "doi": "10.15366/cupauam2024.50.2.001",
+      "locator": "Printed p. 18 (PDF p. 8), p. 45 (PDF p. 35) and Fig. 36, p. 46 (PDF p. 36)",
+      "curve_label": "Marine20",
+      "software_label": "CALIB Rev. 8.1",
+      "curve_label_scope": "CALIB and Marine20 are stated in the CAR21 paragraph; CAR19 is explicitly assigned the same ΔR, not separately assigned a curve or program.",
+      "delta_r_mean_sigma_c14_yr": [
+        -108,
+        31
+      ],
+      "range_label": "2 sigma range as printed",
+      "CAR21": {
+        "bounds_cal_bce_as_printed": [
+          1248,
+          880
+        ],
+        "bounds_cal_bp_from_bce": [
+          3197,
+          2829
+        ],
+        "bounds_cal_bp_as_printed": [
+          3197,
+          2829
+        ],
+        "printed_bp_minus_bce_conversion_yr": [
+          0,
+          0
+        ],
+        "intercept": {
+          "cal_bce_as_printed": 1050,
+          "cal_bp_from_bce": 2999
+        }
+      },
+      "CAR19": {
+        "bounds_cal_bce_as_printed": [
+          4028,
+          3685
+        ],
+        "bounds_cal_bp_from_bce": [
+          5977,
+          5634
+        ]
+      }
+    }
+  },
+  "comparison_targets": {
+    "2018_window": {
+      "cal_bp": [
+        3185,
+        3140
+      ],
+      "label": "López-Sáez et al. 2018, EWE-4 at S1",
+      "source": "https://doi.org/10.1016/j.jasrep.2018.09.014"
+    },
+    "approximate_1150_bce_point": {
+      "cal_bce": 1150,
+      "cal_bp": 3099,
+      "source": "2022 chapter / 2024 discussion, as distinguished in research/phase2/rajaldabas.md",
+      "test": "Check the approximate year against the model HPD intervals; no point mass or uncertainty interval is assigned."
+    },
+    "2015_window": {
+      "cal_bp": [
+        3300,
+        3000
+      ],
+      "label": "Rodríguez-Ramírez et al. 2015, Event C discussion, p. 37",
+      "source": "https://doi.org/10.1016/j.yqres.2014.08.005"
+    }
+  },
+  "method": {
+    "pdf_readback": "SHA-256-pinned PDFs, pdftotext -layout -q, numeric agreement across prose and figure where repeated",
+    "interval_order": "Oldest first",
+    "cal_bp_from_bce": "BCE + 1949 (no year zero); printed values preserved separately",
+    "hpd_target_mass": 0.9544997361036416,
+    "fine_step_cal_yr": 0.25,
+    "coarse_step_cal_yr": 1.0,
+    "density": "Shared donana_calibration.py model: Gaussian in radiocarbon years; adjusted age = lab age − ΔR; lab, curve and ΔR variances summed; flat calendar prior over the curve domain; linear curve interpolation and midpoint cells.",
+    "hpd": "Equal-width cells ranked by density; join contiguous cells only. Window masses include tails outside HPD. The published 95% and 2 sigma labels are kept distinct from this calculation.",
+    "intercept": "An adjusted radiocarbon age crossing the nominal curve is not the calendar median. Differences use the reported BCE converted without a year zero.",
+    "regional_offset_source": "https://recyt.fecyt.es/index.php/CUGEO/article/view/117029",
+    "regional_offset_limit": "The three 2025 values are alternative regional settings, not measured offsets for either shell, borehole, or age. No offsets are fitted to the printed endpoints."
+  },
+  "curves": [
+    {
+      "name": "Marine13",
+      "filename": "intcal-marine13.14c",
+      "sha256": "28f520cbc5d5ff882b4f27cf2d925cce534d7d6cb4434193c9a06cc25627fb17",
+      "url": "https://intcal.org/curves/marine13.14c"
+    },
+    {
+      "name": "Marine20",
+      "filename": "intcal-marine20.14c",
+      "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168",
+      "url": "https://intcal.org/curves/marine20.14c"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "thesis_marine13",
+      "curve": "Marine13",
+      "delta_r_mean_sigma_c14_yr": [
+        228,
+        142
+      ],
+      "basis": "Thesis input; positive ΔR",
+      "CAR21": {
+        "median_cal_bp": 2739.15,
+        "hpd_cal_bp": [
+          [
+            3089.75,
+            2345.0
+          ]
+        ],
+        "hpd_mass": 0.9545396,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 9e-06,
+          "hpd_symmetric_difference_cal_yr": 0.25,
+          "2018_window_mass_abs_diff": 5.3e-08,
+          "2015_window_mass_abs_diff": 2.61e-07,
+          "point_classification_agrees": true
+        },
+        "model_mass_in_2018_window": 0.0073251,
+        "model_mass_in_2015_window": 0.0753891,
+        "hpd_intersection_with_2018_cal_bp": [],
+        "point_1150_bce_inside_hpd": false
+      },
+      "CAR19": {
+        "median_cal_bp": 5651.89,
+        "hpd_cal_bp": [
+          [
+            5945.25,
+            5307.75
+          ]
+        ],
+        "hpd_mass": 0.9545106,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 4.4e-05,
+          "hpd_symmetric_difference_cal_yr": 1.0
+        }
+      }
+    },
+    {
+      "id": "article_marine20_carryover",
+      "curve": "Marine20",
+      "delta_r_mean_sigma_c14_yr": [
+        -108,
+        31
+      ],
+      "basis": "Article's stated CAR21 setup. Deliberate cross-curve carryover of an older offset, not a local Marine20 estimate.",
+      "CAR21": {
+        "median_cal_bp": 2968.34,
+        "hpd_cal_bp": [
+          [
+            3152.25,
+            2786.75
+          ]
+        ],
+        "hpd_mass": 0.9545724,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 7.4e-05,
+          "hpd_symmetric_difference_cal_yr": 1.0,
+          "2018_window_mass_abs_diff": 4.68e-07,
+          "2015_window_mass_abs_diff": 6.89e-07,
+          "point_classification_agrees": true
+        },
+        "model_mass_in_2018_window": 0.0253015,
+        "model_mass_in_2015_window": 0.3702465,
+        "hpd_intersection_with_2018_cal_bp": [
+          [
+            3152.25,
+            3140
+          ]
+        ],
+        "point_1150_bce_inside_hpd": true
+      },
+      "CAR19": {
+        "median_cal_bp": 5806.72,
+        "hpd_cal_bp": [
+          [
+            5978.25,
+            5633.25
+          ]
+        ],
+        "hpd_mass": 0.9545306,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 0.000159,
+          "hpd_symmetric_difference_cal_yr": 0.5
+        }
+      }
+    },
+    {
+      "id": "historical_marine13",
+      "curve": "Marine13",
+      "delta_r_mean_sigma_c14_yr": [
+        -108,
+        31
+      ],
+      "basis": "Historical pairing for the Soares 2015 offset; a diagnostic, not what the 2024 CAR21 paragraph states.",
+      "CAR21": {
+        "median_cal_bp": 3148.68,
+        "hpd_cal_bp": [
+          [
+            3298.75,
+            3007.5
+          ]
+        ],
+        "hpd_mass": 0.9545857,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 0.000127,
+          "hpd_symmetric_difference_cal_yr": 0.75,
+          "2018_window_mass_abs_diff": 3.123e-06,
+          "2015_window_mass_abs_diff": 2.542e-06,
+          "point_classification_agrees": true
+        },
+        "model_mass_in_2018_window": 0.2563243,
+        "model_mass_in_2015_window": 0.9616555,
+        "hpd_intersection_with_2018_cal_bp": [
+          [
+            3185,
+            3140
+          ]
+        ],
+        "point_1150_bce_inside_hpd": true
+      },
+      "CAR19": {
+        "median_cal_bp": 6014.4,
+        "hpd_cal_bp": [
+          [
+            6149.75,
+            5908.25
+          ]
+        ],
+        "hpd_mass": 0.9546495,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 0.000179,
+          "hpd_symmetric_difference_cal_yr": 0.5
+        }
+      }
+    },
+    {
+      "id": "andalusian_all",
+      "curve": "Marine20",
+      "delta_r_mean_sigma_c14_yr": [
+        -216,
+        38
+      ],
+      "basis": "Soares & Valério 2025, Table 1, all paired-context offsets",
+      "CAR21": {
+        "median_cal_bp": 3107.66,
+        "hpd_cal_bp": [
+          [
+            3312.25,
+            2919.75
+          ]
+        ],
+        "hpd_mass": 0.9545818,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 5.1e-05,
+          "hpd_symmetric_difference_cal_yr": 1.0,
+          "2018_window_mass_abs_diff": 7.63e-07,
+          "2015_window_mass_abs_diff": 1.915e-06,
+          "point_classification_agrees": true
+        },
+        "model_mass_in_2018_window": 0.1570302,
+        "model_mass_in_2015_window": 0.8330124,
+        "hpd_intersection_with_2018_cal_bp": [
+          [
+            3185,
+            3140
+          ]
+        ],
+        "point_1150_bce_inside_hpd": true
+      },
+      "CAR19": {
+        "median_cal_bp": 5933.22,
+        "hpd_cal_bp": [
+          [
+            6127.25,
+            5736.25
+          ]
+        ],
+        "hpd_mass": 0.9545139,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 1e-05,
+          "hpd_symmetric_difference_cal_yr": 0.5
+        }
+      }
+    },
+    {
+      "id": "andalusian_low",
+      "curve": "Marine20",
+      "delta_r_mean_sigma_c14_yr": [
+        -270,
+        43
+      ],
+      "basis": "Soares & Valério 2025, Table 1, low-offset subset",
+      "CAR21": {
+        "median_cal_bp": 3177.71,
+        "hpd_cal_bp": [
+          [
+            3361.5,
+            2977.25
+          ]
+        ],
+        "hpd_mass": 0.9545331,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 2.3e-05,
+          "hpd_symmetric_difference_cal_yr": 0.75,
+          "2018_window_mass_abs_diff": 8.92e-07,
+          "2015_window_mass_abs_diff": 1.998e-06,
+          "point_classification_agrees": true
+        },
+        "model_mass_in_2018_window": 0.1747921,
+        "model_mass_in_2015_window": 0.8504383,
+        "hpd_intersection_with_2018_cal_bp": [
+          [
+            3185,
+            3140
+          ]
+        ],
+        "point_1150_bce_inside_hpd": true
+      },
+      "CAR19": {
+        "median_cal_bp": 5995.27,
+        "hpd_cal_bp": [
+          [
+            6189.0,
+            5807.5
+          ]
+        ],
+        "hpd_mass": 0.9545285,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 0.000157,
+          "hpd_symmetric_difference_cal_yr": 0.5
+        }
+      }
+    },
+    {
+      "id": "andalusian_high",
+      "curve": "Marine20",
+      "delta_r_mean_sigma_c14_yr": [
+        -23,
+        81
+      ],
+      "basis": "Soares & Valério 2025, Table 1, high-offset subset",
+      "CAR21": {
+        "median_cal_bp": 2873.92,
+        "hpd_cal_bp": [
+          [
+            3148.0,
+            2661.75
+          ]
+        ],
+        "hpd_mass": 0.9545597,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 1.3e-05,
+          "hpd_symmetric_difference_cal_yr": 0.75,
+          "2018_window_mass_abs_diff": 1.55e-07,
+          "2015_window_mass_abs_diff": 5.74e-07,
+          "point_classification_agrees": true
+        },
+        "model_mass_in_2018_window": 0.0128843,
+        "model_mass_in_2015_window": 0.1647455,
+        "hpd_intersection_with_2018_cal_bp": [
+          [
+            3148.0,
+            3140
+          ]
+        ],
+        "point_1150_bce_inside_hpd": true
+      },
+      "CAR19": {
+        "median_cal_bp": 5720.95,
+        "hpd_cal_bp": [
+          [
+            5937.5,
+            5483.75
+          ]
+        ],
+        "hpd_mass": 0.9545374,
+        "resolution_check": {
+          "median_abs_diff_cal_yr": 7e-06,
+          "hpd_symmetric_difference_cal_yr": 0.75
+        }
+      }
+    }
+  ],
+  "publication_interval_checks": {
+    "thesis_labeled": {
+      "scenario": "thesis_marine13",
+      "CAR21": {
+        "interval_reference": "bounds_cal_bp_as_printed",
+        "hpd_envelope_minus_reference_old_young_cal_yr": [
+          -0.25,
+          0.0
+        ],
+        "adjusted_age_mean_curve_crossings_cal_bp": [
+          2739.58
+        ],
+        "nearest_crossing_minus_reported_bce_conversion_cal_yr": 0.58
+      },
+      "CAR19": {
+        "interval_reference": "bounds_cal_bp_from_bce",
+        "hpd_envelope_minus_reference_old_young_cal_yr": [
+          6.25,
+          -1.25
+        ]
+      }
+    },
+    "article_labeled": {
+      "scenario": "article_marine20_carryover",
+      "CAR21": {
+        "interval_reference": "bounds_cal_bp_as_printed",
+        "hpd_envelope_minus_reference_old_young_cal_yr": [
+          -44.75,
+          -42.25
+        ],
+        "adjusted_age_mean_curve_crossings_cal_bp": [
+          2959.09
+        ],
+        "nearest_crossing_minus_reported_bce_conversion_cal_yr": -39.91
+      },
+      "CAR19": {
+        "interval_reference": "bounds_cal_bp_from_bce",
+        "hpd_envelope_minus_reference_old_young_cal_yr": [
+          1.25,
+          -0.75
+        ]
+      }
+    },
+    "article_historical_curve_diagnostic": {
+      "scenario": "historical_marine13",
+      "CAR21": {
+        "interval_reference": "bounds_cal_bp_as_printed",
+        "hpd_envelope_minus_reference_old_young_cal_yr": [
+          101.75,
+          178.5
+        ],
+        "adjusted_age_mean_curve_crossings_cal_bp": [
+          3154.17
+        ],
+        "nearest_crossing_minus_reported_bce_conversion_cal_yr": 155.17
+      },
+      "CAR19": {
+        "interval_reference": "bounds_cal_bp_from_bce",
+        "hpd_envelope_minus_reference_old_young_cal_yr": [
+          172.75,
+          274.25
+        ]
+      }
+    }
+  }
+}

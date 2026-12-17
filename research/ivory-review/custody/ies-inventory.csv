@@ -1,0 +1,13 @@
+table_row,pdf_page,printed_page,inventory_id,mass_g,inventory_category,comment
+1,583,693,IES/402/403/14-1,7.3,finished piece,All rows are same-context records without a verified Elf match
+4,583,693,IES/402/403/14-5,12.0,roughout,Individual card p. 718 classifies as waste
+5,583,693,IES/402/403/14-6.1,0.8,production waste,Individual card p. 719
+6,583,693,IES/402/403/14-6.2,2.2,production waste,Individual card p. 720
+7,583,693,IES/402/403/14-7,8.5,finished piece,Double-perforated plaque
+36,584,694,IES/402/403/14-12,1.2,indeterminate,Technological category uncertain
+39,584,694,IES/402/403/14-13.3,2.2,production waste,Distinct from possible ivory 14-13.1
+40,584,694,IES/402/403/14-14.1,0.2,production waste,Individual catalogue uses a group designation 14-14
+41,584,694,IES/402/403/14-14.2,0.2,production waste,Individual catalogue uses a group designation 14-14
+42,584,694,IES/402/403/14-14.3,0.1,production waste,Individual catalogue uses a group designation 14-14
+43,584,694,IES/402/403/14-14.4,0.1,production waste,14-14.5 classed as indeterminate material and excluded
+45,584,694,IES/402/403/14-15,0.7,production waste,Several fragments grouped as one entry

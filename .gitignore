@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+sources/cache/
+.DS_Store
+tmp/
+
+# Reviewer-only material. The published protocols retain the commitments.
+/research/phase2/textual-masked-packet-seal.json
+/research/phase2/qualified-greek-review-packets.json
+/research/phase2/qualified-akkadian-translation-packets.json
+/research/phase2/qualified-akkadian-lineage-cards.json
+/research/phase2/qualified-akkadian-lineage-control-key.json
+/scripts/build_qualified_akkadian_review_packets.py

@@ -1,0 +1,83 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "MAL-CV-1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.465245,
+          36.67018083
+        ]
+      },
+      "properties": {
+        "name": "MAL-CV-1 · off-site geological core",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Table 8.1 GPS, WGS84 assumed; digits are not stated accuracy.",
+        "fieldwork_authorized": false,
+        "sourceRecord": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "observation": "E1 reported.",
+        "imageSourceId": "villar-core-logs",
+        "imagePath": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "imageCaption": "Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.670181%2C-4.465245",
+        "sourceUrl": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "sourceCredit": "Álvarez-Martí-Aguilar et al. 2022, Table 8.1"
+      }
+    },
+    {
+      "id": "MAL-CV-2",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.46512111,
+          36.67003556
+        ]
+      },
+      "properties": {
+        "name": "MAL-CV-2 · off-site geological core",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Table 8.1 GPS, WGS84 assumed; digits are not stated accuracy.",
+        "fieldwork_authorized": false,
+        "sourceRecord": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "observation": "Source of the two published core dates.",
+        "imageSourceId": "villar-core-logs",
+        "imagePath": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "imageCaption": "Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.670036%2C-4.465121",
+        "sourceUrl": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "sourceCredit": "Álvarez-Martí-Aguilar et al. 2022, Table 8.1"
+      }
+    },
+    {
+      "id": "sa-caleta",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.334785,
+          38.867008
+        ]
+      },
+      "properties": {
+        "name": "Sa Caleta · public heritage locator",
+        "observation": "Reference for discovery draw 002. Not the trench, a find or an ancient shoreline.",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "fieldwork_authorized": false,
+        "sourceRecord": "https://www.illesbalears.travel/es/ibiza/yacimiento-arqueologico-poblat-fenici-de-sa-caleta",
+        "precision": "Balearic portal map marker. Site vicinity only.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.867008%2C1.334785",
+        "sourceUrl": "https://www.illesbalears.travel/es/ibiza/yacimiento-arqueologico-poblat-fenici-de-sa-caleta",
+        "sourceCredit": "Illes Balears visitor portal"
+      }
+    }
+  ]
+}

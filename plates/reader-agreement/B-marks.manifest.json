@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 2,
+    "fileName": "B-marks.json",
+    "sha256": "f1b0c8e9dd877edda2e948f726743d62504b77042e6f25e8cb41683385b52a50",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "B-marks.png",
+    "height": 810,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "7cf029e60639beecb56d6ffec94b15500ba9d6ea871b780ea2857b8336305e9c",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-05-22",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "B1.png",
+    "imageSha256": "33cf2c78d99d46cfeca83c012cbeb385283b247ed492f67b4357d53f8eb27a5a",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "B-first",
+    "sourceRole": "analysis"
+  },
+  "title": "B   /   Mesas de Asta"
+}

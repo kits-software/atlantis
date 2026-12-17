@@ -1,0 +1,518 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "wells",
+  "question": "Do the sources, wells and quay at Gades distinguish a remembered loss of water or passage?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"trials","originFamily":"campaign:cad01","originKeys":["campaign:cad01"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"pp. 355–358","completeness":"Named entries, dates or passages only."},"limitations":["Primary survey team, not independent of AAA."]},
+    {"id":"report","originFamily":"campaign:cad01","originKeys":["campaign:cad01"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/7731","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"pp. 28–29","completeness":"Named entries, dates or passages only."},"limitations":["Two trials and ensuing campaign."]},
+    {"id":"challenge","originFamily":"report:SanRafael","originKeys":["campaign:cad01","report:SanRafael"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/6750/1/AAA_2012_042_pajuelosaez_sanrafael49_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"pp. 7–8","completeness":"Named entries, dates or passages only."},"limitations":["Later interpretation and recollection."]},
+    {"id":"text","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Hellenistic to Roman","collection":"Strabo 3.5.7–9","completeness":"Named entries, dates or passages only."},"limitations":["Quotation lineage, not three direct observations."]},
+    {"id":"translation","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3E*.html","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Hellenistic to Roman","collection":"Jones 3.5.7–9","completeness":"Named entries, dates or passages only."},"limitations":["Same text."]},
+    {"id":"latin","originFamily":"author:Pliny","originKeys":["author:Strabo","author:Pliny"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/2*.html","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Roman","collection":"NH 2.219","completeness":"Named entries, dates or passages only."},"limitations":["Dependence on earlier traditions unresolved."]},
+    {"id":"plato","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://classics.mit.edu/Plato/critias.html","accessedAt":"2026-12-13","coverage":{"spatial":"Story island","temporal":"Fourth century BCE","collection":"113e; 117a–c","completeness":"Named entries, dates or passages only."},"limitations":["Literary comparison."]},
+    {"id":"local","originFamily":"author:Horozco","originKeys":["author:Horozco"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/27810/84-7786-574-4-completo.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"16th century","collection":"1591 and 1598 versions, pp. 2, 15, 93–94, 191 and 206","completeness":"Named entries, dates or passages only."},"limitations":["Personal observation and ancient reading are different."]},
+    {"id":"rock","originFamily":"inventory:GR028","originKeys":["inventory:GR028"],"kind":"research record","capability":"direct","locator":"https://info.igme.es/ielig/LIGInfo.aspx?Codigo=GR028","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"Geosite record","completeness":"Named entries, dates or passages only."},"limitations":["General freshwater lens mechanism, not a phase series."]},
+    {"id":"well","originFamily":"observation:Geolodia","originKeys":["inventory:GR028","observation:Geolodia"],"kind":"research record","capability":"direct","locator":"https://sge.usal.es/archivos_pdf/geolodia21/guias_geolodia21/gdia21guia_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"Stop 4","completeness":"Named entries, dates or passages only."},"limitations":["No underlying time series."]},
+    {"id":"castle","originFamily":"study:Vallespin","originKeys":["study:Vallespin"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/10498/24958/1/Rampa%20281-308.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Modern","collection":"296–298","completeness":"Named entries, dates or passages only."},"limitations":["Memoir combining personal inspection, reports and oral testimony."]},
+    {"id":"fort","originFamily":"survey:Fort","originKeys":["survey:Fort"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/24944/1/AAA_2009_680_sanchezaragon_castillosanctipetri_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Modern","collection":"Historical background, pp. 3–6","completeness":"Named entries, dates or passages only."},"limitations":["Not a log through an ancient spring."]},
+    {"id":"tide","originFamily":"projection:IHM2026","originKeys":["projection:IHM2026"],"kind":"research record","capability":"direct","locator":"https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/SanctiPetri2.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Modern","collection":"IHM Sancti Petri 2026 three sheets","completeness":"Named entries, dates or passages only."},"limitations":["Predicted extrema, not observations or water supply."]},
+    {"id":"city","originFamily":"projection:IHM2026","originKeys":["projection:IHM2026"],"kind":"research record","capability":"direct","locator":"https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/Cadiz1.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Modern","collection":"IHM Cádiz 2026 three sheets","completeness":"Named entries, dates or passages only."},"limitations":["Same agency, regional check."]},
+    {"id":"moon","originFamily":"almanac:IGN","originKeys":["almanac:IGN"],"kind":"research record","capability":"direct","locator":"https://astronomia.ign.es/en/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2026.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Modern","collection":"2026 pp. 2–3","completeness":"Named entries, dates or passages only."},"limitations":["Civil dates not reconstructed ancient moon phases."]},
+    {"id":"gauges","originFamily":"observations:Vidal","originKeys":["observations:Vidal"],"kind":"research record","capability":"direct","locator":"https://www.scielo.org.mx/pdf/ciemar/v31n4/v31n4a2.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Modern","collection":"2005 pp. 619–620","completeness":"Named entries, dates or passages only."},"limitations":["Baliza tide constituent; no paired ancient well."]},
+    {"id":"flow","originFamily":"model:JacobFerris","originKeys":["model:JacobFerris"],"kind":"research record","capability":"direct","locator":"https://upcommons.upc.edu/server/api/core/bitstreams/127b5633-e570-469a-82c9-c48bca2c2a11/content","accessedAt":"2026-12-13","coverage":{"spatial":"Analytic model","temporal":"Modern","collection":"Eq. 3-4","completeness":"Named entries, dates or passages only."},"limitations":["One idealised aquifer only."]},
+    {"id":"corpus","originFamily":"study:Sicre","originKeys":["study:Sicre","assemblage:SanSeveriano"],"kind":"research record","capability":"direct","locator":"https://www.man.es/man/dam/jcr%3Aa6ee7107-f821-4a29-875d-ee6f6135350d/2021-aae-ciclo-iii.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","collection":"pp. 344–348, figs. 2–3","completeness":"Named entries, dates or passages only."},"limitations":["Selected structures, variable terminal depths."]},
+    {"id":"study","originFamily":"study:Sicre","originKeys":["study:Sicre","assemblage:SanSeveriano"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/102221183/Sobre_la_funcionalidad_original_de_los_pozos_p%C3%BAnicos_de_Gadir","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","collection":"Sicre, P-59 and §§4–5","completeness":"Named entries, dates or passages only."},"limitations":["Selected excavation records; not new coring."]},
+    {"id":"exc","originFamily":"assemblage:SanSeveriano","originKeys":["assemblage:SanSeveriano"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/19844/1/AAA_2014_024_blancojimenez_sanseveriano10_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","collection":"Blanco pp. 10–11","completeness":"Named entries, dates or passages only."},"limitations":["Initial chronologies only."]},
+    {"id":"inventory","originFamily":"assemblage:SanSeveriano","originKeys":["assemblage:SanSeveriano"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/10498/38989/1/Memoria%20Pozos_compressed.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","collection":"Museum study pp. 10, 12, 27–30, 72–79","completeness":"Named entries, dates or passages only."},"limitations":["Image labels transcribed. No certain W4 animal to level key."]},
+    {"id":"article","originFamily":"assemblage:SanSeveriano","originKeys":["assemblage:SanSeveriano"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/10498/38990/1/AAA%20pozos%20Guardia%20Civil_compressed.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","collection":"Summary pp. 8–9, 16, 23–25","completeness":"Named entries, dates or passages only."},"limitations":["Same specimens and calibration plots."]},
+    {"id":"poster","originFamily":"assemblage:SanSeveriano","originKeys":["assemblage:SanSeveriano"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/10498/40362/1/791_Portero.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","collection":"2026 field synthesis","completeness":"Named entries, dates or passages only."},"limitations":["Not a laboratory key."]},
+    {"id":"legacy","originFamily":"curve:IntCal13","originKeys":["curve:IntCal13"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/intcal13.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Northern Hemisphere","temporal":"Holocene","collection":"Legacy atmospheric comparison","completeness":"Named entries, dates or passages only."},"limitations":["Not proof of lab software."]},
+    {"id":"air","originFamily":"curve:IntCal20","originKeys":["curve:IntCal20"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/intcal20.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Northern Hemisphere","temporal":"Holocene","collection":"Atmospheric calibration","completeness":"Named entries, dates or passages only."},"limitations":["Does not model marine diet."]},
+    {"id":"sea","originFamily":"curve:Marine20","originKeys":["curve:Marine20"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/marine20.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Ocean","temporal":"Holocene","collection":"Marine end member","completeness":"Named entries, dates or passages only."},"limitations":["Uncertain local corrections."]},
+    {"id":"region","originFamily":"study:Soares25","originKeys":["study:Soares25"],"kind":"research record","capability":"direct","locator":"https://www.aequa.es/CyG/revista/volumen_39/CyG_39_3y4_conversion.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gades and Bay of Cádiz","temporal":"Holocene","collection":"Table 1","completeness":"Named entries, dates or passages only."},"limitations":["Regional offsets, not measured for these consumers."]},
+    {"id":"quay","originFamily":"campaign:SanJuan","originKeys":["campaign:SanJuan"],"kind":"research record","capability":"direct","locator":"https://www.researchgate.net/publication/397942003_2024_Instalaciones_portuarias_punico-cartaginesas_de_Gadir_En_B_COSTA_J_RAMON_M_BOFILL_A_MEZQUIDA_H_JIMENEZ_Eds_Actas_del_X_Congreso_Internacional_de_Estudios_Fenicios_y_Punicos_Ibiza_2022_pp_495-506_","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"First millennium BCE","collection":"Pajuelo et al., pp. 498–503","completeness":"Named entries, dates or passages only."},"limitations":["Author text; no lab report verified."]},
+    {"id":"reuse","originFamily":"campaign:SanJuan","originKeys":["campaign:SanJuan"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/40583/4052c56e-8fdc-80f5-30c3-f091a44b430e.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"First millennium BCE","collection":"Niveau et al., 149","completeness":"Named entries, dates or passages only."},"limitations":["Same 2020 excavation."]},
+    {"id":"west","originFamily":"campaign:Lubet","originKeys":["campaign:Lubet"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/3386/1/AAA_2006_034_sanchez_callelubet_cadiz_borrador.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"pp. 368–369","completeness":"Named entries, dates or passages only."},"limitations":["No ancient channel elevation."]},
+    {"id":"mid","originFamily":"campaign:Abreu","originKeys":["campaign:Abreu"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/14961/1/AAA_1986_036_perdigonesmoreno_regimientodeinfateria_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"pp. 45–46","completeness":"Named entries, dates or passages only."},"limitations":["No common benchmark."]},
+    {"id":"grid","originFamily":"grid:MDT05","originKeys":["grid:MDT05"],"kind":"research record","capability":"direct","locator":"https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(203850,205350)&SUBSET=y(4047470,4048170)&FORMAT=image/tiff","accessedAt":"2026-12-13","coverage":{"spatial":"Cádiz old town","temporal":"Modern","collection":"Modern 5 m grid","completeness":"Named entries, dates or passages only."},"limitations":["Not the excavators' instrument."]}
+  ],
+  "claims": [
+    {"id":"trials","type":"observation","state":"supported","proposition":"The primary reports distinguish FER 239 and 240 in 2000 from the CAD series of 2001 and describe construction at the theatre.","scope":{"spatial":"Cádiz old town","temporal":"2000–2001","population":"Trial and campaign records","source":["trials","report","challenge"]},"evidence":[{"sourceId":"trials","locator":"355, 357–358","note":"Built remains and separate granular sequence.","relation":"supports"},{"sourceId":"report","locator":"28–29","note":"Dates and trial labels.","relation":"supports"},{"sourceId":"challenge","locator":"7–8","note":"Cautions about mistaken rock.","relation":"context"}],"counterEvidence":["The later discussion criticizes initial identification."],"alternatives":["A field proposal changed before publication."],"whatWouldChange":"Original drill sheets showing different IDs.","unsearched":["Bremen theses."],"selection":{"predeclared":false,"targetLabelsWithheld":false,"controls":["Check reported contacts instead of assuming refusal."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}},
+    {
+      "id": "authors",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Strabo preserves conflicting accounts of the source and how many openings there were.",
+      "scope": {"spatial":"Gades and Bay of Cádiz","temporal":"Hellenistic to Roman","population":"Heracleion","source":["text","translation","latin"]},
+      "evidence": [
+        {"sourceId":"text","locator":"3.5.7","note":"One stepped spring or two wells.","relation":"supports"},
+        {"sourceId":"translation","locator":"3.5.8","note":"Timing objection.","relation":"supports"},
+        {"sourceId":"latin","locator":"2.219","note":"Alternation and a second matching source.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Versions may derive from common reports."
+      ],
+      "alternatives": [
+        "Different water features."
+      ],
+      "whatWouldChange": "Independent contemporary account.",
+      "unsearched": [
+        "Silenus text."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate the Baetis example."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "outlet",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1591 account names two outlets and distinguishes tidal wells from exposed shore water.",
+      "scope": {"spatial":"Cádiz old town","temporal":"1591–1598","population":"Two recensions","source":["local"]},
+      "evidence": [
+        {"sourceId":"local","locator":"pp. 93–94, 206","note":"Jara and shoal water; author says he drank from both outlets.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The revised text shortens the account."
+      ],
+      "alternatives": [
+        "Literary amplification of a real lens."
+      ],
+      "whatWouldChange": "Variant manuscript or independent observation.",
+      "unsearched": [
+        "Contemporary chart."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude the antiquarian retellings."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "modern",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The city guide reports a 10–15 cm variation in one well.",
+      "scope": {"spatial":"Cádiz old town","temporal":"Modern","population":"Groundwater","source":["well","rock"]},
+      "evidence": [
+        {"sourceId":"well","locator":"p. 4","note":"A single amplitude description.","relation":"supports"},
+        {"sourceId":"rock","locator":"GR028","note":"In-phase type.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No raw series or definition of swing."
+      ],
+      "alternatives": [
+        "Several drivers of level."
+      ],
+      "whatWouldChange": "Hourly observations with pumping notes.",
+      "unsearched": [
+        "Hydrograph."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare in-phase versus reverse predictions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "separate",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Retamar well visit and the island castle discussion describe distinct locations.",
+      "scope": {"spatial":"Gades and Bay of Cádiz","temporal":"1970s and refurbishment","population":"Two settings","source":["castle","fort"]},
+      "evidence": [
+        {"sourceId":"castle","locator":"296–298","note":"Island courtyard and separate Urrutia visit.","relation":"supports"},
+        {"sourceId":"fort","locator":"historical account","note":"Two wellheads in remodelled courtyard.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The nearby name Sancti Petri is shared."
+      ],
+      "alternatives": [
+        "Confusion of place names."
+      ],
+      "whatWouldChange": "Original survey sheets.",
+      "unsearched": [
+        "Dated shaft lining."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check change of shore."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "clock",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "On 65 modern dates near full moon, 4 solar midnights and 62 checks at 03:00 fall on the ebb at Sancti Petri.",
+      "scope": {"spatial":"Gades and Bay of Cádiz","temporal":"2026","population":"Published tables","source":["tide","moon","city"]},
+      "evidence": [
+        {"sourceId":"tide","locator":"204–206","note":"Three IHM sheets.","relation":"supports"},
+        {"sourceId":"moon","locator":"pp. 2–3","note":"Thirteen full moons.","relation":"supports"},
+        {"sourceId":"city","locator":"Jan–Dec","note":"Comparison station.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Solar hours are not ancient schedules."
+      ],
+      "alternatives": [
+        "Time selection can create a striking run."
+      ],
+      "whatWouldChange": "Revised times or tables.",
+      "unsearched": [
+        "Actual historic visits."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["All hours in filed design and new moon comparison."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "head",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "A half-cycle lag in the single-harmonic homogeneous model transmits only about 4.3 percent of amplitude.",
+      "scope": {"spatial":"Gades and Bay of Cádiz","temporal":"Modern","population":"Ideal tidal response","source":["flow","gauges"]},
+      "evidence": [
+        {"sourceId":"flow","locator":"3-4","note":"Equal attenuation exponent and phase lag.","relation":"supports"},
+        {"sourceId":"gauges","locator":"619","note":"Baliza amplitude.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Reality includes multiple layers."
+      ],
+      "alternatives": [
+        "Outlet control rather than a well-level change."
+      ],
+      "whatWouldChange": "Local phase series and boundary conditions.",
+      "unsearched": [
+        "Site transect."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check zero lag."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "cause",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A genuine reverse tide response explains the ancient account.",
+      "scope": {"spatial":"Gades and Bay of Cádiz","temporal":"First millennium BCE","population":"Heracleion water","source":["text","local","well"]},
+      "evidence": [
+        {"sourceId":"text","locator":"3.5.7–9","note":"Reports and objections.","relation":"context"},
+        {"sourceId":"local","locator":"206","note":"Alternative water mechanism.","relation":"context"},
+        {"sourceId":"well","locator":"4","note":"Different city well.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Accounts late and conflicting."
+      ],
+      "alternatives": [
+        "Drawing cycle, tidal outlet, literary motif."
+      ],
+      "whatWouldChange": "Secure location and paired head and discharge records.",
+      "unsearched": [
+        "Ancient lining and outlet."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Try both rising and falling sea."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Heracleion water",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "denominator",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 24 water stops are part of a selected series of 33 with different stopping conditions.",
+      "scope": {"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","population":"Punic wells","source":["corpus","study"]},
+      "evidence": [
+        {"sourceId":"corpus","locator":"344 and fig. 2","note":"24, 5 and 4 endpoints.","relation":"supports"},
+        {"sourceId":"study","locator":"pp. 42–46, 51","note":"P-59 deepened another metre.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Not all bottoms were reached."
+      ],
+      "alternatives": [
+        "Incomplete digging."
+      ],
+      "whatWouldChange": "Complete campaign logs.",
+      "unsearched": [
+        "Excluded wells."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare P-53 and P-54."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "inventory",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Box 21 lists an amphora rim and plate rim beside a canid in Well 3 UE 508.",
+      "scope": {"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","population":"San Severiano material","source":["inventory","article"]},
+      "evidence": [
+        {"sourceId":"inventory","locator":"27","note":"Former box 15, items 6 and 7.","relation":"supports"},
+        {"sourceId":"article","locator":"8 and 16","note":"One articulated deposit, date figure.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No printed certificate with the unit key."
+      ],
+      "alternatives": [
+        "Related material could have been redeposited."
+      ],
+      "whatWouldChange": "Matched specimen and context sheets.",
+      "unsearched": [
+        "Lab intake form."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate 510 and 681."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "codes",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Beta-591064 and Beta-540789 are different 2280 ± 30 BP measurements assigned to wells 3 and 4.",
+      "scope": {"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","population":"Four laboratory codes","source":["inventory","article","corpus"]},
+      "evidence": [
+        {"sourceId":"inventory","locator":"29 and 74–77","note":"Codes by well.","relation":"supports"},
+        {"sourceId":"article","locator":"Figs. 12 and 20","note":"Repeat.","relation":"supports"},
+        {"sourceId":"corpus","locator":"Fig. 3","note":"Regional replot.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Labels do not resolve exact individual in Well 4."
+      ],
+      "alternatives": [
+        "Indexing error or alternate allocation."
+      ],
+      "whatWouldChange": "Master lab register.",
+      "unsearched": [
+        "Individual assignments."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Match CNA and the second Beta result."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "ages",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Holding the lab age constant, the two atmospheric curves reproduce different splits for the two 2280 BP tables.",
+      "scope": {"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","population":"Curve fingerprint","source":["inventory","legacy","air"]},
+      "evidence": [
+        {"sourceId":"inventory","locator":"29,77","note":"Different printed areas.","relation":"supports"},
+        {"sourceId":"legacy","locator":"IntCal13","note":"Older split.","relation":"supports"},
+        {"sourceId":"air","locator":"IntCal20","note":"Younger calibration revision.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Other settings can change endpoints."
+      ],
+      "alternatives": [
+        "Rounding or program choices."
+      ],
+      "whatWouldChange": "Archived calibrations.",
+      "unsearched": [
+        "Version metadata."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the lower plot on p. 77 with the table above."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "diet",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Assuming 25 percent marine carbon reduces the 2280 BP pre-347 mass to about 13 percent under the pooled-offset sensitivity.",
+      "scope": {"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","population":"Collagen model","source":["inventory","air","sea","region"]},
+      "evidence": [
+        {"sourceId":"inventory","locator":"29 and 77","note":"Input ages.","relation":"supports"},
+        {"sourceId":"air","locator":"IntCal20","note":"Atmospheric.","relation":"supports"},
+        {"sourceId":"sea","locator":"Marine20","note":"Sea baseline.","relation":"supports"},
+        {"sourceId":"region","locator":"1","note":"Regional offset.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No measured diet applied."
+      ],
+      "alternatives": [
+        "Different food web."
+      ],
+      "whatWouldChange": "Individual stable isotopes and contemporaneous pairs.",
+      "unsearched": [
+        "Origin of carbon."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Regional endpoints plus curve covariance."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "use",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "These samples date a shared loss of usable fresh water before 347 BCE.",
+      "scope": {"spatial":"Cádiz mainland-facing shore","temporal":"First millennium BCE","population":"Two shafts","source":["exc","inventory","poster"]},
+      "evidence": [
+        {"sourceId":"exc","locator":"10–11","note":"Late initial dating.","relation":"context"},
+        {"sourceId":"inventory","locator":"30 and 79","note":"Later assessment.","relation":"context"},
+        {"sourceId":"poster","locator":"Fig. 1","note":"Repeated study.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Death, deposition and water loss are distinct."
+      ],
+      "alternatives": [
+        "Ritual closure at different times."
+      ],
+      "whatWouldChange": "Multiple dated in-place water contacts and chemistry.",
+      "unsearched": [
+        "Hydraulic logging."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare four fills to ten."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two shafts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "port",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 2150 BP determination gives less than three percent pre-347 calendar mass on both atmospheric curves even with the stated order condition.",
+      "scope": {"spatial":"Cádiz old town","temporal":"First millennium BCE","population":"San Juan foundation","source":["quay","reuse","legacy","air"]},
+      "evidence": [
+        {"sourceId":"quay","locator":"503","note":"Two wood charcoal results.","relation":"supports"},
+        {"sourceId":"reuse","locator":"149","note":"Same acquisition.","relation":"supports"},
+        {"sourceId":"legacy","locator":"IntCal13","note":"Legacy replay.","relation":"supports"},
+        {"sourceId":"air","locator":"IntCal20","note":"Current comparison.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Long-lived wood may be older than construction."
+      ],
+      "alternatives": [
+        "Separate construction campaign."
+      ],
+      "whatWouldChange": "Laboratory or sample-context correction.",
+      "unsearched": [
+        "Primary certificates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test 25 to 100 inherited years."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "relief",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The modern grid minus reported depths contrasts between Abreu and Lubet at each radius.",
+      "scope": {"spatial":"Cádiz old town","temporal":"Modern","population":"Two urban plots","source":["mid","west","grid"]},
+      "evidence": [
+        {"sourceId":"mid","locator":"45–46","note":"12.50 m below ground.","relation":"supports"},
+        {"sourceId":"west","locator":"368–369","note":"3.50 m rock.","relation":"supports"},
+        {"sourceId":"grid","locator":"local MDT05","note":"Road proxies.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No collar benchmarks or date."
+      ],
+      "alternatives": [
+        "Artificial hollow and separate shelf."
+      ],
+      "whatWouldChange": "Matched surveyed elevations.",
+      "unsearched": [
+        "Intervening transect."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Try 10, 20, 40 m."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "missing",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The inspected animal date pages lack a matching series of individual dietary marine carbon fractions.",
+      "scope": {"spatial":"Cádiz mainland-facing shore","temporal":"Modern","population":"Date sheets","source":["inventory","corpus"]},
+      "evidence": [
+        {"sourceId":"inventory","locator":"29 and 74–77","note":"Conventional ages and calibration.","relation":"fails-to-find"},
+        {"sourceId":"corpus","locator":"348","note":"Isotopic work described as in progress.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "One laboratory panel includes a carbon isotope value."
+      ],
+      "alternatives": [
+        "Dietary analyses may be archived separately."
+      ],
+      "whatWouldChange": "A sample-keyed diet study.",
+      "unsearched": [
+        "Original certificates and feeding baselines."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Verify identification of all four lab codes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A fraction or dietary model if the pages specified one.",
+        "expectationBasis": "They show sample results and calendar modes.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different purpose of lab tables",
+          "Unpublished studies",
+          "Work in progress"
+        ],
+        "attempts": [
+          {
+            "sourceId": "inventory",
+            "date": "2026-12-13",
+            "operation": "Inspect tables and figures at full readable scale",
+            "coverage": "Four lab labels, two wells",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Not project-wide data."
+          }
+        ],
+        "contrast": {
+          "target": "Marine diet",
+          "rival": "Little marine food",
+          "ifTarget": "Fraction may be omitted.",
+          "ifRival": "Fraction may be omitted.",
+          "opportunity": "Calibration results only.",
+          "basis": "Omission does not identify diet.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The wells and quay independently establish an Atlantean source.",
+      "scope": {"spatial":"Gades and Bay of Cádiz","temporal":"First millennium BCE","population":"Loss and transmission","source":["plato","text","quay","article"]},
+      "evidence": [
+        {"sourceId":"plato","locator":"113e,117a","note":"Warm and cold sources.","relation":"context"},
+        {"sourceId":"text","locator":"3.5.7","note":"Different water claim.","relation":"context"},
+        {"sourceId":"quay","locator":"503","note":"Later port.","relation":"context"},
+        {"sourceId":"article","locator":"8–9","note":"Well fills.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No contemporary named loss tied to obstruction."
+      ],
+      "alternatives": [
+        "Ordinary port and distinct water phenomena."
+      ],
+      "whatWouldChange": "A dated common loss, physical route change and independent early text.",
+      "unsearched": [
+        "Named communication."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require the same cause and place."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Loss and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Shaft to sample",
+    "Ancient head",
+    "Food source",
+    "Navigable sill",
+    "Transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Cádiz and Sancti Petri · water, wells and harbour controls</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="comic">
+      <name>Cine Cómico · San Miguel / Javier de Burgos</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.532006%2C-6.297743">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Autumn 2000 trial FER 240; public street reference, IGN Base pixel 1787,301.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29774254,36.53200553,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="square">
+      <name>Candelaria · plaza reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.531177%2C-6.295290">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Shared plaza name, not identical bore positions. Prior CAD 601 reference.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29529000,36.53117700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="petri">
+      <name>Sancti Petri · tide reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.395000%2C-6.208333">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: IHM chart reference, 0.1 arcminute. Not the 1997 gauge or an ancient quay.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20833333,36.39500000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cadiz">
+      <name>Cádiz · tide reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.540000%2C-6.286667">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: IHM reference, 0.1 arcminute. Separate vertical datum.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.28666667,36.54000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="baliza">
+      <name>Baliza · 1996 record</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.386667%2C-6.208333">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Vidal and Tejedor, Table 1 station A. Semidiurnal amplitude control only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20833333,36.38666667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="castle">
+      <name>Castillo de Sancti Petri</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.379746%2C-6.220068">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern island landmark. Not a pin for an ancient temple or shaft.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.22006800,36.37974600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="retamar">
+      <name>Retamar · Urrutia reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.399022%2C-6.212270">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Shore locality, not the castle and not individual wells.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.21227000,36.39902200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="catalina">
+      <name>Santa Catalina · coastal reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.532797%2C-6.308084">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Western bay landmark only. Neither historical outlet located.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.30808400,36.53279700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="jara">
+      <name>Plaza San Antonio · water history</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.534826%2C-6.298963">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public square near rival Jara attributions. Not a well or a private residence.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29896300,36.53482600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="lubet">
+      <name>Lubet / Pericón</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.529035%2C-6.303171">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public road by the plot. IGN Base pixel 792,927. Not a pit.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.30317089,36.52903478,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="abreu">
+      <name>Abreu / Regimiento</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.528937%2C-6.299075">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public road by the plot. IGN Base pixel 1525,974. Not a surveyed bore collar.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29907473,36.52893653,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="quay">
+      <name>San Juan · public interpretation venue</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.529387%2C-6.296267">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Cueva del Pájaro Azul. The new sounding was at the adjacent address.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29626700,36.52938700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ward">
+      <name>San Severiano · district reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.519505%2C-6.278086">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: IGN Base road junction near Cerezo, pixel 460,942. Not a findspot.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.27808615,36.51950485,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

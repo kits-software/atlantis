@@ -1,0 +1,577 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "reader-agreement",
+  "asOf": "2026-12-17",
+  "question": "Where do five isolated readers agree and is that different from random control landscapes?",
+  "sources": [
+    {
+      "id": "panel",
+      "originFamily": "model:panel",
+      "originKeys": ["model:panel"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "research/reader-agreement/scores.json",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"A to J","temporal":"2026-12-17","collection":"Five returns, register, permutations and score replay","completeness":"Same model, no population claim."},
+      "limitations": ["Same model, no population claim."]
+    },
+    {
+      "id": "A1",
+      "originFamily": "sensor:Sentinel-A",
+      "originKeys": ["sensor:Sentinel-A"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Sado · Abul","temporal":"2025-05-25T11:31:00.730000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "A2",
+      "originFamily": "sensor:Sentinel-A",
+      "originKeys": ["sensor:Sentinel-A"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250803T112951_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Sado · Abul","temporal":"2025-08-03T11:31:00.640000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "B1",
+      "originFamily": "sensor:Sentinel-B",
+      "originKeys": ["sensor:Sentinel-B"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"2025-05-22T11:21:26.493000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "B2",
+      "originFamily": "sensor:Sentinel-B",
+      "originKeys": ["sensor:Sentinel-B"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250830T112018_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"2025-08-30T11:21:24.605000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "C1",
+      "originFamily": "sensor:Sentinel-C",
+      "originKeys": ["sensor:Sentinel-C"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Loukkos · Lixus","temporal":"2025-05-25T11:21:25.874000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "C2",
+      "originFamily": "sensor:Sentinel-C",
+      "originKeys": ["sensor:Sentinel-C"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250902T111924_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Loukkos · Lixus","temporal":"2025-09-02T11:21:24.499000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "D1",
+      "originFamily": "sensor:Sentinel-D",
+      "originKeys": ["sensor:Sentinel-D"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"2025-05-20T11:21:26.688000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "D2",
+      "originFamily": "sensor:Sentinel-D",
+      "originKeys": ["sensor:Sentinel-D"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"2025-08-08T11:21:27.021000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "E1",
+      "originFamily": "sensor:Sentinel-E",
+      "originKeys": ["sensor:Sentinel-E"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250525T111321_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Tinto · Domingo Rubio","temporal":"2025-05-25T11:20:59.958000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "E2",
+      "originFamily": "sensor:Sentinel-E",
+      "originKeys": ["sensor:Sentinel-E"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250803T111812_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Tinto · Domingo Rubio","temporal":"2025-08-03T11:20:59.305000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "F1",
+      "originFamily": "sensor:Sentinel-F",
+      "originKeys": ["sensor:Sentinel-F"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250429T110413_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Aiguillon, France","temporal":"2025-04-29T11:08:32.951000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "F2",
+      "originFamily": "sensor:Sentinel-F",
+      "originKeys": ["sensor:Sentinel-F"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250807T110049_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Aiguillon, France","temporal":"2025-08-07T11:08:33.969000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "G1",
+      "originFamily": "sensor:Sentinel-G",
+      "originKeys": ["sensor:Sentinel-G"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250425T111809_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Santander Bay, Spain","temporal":"2025-04-25T11:19:06.550000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "G2",
+      "originFamily": "sensor:Sentinel-G",
+      "originKeys": ["sensor:Sentinel-G"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250823T111814_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Santander Bay, Spain","temporal":"2025-08-23T11:19:07.958000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "H1",
+      "originFamily": "sensor:Sentinel-H",
+      "originKeys": ["sensor:Sentinel-H"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXR_20250429T110413_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Seudre, France","temporal":"2025-04-29T11:08:47.339000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "H2",
+      "originFamily": "sensor:Sentinel-H",
+      "originKeys": ["sensor:Sentinel-H"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXR_20250807T110049_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Seudre, France","temporal":"2025-08-07T11:08:48.371000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "I1",
+      "originFamily": "sensor:Sentinel-I",
+      "originKeys": ["sensor:Sentinel-I"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TWT_20250402T111240_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Vilaine estuary, France","temporal":"2025-04-02T11:18:15.587000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "I2",
+      "originFamily": "sensor:Sentinel-I",
+      "originKeys": ["sensor:Sentinel-I"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TWT_20250810T111159_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Vilaine estuary, France","temporal":"2025-08-10T11:18:18.526000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "J1",
+      "originFamily": "sensor:Sentinel-J",
+      "originKeys": ["sensor:Sentinel-J"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T31UCR_20250429T110413_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Authie, France","temporal":"2025-04-29T11:07:29.629000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "J2",
+      "originFamily": "sensor:Sentinel-J",
+      "originKeys": ["sensor:Sentinel-J"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T31UCR_20250817T110342_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Authie, France","temporal":"2025-08-17T11:07:28.670000Z","collection":"Sentinel-2 L2A, 10 m","completeness":"Seasonal contrast, excluded pixels and no archaeological age."},
+      "limitations": ["Seasonal contrast, excluded pixels and no archaeological age."]
+    },
+    {
+      "id": "BAMS_1956-1957",
+      "originFamily": "survey:AMS_1956-1957",
+      "originKeys": ["survey:AMS_1956-1957"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=749320,4075080,751920,4075980&WIDTH=1300&HEIGHT=450&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "BInterministerial_1973-1986",
+      "originFamily": "survey:Interministerial_1973-1986",
+      "originKeys": ["survey:Interministerial_1973-1986"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Interministerial_1973-1986&STYLES=&CRS=EPSG:25829&BBOX=749320,4075080,751920,4075980&WIDTH=1300&HEIGHT=450&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "BMTN50",
+      "originFamily": "survey:MTN50",
+      "originKeys": ["survey:MTN50"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25829&BBOX=749320,4075080,751920,4075980&WIDTH=1300&HEIGHT=450&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "BPNOA2004",
+      "originFamily": "survey:PNOA2004",
+      "originKeys": ["survey:PNOA2004"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25829&BBOX=749320,4075080,751920,4075980&WIDTH=1300&HEIGHT=450&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "BPNOA2022",
+      "originFamily": "survey:PNOA2022",
+      "originKeys": ["survey:PNOA2022"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=749320,4075080,751920,4075980&WIDTH=1300&HEIGHT=450&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "Bcatastrones",
+      "originFamily": "survey:catastrones",
+      "originKeys": ["survey:catastrones"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25829&BBOX=749320,4075080,751920,4075980&WIDTH=1300&HEIGHT=450&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "GAMS_1956-1957",
+      "originFamily": "survey:AMS_1956-1957",
+      "originKeys": ["survey:AMS_1956-1957"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=434300,4808800,436300,4810300&WIDTH=2000&HEIGHT=1500&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Santander Bay, Spain","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "GPNOA2023",
+      "originFamily": "survey:PNOA2023",
+      "originKeys": ["survey:PNOA2023"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2023&STYLES=&CRS=EPSG:25830&BBOX=434300,4808800,436300,4810300&WIDTH=2000&HEIGHT=1500&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Santander Bay, Spain","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "Hfr",
+      "originFamily": "survey:fr",
+      "originKeys": ["survey:fr"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=EPSG:32630&BBOX=648220,5071360,651420,5073360&WIDTH=1600&HEIGHT=1000&FORMAT=image/jpeg",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Seudre, France","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "Jfr",
+      "originFamily": "survey:fr",
+      "originKeys": ["survey:fr"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=EPSG:32631&BBOX=398960,5578900,402160,5580500&WIDTH=1600&HEIGHT=800&FORMAT=image/jpeg",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Authie, France","temporal":"See aerials.json","collection":"National orthophoto or historic map","completeness":"Window and survey dates only; French mosaics undated."},
+      "limitations": ["Window and survey dates only; French mosaics undated."]
+    },
+    {
+      "id": "pier",
+      "originFamily": "context:UC",
+      "originKeys": ["context:UC"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://web.unican.es/campuscultural/huellas/Paginas/ARCO%20SUR%20SANTANDER/arco_sur_santander_recorrido.aspx",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Santander","temporal":"1966 reported","collection":"Punta de Elechas, southern bay study","completeness":"Institutional description, not a construction survey."},
+      "limitations": ["Institutional description, not a construction survey."]
+    },
+    {
+      "id": "salt",
+      "originFamily": "context:GREPOM",
+      "originKeys": ["context:GREPOM"],
+      "kind": "desk evidence",
+      "capability": "direct",
+      "locator": "https://www.grepom.org/salines-lixus-oiseaux/",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Larache","temporal":"2020 report","collection":"Salt-pan rehabilitation","completeness":"Locality not cell-specific."},
+      "limitations": ["Locality not cell-specific."]
+    }
+  ],
+  "claims": [
+    {
+      "id": "votes",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Five earlier and four control frames meet the primary threshold; first-only four in each.",
+      "scope": {"spatial":"scores.json counts, A–J","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel"]},
+      "evidence": [{"sourceId":"panel","locator":"scores.json counts, A–J","note":"Five returns, register, permutations and score replay","relation":"supports"}],
+      "counterEvidence": ["Groups small and one model."],
+      "alternatives": ["Salience in both groups."],
+      "whatWouldChange": "Different raw ballots or score replay.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":true,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "A",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "4 readers in the largest overlap in Sado · Abul.",
+      "scope": {"spatial":"A first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","A1","A2"]},
+      "evidence": [{"sourceId":"panel","locator":"A first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"A1","locator":"A first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"A2","locator":"A first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["Four readers picked the same wedge. The base and corner recur; scrub and tracks are enough to explain it. Nobody picked the earlier reader’s water streak."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "B",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "5 readers in the largest overlap in Mesas de Asta.",
+      "scope": {"spatial":"B first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","B1","B2","BAMS_1956-1957","BPNOA2022"]},
+      "evidence": [{"sourceId":"panel","locator":"B first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"B1","locator":"B first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"B2","locator":"B first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"BAMS_1956-1957","locator":"B first and comparison views","note":"National orthophoto or historic map","relation":"supports"},{"sourceId":"BPNOA2022","locator":"B first and comparison views","note":"National orthophoto or historic map","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["All five picked the long straight strip. It is also visible in the 1956–57 aerial. A second cluster follows the lobed field margin. Neither shape dates the fields."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "C",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "5 readers in the largest overlap in Loukkos · Lixus.",
+      "scope": {"spatial":"C first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","C1","C2","salt"]},
+      "evidence": [{"sourceId":"panel","locator":"C first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"C1","locator":"C first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"C2","locator":"C first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"salt","locator":"C first and comparison views","note":"Salt-pan rehabilitation","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["All five picked the same grid first. It is still visible on the second date. The earlier desk check located saltworks in this bend; the cells are not individually dated."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "D",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "5 readers in the largest overlap in Barbate.",
+      "scope": {"spatial":"D first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","D1","D2"]},
+      "evidence": [{"sourceId":"panel","locator":"D first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"D1","locator":"D first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"D2","locator":"D first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["All five picked the striped enclosure first. It is still present on the second date. The earlier aerials show that this layout replaced branching ground. Nobody picked the old reader’s fork."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "E",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "4 readers in the largest overlap in Tinto · Domingo Rubio.",
+      "scope": {"spatial":"E first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","E1","E2"]},
+      "evidence": [{"sourceId":"panel","locator":"E first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"E1","locator":"E first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"E2","locator":"E first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["Four picked the dark oval at the far right. The pale rim recurs; the 2022 aerial looks like a banked pond. Two noticed parts of the old creek, not a majority."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "F",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "3 readers in the largest overlap in Aiguillon, France.",
+      "scope": {"spatial":"F first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","F1","F2"]},
+      "evidence": [{"sourceId":"panel","locator":"F first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"F1","locator":"F first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"F2","locator":"F first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["Three boxes overlap on the elbow. A fourth reader described a tighter part of the same trace. The check date shows the bend with different exposure of the surrounding flat."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "G",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "5 readers in the largest overlap in Santander Bay, Spain.",
+      "scope": {"spatial":"G first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","G1","G2","GPNOA2023","pier"]},
+      "evidence": [{"sourceId":"panel","locator":"G first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"G1","locator":"G first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"G2","locator":"G first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"GPNOA2023","locator":"G first and comparison views","note":"National orthophoto or historic map","relation":"supports"},{"sourceId":"pier","locator":"G first and comparison views","note":"Punta de Elechas, southern bay study","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["All five marked this line first and suggested a wake. It recurs in August. A 2023 aerial and the local university identify the Elechas pier, in service since 1966."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "H",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "3 readers in the largest overlap in Seudre, France.",
+      "scope": {"spatial":"H first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","H1","H2","Hfr"]},
+      "evidence": [{"sourceId":"panel","locator":"H first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"H1","locator":"H first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"H2","locator":"H first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"Hfr","locator":"H first and comparison views","note":"National orthophoto or historic map","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["Three readers picked the eastern fan of strips and two picked another to its west. A finer aerial shows a widespread network of divided basins. The second image is partly masked."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "I",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "2 readers in the largest overlap in Vilaine estuary, France.",
+      "scope": {"spatial":"I first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","I1","I2"]},
+      "evidence": [{"sourceId":"panel","locator":"I first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"I1","locator":"I first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"I2","locator":"I first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["Only two readers marked the faint margin; three passed. A slanted line is partly visible on the check date, but the boundary of the wedge remains uncertain."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "J",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "5 readers in the largest overlap in Authie, France.",
+      "scope": {"spatial":"J first and comparison views","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","J1","J2","Jfr"]},
+      "evidence": [{"sourceId":"panel","locator":"J first and comparison views","note":"Five returns, register, permutations and score replay","relation":"supports"},{"sourceId":"J1","locator":"J first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"J2","locator":"J first and comparison views","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"Jfr","locator":"J first and comparison views","note":"National orthophoto or historic map","relation":"supports"}],
+      "counterEvidence": ["Geometric overlap is not an expert diagnosis."],
+      "alternatives": ["Five readers picked the bright green plot. Much of its interior is masked on the later date. A finer aerial shows a banked, pond-like enclosure. The cause of the colour remains open."],
+      "whatWouldChange": "Different first choices, independent mapping or dated records.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "line",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Elechas shore-to-terminal structure is documented in service from 1966 and the line recurs.",
+      "scope": {"spatial":"G, Punta de Elechas","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["G1","G2","GPNOA2023","pier"]},
+      "evidence": [{"sourceId":"G1","locator":"G, Punta de Elechas","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"G2","locator":"G, Punta de Elechas","note":"Sentinel-2 L2A, 10 m","relation":"supports"},{"sourceId":"GPNOA2023","locator":"G, Punta de Elechas","note":"National orthophoto or historic map","relation":"supports"},{"sourceId":"pier","locator":"G, Punta de Elechas","note":"Punta de Elechas, southern bay study","relation":"supports"}],
+      "counterEvidence": ["The RGB line alone could be a wake."],
+      "alternatives": ["Transient wake or display seam."],
+      "whatWouldChange": "A disagreement between the terminal and documented site.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."}
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Agreement locates the historical source of Atlantis.",
+      "scope": {"spatial":"Entire comparison","temporal":"Project records to 2026-12-17","population":"Five readers on ten windows","source":["panel","G1","C1","B1"]},
+      "evidence": [{"sourceId":"panel","locator":"Entire comparison","note":"Five returns, register, permutations and score replay","relation":"context"},{"sourceId":"G1","locator":"Entire comparison","note":"Sentinel-2 L2A, 10 m","relation":"context"},{"sourceId":"C1","locator":"Entire comparison","note":"Sentinel-2 L2A, 10 m","relation":"context"},{"sourceId":"B1","locator":"Entire comparison","note":"Sentinel-2 L2A, 10 m","relation":"context"}],
+      "counterEvidence": ["Compelling matches in controls and modern geometry."],
+      "alternatives": ["Conspicuity, shared visual priors and mixed historical settings."],
+      "whatWouldChange": "Independent dated settlement, loss and transmission.",
+      "unsearched": ["Wider reader population, withheld land-use histories and other regions."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":true,"controls":["Five drawn areas and stricter box overlap; coordinator aware of prior areas."],"stoppingRule":"All readings, comparison dates and bounded context checks."},
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive target windows.",
+        "implication": "No location probability."
+      },
+      "referenceClass": "Identified ancient settings",
+      "identityGates": [
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "age",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": ["Reader dependence, recognition, independent use histories and dates of construction."],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "source",
+        "state": "not-supported",
+        "evidenceClaimIds": ["identity"]
+      }
+    ]
+  }
+}

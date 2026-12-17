@@ -1,0 +1,386 @@
+{
+  "transcriptionSha256": "71419e98b7786572e01d72fcfaa18d7378a37c4eaa72c5b299b635e1a5cb10d3",
+  "source": "https://doi.org/10.3390/geosciences16110476",
+  "totals": {
+    "labRows": 46,
+    "numeric": 45,
+    "adjacentDated": 41,
+    "medianReversals": 22,
+    "disjointReversals": 20
+  },
+  "cores": {
+    "EP-I-1": {
+      "labRows": 0,
+      "numeric": 0,
+      "unusable": [],
+      "datedMaterials": {},
+      "adjacentDated": 0,
+      "medianReversals": 0,
+      "disjointReversals": 0,
+      "pairs": []
+    },
+    "EP-I-2": {
+      "labRows": 0,
+      "numeric": 0,
+      "unusable": [],
+      "datedMaterials": {},
+      "adjacentDated": 0,
+      "medianReversals": 0,
+      "disjointReversals": 0,
+      "pairs": []
+    },
+    "EP-I-3": {
+      "labRows": 1,
+      "numeric": 1,
+      "unusable": [],
+      "datedMaterials": {
+        "charcoal": 1
+      },
+      "adjacentDated": 0,
+      "medianReversals": 0,
+      "disjointReversals": 0,
+      "pairs": []
+    },
+    "EP-I-4": {
+      "labRows": 8,
+      "numeric": 8,
+      "unusable": [],
+      "datedMaterials": {
+        "charcoal": 2,
+        "bulk sediment": 6
+      },
+      "adjacentDated": 7,
+      "medianReversals": 4,
+      "disjointReversals": 3,
+      "pairs": [
+        {
+          "labsShallowDeep": [
+            "KIA-56962",
+            "KIA-56961"
+          ],
+          "medianReversalYr": 298,
+          "disjointReportedRanges": false,
+          "rangeGapYr": 0,
+          "conventionalDifferenceYr": 250,
+          "labOnlySigmaOfDifference": 105.95
+        },
+        {
+          "labsShallowDeep": [
+            "KIA-56961",
+            "KIA-56960"
+          ],
+          "medianReversalYr": 457,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 144,
+          "conventionalDifferenceYr": 358,
+          "labOnlySigmaOfDifference": 104.12
+        },
+        {
+          "labsShallowDeep": [
+            "KIA-57252",
+            "KIA-57253"
+          ],
+          "medianReversalYr": 697,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 434,
+          "conventionalDifferenceYr": 520,
+          "labOnlySigmaOfDifference": 60.21
+        },
+        {
+          "labsShallowDeep": [
+            "KIA-57253",
+            "KIA-57254"
+          ],
+          "medianReversalYr": 1496,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 1324,
+          "conventionalDifferenceYr": 1240,
+          "labOnlySigmaOfDifference": 56.57
+        }
+      ]
+    },
+    "EP-II-1": {
+      "labRows": 21,
+      "numeric": 20,
+      "unusable": [
+        "MAMS-77430"
+      ],
+      "datedMaterials": {
+        "bulk sediment": 20
+      },
+      "adjacentDated": 19,
+      "medianReversals": 9,
+      "disjointReversals": 9,
+      "pairs": [
+        {
+          "labsShallowDeep": [
+            "MAMS-73231",
+            "MAMS-73232"
+          ],
+          "medianReversalYr": 1117,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 977,
+          "conventionalDifferenceYr": 975,
+          "labOnlySigmaOfDifference": 24.04
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73232",
+            "MAMS-73234"
+          ],
+          "medianReversalYr": 511,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 400,
+          "conventionalDifferenceYr": 359,
+          "labOnlySigmaOfDifference": 23.35
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73236",
+            "MAMS-77427"
+          ],
+          "medianReversalYr": 1182,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 1082,
+          "conventionalDifferenceYr": 1030,
+          "labOnlySigmaOfDifference": 24.76
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73239",
+            "KIA-58863"
+          ],
+          "medianReversalYr": 545,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 194,
+          "conventionalDifferenceYr": 449,
+          "labOnlySigmaOfDifference": 32.76
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73246",
+            "KIA-58868"
+          ],
+          "medianReversalYr": 2499,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 2330,
+          "conventionalDifferenceYr": 2144,
+          "labOnlySigmaOfDifference": 43.01
+        },
+        {
+          "labsShallowDeep": [
+            "KIA-58868",
+            "MAMS-77432"
+          ],
+          "medianReversalYr": 1775,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 1581,
+          "conventionalDifferenceYr": 1337,
+          "labOnlySigmaOfDifference": 38.91
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-77432",
+            "MAMS-73249"
+          ],
+          "medianReversalYr": 154,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 25,
+          "conventionalDifferenceYr": 140,
+          "labOnlySigmaOfDifference": 24.04
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73252",
+            "MAMS-73253"
+          ],
+          "medianReversalYr": 302,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 160,
+          "conventionalDifferenceYr": 247,
+          "labOnlySigmaOfDifference": 24.76
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73254",
+            "KIA-58865"
+          ],
+          "medianReversalYr": 866,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 684,
+          "conventionalDifferenceYr": 637,
+          "labOnlySigmaOfDifference": 39.36
+        }
+      ]
+    },
+    "EP-II-2": {
+      "labRows": 16,
+      "numeric": 16,
+      "unusable": [],
+      "datedMaterials": {
+        "bulk sediment": 16
+      },
+      "adjacentDated": 15,
+      "medianReversals": 9,
+      "disjointReversals": 8,
+      "pairs": [
+        {
+          "labsShallowDeep": [
+            "KIA-58866",
+            "MAMS-73233"
+          ],
+          "medianReversalYr": 530,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 431,
+          "conventionalDifferenceYr": 422,
+          "labOnlySigmaOfDifference": 33.62
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73233",
+            "MAMS-73235"
+          ],
+          "medianReversalYr": 191,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 42,
+          "conventionalDifferenceYr": 197,
+          "labOnlySigmaOfDifference": 24.04
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73238",
+            "MAMS-73240"
+          ],
+          "medianReversalYr": 554,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 493,
+          "conventionalDifferenceYr": 481,
+          "labOnlySigmaOfDifference": 23.35
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73241",
+            "MAMS-77428"
+          ],
+          "medianReversalYr": 993,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 924,
+          "conventionalDifferenceYr": 808,
+          "labOnlySigmaOfDifference": 23.35
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73242",
+            "KIA-58867"
+          ],
+          "medianReversalYr": 918,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 758,
+          "conventionalDifferenceYr": 685,
+          "labOnlySigmaOfDifference": 35.51
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73243",
+            "MAMS-73245"
+          ],
+          "medianReversalYr": 675,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 531,
+          "conventionalDifferenceYr": 527,
+          "labOnlySigmaOfDifference": 25.46
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73245",
+            "MAMS-73247"
+          ],
+          "medianReversalYr": 953,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 848,
+          "conventionalDifferenceYr": 687,
+          "labOnlySigmaOfDifference": 24.76
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73248",
+            "MAMS-77431"
+          ],
+          "medianReversalYr": 2327,
+          "disjointReportedRanges": true,
+          "rangeGapYr": 2165,
+          "conventionalDifferenceYr": 1897,
+          "labOnlySigmaOfDifference": 26.87
+        },
+        {
+          "labsShallowDeep": [
+            "MAMS-73250",
+            "MAMS-73255"
+          ],
+          "medianReversalYr": 199,
+          "disjointReportedRanges": false,
+          "rangeGapYr": 0,
+          "conventionalDifferenceYr": 126,
+          "labOnlySigmaOfDifference": 26.17
+        }
+      ]
+    }
+  },
+  "proseChecks": {
+    "declaredDatingCount": 46,
+    "dateCountDifference": 1,
+    "unitDAndUnitEAnchorsFromSections3_4And4": [
+      {
+        "lab": "KIA-58864",
+        "medianCalBP": 2763,
+        "rangeCalBP": [
+          2848,
+          2730
+        ],
+        "inside1150BCE": false,
+        "olderBoundShortOf1150BCEYr": 251,
+        "olderBoundShortOfS1YoungEdgeYr": 292
+      },
+      {
+        "lab": "MAMS-73241",
+        "medianCalBP": 2771,
+        "rangeCalBP": [
+          2847,
+          2751
+        ],
+        "inside1150BCE": false,
+        "olderBoundShortOf1150BCEYr": 252,
+        "olderBoundShortOfS1YoungEdgeYr": 293
+      },
+      {
+        "lab": "MAMS-73249",
+        "medianCalBP": 2785,
+        "rangeCalBP": [
+          2849,
+          2757
+        ],
+        "inside1150BCE": false,
+        "olderBoundShortOf1150BCEYr": 250,
+        "olderBoundShortOfS1YoungEdgeYr": 291
+      }
+    ],
+    "allPrintedRangesIncluding1150BCE": {
+      "EP-I-1": [],
+      "EP-I-2": [],
+      "EP-I-3": [],
+      "EP-I-4": [
+        "KIA-56959"
+      ],
+      "EP-II-1": [],
+      "EP-II-2": []
+    },
+    "calendarConvention": "0 cal BP = 1950 CE, no calendar year zero; 1150 BCE = 3099 cal BP",
+    "contactCompare": "EP-II-1 19.80 and 20.12 m: check reported ages before assuming steady accumulation."
+  },
+  "limits": [
+    "All numeric rows, including those the authors interpret as outliers. This is not a fit to their selected model.",
+    "No cross-core ordering; no conversion of individual drill lengths to composite depths.",
+    "A reversal is not a test of statistical significance or proof of a specific process.",
+    "A bulk organic date is not a wave date. Regional non-synchronization cannot exclude a coastal event."
+  ]
+}

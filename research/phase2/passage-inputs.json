@@ -1,0 +1,278 @@
+{
+  "caseId": "passage-change",
+  "date": "2026-12-12",
+  "role": "Exploratory attribution and direction controls. Prior examples known. No change to sealed witness panels; no dating by phrase match. Local evaluation only; source terms apply.",
+  "onlineOnly": {"sam279":"https://epigraphy.packhum.org/text/344042","sam468":"https://inscriptions.packhum.org/text/344233","sam346":"https://inscriptions.packhum.org/text/254505","qualification":"No download of PHI HTML (HTTP 403 on direct download); readings inspected in rendered web results. BBAW IG XII 6.1 468 retrieved directly, not a second object."},
+  "files": {
+    "ig468.html": {"url":"https://telota.bbaw.de/ig/digitale-edition/inschrift/IG%20XII%206%2C%201%2C%20468","sha256":"cd2d7a50aa23655bcf4caa6e9cb4631f67ce9ba54404bb9458b2352f3f6f651c"},
+    "luraghi.pdf": {"url":"https://ora.ox.ac.uk/objects/uuid%3A4ef56c2b-805d-46d3-987f-73d03b643033/files/me82319c95f62d69975efc966399cbd2e","sha256":"ab3b527b1ec73392acf5581c22ff05ba81e949bfbdeed16905c170aea18244cc"},
+    "jhs.pdf": {"url":"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DB14D94CD6FE39C0E08622053C52DF0D/S0075426925000059a.pdf/egyptian_grain_to_athens_contexts_of_philochoros_328_f_119.pdf","sha256":"a00ab82ce7fb98288832bd2468cb71c6003162426f212004994eae978d8904a8"},
+    "louvre.html": {
+      "url": "https://collections.louvre.fr/ark:/53355/cl010279161",
+      "sha256": "e35243976900c000b39f39dba9c53395710afeb1242155f3780678f0b65b7340"
+    },
+    "attic.html": {
+      "url": "https://www.atticinscriptions.com/inscription/ClairmontPatriosNomos/20a",
+      "sha256": "90c6d78d220b75c3bbf75bec76220d732f7e166e501349e0375816ca77c58906"
+    },
+    "diod4.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/4B%2A.html",
+      "sha256": "8a019acb5053ee3478fca77ad96e85a2d7539fcbd65c0a4eb814b977898b5518"
+    },
+    "diod11.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/11D%2A.html",
+      "sha256": "95e6ec4901d07940633a640aaffef2f112e35afba84d92c991432b544a4bc1ef"
+    },
+    "ctesias.html": {
+      "url": "https://www.livius.org/sources/content/ctesias-overview-of-the-works/photius-excerpt-of-ctesias-persica",
+      "sha256": "ed9ee00ae6fc5c7110e8b1e16b0b110a40e95336b97ecc6cf3e15b8667af361f"
+    },
+    "schulten-1955-mqdq.html": {
+      "url": "https://open.unive.it/mqdq/testo/testo/ordinata/pf1445571",
+      "sha256": "4e3e7dcc524cfb8730a3dea844a70d647c3839b5d108913569d33030370f5c90"
+    },
+    "pseudo-scymnus-muller-first1k.xml": {
+      "url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0068/tlg001/tlg0068.tlg001.1st1K-grc1.xml",
+      "sha256": "255a412505a5d0a0f5ee8f44e03408fbefae721039ea2d76e262e7b69151b221"
+    },
+    "holder-1887.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Carmina%3B_%28IA_carmina00avie%29.pdf",
+      "sha256": "5eb84546ba02a9f16ae892531e0425e7a763d512a65074c9e48b7cc52d5ab6eb"
+    },
+    "guillaumin-trieste-bitstream.pdf": {
+      "url": "https://www.openstarts.units.it/server/api/core/bitstreams/3e873162-b192-4722-affc-23f1c115f19e/content",
+      "sha256": "8c1854fb8ab63335f330e9e5fffe3ee9a99b5f1e010f9e72107be97382069b4b"
+    },
+    "defaux-edition-topoi.pdf": {
+      "url": "https://www.edition-topoi.org/download_pdf/bsa_051_00.pdf",
+      "sha256": "2049718e8d6f4ef514e6986868480fd8b25c0168640f5262104ef75d133ad723"
+    },
+    "heiberg-almagest.pdf": {
+      "url": "https://www.wilbourhall.org/pdfs/heibergalmagestcomplete.pdf",
+      "sha256": "b5115c91265e7997236d54bb6e421eff6308ef3639681e4a6ab6bcfc37a1c32b"
+    },
+    "princeps-1488.pdf": {
+      "url": "https://archive.org/details/hiccodexauieniic00avie",
+      "sha256": "62dee5b629851810c1bf1d55de67ef975005a4485bcf28bb889791a9f6eb7c42"
+    },
+    "desamparados-bop-inicial-2002.pdf": {
+      "url": "https://www.bopcadiz.es/.boletines_pdf/2002/10_octubre/BOP240_16-10-02.pdf",
+      "sha256": "c0960459367f1b15a6465fad200ee9af585765fa6cbf2c18ec6d41be55fe7c58"
+    },
+    "desamparados-bop-definitiva-2003.pdf": {
+      "url": "https://www.bopcadiz.es/.boletines_pdf/2003/02_febrero/BOP027_03-02-03.pdf",
+      "sha256": "68ec6809cf270ff946d7293a04c8261396904f7b330c465b72db4130459d8e2b"
+    }
+  },
+  "greek": {
+    "tlg0003.tlg001": {
+      "1.109.4": [
+        "προσωπιτιδα την νησον",
+        "ξηρανασ την διωρυχα",
+        "τα πολλα ηπειρον",
+        "ειλε την νησον πεζη"
+      ],
+      "1.110.1": [
+        "ολιγοι απο πολλων",
+        "οι δε πλειστοι απωλοντο"
+      ],
+      "1.110.4": [
+        "πεντηκοντα τριηρεισ",
+        "μενδησιον"
+      ],
+      "2.32.1": [
+        "αταλαντη",
+        "νησοσ ερημη"
+      ],
+      "2.100.3": [
+        "γορτυνιαν δε και αταλαντην"
+      ],
+      "3.89.2": [
+        "εν οροβιαισ",
+        "θαλασσα νυν εστι προτερον ουσα γη"
+      ],
+      "3.89.3": [
+        "αταλαντην",
+        "φρουριου",
+        "την ετεραν κατεαξεν"
+      ],
+      "3.112.8": [
+        "αμπρακιωται",
+        "ολιγοι απο πολλων"
+      ],
+      "5.18.7": [
+        "αποδοντων",
+        "κυθηρα",
+        "αταλαντην"
+      ],
+      "7.59.3": [
+        "εκληον",
+        "λιμενα",
+        "τριηρεσι"
+      ],
+      "7.69.4": [
+        "παραλειφθεντα διεκπλουν"
+      ],
+      "7.70.2": [
+        "λυειν τασ κλησεισ"
+      ],
+      "7.87.6": [
+        "ολιγοι απο πολλων",
+        "σικελιαν"
+      ]
+    },
+    "tlg0006.tlg005": {
+      "742": [
+        "εσπεριδων"
+      ],
+      "745": [
+        "ναυταισ ουκεθ οδον νεμει"
+      ],
+      "746": [
+        "τερμονα"
+      ],
+      "747": [
+        "ατλασ"
+      ]
+    },
+    "tlg0012.tlg002": {
+      "13.158": [
+        "μεγα δε σφιν οροσ"
+      ],
+      "13.163": [
+        "λααν εθηκε"
+      ],
+      "13.180": [
+        "πομπησ μεν παυσασθε"
+      ],
+      "13.183": [
+        "μηδ ημιν",
+        "οροσ"
+      ]
+    },
+    "tlg0033.tlg002": {
+      "4.209": [
+        "πετραν"
+      ],
+      "4.210": [
+        "τελευταν"
+      ],
+      "4.211": [
+        "πλοοσ"
+      ]
+    },
+    "tlg0033.tlg003": {
+      "3.20": [
+        "ουκετι προσω"
+      ],
+      "3.21": [
+        "αβαταν αλα"
+      ],
+      "3.24": [
+        "εξερευνασε τεναγεων"
+      ],
+      "4.69": [
+        "γαδειρων",
+        "ου περατον"
+      ],
+      "4.71": [
+        "απορα γαρ λογον"
+      ]
+    },
+    "tlg0016.tlg001": {
+      "2.11.4": [
+        "εκχωσθηναι"
+      ],
+      "2.41.5": [
+        "προσωπιτιδι νησω",
+        "αλλαι πολιεσ"
+      ],
+      "2.165.1": [
+        "σαιτησ",
+        "προσωπιτισ"
+      ],
+      "3.160.2": [
+        "μεγαβυζοσ οσ εν αιγυπτω"
+      ],
+      "4.152.2": [
+        "στηλασ διεκπερησαντεσ",
+        "ταρτησσον"
+      ],
+      "7.129.4": [
+        "ποσειδεωνα",
+        "σεισμου εργον"
+      ],
+      "7.130.2": [
+        "χωματι",
+        "παρατρεψαντα",
+        "υποβρυχα"
+      ]
+    },
+    "tlg0059.tlg028": {
+      "241e": [
+        "εισ αιγυπτον πλευσαντεσ",
+        "βασιλεα εποιησαν δεισαντα"
+      ],
+      "242e": [
+        "αμφι σικελιαν"
+      ],
+      "243a": [
+        "πλειστα τροπαια"
+      ]
+    },
+    "tlg0059.tlg031": {
+      "24e": [
+        "τοτε γαρ πορευσιμον"
+      ],
+      "25b": [
+        "λιβυησ",
+        "αιγυπτον"
+      ],
+      "25c": [
+        "υστερω δε χρονω",
+        "σεισμων"
+      ],
+      "25d": [
+        "μαχιμον παν",
+        "δυσα",
+        "αδιερευνητον",
+        "πηλου",
+        "ιζομενη"
+      ]
+    },
+    "tlg0059.tlg032": {
+      "108e": [
+        "σεισμων δυσαν απορον πηλον"
+      ],
+      "109a": [
+        "μηκετι πορευεσθαι"
+      ]
+    }
+  },
+  "strabo": {
+    "1.3.4": [
+      "στρατωνοσ",
+      "κατα στηλασ εκραγηναι πορον"
+    ],
+    "1.3.20": [
+      "πλωτασ τασ οδουσ",
+      "λεγουσι δε και",
+      "αταλαντησ",
+      "διαπλουν δεξασθαι"
+    ],
+    "3.4.6": [
+      "ημεροσκοπειον",
+      "σερτωριοσ"
+    ]
+  },
+  "probes": {
+    "few": "ολιγοι απο πολλων",
+    "reverse": "πολλοι απο ολιγων",
+    "denial": "ναυταισ ουκεθ οδον",
+    "passage": "μηκετι πορευεσθαι",
+    "mud": "απορον πηλον",
+    "island": "αταλαντη",
+    "anchored": "ουκετι προσω"
+  },
+  "limits": "Normalized exact tokens; not lemmatization. Keep Latin printed line labels and plot order separate. An edition or retelling is not an acquisition. The mapped place for the development is not a geological measurement."
+}

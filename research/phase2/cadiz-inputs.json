@@ -1,0 +1,143 @@
+{
+  "caseId": "cadiz-inner-crossing",
+  "date": "2026-12-12",
+  "designSHA256": "6a295b5394b6e9454ec18baa604a9a3a8ff31d5490eb3f9b51ea38bb4c38625e",
+  "fields": [
+    "CAD",
+    "place",
+    "RAMPAS pages",
+    "map A surface cm",
+    "map B surface cm",
+    "last listed interval end cm below ground",
+    "terminal assessment",
+    "reported contact or trace cm below ground if calculable",
+    "note"
+  ],
+  "rows": [
+    [601,"Candelaria","357–358",580,400,530,"open",null,"Beach sands with shells from 390 to 440; coarser material below."],
+    [602,"Cañamaque","358",560,400,400,"open",null,"Shelly sands to end; proposed divide west of sounding."],
+    [603,"Pastora 9","359–360",380,250,700,"open",null,"Already about 2 m below street; losses 240–260 and 590–600. Worn Punic sherd at 270."],
+    [604,"Palma / Cristo de la Misericordia","360–361",460,380,480,"near?",null,"Possible nearby substrate only. Archaic-looking material lies above later Punic."],
+    [605,"Cruz Verde","361–362",560,400,700,"open",null,"About half recovery lost at depth. Indeterminate rolled 5 mm sherd at 620."],
+    [606,"Market northeast","362",600,570,620,"trace",620,"Refusal with traces of geological material. Losses 400–420 and 520–570. Two Punic-looking pieces from one vessel at 600."],
+    [607,"San Juan de Dios / Soto","363",520,380,500,"resistance?",null,"Difficult extraction; bottom substrate questioned."],
+    [608,"Carranza / Obelisco","363–364",450,290,390,"reported",390,"Hard contact at 390. Advanced almost to 400."],
+    [609,"Carranza / Colón","364",460,300,330,"rock?",null,"Sandstone at 320–330; status as substrate questioned."],
+    [610,"San Juan de Dios / Plocia","364–365",430,320,300,"reported",300,"Sandstone at 290–300, geological substrate beneath."],
+    [611,"Carranza / Rubio y Díaz","365",530,380,600,"open",null,"Recovery lost in terminal half metre; no confirmed floor."],
+    [612,"Marqués de Cádiz / Flamenco","365",null,620,120,"hard",100,"Weathered substrate starts at 40; hard local calcarenite at 100."],
+    [613,"Cathedral northeast","365–367",640,540,850,"resistance?",null,"Typed early sherd at 700. Lost 800–850. Refusal interpreted as rock."],
+    [614,"Flores east","367",700,600,150,"hard",130,"Weathered crust 90–130; hard local rock from 130."],
+    [615,"Market east midpoint","367–368",600,530,560,"hard",550,"Punic-Roman ceramic at 420. Hard local calcarenite 550–560."],
+    [616,"Arbolí / San Juan","368–369",650,540,600,"open",null,"A explicitly uncertain. Campanian A and Punic-Roman material; no rock described."],
+    [617,"Palma / San Félix","369",480,380,300,"beyond",null,"Rock reported beyond 300 at refusal. Rolled undated sherd at 250."],
+    [618,"San Agustín","369–370",550,380,500,"open",null,"450–500 inferred gravel after core loss."],
+    [619,"Mendizábal","370–371",540,370,500,"open",null,"Gravel then sand to 500. Rolled indeterminate pottery at 340 and 430."]
+  ],
+  "highWaterScenarioCm": 217,
+  "modernTidalStaffMm": {
+    "local": 3668,
+    "alicante": 3932,
+    "chart": 5595,
+    "gauge": 5724
+  },
+  "surveyLocations": "Proxy centres per cadiz-design, not surveyed collars. Geotechnical measurements at other sites not joined.",
+  "coverage": "Public desk reanalysis, no field access. IGN CC BY 4.0 scne.es for digital products. Original texts for verification only, rights remain with publishers. Source directory sources/cache/open-data/gades.",
+  "files": {
+    "dates.png": {"url":"https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.MosaicElement&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=1500&HEIGHT=700&FORMAT=image/png","sha256":"59be6f24b7078c31ee82d6c440bfc4f3ee87aeeef140111657f09c8b510e0101"},
+    "flight.txt": {"url":"https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=OI.MosaicElement&QUERY_LAYERS=OI.MosaicElement&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/png&INFO_FORMAT=text/plain&I=1747&J=671","sha256":"0652d83a52ab84bba106745ec4b9185a6f226624581e9b84587c4cc3211bc753"},
+    "cadiz5.tif": {
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(203850,205350)&SUBSET=y(4047470,4048170)&FORMAT=image/tiff",
+      "sha256": "6fd29d46ec89843b8cfc1e3b255c7c82af633f4a6bf06f40693423a30b8f0052"
+    },
+    "cadiz.jpg": {
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/jpeg",
+      "sha256": "1be6547824bc44203dc2b6e6f53eb2b6ec10463c95fc1270052496e3be783a1f"
+    },
+    "cadizbase.png": {
+      "url": "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/png",
+      "sha256": "ae4c58bb64c071774c9244eb73a2e49b6ce30f33133af25579f2c28016dcb1cd"
+    },
+    "cadiz1911.jpg": {
+      "url": "https://www.ign.es/web/BibliotecaIGN/31-B-19_01.jpg",
+      "sha256": "d18fd2c2c0f564b82abedef124a59c85289be3b55c2b3fa4dfeef18983525cc0"
+    },
+    "mdt.xml": {
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCapabilities",
+      "sha256": "30c95575991611cd15924369d2a3ad5066aa9a81ff68f8e549c71bdc6c638d3f"
+    },
+    "pnoa.xml": {
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+      "sha256": "907f75b17d07c1ddc6f2dfcf2a04efa7c66de4b1ea7e46e0c2524a9dfdebad52"
+    },
+    "base.xml": {
+      "url": "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
+      "sha256": "0d224bacf638301cac2cea89346a40334bff63dab79a848a1aa23ac41ce85c8a"
+    },
+    "mdt5.xml": {
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=DescribeCoverage&COVERAGEID=Elevacion25830_5",
+      "sha256": "da3b2638ecceb52eeb837fc5d020e6573489fdfb2ce0435872e34e1f5876421a"
+    },
+    "arteaga2004.pdf": {
+      "url": "https://www.marum.de/Binaries/Binary3361/arteaga-et-al-MM-2004.pdf",
+      "sha256": "6b77a6b13c1cc894fb42f83648b88382bea75e903f255c908784030e09b7c220"
+    },
+    "relative.pdf": {
+      "url": "https://www.vliz.be/imisdocs/publications/408890.pdf",
+      "sha256": "f66e53e54c33e677ed58013428a82b778dd83f4c66b1ec74a77f0c565191627b"
+    },
+    "tide.pdf": {
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/Mareografos/Cadiz0.pdf",
+      "sha256": "5d25857c73072c1bc538cdeb1d3da203665fd11476bbba6737737556ec58f8c8"
+    },
+    "igmem.pdf": {
+      "url": "https://info.igme.es/cartografiadigital/datos/geotecnico25/datos/dCadiz_GT25/MemoriaCadiz_GT25/MemoriaCadiz_GT25.pdf",
+      "sha256": "67e107f033cefddd7fcc382ff0847ae544b39a4753e9dbf15211e49c94dac6ec"
+    },
+    "ramirez.pdf": {
+      "url": "https://cadizilustrada.wordpress.com/wp-content/uploads/2011/04/asentamientofenicio.pdf",
+      "sha256": "c387d4c989b8a694f5192a9b7af8b531a62a708cde543f8b3debc2c74bfd05fa"
+    },
+    "lopez-2024-tarteso.pdf": {
+      "url": "https://www.archaeopress.com/Archaeopress/download/9781803277400",
+      "sha256": "89e6e69071cbad82b26439b5ac84058cb2d7e3aa0c6b4462ca73ad4d30016527"
+    },
+    "nueva-gadeira-2025.pdf": {
+      "url": "https://rodin.uca.es/bitstream/handle/10498/39137/A4--CATALOGO2-NG_FINAL.pdf?isAllowed=y&sequence=1",
+      "sha256": "5f883bdbf4036581b6c356ff8cbff33b7996348347307a5d2ad2169ba37397c5"
+    },
+    "llave-1999.pdf": {
+      "url": "https://repositorio.iaph.es/bitstream/11532/328298/1/1999_Llave_et-al_Geogaceta_26_Art11.pdf",
+      "sha256": "fa714fdc72e1b8d3a478d4287ce24b849282ce79ba76d044fb35879f0ebb14ad"
+    },
+    "libertad-1998.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/16785/1/AAA_1998_008_herrerolapaz_libertad2y3_cadiz.pdf",
+      "sha256": "c63fcd2517ad22fd75a8f1727b5dc47ba9aef84af108542b1603cae6a7e3aa5b"
+    },
+    "mercado-bernal-2012.pdf": {
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2012.pdf",
+      "sha256": "20724594d0ae16c4e9e2b59513c4f9687d43b130ccee6bfeb46793fd7b02c6a6"
+    },
+    "sanjuan-2010.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/5858",
+      "sha256": "1fd0f733ca8d8c3043f7bc3f8a31bee593f9d61375fdf9405aad919726ed2b76"
+    },
+    "desamparados-osorio-2009.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/5228",
+      "sha256": "5feddfbb5567d41b91fa09d8cd9c8a25167c32e1cd436963c8e2a01914a31136"
+    },
+    "arteaga-2001-rampas.pdf": {
+      "sha256": "1e17949a0e56a52feadd7dc88527422e80f43ee6412a0da674ce06273d28d9ea",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1"
+    },
+    "saez-2025.pdf": {
+      "sha256": "3f865e55fc7d5a755385b6463cd9386460d596848d654eb741ab61e049f8e527",
+      "url": "https://repositorio.iaph.es/bitstream/11532/380592/3/Templo%20Melaqr.%20Lucentum_44_%20SaezRam.2025.pdf"
+    },
+    "res2021.pdf": {
+      "sha256": "b23c84b6969a99b64e976036d7258f9aac0cbdcca3b6859ee377c7e3f118848f",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/25695/2021_653.pdf?isAllowed=y&sequence=1"
+    }
+  },
+  "desamparados": "https://www.academia.edu/38711080/EL_SEGUNDO_PUENTE_ROMANO_DE_C%C3%81DIZ"
+}

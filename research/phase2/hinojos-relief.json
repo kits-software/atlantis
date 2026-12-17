@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-12",
+  "protocolSha256": "42a4583777170a6c8d687664df9b4505866ca6bd35cccc24f0e3269286239e49",
+  "ed50GridSha256": "61896f5d74bdc7c1d5850839ae743b08e19f9a627e8febb4ac93353ded835961",
+  "quality": {
+    "attribution": "IGN MDT05 first coverage, PNOA LiDAR, CC BY 4.0 scne.es",
+    "catalogue": "https://www.idee.es/csw-codsi-idee/srv/api/records/spaignMDT05",
+    "wcs": {
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(197200,200200)&SUBSET=y(4094000,4097000)&FORMAT=image/tiff",
+      "sha256": "c32dc3f30b7a46144f2aee8cad001e34f5de4f58e7be1db19817c473f55bb464",
+      "epsg": 25830,
+      "shape": [
+        600,
+        600
+      ],
+      "origin": [
+        197200.0,
+        4097000.0
+      ],
+      "type": "Int16",
+      "nodata": null,
+      "histogram": {
+        "1": 326198,
+        "2": 33802
+      }
+    },
+    "api": {
+      "url": "https://api-coverages.idee.es/collections/EL.ElevationGridCoverage_25830_5_PB/coverage?f=COG&subset=x(197450:199950),y(4094200:4096700)",
+      "sha256": "65099ad90d978558f602c62c235872fcd435ba5b14fa8e6c39d435318288b900",
+      "epsg": 3042,
+      "shape": [
+        501,
+        501
+      ],
+      "origin": [
+        197449.39916010736,
+        4096700.070495259
+      ],
+      "type": "Float32",
+      "nodata": -32767,
+      "finite": 250000,
+      "masked": 1001,
+      "fractional": 41505,
+      "exactlyOneOrTwo": 208495,
+      "nearestWcsDistanceM": 0.605,
+      "roundedEqualToNearestWcs": 250000
+    },
+    "independentAcquisitionCount": 1,
+    "interpretation": "Broad relief only. Whole-metre WCS and many exact integer plateaus in the API. Agreement after rounding does not prove which processing produced the fractions. Neither establishes local 30 cm vertical accuracy."
+  },
+  "geometry": {
+    "models": {
+      "WGS84": {
+        "authorSeparationM": 207.44,
+        "modelledBoxWidthHeightM": [
+          396.12,
+          370.19
+        ],
+        "updatedInsideBox": true
+      },
+      "ED50": {
+        "authorSeparationM": 207.45,
+        "modelledBoxWidthHeightM": [
+          396.15,
+          370.19
+        ],
+        "updatedInsideBox": true
+      }
+    },
+    "halfDiagonalM": 134.63,
+    "s1SeparationM": {
+      "WGS84_2008_WGS84_2018": 190.6,
+      "WGS84_2008_ED50_2018": 53.0,
+      "ED50_2008_WGS84_2018": 372.1,
+      "ED50_2008_ED50_2018": 190.6
+    },
+    "secondOutline": {
+      "basis": "Exploratory: 500 m from 2004 nominal only. Compass sector, not a measured bearing or uncertainty bound.",
+      "bearingsTrueDegrees": [
+        202.5,
+        210,
+        225,
+        240,
+        247.5
+      ],
+      "coreToAlternateCenterM": {
+        "WGS84_claim_WGS84_S2": [
+          320.0,
+          261.6,
+          144.1,
+          50.5,
+          70.5
+        ],
+        "WGS84_claim_ED50_S2": [
+          343.5,
+          278.6,
+          161.3,
+          126.1,
+          163.4
+        ],
+        "ED50_claim_WGS84_S2": [
+          386.0,
+          348.5,
+          278.7,
+          226.7,
+          213.1
+        ],
+        "ED50_claim_ED50_S2": [
+          320.0,
+          261.6,
+          144.1,
+          50.5,
+          70.5
+        ]
+      },
+      "anyRotationEdgeRadiiM": [
+        120,
+        184.39
+      ],
+      "limit": "Only describes possible proximity under the assumed second footprint. Neither bearing nor rotation is known."
+    },
+    "distanceSchema": [
+      "claimDatum",
+      "coreDatum",
+      "core",
+      "mTo2004",
+      "mTo2011",
+      "mToBox",
+      "possibleAt2004",
+      "possibleAt2011",
+      "possibleAnywhereInBox"
+    ],
+    "distances": [
+      [
+        "WGS84",
+        "WGS84",
+        "S1_2008",
+        392.9,
+        193.1,
+        148.5,
+        false,
+        false,
+        false
+      ],
+      [
+        "WGS84",
+        "WGS84",
+        "S1_2018",
+        447.2,
+        304.8,
+        186.7,
+        false,
+        false,
+        false
+      ],
+      [
+        "WGS84",
+        "WGS84",
+        "S2_2008",
+        451.2,
+        341.0,
+        200.5,
+        false,
+        false,
+        false
+      ],
+      [
+        "WGS84",
+        "ED50",
+        "S1_2008",
+        469.5,
+        269.8,
+        269.3,
+        false,
+        false,
+        false
+      ],
+      [
+        "WGS84",
+        "ED50",
+        "S1_2018",
+        445.1,
+        246.1,
+        192.9,
+        false,
+        false,
+        false
+      ],
+      [
+        "WGS84",
+        "ED50",
+        "S2_2008",
+        627.8,
+        525.8,
+        361.9,
+        false,
+        false,
+        false
+      ],
+      [
+        "ED50",
+        "WGS84",
+        "S1_2008",
+        396.2,
+        265.3,
+        143.2,
+        false,
+        false,
+        false
+      ],
+      [
+        "ED50",
+        "WGS84",
+        "S1_2018",
+        520.0,
+        440.3,
+        313.8,
+        false,
+        false,
+        false
+      ],
+      [
+        "ED50",
+        "WGS84",
+        "S2_2008",
+        285.6,
+        157.5,
+        77.3,
+        false,
+        false,
+        true
+      ],
+      [
+        "ED50",
+        "ED50",
+        "S1_2008",
+        392.9,
+        193.1,
+        148.5,
+        false,
+        false,
+        false
+      ],
+      [
+        "ED50",
+        "ED50",
+        "S1_2018",
+        447.2,
+        304.8,
+        186.7,
+        false,
+        false,
+        false
+      ],
+      [
+        "ED50",
+        "ED50",
+        "S2_2008",
+        451.2,
+        341.1,
+        200.5,
+        false,
+        false,
+        false
+      ]
+    ],
+    "limit": "Euclidean projected metres using axis-normalized EPSG:25830. Half-diagonal permits any rotation. True means geometric possibility only. Assumes fixed printed core coordinates. The publication does not define the meaning or distribution of its plus/minus notation."
+  },
+  "units": "Heights and contrasts in m, grid E/N in m. Angles counterclockwise from grid east. Side order +long, -long, +short, -short. n: finite interior then four side-strip counts.",
+  "tests": {
+    "api": {
+      "WGS84": {
+        "2004": {
+          "xy": [
+            198795.216,
+            4095445.459
+          ],
+          "screen": {
+            "angle": 0,
+            "interior": 1.2921994924545288,
+            "sideContrasts": [
+              -0.0640026330947876,
+              0.29219329357147217,
+              0.003956437110900879,
+              0.2921994924545288
+            ],
+            "weakest": -0.0640026330947876,
+            "strongest": 0.2921994924545288,
+            "pooled": 0.22289997339248657,
+            "n": [
+              1008,
+              192,
+              192,
+              336,
+              336
+            ],
+            "validAngles": 18,
+            "maxPooled": 0.2577124834060669,
+            "maxSingleSide": 0.3794962167739868,
+            "anglesAtThreshold": 0
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 432,
+            "minAnglesPerUsable": 18,
+            "anyAngleAtThreshold": 3,
+            "bestWeakest": 0.4657115936279297,
+            "bestPooled": 0.9118313789367676,
+            "atLeastFixedWeakest": 23
+          }
+        },
+        "2011": {
+          "xy": [
+            198599.477,
+            4095514.154
+          ],
+          "screen": {
+            "angle": 10,
+            "interior": 1.9937671422958374,
+            "sideContrasts": [
+              0.9738102555274963,
+              0.9937671422958374,
+              0.9937671422958374,
+              0.9937671422958374
+            ],
+            "weakest": 0.9738102555274963,
+            "strongest": 0.9937671422958374,
+            "pooled": 0.9937671422958374,
+            "n": [
+              1008,
+              190,
+              191,
+              338,
+              337
+            ],
+            "validAngles": 18,
+            "maxPooled": 0.9983575344085693,
+            "maxSingleSide": 0.9983575344085693,
+            "anglesAtThreshold": 11
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 432,
+            "minAnglesPerUsable": 18,
+            "anyAngleAtThreshold": 0,
+            "bestWeakest": 0.0,
+            "bestPooled": 0.02470308542251587,
+            "atLeastFixedWeakest": 0
+          }
+        },
+        "box": {
+          "attempted": 221,
+          "usable": 221,
+          "anglesMeasured": 3978,
+          "minAnglesPerUsable": 18,
+          "anyAngleAtThreshold": 14,
+          "bestWeakest": 0.9782864451408386,
+          "bestPooled": 0.9994500875473022
+        }
+      },
+      "ED50": {
+        "2004": {
+          "xy": [
+            198669.577,
+            4095309.364
+          ],
+          "screen": {
+            "angle": 50,
+            "interior": 1.0,
+            "sideContrasts": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weakest": 0.0,
+            "strongest": 0.0,
+            "pooled": 0.0,
+            "n": [
+              1008,
+              191,
+              192,
+              336,
+              336
+            ],
+            "validAngles": 18,
+            "maxPooled": 0.0,
+            "maxSingleSide": 0.0,
+            "anglesAtThreshold": 0
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 432,
+            "minAnglesPerUsable": 18,
+            "anyAngleAtThreshold": 0,
+            "bestWeakest": 0.21343886852264404,
+            "bestPooled": 0.9054683446884155,
+            "atLeastFixedWeakest": 20
+          }
+        },
+        "2011": {
+          "xy": [
+            198473.83,
+            4095378.062
+          ],
+          "screen": {
+            "angle": 0,
+            "interior": 1.0,
+            "sideContrasts": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weakest": 0.0,
+            "strongest": 0.0,
+            "pooled": 0.0,
+            "n": [
+              1008,
+              192,
+              192,
+              336,
+              336
+            ],
+            "validAngles": 18,
+            "maxPooled": 0.0,
+            "maxSingleSide": 0.0,
+            "anglesAtThreshold": 0
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 357,
+            "minAnglesPerUsable": 3,
+            "anyAngleAtThreshold": 0,
+            "bestWeakest": 0.29322564601898193,
+            "bestPooled": 0.36362695693969727,
+            "atLeastFixedWeakest": 20
+          }
+        },
+        "box": {
+          "attempted": 221,
+          "usable": 221,
+          "anglesMeasured": 3978,
+          "minAnglesPerUsable": 18,
+          "anyAngleAtThreshold": 12,
+          "bestWeakest": 0.9982765913009644,
+          "bestPooled": 0.9994500875473022
+        }
+      }
+    },
+    "wcs": {
+      "WGS84": {
+        "2004": {
+          "xy": [
+            198795.216,
+            4095445.459
+          ],
+          "screen": {
+            "angle": 0,
+            "interior": 1.0,
+            "sideContrasts": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weakest": 0.0,
+            "strongest": 0.0,
+            "pooled": 0.0,
+            "n": [
+              1008,
+              192,
+              192,
+              336,
+              336
+            ],
+            "validAngles": 18,
+            "maxPooled": 0.0,
+            "maxSingleSide": 0.0,
+            "anglesAtThreshold": 0
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 432,
+            "minAnglesPerUsable": 18,
+            "anyAngleAtThreshold": 1,
+            "bestWeakest": 1.0,
+            "bestPooled": 1.0,
+            "atLeastFixedWeakest": 23
+          }
+        },
+        "2011": {
+          "xy": [
+            198599.477,
+            4095514.154
+          ],
+          "screen": {
+            "angle": 0,
+            "interior": 2.0,
+            "sideContrasts": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "weakest": 1.0,
+            "strongest": 1.0,
+            "pooled": 1.0,
+            "n": [
+              1008,
+              192,
+              192,
+              336,
+              336
+            ],
+            "validAngles": 18,
+            "maxPooled": 1.0,
+            "maxSingleSide": 1.0,
+            "anglesAtThreshold": 10
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 432,
+            "minAnglesPerUsable": 18,
+            "anyAngleAtThreshold": 0,
+            "bestWeakest": 0.0,
+            "bestPooled": 0.0,
+            "atLeastFixedWeakest": 0
+          }
+        },
+        "box": {
+          "attempted": 221,
+          "usable": 221,
+          "anglesMeasured": 3978,
+          "minAnglesPerUsable": 18,
+          "anyAngleAtThreshold": 35,
+          "bestWeakest": 1.0,
+          "bestPooled": 1.0
+        }
+      },
+      "ED50": {
+        "2004": {
+          "xy": [
+            198669.577,
+            4095309.364
+          ],
+          "screen": {
+            "angle": 0,
+            "interior": 1.0,
+            "sideContrasts": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weakest": 0.0,
+            "strongest": 0.0,
+            "pooled": 0.0,
+            "n": [
+              1008,
+              192,
+              192,
+              336,
+              336
+            ],
+            "validAngles": 18,
+            "maxPooled": 0.0,
+            "maxSingleSide": 0.0,
+            "anglesAtThreshold": 0
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 432,
+            "minAnglesPerUsable": 18,
+            "anyAngleAtThreshold": 0,
+            "bestWeakest": 0.0,
+            "bestPooled": 1.0,
+            "atLeastFixedWeakest": 23
+          }
+        },
+        "2011": {
+          "xy": [
+            198473.83,
+            4095378.062
+          ],
+          "screen": {
+            "angle": 0,
+            "interior": 1.0,
+            "sideContrasts": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weakest": 0.0,
+            "strongest": 0.0,
+            "pooled": 0.0,
+            "n": [
+              1008,
+              192,
+              192,
+              336,
+              336
+            ],
+            "validAngles": 18,
+            "maxPooled": 0.0,
+            "maxSingleSide": 0.0,
+            "anglesAtThreshold": 0
+          },
+          "controls": {
+            "attempted": 24,
+            "usable": 24,
+            "anglesMeasured": 432,
+            "minAnglesPerUsable": 18,
+            "anyAngleAtThreshold": 0,
+            "bestWeakest": 0.0,
+            "bestPooled": 0.0,
+            "atLeastFixedWeakest": 22
+          }
+        },
+        "box": {
+          "attempted": 221,
+          "usable": 221,
+          "anglesMeasured": 3978,
+          "minAnglesPerUsable": 18,
+          "anyAngleAtThreshold": 20,
+          "bestWeakest": 1.0,
+          "bestPooled": 1.0
+        }
+      }
+    }
+  },
+  "boundary": "Both products share first-coverage terrain lineage. Threshold counts are numerical diagnostics, not sub-metre validation. No archaeological identity or age is inferred."
+}

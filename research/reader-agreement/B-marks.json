@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "title": "B   /   Mesas de Asta",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "B-first",
+    "provider": "Copernicus via Earth Search",
+    "product": "Sentinel-2 C1",
+    "sensor": "MSI",
+    "acquiredAt": "2025-05-22",
+    "resolution": "10 m",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+    "publicLocator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "Grid north",
+    "locationLabel": "Mesas de Asta · EPSG:32629",
+    "processing": [
+      "L2A RGB fixed stretch; grey = excluded. Median boxes show location agreement, not features."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "rectangle",
+      "points": [
+        [
+          42,
+          149
+        ],
+        [
+          242,
+          187
+        ]
+      ],
+      "label": "5 of 5 readers",
+      "observation": "A long, nearly straight greenish strip has parallel sides and a blunt western end amid brown fields.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#ffdd60"
+    },
+    {
+      "id": "2",
+      "kind": "rectangle",
+      "points": [
+        [
+          236,
+          179
+        ],
+        [
+          292,
+          252
+        ]
+      ],
+      "label": "4 of 5 readers",
+      "observation": "A brown lobe has a dark sinuous rim and a pale apron; its southern edge doubles back in several small hooks.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#54e2fa"
+    }
+  ]
+}

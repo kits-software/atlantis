@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0.0",
+  "auditId": "spartel-rc2911-summit-catalogue-audit-2026-08-23",
+  "asOf": "2026-08-23",
+  "status": "supported_current_catalogue_no_summit_points_access_gated",
+  "claimBoundary": "This audit establishes that the current NCEI RC2911 measurement catalogue returns zero trackline points in the rectangle enclosing the frozen one-kilometre summit circle. It does not establish seabed absence, source-file absence, catalogue completeness, or archaeology.",
+  "frozenTarget": {
+    "center": {"longitude": -5.980576780639242, "latitude": 35.907861113157566},
+    "radiusM": 1000,
+    "enclosingRectangle": {"west": -5.991658067, "south": 35.898847517, "east": -5.969501933, "north": 35.91687247},
+    "source": "research/phase2/spartel-published-summit-geometry.json",
+    "sourceSha256": "73ab974616844a7cc6424ed9c7322ed109e922514296e57115983d79927fbf83"
+  },
+  "surveyIdentity": {
+    "surveyId": "RC2911",
+    "platform": "R/V Robert D. Conrad",
+    "year": 1988,
+    "doi": "10.1594/IEDA/315259",
+    "mgdsDataSetUid": 15259,
+    "mgdsFile": "RC2911.a77",
+    "mgdsDataUid": 364864,
+    "wholeSurveyCatalogue": {
+      "url": "https://www.ngdc.noaa.gov/next-catalogs/rest/trackline/catalog/survey?surveyIds=RC2911&max=100&offset=0",
+      "responseSha256": "062865167489e00efa0455eb8702f676962c8a4cb2da222a91cb89c6c0a30ca5",
+      "totalTracklineRecords": 38488,
+      "bathymetryRecords": 7422,
+      "magneticsRecords": 21794,
+      "gravityRecords": 36281,
+      "estimatedM77TBytes": 4618560,
+      "scopeWarning": "These are whole-survey catalogue counts, not counts inside the five-kilometre AOI or summit box."
+    }
+  },
+  "summitQueries": [
+    {
+      "purpose": "primary bathymetry M77T point-count test",
+      "url": "https://www.ngdc.noaa.gov/next-catalogs/rest/trackline/catalog/extents?surveyIds=RC2911&geometry=-5.991658067,35.898847517,-5.969501933,35.916872470&surveyTypes=Bathymetry&format=M77T&includeAncillary=false",
+      "response": {"pointCount": 0, "pointSize": 0, "fileCount": 0, "fileSize": 0},
+      "responseSha256": "25b638a4673a8ad277d02b71bed5c36b9ea2d46cf6c6a5cd0f7826d2b9a0d83c"
+    },
+    {
+      "purpose": "matching survey-membership test",
+      "url": "https://www.ngdc.noaa.gov/next-catalogs/rest/trackline/catalog/survey?surveyIds=RC2911&geometry=-5.991658067,35.898847517,-5.969501933,35.916872470&surveyTypes=Bathymetry&format=M77T&max=100&offset=0",
+      "response": {"items": [], "count": 0},
+      "responseSha256": "dcf95244bc1d25bdd41808f1351e0433a493dcf72b0610d297ac3cdde1fc481e"
+    },
+    {
+      "purpose": "parameter-family sensitivity",
+      "parameters": {"surveyTypes": "All Parameters", "format": "M77T"},
+      "result": "zero catalogue points"
+    },
+    {
+      "purpose": "depth-output sensitivity",
+      "parameters": {"surveyTypes": "Bathymetry", "format": "XYZ", "zParam": "NCORR_DEPTH"},
+      "result": "zero catalogue points"
+    }
+  ],
+  "generalizedGeometryReversal": {
+    "source": "https://www.marine-geo.org/services/geojson/data_files_json.php?data_set_uids=15259",
+    "sourceSha256": "51994f3f4661db8f2ea341a324be2f88c5bba2d0c317a0bff918f9d6f2243298",
+    "priorInterpolatedDistanceToSummitM": 126.32,
+    "status": "false_positive_display_geometry",
+    "reason": "The sparse display MultiLineString connects generalized vertices across the summit rectangle even though the official point catalogue contains no RC2911 measurement there."
+  },
+  "access": {
+    "nceiRequest": {
+      "url": "https://www.ngdc.noaa.gov/trackline/request/?surveyIds=RC2911",
+      "state": "email_and_asynchronous_order_required",
+      "documentation": "https://www.ngdc.noaa.gov/next-web/docs/guide/ordering.html"
+    },
+    "mgds": {
+      "record": "https://www.marine-geo.org/tools/search/Files.php?data_set_uid=15259",
+      "fileList": "https://www.marine-geo.org/tools/search/filelist.php?offset=0&limit=100&data_set_uid=15259&internal=false",
+      "state": "terms_acceptance_and_intended_purpose_required"
+    },
+    "actionsNotPerformed": ["no terms accepted", "no intended-purpose form submitted", "no email supplied", "no order created", "no authenticated access", "no measurement bytes downloaded"]
+  },
+  "epistemicDecision": {
+    "supports": "A route-bounded non-observation of current NCEI RC2911 catalogue points at the frozen summit and rejection of the 126.32-m generalized-geometry lead.",
+    "doesNotSupport": ["no original RC2911 measurement exists in the rectangle", "no unindexed copy exists", "the wider five-kilometre AOI lacks RC2911 measurements", "seabed shape or depth", "archaeology", "Atlantis"],
+    "claimedStrength": "weak",
+    "whatWouldChange": "A decoded RC2911 source record with a valid point inside the frozen rectangle, or a corrected official NCEI catalogue response."
+  }
+}

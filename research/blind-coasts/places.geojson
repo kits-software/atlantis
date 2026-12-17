@@ -1,0 +1,605 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "A",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-8.71144064806301, 38.4476135714797],
+            [-8.65185029177298, 38.4474516628314],
+            [-8.65203197290514, 38.4096009529674],
+            [-8.71159123326286, 38.4097626434862],
+            [-8.71144064806301, 38.4476135714797]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Sado · Abul · full window",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.428607%2C-8.681729",
+        "imageSourceId": "A1",
+        "imagePath": "plates/blind-coasts/A-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "A1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-8.66752971658913, 38.4394312988653]
+      },
+      "properties": {
+        "name": "A1 · Pale wedge",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.439431%2C-8.667530",
+        "imageSourceId": "A1",
+        "imagePath": "plates/blind-coasts/A-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "A1-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-8.67192834792685, 38.4422825357029],
+            [-8.66379257411456, 38.442259474364],
+            [-8.66381222042453, 38.4380238028577],
+            [-8.67194751884321, 38.4380468607181],
+            [-8.67192834792685, 38.4422825357029]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "A1 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.440153%2C-8.667870",
+        "imageSourceId": "A1",
+        "imagePath": "plates/blind-coasts/A-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "A2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-8.68879468994737, 38.423898590045]
+      },
+      "properties": {
+        "name": "A2 · Curved streak in water",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.423899%2C-8.688795",
+        "imageSourceId": "A1",
+        "imagePath": "plates/blind-coasts/A-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "A2-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-8.69468066145049, 38.4272035311744],
+            [-8.68288049102454, 38.4271721934931],
+            [-8.68290728598504, 38.4210439594252],
+            [-8.69470645939602, 38.4210752902669],
+            [-8.69468066145049, 38.4272035311744]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "A2 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.424124%2C-8.688794",
+        "imageSourceId": "A1",
+        "imagePath": "plates/blind-coasts/A-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "B",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.20635804407683, 36.8076811396338],
+            [-6.14813330765963, 36.8062980614247],
+            [-6.14953550706397, 36.768483097146],
+            [-6.20773170735813, 36.7698642850387],
+            [-6.20635804407683, 36.8076811396338]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Mesas de Asta · full window",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.788082%2C-6.177940",
+        "imageSourceId": "B1",
+        "imagePath": "plates/blind-coasts/B-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "B1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.17753940526947, 36.7883010280016]
+      },
+      "properties": {
+        "name": "B1 · Dark scalloped band",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.788301%2C-6.177539",
+        "imageSourceId": "B1",
+        "imagePath": "plates/blind-coasts/B-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "B1-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.18069152265297, 36.7924761356247],
+            [-6.17397455771325, 36.7923166085547],
+            [-6.17427237551951, 36.7842132252887],
+            [-6.18098863488777, 36.7843727056124],
+            [-6.18069152265297, 36.7924761356247]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "B1 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.788345%2C-6.177482",
+        "imageSourceId": "B1",
+        "imagePath": "plates/blind-coasts/B-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "B2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.17010329989517, 36.7955137322683]
+      },
+      "properties": {
+        "name": "B2 · Pale north–south strip",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.795514%2C-6.170103",
+        "imageSourceId": "B1",
+        "imagePath": "plates/blind-coasts/B-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "B2-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.17162488134992, 36.8013624419467],
+            [-6.16815406914211, 36.8012797853628],
+            [-6.16857860632485, 36.7897550450552],
+            [-6.17204889989697, 36.7898376671966],
+            [-6.17162488134992, 36.8013624419467]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "B2 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.795559%2C-6.170102",
+        "imageSourceId": "B1",
+        "imagePath": "plates/blind-coasts/B-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "C",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.1380002788307, 35.2193267453721],
+            [-6.08093552207671, 35.2179631289861],
+            [-6.08228957774249, 35.1801403847247],
+            [-6.13932795301963, 35.1815021026944],
+            [-6.1380002788307, 35.2193267453721]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Loukkos · Lixus · full window",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.199733%2C-6.110138",
+        "imageSourceId": "C1",
+        "imagePath": "plates/blind-coasts/C-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "C1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.11787930838573, 35.2028504459834]
+      },
+      "properties": {
+        "name": "C1 · Pale grid in upper bend",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.202850%2C-6.117879",
+        "imageSourceId": "C1",
+        "imagePath": "plates/blind-coasts/C-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "C1-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.12057376075711, 35.2058439216812],
+            [-6.1151973130519, 35.2057158414333],
+            [-6.11539810744457, 35.2000422638134],
+            [-6.1207741821885, 35.2001703172994],
+            [-6.12057376075711, 35.2058439216812]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "C1 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.202943%2C-6.117986",
+        "imageSourceId": "C1",
+        "imagePath": "plates/blind-coasts/C-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-5.93949717387707, 36.2221884572471],
+            [-5.8817128108183, 36.2235951797391],
+            [-5.88032571607136, 36.1857775069794],
+            [-5.93808236162752, 36.1843727193301],
+            [-5.93949717387707, 36.2221884572471]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Barbate · full window",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.203983%2C-5.909905",
+        "imageSourceId": "D1",
+        "imagePath": "plates/blind-coasts/D-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.9041087151181, 36.1930880354292]
+      },
+      "properties": {
+        "name": "D1 · Pale fork",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.193088%2C-5.904109",
+        "imageSourceId": "D1",
+        "imagePath": "plates/blind-coasts/D-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D1-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-5.90768276554553, 36.1950289220914],
+            [-5.90035114444464, 36.1952069467585],
+            [-5.90020824343853, 36.19133519592],
+            [-5.90753950454827, 36.1911571963406],
+            [-5.90768276554553, 36.1950289220914]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "D1 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.193182%2C-5.903945",
+        "imageSourceId": "D1",
+        "imagePath": "plates/blind-coasts/D-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.89930601671653, 36.1985217147371]
+      },
+      "properties": {
+        "name": "D2 · Striped enclosure",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.198522%2C-5.899306",
+        "imageSourceId": "D1",
+        "imagePath": "plates/blind-coasts/D-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D2-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-5.90274786038828, 36.2028992214364],
+            [-5.89619315377678, 36.20305814534],
+            [-5.89586456690124, 36.1941440887097],
+            [-5.90241853239351, 36.1939852163612],
+            [-5.90274786038828, 36.2028992214364]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "D2 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.198522%2C-5.899306",
+        "imageSourceId": "D1",
+        "imagePath": "plates/blind-coasts/D-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.93970008617667, 37.2193994449971],
+            [-6.88112805185048, 37.2183656755736],
+            [-6.88218572654701, 37.1805322899367],
+            [-6.94072857464727, 37.1815646516706],
+            [-6.93970008617667, 37.2193994449971]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Tinto · Domingo Rubio · full window",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.199966%2C-6.910936",
+        "imageSourceId": "E1",
+        "imagePath": "plates/blind-coasts/E-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.9004651040942, 37.1976660494535]
+      },
+      "properties": {
+        "name": "E1 · Narrow hooked curve",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.197666%2C-6.900465",
+        "imageSourceId": "E1",
+        "imagePath": "plates/blind-coasts/E-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E1-window",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.90395614470941, 37.1997557044345],
+            [-6.89674915061367, 37.1996279148917],
+            [-6.896834156277, 37.1965651816456],
+            [-6.90404085961335, 37.1966929570928],
+            [-6.90395614470941, 37.1997557044345]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "E1 · review only",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.198160%2C-6.900395",
+        "imageSourceId": "E1",
+        "imagePath": "plates/blind-coasts/E-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D-control",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.90844924555855, 36.1887018059472]
+      },
+      "properties": {
+        "name": "Older striped cells · southwest",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.188702%2C-5.908449",
+        "imageSourceId": "D1",
+        "imagePath": "plates/blind-coasts/D-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D-comparison",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-5.91974142281727, 36.2053693875522],
+            [-5.89174423221003, 36.2060496923315],
+            [-5.89098878173612, 36.1855202554356],
+            [-5.91897868345864, 36.1848404588237],
+            [-5.91974142281727, 36.2053693875522]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Barbate comparison crop",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.195445%2C-5.905363",
+        "imageSourceId": "D1",
+        "imagePath": "plates/blind-coasts/D-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "C-comparison",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.13097798423554, 35.2160057386091],
+            [-6.10903057733286, 35.2154832181802],
+            [-6.10966941808077, 35.1974719659652],
+            [-6.13161199137027, 35.1979941398913],
+            [-6.13097798423554, 35.2160057386091]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Loukkos comparison crop",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.206739%2C-6.120322",
+        "imageSourceId": "C1",
+        "imagePath": "plates/blind-coasts/C-pair.png",
+        "imageCaption": "May 2025 reader window. A box marks where to look, not a feature perimeter.",
+        "precision": "10 m raster; hand selections approximate, not a survey.",
+        "fieldwork_authorized": false
+      }
+    }
+  ]
+}

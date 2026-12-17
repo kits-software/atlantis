@@ -1,0 +1,39 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 1,
+  "features": [
+    {
+      "featureId": "feature-001",
+      "featureRole": "control",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "precisionNote": "DARE 16740; 2 km precision, not a feature centre.",
+      "geometry": {
+        "coordinates": [
+          16.4927745,
+          39.71705745
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.717057%2C16.492774",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Sybaris / Thurii / Copia \u00b7 DARE 16740, settlement-complex reference (2 km precision), not a flood or excavation point"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.717057%2C16.492774",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=39.717057%2C16.492774"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 1,
+  "precisionClass": "exact-point",
+  "schemaVersion": "2.0",
+  "title": "Sybaris / Thurii / Copia \u00b7 DARE 16740, settlement-complex reference (2 km precision), not a flood or excavation point"
+}

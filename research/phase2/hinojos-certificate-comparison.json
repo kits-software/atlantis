@@ -1,0 +1,300 @@
+{
+  "sources": "hinojos-csic-records.json",
+  "scope": "All depth-labelled Beta assays in the October, November and December 2010 reports. June wood sample has no core label.",
+  "assays": {
+    "284999": {
+      "certificate": "oct.pdf",
+      "core": "S6",
+      "depthCm": [
+        1000,
+        1040
+      ],
+      "material": "shell",
+      "measuredBP": [
+        4870,
+        40
+      ],
+      "delta13C": 1.4,
+      "conventionalBP": [
+        5300,
+        40
+      ]
+    },
+    "285000": {
+      "certificate": "oct.pdf",
+      "core": "S7",
+      "depthCm": [
+        300,
+        325
+      ],
+      "material": "shell",
+      "measuredBP": [
+        2960,
+        40
+      ],
+      "delta13C": 0.1,
+      "conventionalBP": [
+        3370,
+        40
+      ]
+    },
+    "285001": {
+      "certificate": "oct.pdf",
+      "core": "S7",
+      "depthCm": [
+        500,
+        500
+      ],
+      "material": "shell",
+      "measuredBP": [
+        3360,
+        40
+      ],
+      "delta13C": 0.4,
+      "conventionalBP": [
+        3780,
+        40
+      ]
+    },
+    "285002": {
+      "certificate": "oct.pdf",
+      "core": "S7",
+      "depthCm": [
+        800,
+        800
+      ],
+      "material": "shell",
+      "measuredBP": [
+        3610,
+        40
+      ],
+      "delta13C": 1.3,
+      "conventionalBP": [
+        4040,
+        40
+      ]
+    },
+    "285003": {
+      "certificate": "oct.pdf",
+      "core": "S8",
+      "depthCm": [
+        1380,
+        1400
+      ],
+      "material": "shell",
+      "measuredBP": [
+        3490,
+        40
+      ],
+      "delta13C": 1.0,
+      "conventionalBP": [
+        3920,
+        40
+      ]
+    },
+    "285004": {
+      "certificate": "oct.pdf",
+      "core": "S9",
+      "depthCm": [
+        600,
+        600
+      ],
+      "material": "shell",
+      "measuredBP": [
+        3760,
+        40
+      ],
+      "delta13C": 0.6,
+      "conventionalBP": [
+        4180,
+        40
+      ]
+    },
+    "285005": {
+      "certificate": "oct.pdf",
+      "core": "S10",
+      "depthCm": [
+        730,
+        750
+      ],
+      "material": "shell",
+      "measuredBP": [
+        1310,
+        40
+      ],
+      "delta13C": -3.7,
+      "conventionalBP": [
+        1660,
+        40
+      ]
+    },
+    "285006": {
+      "certificate": "oct.pdf",
+      "core": "S11",
+      "depthCm": [
+        370,
+        400
+      ],
+      "material": "shell",
+      "measuredBP": [
+        2820,
+        40
+      ],
+      "delta13C": -2.5,
+      "conventionalBP": [
+        3190,
+        40
+      ]
+    },
+    "285007": {
+      "certificate": "oct.pdf",
+      "core": "S11",
+      "depthCm": [
+        1100,
+        1200
+      ],
+      "material": "shell",
+      "measuredBP": [
+        4450,
+        40
+      ],
+      "delta13C": -0.3,
+      "conventionalBP": [
+        4860,
+        40
+      ]
+    },
+    "285008": {
+      "certificate": "oct.pdf",
+      "core": "S11",
+      "depthCm": [
+        1300,
+        1300
+      ],
+      "material": "organic sediment",
+      "measuredBP": [
+        19360,
+        80
+      ],
+      "delta13C": -25.2,
+      "conventionalBP": [
+        19360,
+        80
+      ]
+    },
+    "287645": {
+      "certificate": "nov.pdf",
+      "core": "S4",
+      "depthCm": [
+        1050,
+        1050
+      ],
+      "material": "shell",
+      "measuredBP": [
+        2440,
+        40
+      ],
+      "delta13C": -3.0,
+      "conventionalBP": [
+        2800,
+        40
+      ]
+    },
+    "287646": {
+      "certificate": "nov.pdf",
+      "core": "S6",
+      "depthCm": [
+        500,
+        500
+      ],
+      "material": "shell",
+      "measuredBP": [
+        3990,
+        40
+      ],
+      "delta13C": -1.8,
+      "conventionalBP": [
+        4370,
+        40
+      ]
+    },
+    "287647": {
+      "certificate": "nov.pdf",
+      "core": "S10",
+      "depthCm": [
+        1400,
+        1450
+      ],
+      "material": "shell",
+      "measuredBP": [
+        3080,
+        40
+      ],
+      "delta13C": -2.8,
+      "conventionalBP": [
+        3440,
+        40
+      ]
+    },
+    "287648": {
+      "certificate": "nov.pdf",
+      "core": "S11",
+      "depthCm": [
+        1100,
+        1200
+      ],
+      "material": "shell",
+      "measuredBP": [
+        6110,
+        40
+      ],
+      "delta13C": 0.5,
+      "conventionalBP": [
+        6530,
+        40
+      ]
+    },
+    "288897": {
+      "certificate": "beta10.pdf",
+      "core": "S1",
+      "depthCm": [
+        550,
+        600
+      ],
+      "material": "shell",
+      "measuredBP": [
+        3140,
+        40
+      ],
+      "delta13C": 0.8,
+      "conventionalBP": [
+        3560,
+        40
+      ]
+    },
+    "288898": {
+      "certificate": "beta10.pdf",
+      "core": "S1",
+      "depthCm": [
+        980,
+        1020
+      ],
+      "material": "shell",
+      "measuredBP": [
+        4130,
+        40
+      ],
+      "delta13C": 1.0,
+      "conventionalBP": [
+        4560,
+        40
+      ]
+    }
+  },
+  "s6DepthDifferenceCm": 450,
+  "s6LabBoxIfLiteral": 2,
+  "s6PaperBoxIfSameCore": 1,
+  "s11WithinBinDifference14CYr": 1670,
+  "s1BetaPredatesReportedDrilling": true,
+  "limit": "Labels are transcribed evidence, not independent verification of pickup depth, stratigraphic equivalence or sherd association."
+}

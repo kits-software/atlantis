@@ -1,0 +1,71 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 3,
+  "features": [
+    {
+      "featureId": "tam",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          36.7142,
+          45.219
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=45.219000%2C36.714200",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Taman / Hermonassa \u00b7 Regional reference at the approach to Maeotis; not the Tuzla borehole or an ancient sailing line."
+    },
+    {
+      "featureId": "leu",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          20.717,
+          38.81
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.810000%2C20.717000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Leucas \u00b7 Polis locator, not the cut, its date or the course of the portage."
+    },
+    {
+      "featureId": "rho",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          4.5989,
+          43.6544
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=43.654400%2C4.598900",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Lower Rh\u00f4ne \u00b7 Modern river reference; not the Massaliotic entrance or a Roman canal identification."
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=45.219000%2C36.714200",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=45.219000%2C36.714200",
+    "https://www.google.com/maps/search/?api=1&query=38.810000%2C20.717000",
+    "https://www.google.com/maps/search/?api=1&query=43.654400%2C4.598900"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 3,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Changes of passage: context locators"
+}

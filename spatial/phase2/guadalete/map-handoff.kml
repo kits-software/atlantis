@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Guadalete: sample references and the Gadeiran connection</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="PSM102">
+      <name>PSM102 · Database locator; field coordinates unverified.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.597300%2C-6.187710">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Database locator; field coordinates unverified.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.18771000,36.59730000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PSM104">
+      <name>PSM104 · Database locator; field coordinates unverified.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.590500%2C-6.182270">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Database locator; field coordinates unverified.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.18227000,36.59050000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PSM106">
+      <name>PSM106 · Database locator; field coordinates unverified.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.562000%2C-6.184890">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Database locator; field coordinates unverified.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.18489000,36.56200000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PSM107">
+      <name>PSM107 · Duplicate position in database, separate on original plan.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.564500%2C-6.199460">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Duplicate position in database, separate on original plan.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.19946000,36.56450000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PSM108">
+      <name>PSM108 · Age comparison, not a dated outlet.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.561300%2C-6.200830">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Age comparison, not a dated outlet.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20083000,36.56130000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PSM109">
+      <name>PSM109 · Duplicate position in database, separate on original plan.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.564500%2C-6.199460">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Duplicate position in database, separate on original plan.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.19946000,36.56450000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PSM110">
+      <name>PSM110 · Database locator; field coordinates unverified.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.551700%2C-6.177380">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Database locator; field coordinates unverified.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.17738000,36.55170000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="S1">
+      <name>S1 · Database locator; field coordinates unverified.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.568800%2C-6.205130">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Database locator; field coordinates unverified.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20513000,36.56880000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="S4">
+      <name>S4 · Database locator; field coordinates unverified.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.585300%2C-6.207850">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Database locator; field coordinates unverified.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20785000,36.58530000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="S5">
+      <name>S5 · Database locator; field coordinates unverified.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.558100%2C-6.194960">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Database locator; field coordinates unverified.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.19496000,36.55810000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="gadir">
+      <name>Gadeira · City reference, not a production site.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.499000%2C-6.266000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: City reference, not a production site.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.26600000,36.49900000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="kor">
+      <name>Corinth · City reference, not the amphora building.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.905400%2C22.880200">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: City reference, not the amphora building.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>22.88020000,37.90540000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ath">
+      <name>Athens · City reference, not a performance site.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.971800%2C23.727930">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: City reference, not a performance site.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72793000,37.97180000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="db">
+      <name>Castillo de Doña Blanca · Site label, not a trench, borehole or the La Martela anomaly.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.627108%2C-6.161250">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Site label, not a trench, borehole or the La Martela anomaly.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16125048,36.62710848,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

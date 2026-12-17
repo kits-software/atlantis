@@ -1,0 +1,293 @@
+{
+  "question": "Does Gran Canaria fit the inhabited island’s 1,000 stades across all stated measures and units?",
+  "artifact": "marcellus-sizes.json",
+  "sha256": "1043d58ecf4d642135d5caac44257d2f281791ef8f9cf45e1d0351e040400905",
+  "target": "Gran Canaria",
+  "alternatives": [
+    "Alegranza",
+    "Boa Vista",
+    "Branco",
+    "Brava",
+    "Bugio",
+    "Corvo",
+    "Deserta Grande",
+    "El Hierro",
+    "Faial",
+    "Flores",
+    "Fogo",
+    "Fuerteventura",
+    "Graciosa (Azores)",
+    "Gran Canaria",
+    "Islet 12836",
+    "Islet 14835",
+    "Islet 19424",
+    "Islet 20427",
+    "La Gomera",
+    "La Graciosa",
+    "La Palma",
+    "Lanzarote",
+    "Lobos",
+    "Madeira",
+    "Maio",
+    "Montaña Clara",
+    "Pico",
+    "Porto Santo",
+    "Raso",
+    "Sal",
+    "Santa Luzia",
+    "Santa Maria",
+    "Santiago",
+    "Santo Antão",
+    "Selvagem Grande",
+    "São Jorge",
+    "São Miguel",
+    "São Nicolau",
+    "São Vicente",
+    "Tenerife",
+    "Terceira"
+  ],
+  "runs": [
+    {
+      "id": "span@157.5",
+      "basis": "span@157.5 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "span@157.5",
+        "within10"
+      ]
+    },
+    {
+      "id": "hull@157.5",
+      "basis": "hull@157.5 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "hull@157.5",
+        "within10"
+      ]
+    },
+    {
+      "id": "full@157.5",
+      "basis": "full@157.5 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "full@157.5",
+        "within10"
+      ]
+    },
+    {
+      "id": "high@157.5",
+      "basis": "high@157.5 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "high@157.5",
+        "within10"
+      ]
+    },
+    {
+      "id": "intermediate@157.5",
+      "basis": "intermediate@157.5 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "intermediate@157.5",
+        "within10"
+      ]
+    },
+    {
+      "id": "span@177",
+      "basis": "span@177 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "span@177",
+        "within10"
+      ]
+    },
+    {
+      "id": "hull@177",
+      "basis": "hull@177 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "hull@177",
+        "within10"
+      ]
+    },
+    {
+      "id": "full@177",
+      "basis": "full@177 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "full@177",
+        "within10"
+      ]
+    },
+    {
+      "id": "high@177",
+      "basis": "high@177 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "high@177",
+        "within10"
+      ]
+    },
+    {
+      "id": "intermediate@177",
+      "basis": "intermediate@177 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "intermediate@177",
+        "within10"
+      ]
+    },
+    {
+      "id": "span@185",
+      "basis": "span@185 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "span@185",
+        "within10"
+      ]
+    },
+    {
+      "id": "hull@185",
+      "basis": "hull@185 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "hull@185",
+        "within10"
+      ]
+    },
+    {
+      "id": "full@185",
+      "basis": "full@185 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "full@185",
+        "within10"
+      ]
+    },
+    {
+      "id": "high@185",
+      "basis": "high@185 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "high@185",
+        "within10"
+      ]
+    },
+    {
+      "id": "intermediate@185",
+      "basis": "intermediate@185 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "intermediate@185",
+        "within10"
+      ]
+    },
+    {
+      "id": "span@210",
+      "basis": "span@210 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "span@210",
+        "within10"
+      ]
+    },
+    {
+      "id": "hull@210",
+      "basis": "hull@210 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "hull@210",
+        "within10"
+      ]
+    },
+    {
+      "id": "full@210",
+      "basis": "full@210 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "full@210",
+        "within10"
+      ]
+    },
+    {
+      "id": "high@210",
+      "basis": "high@210 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "high@210",
+        "within10"
+      ]
+    },
+    {
+      "id": "intermediate@210",
+      "basis": "intermediate@210 modern length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "intermediate@210",
+        "within10"
+      ]
+    }
+  ],
+  "declared": "inconclusive-empty-run",
+  "limitations": "An illustrative 10% margin around the reported size, not calibrated error. Regional modern profiles only. The reported measure is not for Atlantis."
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Athos crossing · regional reference Q974205, 0.01 degree rounding, not a surveyed axis</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="feature-001">
+      <name>Athos crossing · regional reference Q974205, 0.01 degree rounding, not a surveyed axis</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.370000%2C23.920000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.92000000,40.37000000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

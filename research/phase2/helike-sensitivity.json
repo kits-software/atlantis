@@ -1,0 +1,79 @@
+{
+  "question": "Does one accumulation rate shared by HEL 1 and HEL 8 single out 373 BCE on the tested grid?",
+  "artifact": "helike-model.json",
+  "sha256": "72d62e4df16b62ca4898a74f8830cda805d7f749429042ef42ed0103f42527c6",
+  "target": -373,
+  "alternatives": [
+    -600,
+    -500,
+    -400,
+    -373,
+    -372,
+    -350,
+    -300,
+    -250,
+    -200,
+    -150,
+    -100,
+    -50,
+    1,
+    50,
+    100
+  ],
+  "runs": [
+    {
+      "id": "IntCal20-feasible",
+      "basis": "95.45% individual HPD sets with gaps retained",
+      "tested": [
+        "testedYears"
+      ],
+      "compatible": [
+        "curves",
+        "IntCal20",
+        "feasible",
+        "sameRateBoth"
+      ]
+    },
+    {
+      "id": "IntCal20-sensitivity99",
+      "basis": "99% individual HPD sets with gaps retained",
+      "tested": [
+        "testedYears"
+      ],
+      "compatible": [
+        "curves",
+        "IntCal20",
+        "sensitivity99",
+        "sameRateBoth"
+      ]
+    },
+    {
+      "id": "IntCal13-feasible",
+      "basis": "95.45% individual HPD sets with gaps retained",
+      "tested": [
+        "testedYears"
+      ],
+      "compatible": [
+        "curves",
+        "IntCal13",
+        "feasible",
+        "sameRateBoth"
+      ]
+    },
+    {
+      "id": "IntCal13-sensitivity99",
+      "basis": "99% individual HPD sets with gaps retained",
+      "tested": [
+        "testedYears"
+      ],
+      "compatible": [
+        "curves",
+        "IntCal13",
+        "sensitivity99",
+        "sameRateBoth"
+      ]
+    }
+  ],
+  "declared": "model-sensitive",
+  "limitations": "Exploratory stress test. Date probes, not a population. Shared constant rate is a deliberately restrictive assumption; both curves use the same samples. A 99% set is not a joint event interval."
+}

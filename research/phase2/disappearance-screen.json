@@ -1,0 +1,24 @@
+{
+  "status": "Exploratory supplement after reading Herodotus 7.6.3 and Plato Timaeus 25d. Not a predeclared test or a dependence statistic.",
+  "scope": "Same comparator roster and normalized tokens. Match an inflected island noun, a vanish form and under-the-sea formula in either order. The narrower phrase and broader alternative count intentionally different things. No lexicon-based disambiguation; different reasons for submerged ships, objects and islands must be checked.",
+  "terms": {
+    "island": "νησ(?:οσ|ου|ω|ον|ε|οι|ων|οισ|οισι|οισιν|ουσ)",
+    "vanish": "(?:αφανιζ|ηφανιζ|αφανισ|ηφανισ)\\w*",
+    "katasea": "κατα τησ θαλα(?:σσ|ττ)ησ",
+    "sea": "(?:θαλασσ|θαλαττ|ποντ|πελαγ|ωκεαν)\\w*"
+  },
+  "thresholds": [
+    12,
+    25,
+    60,
+    125,
+    250
+  ],
+  "controls": [
+    "Herodotus 7.6.3 reported interpolated oracle",
+    "Timaeus 25d assertion in a retold narrative",
+    "Herodotus 4.152 western voyage without a disappearance",
+    "Herodotus 8.129 ordinary geographical references are not enough",
+    "Thucydides 3.89.2–3 destructive wave and partial land loss without the formula"
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "euboea",
+  "question": "Do the Locrian name and Kynos deposits identify the source of the loss?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"stone","originFamily":"catalogue:Euboea","originKeys":["catalogue:Euboea"],"kind":"research record","capability":"direct","locator":"https://www.searchculture.gr/aggregator/edm/mnam/000150-313156?language=en","accessedAt":"2026-12-13","coverage":{"spatial":"Rovies","temporal":"400–351 BCE","collection":"000150-313156","completeness":"Named entries, dates or passages only."},"limitations":["Locality only."]},
+    {"id":"hillmove","originFamily":"interpretation:Rovies","originKeys":["study:Sackett","interpretation:Rovies"],"kind":"research record","capability":"direct","locator":"https://npalyvos.wordpress.com/wp-content/uploads/2010/05/e10.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Rovies","temporal":"Classical and Roman periods","collection":"p. 3 n. 2","completeness":"Named entries, dates or passages only."},"limitations":["Cites the 1966 survey, whose p. 47 could not be read."]},
+    {"id":"th","originFamily":"author:Thucydides","originKeys":["author:Thucydides"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/52","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Fifth century BCE","collection":"Books 2, 3 and 5","completeness":"Named entries, dates or passages only."},"limitations":["Reported regional events."]},
+    {"id":"sen","originFamily":"author:Seneca","originKeys":["author:Thucydides","author:Seneca"],"kind":"research record","capability":"direct","locator":"https://www.thelatinlibrary.com/sen/sen.qn6.shtml","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Late antique tradition","collection":"6.24.6 and 6.26.2","completeness":"Named entries, dates or passages only."},"limitations":["Explicit dependence on Thucydides."]},
+    {"id":"di","originFamily":"author:Diodorus","originKeys":["author:Diodorus"],"kind":"research record","capability":"direct","locator":"https://eulogikon.org/works/diodorus-sicily-historical-library-book-12-nde-ao","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"12.44 and 12.59","completeness":"Named entries, dates or passages only."},"limitations":["Late synthesis."]},
+    {"id":"liv","originFamily":"author:Livy","originKeys":["author:Livy"],"kind":"research record","capability":"direct","locator":"https://www.thelatinlibrary.com/livy/liv.35.shtml","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"192 BCE","collection":"35.37–38","completeness":"Named entries, dates or passages only."},"limitations":["Reported itinerary only."]},
+    {"id":"str","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/144","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"1.3.20, 9.1.14, 9.4.2","completeness":"Named entries, dates or passages only."},"limitations":["Reported breach, uncertain year."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Literary Atlantic","temporal":"Fourth century BCE","collection":"24–25","completeness":"Named entries, dates or passages only."},"limitations":["The proposed target, not corroboration."]},
+    {"id":"ox","originFamily":"tradition:Chronicle","originKeys":["tradition:Chronicle"],"kind":"research record","capability":"direct","locator":"https://iiif.bodleian.ox.ac.uk/iiif/image/7bf11118-6da7-4fad-8558-dce57a4aeff5/1770,2820,2780,740/1550,/0/default.jpg","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"Late antique tradition","collection":"MS Auct. T. 2.26 f.86v","completeness":"Named entries, dates or passages only."},"limitations":["Name shows a correction."]},
+    {"id":"mer","originFamily":"tradition:Chronicle","originKeys":["tradition:Chronicle"],"kind":"research record","capability":"direct","locator":"https://iiif.bodleian.ox.ac.uk/iiif/image/7e3af1fd-5b7a-4a23-9344-302052f94481/930,540,1490,695/1330,/0/default.jpg","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"Late antique tradition","collection":"Merton MS 315 f.100r","completeness":"Named entries, dates or passages only."},"limitations":["Carolingian witness."]},
+    {"id":"foth","originFamily":"tradition:Chronicle","originKeys":["tradition:Chronicle"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/jerome-eusebii_chronici_canones_fotheringham_1923/jerome-eusebii_chronici_canones_fotheringham_1923_text.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"Late antique tradition","collection":"p. 197 lines 8–10","completeness":"Named entries, dates or passages only."},"limitations":["Apparatus, not another event."]},
+    {"id":"arm","originFamily":"tradition:Chronicle","originKeys":["tradition:Chronicle"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/EusebiiPamphiliChroniconBipartumGraeco-armeno-latinumVol.2/EusebChronArm2_text.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"Late antique tradition","collection":"pp. 214–215","completeness":"Named entries, dates or passages only."},"limitations":["Printed parallel and translation only."]},
+    {"id":"lat","originFamily":"tradition:Chronicle","originKeys":["tradition:Chronicle"],"kind":"research record","capability":"direct","locator":"https://www.tertullian.org/fathers/jerome_chronicle_06_latin_part2.htm","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"Late antique tradition","collection":"197f","completeness":"Named entries, dates or passages only."},"limitations":["Online Latin differs from printed base."]},
+    {"id":"eng","originFamily":"tradition:Chronicle","originKeys":["tradition:Chronicle"],"kind":"research record","capability":"direct","locator":"https://www.tertullian.org/fathers/jerome_chronicle_03_part2.htm","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"Late antique tradition","collection":"197f","completeness":"Named entries, dates or passages only."},"limitations":["Online English translation."]},
+    {"id":"or","originFamily":"author:Orosius","originKeys":["tradition:Chronicle","author:Orosius"],"kind":"research record","capability":"direct","locator":"https://www.thelatinlibrary.com/orosius/orosius2.shtml","accessedAt":"2026-12-13","coverage":{"spatial":"Locrian Atalante","temporal":"Late antique tradition","collection":"2.18.7","completeness":"Named entries, dates or passages only."},"limitations":["Late parallel; possible shared tradition."]},
+    {"id":"orig","originFamily":"project:Kynos-X2","originKeys":["project:Kynos-X2"],"kind":"research record","capability":"direct","locator":"https://npalyvos.wordpress.com/wp-content/uploads/2008/04/e01.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"pp. 106–110","completeness":"Named entries, dates or passages only."},"limitations":["Individual sherd positions missing."]},
+    {"id":"lens","originFamily":"project:Kynos-X2","originKeys":["project:Kynos-X2"],"kind":"research record","capability":"direct","locator":"https://ciesm.org/online/archives/abstracts/pdf/36/CIESM_Congress_2001_Monaco_article_0025.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"p. 25 Fig. 3","completeness":"Named entries, dates or passages only."},"limitations":["No specimen code or correction history."]},
+    {"id":"thesis","originFamily":"project:Kynos-X2","originKeys":["project:Kynos-X2"],"kind":"research record","capability":"direct","locator":"https://npalyvos.wordpress.com/wp-content/uploads/2008/06/phd_chapt_1.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"p. 28","completeness":"Named entries, dates or passages only."},"limitations":["Same investigator."]},
+    {"id":"hill","originFamily":"study:Pirazzoli","originKeys":["study:Pirazzoli"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1016/S1464-1895(99)00042-3","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"Table 1","completeness":"Named entries, dates or passages only."},"limitations":["Not the low coastal section."]},
+    {"id":"alo","originFamily":"study:Cundy","originKeys":["study:Cundy"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/78191945/Geological_and_geomorphological_evidence_of_recent_coastal_uplift_along_a_major_Hellenic_normal_fault_system_the_Kamena_Vourla_fault_zone_NW_Evoikos_Gulf_Greece_","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"Table 1 and pp. 161–162","completeness":"Named entries, dates or passages only."},"limitations":["A different deposit."]},
+    {"id":"noti","originFamily":"study:Noti","originKeys":["study:Noti"],"kind":"research record","capability":"direct","locator":"https://www.mdpi.com/2073-4441/14/22/3688","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"Age model","completeness":"Named entries, dates or passages only."},"limitations":["Not a local estimate."]},
+    {"id":"marine","originFamily":"curve:Marine20","originKeys":["curve:Marine20"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/marine20.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","collection":"Global curve","completeness":"Named entries, dates or passages only."},"limitations":["No site correction."]}
+  ],
+  "claims": [
+    {
+      "id": "split",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Thucydides assigns persistent ground loss to Orobiai, partial fort and ship damage to Atalante, and recession without overrun to Peparethos.",
+      "scope": {"spatial":"Gulf of Euboea","temporal":"Fifth century BCE","population":"3.89.2–5","source":["th"]},
+      "evidence": [
+        {"sourceId":"th","locator":"3.89.2–5","note":"Three subjects and a causal gloss.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Same episode, different effects."
+      ],
+      "alternatives": [
+        "Several shocks within one account."
+      ],
+      "whatWouldChange": "A materially different Greek reading.",
+      "unsearched": [
+        "Physical deposits."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Explicit denial at Peparethos."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "island",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The fortification account calls the place a previously empty island.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Fifth century BCE","population":"Athenian fortification","source":["th"]},
+      "evidence": [
+        {"sourceId":"th","locator":"2.32.1","note":"Explicit status before fortification.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Insular naming can coexist with a tidal spit."
+      ],
+      "alternatives": [
+        "Retrospective name."
+      ],
+      "whatWouldChange": "Independent topographic evidence.",
+      "unsearched": [
+        "Submerged corridor."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Macedonian 2.100.3."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "held",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The original fort remained continuously occupied after 426.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Classical and Roman periods","population":"Occupation intervals","source":["th","liv"]},
+      "evidence": [
+        {"sourceId":"th","locator":"5.18.7 and 5.35.4","note":"Treaty and collective retention.","relation":"context"},
+        {"sourceId":"liv","locator":"35.37–38","note":"Later operation.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Gap between events."
+      ],
+      "alternatives": [
+        "Intermittent reuse."
+      ],
+      "whatWouldChange": "Dated continuous habitation.",
+      "unsearched": [
+        "Garrison records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Treaty stipulation is not execution."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Occupation intervals",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "return",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Livy reports several days of later use and return to Thronium.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"192 BCE","population":"Itinerary","source":["liv"]},
+      "evidence": [
+        {"sourceId":"liv","locator":"35.37–38","note":"Order followed by waiting and return.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No description of buildings."
+      ],
+      "alternatives": [
+        "Short stop aboard ship."
+      ],
+      "whatWouldChange": "Revised itinerary.",
+      "unsearched": [
+        "Earlier source."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use the return leg, not the order alone."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "rupture",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Diodorus calls it an island at fortification and later describes island formation.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Classical and Roman periods","population":"Book 12","source":["di"]},
+      "evidence": [
+        {"sourceId":"di","locator":"12.44.1 and 12.59.2–3","note":"Two place descriptions.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A retrospective island name is possible."
+      ],
+      "alternatives": [
+        "Recurrent shallow spit."
+      ],
+      "whatWouldChange": "Revised text.",
+      "unsearched": [
+        "Date of physical break."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Contrast earlier fortification."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "passage",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Strabo’s fissure admits passage, reversing the travel outcome in Plato.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Classical and Roman periods","population":"Change of route","source":["str","tim"]},
+      "evidence": [
+        {"sourceId":"str","locator":"1.3.20","note":"Passage admitted.","relation":"supports"},
+        {"sourceId":"tim","locator":"25d","note":"Obstructed sea.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The date and kind of fissure are unknown."
+      ],
+      "alternatives": [
+        "Different breach or storm channel."
+      ],
+      "whatWouldChange": "Alternative reading or direction.",
+      "unsearched": [
+        "Measured cross-section."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Attic namesake in 9.1.14."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "extent",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "Thucydides explicitly says most of the island was swallowed.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Fifth century BCE","population":"Reported damage","source":["th","sen"]},
+      "evidence": [
+        {"sourceId":"th","locator":"3.89.2–3","note":"The land-loss clause belongs to Orobiai, followed by partitive damage elsewhere.","relation":"contradicts"},
+        {"sourceId":"sen","locator":"6.24.6","note":"Later amplified account.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Seneca claims the attribution."
+      ],
+      "alternatives": [
+        "Paraphrase or conflation."
+      ],
+      "whatWouldChange": "Earlier variant with extent.",
+      "unsearched": [
+        "Transmission before Seneca."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["His distinct Delos report."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "witness",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Merton 100r includes the city word where the main column of Bodleian 86v passes from the name to island formation.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Late antique tradition","population":"Two specified leaves","source":["ox","mer","foth"]},
+      "evidence": [
+        {"sourceId":"ox","locator":"86v","note":"Name to predicate.","relation":"supports"},
+        {"sourceId":"mer","locator":"100r","note":"Visible ciuitas.","relation":"supports"},
+        {"sourceId":"foth","locator":"197 nn. 8–9","note":"T addition.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The witnesses share a tradition."
+      ],
+      "alternatives": [
+        "Expansion or omission."
+      ],
+      "whatWouldChange": "Earlier codex and complete stemma.",
+      "unsearched": [
+        "Other exemplars."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Etna and Plato flank the entry."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "translation",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The online English version says Atlantis where the Latin on that site says Atalante.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Online edition 2005","population":"Entry 197f","source":["eng","lat","arm"]},
+      "evidence": [
+        {"sourceId":"eng","locator":"197f","note":"Atlantis.","relation":"supports"},
+        {"sourceId":"lat","locator":"197f","note":"Atalante.","relation":"supports"},
+        {"sourceId":"arm","locator":"pp. 214–215","note":"Other reading as Atalante.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "This does not locate the first occurrence of that rendering."
+      ],
+      "alternatives": [
+        "Editorial substitution or error."
+      ],
+      "whatWouldChange": "Different source or edition.",
+      "unsearched": [
+        "Translation working notes."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Same adjacent entry."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "city",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Merton copy originated the entire city tradition.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Late antique tradition","population":"City wording","source":["mer","or"]},
+      "evidence": [
+        {"sourceId":"mer","locator":"100r","note":"Word present.","relation":"context"},
+        {"sourceId":"or","locator":"2.18.7","note":"Earlier city parallel.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An earlier late antique parallel is available."
+      ],
+      "alternatives": [
+        "Inheritance from another source."
+      ],
+      "whatWouldChange": "Secure textual stemma.",
+      "unsearched": [
+        "Exemplars."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check Orosius separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "City wording",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "drift",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 1999 and 2001 assignments change for both T and B1.",
+      "scope": {"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","population":"X2","source":["orig","lens"]},
+      "evidence": [
+        {"sourceId":"orig","locator":"pp. 106–110","note":"Roman pottery, proposed 105 and 551.","relation":"supports"},
+        {"sourceId":"lens","locator":"Fig. 3","note":"Proposed 426 BCE and 105 CE.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Same authors and lettering do not certify every sample position."
+      ],
+      "alternatives": [
+        "New data or revised correlation."
+      ],
+      "whatWouldChange": "1999–2001 records explaining change.",
+      "unsearched": [
+        "Lisbon p. 73."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare T thickness."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "distance",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The plotted ages belong to marks approximately 106 m apart, not one vertical sample pair.",
+      "scope": {"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","population":"Two windows of X2","source":["lens","orig"]},
+      "evidence": [
+        {"sourceId":"lens","locator":"Fig. 3","note":"Independent panel rulers.","relation":"supports"},
+        {"sourceId":"orig","locator":"Fig. 3","note":"Continuous drawing.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Schematization and unknown survey error."
+      ],
+      "alternatives": [
+        "Strata can still correlate laterally."
+      ],
+      "whatWouldChange": "Surveyed sample points.",
+      "unsearched": [
+        "Sample log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare endpoints of nonoverlapping panels."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "id-gap",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The congress page provides no identifiable laboratory accession for T.",
+      "scope": {"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","population":"Printed congress page","source":["lens","thesis"]},
+      "evidence": [
+        {"sourceId":"lens","locator":"p. 25 including Fig. 3","note":"No lab number beside the date.","relation":"fails-to-find"},
+        {"sourceId":"thesis","locator":"p. 28","note":"Bivalve.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The lab record can still exist."
+      ],
+      "alternatives": [
+        "Space constraints."
+      ],
+      "whatWouldChange": "An accession printed on that page.",
+      "unsearched": [
+        "Certificates and Lisbon abstract."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Other published tables include lab IDs."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A lab code if this abstract carried complete dating metadata.",
+        "expectationBasis": "Comparable full reports supply codes; an abstract may omit them.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Page limit",
+          "Separate analytical report"
+        ],
+        "attempts": [
+          {
+            "sourceId": "lens",
+            "date": "2026-12-13",
+            "operation": "Read the one-page abstract including figures",
+            "coverage": "One CIESM contribution.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "No lab archive."
+          }
+        ],
+        "contrast": {
+          "target": "Certificate survives",
+          "rival": "Certificate lost",
+          "ifTarget": "Abstract may omit it.",
+          "ifRival": "Abstract may omit it.",
+          "opportunity": "Single printed page.",
+          "basis": "Omission tests the page alone.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "marine",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The unadjusted 2450 BP marine-age scenario disfavors shell growth by 426 BCE.",
+      "scope": {"spatial":"Gulf of Euboea","temporal":"Fifth century BCE","population":"Conditional calibration","source":["lens","thesis","marine","noti"]},
+      "evidence": [
+        {"sourceId":"lens","locator":"Fig. 3","note":"2450 ± 80.","relation":"supports"},
+        {"sourceId":"thesis","locator":"p. 28","note":"Marine bivalve.","relation":"supports"},
+        {"sourceId":"marine","locator":"2375 cal BP","note":"Expected 2838.","relation":"supports"},
+        {"sourceId":"noti","locator":"Age model","note":"Sensitivity only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Unreported prior adjustment could change this."
+      ],
+      "alternatives": [
+        "Air-equivalent input or different reservoir."
+      ],
+      "whatWouldChange": "Assay certificate and paired offset.",
+      "unsearched": [
+        "Local history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Reverse hypothetical 320 subtraction."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "coin",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Two shell ranges in Alope 05/1 predate the probable coin by over a millennium.",
+      "scope": {"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","population":"One exposure","source":["alo"]},
+      "evidence": [
+        {"sourceId":"alo","locator":"Table 1 and pp. 161–162","note":"Two 05/1 dates and tentative coin.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Identification provisional."
+      ],
+      "alternatives": [
+        "Reworking or intrusion."
+      ],
+      "whatWouldChange": "Secure provenance and revised dating.",
+      "unsearched": [
+        "Original artefact context."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not pool 06/5."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "event",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "X2 gives a secure independent physical date for the 426 BCE flooding at Orobiai.",
+      "scope": {"spatial":"Gulf of Euboea","temporal":"Classical and Roman periods","population":"Cross-gulf correlation","source":["orig","lens","hill","th"]},
+      "evidence": [
+        {"sourceId":"orig","locator":"p. 106","note":"Roman ceramics in A.","relation":"context"},
+        {"sourceId":"lens","locator":"p. 25","note":"Revised interpretation.","relation":"context"},
+        {"sourceId":"hill","locator":"Table 1","note":"Other shell context.","relation":"context"},
+        {"sourceId":"th","locator":"3.89","note":"Other shore.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different sites and uncertain dates."
+      ],
+      "alternatives": [
+        "A different high water event or later reworking."
+      ],
+      "whatWouldChange": "Paired direct dates and local contacts.",
+      "unsearched": [
+        "Orobiai impact deposit."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Alope reworking."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Cross-gulf correlation",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "marble",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Rovies marble fragment independently dates a move uphill after the wave.",
+      "scope": {"spatial":"Rovies","temporal":"Fifth to fourth century BCE","population":"Catalogued fragment and hill account","source":["stone","hillmove","th"]},
+      "evidence": [
+        {"sourceId":"stone","locator":"000150-313156","note":"Later object, locality field.","relation":"context"},
+        {"sourceId":"hillmove","locator":"n. 2","note":"Move proposed.","relation":"context"},
+        {"sourceId":"th","locator":"3.89.2","note":"Impact account.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Movable fragment, no precise context supplied."
+      ],
+      "alternatives": [
+        "A later inscription brought to this locality."
+      ],
+      "whatWouldChange": "A logged find surface linked to dated earlier abandonment and first hill construction.",
+      "unsearched": [
+        "Original register and survey p. 47."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish the name Histiaia from spatial metadata."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Catalogued fragment and hill account",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The Locrian island independently identifies Atlantis or the historical source of its loss.",
+      "scope": {"spatial":"Locrian Atalante","temporal":"Classical and Roman periods","population":"Historical source candidates","source":["th","tim","eng","liv"]},
+      "evidence": [
+        {"sourceId":"th","locator":"3.89","note":"Regional inundation.","relation":"context"},
+        {"sourceId":"tim","locator":"25d","note":"Target.","relation":"context"},
+        {"sourceId":"eng","locator":"197f","note":"Name mismatch.","relation":"context"},
+        {"sourceId":"liv","locator":"35.38","note":"Later use.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different geography, mechanism, name and outcome."
+      ],
+      "alternatives": [
+        "Narrative composition from separate experiences."
+      ],
+      "whatWouldChange": "Earlier matching narrative and physical evidence.",
+      "unsearched": [
+        "Transmission before Plato."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test survival and direction."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Historical source candidates",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Local stratigraphy",
+    "Laboratory input history",
+    "Pre-Platonic transmission",
+    "Original textual genealogy"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

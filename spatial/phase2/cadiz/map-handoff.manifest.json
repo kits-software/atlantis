@@ -1,0 +1,325 @@
+{
+  "areaCount": 1,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 11,
+  "features": [
+    {
+      "featureId": "ref-601",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29529002,
+          36.53117682
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.531177%2C-6.295290",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 601 vicinity · Plaza de la Candelaria",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=2220, y=500."
+    },
+    {
+      "featureId": "ref-604",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.30255262,
+          36.52972322
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529723%2C-6.302553",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 604 vicinity · Virgen de la Palma / Cristo de la Misericordia",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=908, y=778."
+    },
+    {
+      "featureId": "ref-605",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29949247,
+          36.53022701
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.530227%2C-6.299492",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 605 vicinity · Cruz Verde, triangular meeting of streets",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=1460, y=685."
+    },
+    {
+      "featureId": "ref-606",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29766302,
+          36.53079128
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.530791%2C-6.297663",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 606 vicinity · Mercado NE corner",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=1792, y=571."
+    },
+    {
+      "featureId": "ref-613",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29480535,
+          36.5294917
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529492%2C-6.294805",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 613 vicinity · Cathedral NE near Pelota",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=2294, y=877."
+    },
+    {
+      "featureId": "ref-614",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29724651,
+          36.53097401
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.530974%2C-6.297247",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 614 vicinity · Plaza de las Flores, east / Topete",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=1868, y=533."
+    },
+    {
+      "featureId": "ref-615",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29789482,
+          36.53033432
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.530334%2C-6.297895",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 615 vicinity · Mercado, middle of east side",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=1747, y=671."
+    },
+    {
+      "featureId": "ref-616",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29766988,
+          36.5293764
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529376%2C-6.297670",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 616 vicinity · Arbolí / San Juan",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=1780, y=885."
+    },
+    {
+      "featureId": "ref-617",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.30371972,
+          36.52973141
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529731%2C-6.303720",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 617 vicinity · Virgen de la Palma / San Félix",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=699, y=769."
+    },
+    {
+      "featureId": "ref-619",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29363793,
+          36.53131712
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.531317%2C-6.293638",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "CAD 619 vicinity · Plaza Mendizábal",
+      "precision": "Analyst landmark proxy, 20 m primary comparison radius. Not drill coordinates.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "Modern surface neighbourhood; context image pixel edge x=2517, y=479."
+    },
+    {
+      "featureId": "cadiz-frame",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.30749628,
+              36.52678374
+            ],
+            [
+              -6.29076888,
+              36.52724694
+            ],
+            [
+              -6.29103607,
+              36.5335471
+            ],
+            [
+              -6.30776483,
+              36.5330838
+            ],
+            [
+              -6.30749628,
+              36.52678374
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.530165,-6.299267,15z",
+      "image": {
+        "imageCaption": "Modern terrain comparison only. Not a surveyed drill or ancient shoreline.",
+        "imagePath": "plates/gades/locators.png",
+        "imageSourceId": "cadiz-pnoa"
+      },
+      "locationClass": "ordinary",
+      "name": "Cádiz · comparison window",
+      "precision": "Shared EPSG:25830 outer corners transformed to WGS84.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "sourceCredit": "IGN Base, PNOA MA, MDT05 · CC BY 4.0 scne.es",
+      "observation": "PNOA and IGN Base rendered at 0.5 m per pixel; MDT05 at 5 m. No interpolation between drillings."
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.531177%2C-6.295290",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.531177%2C-6.295290",
+    "https://www.google.com/maps/search/?api=1&query=36.529723%2C-6.302553",
+    "https://www.google.com/maps/search/?api=1&query=36.530227%2C-6.299492",
+    "https://www.google.com/maps/search/?api=1&query=36.530791%2C-6.297663",
+    "https://www.google.com/maps/search/?api=1&query=36.529492%2C-6.294805",
+    "https://www.google.com/maps/search/?api=1&query=36.530974%2C-6.297247",
+    "https://www.google.com/maps/search/?api=1&query=36.530334%2C-6.297895",
+    "https://www.google.com/maps/search/?api=1&query=36.529376%2C-6.297670",
+    "https://www.google.com/maps/search/?api=1&query=36.529731%2C-6.303720",
+    "https://www.google.com/maps/search/?api=1&query=36.531317%2C-6.293638",
+    "https://www.google.com/maps/@36.530165,-6.299267,15z"
+  ],
+  "imageLinkedFeatureCount": 11,
+  "kml": "map-handoff.kml",
+  "pointCount": 10,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Cádiz — surface checks, not surveyed drill positions"
+}

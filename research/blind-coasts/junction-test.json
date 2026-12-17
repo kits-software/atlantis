@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-17T11:27:41Z",
+  "first": "bdb6581309f3b69d848a7dfb6f13a5db9222420f258839a4fba00f81c74b81ad",
+  "picksSha256": "fac20d29742545b2e070177ac5256a6d9ff86b5fe6052c0d636ce0d9d792dc34",
+  "test": "Exploratory spatial replication; held-out 2018 scene files fetched but not opened. Read three prominent crossings of dark dividers on 2025 May nearest-neighbour detail x158..217 y140..209. Test ±2 pixels displacement of 5×5 union of orthogonal arms (centre cross of 9 positions vs 4 corners each 2x2); require mean corner intensity > cross by 5 digital levels and cross darker than each axial pair of outer corners on average. Also check unchanged location, and ±12 px x-shifts for chance. Manual assessment separately. If no visible junction or contrast too low call unresolved, not absence.",
+  "points": [
+    [
+      179,
+      174
+    ],
+    [
+      184,
+      186
+    ],
+    [
+      198,
+      165
+    ]
+  ],
+  "followups": [
+    "2018 lowest tile cloud same tile from May–August 2018, independent date not survey",
+    "A3 only to contrast water vs fixed wedge",
+    "B D E two Spanish national flights, date ranges as returned. B terrain for competing explanation."
+  ]
+}

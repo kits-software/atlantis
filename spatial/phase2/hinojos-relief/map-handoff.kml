@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Hinojos — published claim locators and data coverage</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="locator-2004-WGS84">
+      <name>2004 claim under WGS84</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.956944%2C-6.382778">Open in Google Maps</a><br/>Feature role: image-point<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38277778,36.95694444,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="locator-2011-WGS84">
+      <name>2011 claim under WGS84</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.957500%2C-6.385000">Open in Google Maps</a><br/>Feature role: image-point<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38500000,36.95750000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="box-WGS84">
+      <name>2004 position range under WGS84</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.956944,-6.382778,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.38500000,36.95527778,0
+              -6.38055556,36.95527778,0
+              -6.38055556,36.95861111,0
+              -6.38500000,36.95861111,0
+              -6.38500000,36.95527778,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="locator-2004-ED50">
+      <name>2004 claim under ED50</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.955771%2C-6.384112">Open in Google Maps</a><br/>Feature role: image-point<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38411238,36.95577097,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="locator-2011-ED50">
+      <name>2011 claim under ED50</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.956327%2C-6.386335">Open in Google Maps</a><br/>Feature role: image-point<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38633464,36.95632651,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="box-ED50">
+      <name>2004 position range under ED50</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.955771,-6.384112,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.38633460,36.95410426,0
+              -6.38189010,36.95410431,0
+              -6.38189016,36.95743768,0
+              -6.38633466,36.95743763,0
+              -6.38633460,36.95410426,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aerial">
+      <name>Four official orthophoto exports</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.956473,-6.384949,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.39143665,36.95088154,0
+              -6.37798209,36.95126546,0
+              -6.37845962,36.96206400,0
+              -6.39191608,36.96167993,0
+              -6.39143665,36.95088154,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aerial-crop">
+      <name>Plate crop at the two claim locators</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.957373,-6.384989,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.38796232,36.95481012,0
+              -6.38179534,36.95498610,0
+              -6.38201445,36.95993542,0
+              -6.38818183,36.95975940,0
+              -6.38796232,36.95481012,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="second-approximation">
+      <name>Second outline: inferred southwest reference only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.953765%2C-6.386757">Open in Google Maps</a><br/>Feature role: control<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38675700,36.95376500,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="wcs">
+      <name>IGN MDT05 WCS grid extent</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.957404,-6.383870,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-MDT05<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.40008591,36.94342587,0
+              -6.36645259,36.94438510,0
+              -6.36764254,36.97138177,0
+              -6.40128768,36.97042160,0
+              -6.40008591,36.94342587,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="api">
+      <name>IGN MDT05 API grid extent</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.956933,-6.383827,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-MDT05<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.39736796,36.94526134,0
+              -6.36928350,36.94606235,0
+              -6.37027789,36.96860451,0
+              -6.39837060,36.96780285,0
+              -6.39736796,36.94526134,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

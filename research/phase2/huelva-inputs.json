@@ -1,0 +1,281 @@
+{
+  "asOf": "2026-12-12",
+  "scope": {
+    "scope": "Published Huelva port, archaic Egypt/Saite-Samian/Phocaean channels c. 700–500 BCE; pre-Platonic Greek transmission controls; public non-sensitive desk research only.",
+    "test": "Look for an independent record actually linking a western disaster to individual carriers, Greek or Egyptian destinations, chronology or wording. Do not equate imported wares with direct travel; test ordinary commerce, eastern manufacture, distributed imitation and literary/moral parallels.",
+    "limits": "Anonymous public sources, no contacts, login, pinpointing unreleased finds, or fieldwork. Stop on direct linkage, exhaustion of accessible primary sources for material claims, or needed expert access. Record failures as such."
+  },
+  "mode": "Exploratory; no frozen prediction. Public metadata and manual transcriptions only, no redistribution of source plates.",
+  "retained": [
+    {
+      "file": "ceramiques-jonies.pdf",
+      "sourceId": "osuna",
+      "sha256": "cb3fb7c85431f1a28d32809b6faabeb6351f734c3aadf94eb3cb1cabcf59fd98"
+    },
+    {
+      "file": "dai.pdf",
+      "sourceId": "hera",
+      "sha256": "6692758bcb3ad2c03652d4357b483cfe894db99064999ef607d1691aa08bfe29"
+    },
+    {
+      "file": "lario.pdf",
+      "sourceId": "lario",
+      "sha256": "e12b3fc8679ab96016d5e8abb140eb532fa7c26ccdd04aabaec19fd78e51191b"
+    },
+    {
+      "file": "ruiz.pdf",
+      "sourceId": "geom",
+      "sha256": "6a675ff7d168784b17b59ccd8fe56881b9509a4795e6ee13105d81c8a6701121"
+    }
+  ],
+  "greek": {
+    "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "file": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+    "sha256": "03836a4c33ad93a72391bac4bb945137752fefd2a3ae2e954b631f1ee1f39ada",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+    "sections": {
+      "1.163.2": [
+        "Ταρτησσὸν",
+        "Ἀργανθώνιος"
+      ],
+      "1.163.3": [
+        "Φωκαιέες",
+        "τεῖχος"
+      ],
+      "2.54.1": [
+        "Θηβέων",
+        "Φοινίκων"
+      ],
+      "2.55.1": [
+        "ἤκουον",
+        "Δωδωναίων"
+      ],
+      "2.178.1": [
+        "Ἄμασις",
+        "Ναύκρατιν"
+      ],
+      "2.178.2": [
+        "Ἑλλήνιον",
+        "Φώκαια"
+      ],
+      "2.178.3": [
+        "Σάμιοι",
+        "Ἥρης"
+      ],
+      "2.182.1": [
+        "Σάμον",
+        "ξυλίνας"
+      ],
+      "2.182.2": [
+        "Σάμον",
+        "Πολυκράτεος"
+      ],
+      "4.152.1": [
+        "Κωλαῖος",
+        "Αἰγύπτου",
+        "Κορωβίου"
+      ],
+      "4.152.2": [
+        "Αἰγύπτου",
+        "ἀπηλιώτῃ",
+        "Ταρτησσόν"
+      ],
+      "4.152.3": [
+        "ἐκέρδησαν"
+      ],
+      "4.152.4": [
+        "δεκάτην",
+        "Ἥραιον"
+      ]
+    }
+  },
+  "chapter": {
+    "printed": [
+      177,
+      188
+    ],
+    "scan": [
+      179,
+      190
+    ],
+    "work": "March–May 1998, Méndez Núñez 7–13",
+    "review": "All 12 printed pages and figures inspected visually, native JPEG streams verified against the full repository PDF. Proposed seventh-century event from Rey; first quarter sixth on p. 179. No event year assigned.",
+    "claimsByPage": {
+      "177": "Scope, team, uncompleted percentage analysis",
+      "178": "Fig. 1 pre-removal versus fig. 2 museum reconstruction",
+      "179": "Phase I end estimate and marine interpretation; fig. 3 plan without ET numbers. II and III follow.",
+      "180": "SW and SE pits; start of II vessels description; photos of slate wedges",
+      "181": "Containers and shells; phase III plan, metallurgy and lead-filled marine shell",
+      "182": "Later metalworking implements",
+      "183": "Cup near entrance, n.11 analogues; separate discussion of hearth assemblage",
+      "184": "Fig. 11 Phase III jug; fig. 12 Attic sherd; wider district phase discussion",
+      "185": "Fig. 13 ingot Phase I; Puerto 10 comparison",
+      "186": "Fig. 14 same object, Phase I; Puerto 10 and conclusions",
+      "187": "Naucratis analogy and trade model, bibliography",
+      "188": "Bibliography"
+    }
+  },
+  "site28": {
+    "contextCounts": {
+      "57": 5,
+      "231": 0,
+      "1215": 8
+    },
+    "reported": 13,
+    "scope": "Records, not unique vessels. MN7/1998/27 occurs under both 57 and 1215; no object merge from string alone."
+  },
+  "attic": [
+    {
+      "cig": 218,
+      "object": "EAUH/98-5/501",
+      "domus": "A/DJ07127",
+      "figure": "Osuna 184 fig.12",
+      "bce": [
+        575,
+        565
+      ],
+      "context": "Méndez Núñez 7–13",
+      "wallUnit": null
+    },
+    {
+      "cig": 12379,
+      "object": "EAUH/98-5/501",
+      "domus": "A/DJ 7127",
+      "figure": "Osuna 184 fig.12",
+      "bce": [
+        575,
+        530
+      ],
+      "context": "Vacies MN/Plaza de las Monjas; indeterminate",
+      "wallUnit": null
+    }
+  ],
+  "screenBCE": [
+    700,
+    500
+  ],
+  "tableNotes": "Quoted reporting conventions. Columns: age BP, printed error; no unit equalization beyond integer years. Core labels are not sample identities; VT-14 errors differ. See huelva-ledger.json for sources and huelva-records.md for interpretation.",
+  "tables": {
+    "lario": {
+      "VT-15": [
+        3240,
+        100
+      ],
+      "VR-3": [
+        3090,
+        60
+      ],
+      "VH-5": [
+        1800,
+        80
+      ],
+      "VT-8": [
+        1620,
+        70
+      ]
+    },
+    "geom": {
+      "VT-15": [
+        3240,
+        100
+      ],
+      "VR-3": [
+        3090,
+        60
+      ],
+      "VH-5": [
+        1800,
+        80
+      ],
+      "VT-8": [
+        1620,
+        70
+      ],
+      "VT-14": [
+        440,
+        160
+      ],
+      "VR-17": [
+        300,
+        80
+      ]
+    },
+    "morales": {
+      "VT-15": [
+        3640,
+        100
+      ],
+      "VR-3": [
+        3090,
+        60
+      ],
+      "VH-5": [
+        1800,
+        80
+      ],
+      "VT-8": [
+        2020,
+        70
+      ],
+      "VT-14": [
+        840,
+        60
+      ],
+      "VR-17": [
+        300,
+        80
+      ]
+    },
+    "basal": {
+      "VR-3": [
+        3490,
+        60
+      ],
+      "VR-17": [
+        700,
+        80
+      ]
+    },
+    "qi": {
+      "VR-3": [
+        3090,
+        60
+      ]
+    }
+  },
+  "vr3ReportedCalBP": {
+    "lario": {
+      "point": 2795
+    },
+    "qi": {
+      "printedBounds": [
+        3170,
+        3650
+      ],
+      "highestProbability": 3400
+    },
+    "morales": {
+      "point": 2331,
+      "printedError": 76
+    },
+    "geom": {
+      "twoSigma": [
+        2430,
+        3070
+      ]
+    },
+    "basal": {
+      "twoSigma": [
+        2940,
+        3540
+      ]
+    }
+  },
+  "routes": [
+    "DRAC volume: public download validated in full; web index alone initially failed.",
+    "Iberia Graeca: site 28, three linked contexts, CIG 218, 12379, 13516 and 13450. No inference of custody from a failed CER.es request.",
+    "IAPH, Junta fonds 8604 and UHU title. File shelfmark, inventory and lab sheets not located. No correspondence.",
+    "Published channel tables checked by core code. A 2014 slide did not download; no asserted 577 BCE age used.",
+    "DAI, PHI, Strabo and Herodotus: selected comparisons, not a census of Mediterranean texts or objects."
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -6.54991667,
+          36.770081
+        ],
+        "type": "Point"
+      },
+      "id": "route",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.770081%2C-6.549917",
+        "locationClass": "ordinary",
+        "name": "POS482 \u00b7 closest published fix",
+        "observation": "Navigation only, not a ping.",
+        "precision": "Simplified route, no time stamp.",
+        "sensitivity": "public",
+        "sourceRecord": "https://maps.geomar.de/mapgen_ds/expeditions/POS482/track"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.41159166,
+          36.77406832
+        ],
+        "type": "Point"
+      },
+      "id": "corner",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.774068%2C-6.411592",
+        "locationClass": "ordinary",
+        "name": "Chart frame \u00b7 southwest",
+        "observation": "Corner of the analysis crop.",
+        "precision": "Historical fit, roughly 110 m withheld residual; not a bar position.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.56918333,
+          36.70858333
+        ],
+        "type": "Point"
+      },
+      "id": "cast",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.708583%2C-6.569183",
+        "locationClass": "ordinary",
+        "name": "GeoB19520-3",
+        "observation": "Nearest listed deployment to frame, not a shore contact.",
+        "precision": "Table 3, 0.001 arcminute, assumed WGS84.",
+        "sensitivity": "public",
+        "sourceRecord": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

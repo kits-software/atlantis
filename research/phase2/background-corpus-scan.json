@@ -1,0 +1,572 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-07-24",
+  "claim_boundary": "A translation-keyword co-occurrence scan is a discovery aid and background control. It neither proves semantic dependence nor establishes absence from the Greek originals.",
+  "corpus": {
+    "repository": "https://github.com/PerseusDL/canonical-greekLit",
+    "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "selected_author_ids": {
+      "tlg0003": "Thucydides",
+      "tlg0006": "Euripides",
+      "tlg0010": "Isocrates",
+      "tlg0011": "Sophocles",
+      "tlg0012": "Homer",
+      "tlg0016": "Herodotus",
+      "tlg0020": "Hesiod",
+      "tlg0033": "Pindar",
+      "tlg0085": "Aeschylus"
+    },
+    "work_allowlist": {
+      "tlg0010": [
+        "tlg001",
+        "tlg002",
+        "tlg003",
+        "tlg004",
+        "tlg005",
+        "tlg006",
+        "tlg007",
+        "tlg008",
+        "tlg009",
+        "tlg010",
+        "tlg011",
+        "tlg012",
+        "tlg013",
+        "tlg014",
+        "tlg015",
+        "tlg016"
+      ]
+    },
+    "edition_preference": [
+      "perseus-eng2",
+      "perseus-eng3",
+      "perseus-eng4",
+      "perseus-eng6",
+      "1st1K-eng1",
+      "1st1K-eng2"
+    ],
+    "work_count": 62,
+    "word_count": 1346309,
+    "window_words": 250,
+    "window_stride": 125,
+    "joint_threshold": 3
+  },
+  "author_summary": {
+    "Aeschylus": {
+      "work_count": 7,
+      "word_count": 70371
+    },
+    "Euripides": {
+      "work_count": 19,
+      "word_count": 236312
+    },
+    "Herodotus": {
+      "work_count": 1,
+      "word_count": 260667
+    },
+    "Hesiod": {
+      "work_count": 3,
+      "word_count": 23172
+    },
+    "Homer": {
+      "work_count": 3,
+      "word_count": 310412
+    },
+    "Isocrates": {
+      "work_count": 16,
+      "word_count": 85958
+    },
+    "Pindar": {
+      "work_count": 4,
+      "word_count": 35818
+    },
+    "Sophocles": {
+      "work_count": 8,
+      "word_count": 98912
+    },
+    "Thucydides": {
+      "work_count": 1,
+      "word_count": 224687
+    }
+  },
+  "modules": {
+    "maritime_polity": [
+      "\\b(seas?|oceans?|oceanic|islands?|harbou?rs?|ships?|navies|navy|fleets?|maritime)\\b",
+      "\\b(king|queen|palace|city|empire|rule|wealth|gold|silver|bronze|coloni)\\w*\\b"
+    ],
+    "engineered_center": [
+      "\\b(rings?|ringed|circles?|circled|circuit\\w*|concentric|encircl\\w*)\\b",
+      "\\b(wall|palace|city|capital|moat|canal)\\w*\\b"
+    ],
+    "imperial_war": [
+      "\\b(invad\\w*|invasion\\w*|attack\\w*|conquer\\w*|enslav\\w*|subdu\\w*|wars?|warred|warring)\\b",
+      "\\b(Hellas|Greece|Greeks?|Athens|Athenians?)\\b"
+    ],
+    "athens_saviour": [
+      "\\b(Athens|Athenians?)\\b",
+      "\\b(sav|preserv|freedom|free|deliver)\\w*\\b"
+    ],
+    "water_catastrophe": [
+      "\\b(seas?|oceans?|waters?|flood\\w*|tides?|rivers?|waves?)\\b",
+      "\\b(earthquake|shak|withdraw|return|inundat|drown|submerg|swallow|washed|carried away)\\w*\\b"
+    ],
+    "erased_place": [
+      "\\b(cities|city|lands?|walls?|forts?|fortress\\w*|fortification\\w*|islands?|towns?|settlements?)\\b",
+      "\\b(disappear|destroy|eras|submerg|swallow|carried away|washed away|swept away)\\w*\\b"
+    ],
+    "moral_judgment": [
+      "\\b(hubris|arrog|impiet|wicked|injustice|declin|profan|punish|retribution)\\w*\\b",
+      "\\b(god|Zeus|Poseidon|divine|heaven)\\w*\\b"
+    ],
+    "western_geography": [
+      "\\b(Pillars of Heracles|Tartess\\w*|Gadeira|Atlantic|Atlas|Atlantes|Hesperides|outer Ocean)\\b"
+    ],
+    "egypt_archive": [
+      "\\b(Egypt\\w*|Sais|Solon|priests?)\\b",
+      "\\b(records?|writings?|written|inscriptions?|pillars?|archives?|tablets?|stelae?)\\b"
+    ]
+  },
+  "module_summary": {
+    "maritime_polity": {
+      "window_count": 2619,
+      "document_count": 55,
+      "author_count": 9
+    },
+    "engineered_center": {
+      "window_count": 125,
+      "document_count": 24,
+      "author_count": 8
+    },
+    "imperial_war": {
+      "window_count": 1435,
+      "document_count": 37,
+      "author_count": 8
+    },
+    "athens_saviour": {
+      "window_count": 597,
+      "document_count": 21,
+      "author_count": 7
+    },
+    "water_catastrophe": {
+      "window_count": 661,
+      "document_count": 43,
+      "author_count": 9
+    },
+    "erased_place": {
+      "window_count": 516,
+      "document_count": 47,
+      "author_count": 9
+    },
+    "moral_judgment": {
+      "window_count": 415,
+      "document_count": 50,
+      "author_count": 9
+    },
+    "western_geography": {
+      "window_count": 69,
+      "document_count": 14,
+      "author_count": 8
+    },
+    "egypt_archive": {
+      "window_count": 52,
+      "document_count": 3,
+      "author_count": 3
+    }
+  },
+  "joint_window_count": 303,
+  "joint_score_distribution": {
+    "3": 257,
+    "4": 43,
+    "5": 3
+  },
+  "maximum_module_count": 5,
+  "diagnostic_join_summary": {
+    "ring_center_and_west": {
+      "required_modules": [
+        "engineered_center",
+        "western_geography"
+      ],
+      "window_count": 1
+    },
+    "ring_center_west_and_catastrophe": {
+      "required_modules": [
+        "engineered_center",
+        "water_catastrophe",
+        "western_geography"
+      ],
+      "window_count": 0
+    },
+    "ring_center_west_and_erasure": {
+      "required_modules": [
+        "engineered_center",
+        "erased_place",
+        "western_geography"
+      ],
+      "window_count": 0
+    },
+    "western_maritime_war_and_catastrophe": {
+      "required_modules": [
+        "imperial_war",
+        "maritime_polity",
+        "water_catastrophe",
+        "western_geography"
+      ],
+      "window_count": 1
+    },
+    "athens_war_and_catastrophe": {
+      "required_modules": [
+        "athens_saviour",
+        "imperial_war",
+        "water_catastrophe"
+      ],
+      "window_count": 30
+    },
+    "egypt_west_and_ring_center": {
+      "required_modules": [
+        "egypt_archive",
+        "engineered_center",
+        "western_geography"
+      ],
+      "window_count": 0
+    },
+    "full_nine_module_bundle": {
+      "required_modules": [
+        "athens_saviour",
+        "egypt_archive",
+        "engineered_center",
+        "erased_place",
+        "imperial_war",
+        "maritime_polity",
+        "moral_judgment",
+        "water_catastrophe",
+        "western_geography"
+      ],
+      "window_count": 0
+    }
+  },
+  "reported_joint_windows": [
+    {
+      "author": "Pindar",
+      "title": "Isthmian Odes",
+      "source_file": "data/tlg0033/tlg004/tlg0033.tlg004.perseus-eng2.xml",
+      "word_offset": 1500,
+      "modules": [
+        "maritime_polity",
+        "imperial_war",
+        "water_catastrophe",
+        "moral_judgment",
+        "western_geography"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "bronze"
+        ],
+        "imperial_war": [
+          "war",
+          "Athens"
+        ],
+        "water_catastrophe": [
+          "sea",
+          "shaker"
+        ],
+        "moral_judgment": [
+          "arrogance",
+          "gods"
+        ],
+        "western_geography": [
+          "pillars of Heracles"
+        ]
+      },
+      "excerpt": "men truly are spoken of as honored in Thebes from the beginning; they have good relations with the neighboring towns, and are bereft of loud arrogance. And as for the memorials that fly through all the world, memorials of boundless fame for living and dead men, they have attained all of these in full. Through their manly deeds they reached from home to touch the farthest limit, the pillars of Heracles— do not pursue…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "The History of the Grecian War",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-eng4.xml",
+      "word_offset": 31125,
+      "modules": [
+        "maritime_polity",
+        "imperial_war",
+        "athens_saviour",
+        "water_catastrophe",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "empire"
+        ],
+        "imperial_war": [
+          "invasion",
+          "Athenian"
+        ],
+        "athens_saviour": [
+          "Athenian",
+          "free"
+        ],
+        "water_catastrophe": [
+          "river",
+          "carried away"
+        ],
+        "erased_place": [
+          "city",
+          "carried away"
+        ]
+      },
+      "excerpt": "to fall in, they effected those great matters following. Which also I have therefore written both because this place hath been pretermitted by all that have written before me (for they have either compiled the Grecian acts before the invasion of the Persians or that invasion only, of which number is Hellanicus, who hath also touched them in his Attic history, but briefly and without exact mention of the times), and…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "The History of the Grecian War",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-eng4.xml",
+      "word_offset": 33875,
+      "modules": [
+        "maritime_polity",
+        "imperial_war",
+        "athens_saviour",
+        "water_catastrophe",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "city"
+        ],
+        "imperial_war": [
+          "war",
+          "Athenians"
+        ],
+        "athens_saviour": [
+          "Athenians",
+          "delivered"
+        ],
+        "water_catastrophe": [
+          "sea",
+          "returned"
+        ],
+        "erased_place": [
+          "land",
+          "carried away"
+        ]
+      },
+      "excerpt": "war and with two hundred galleys, part their own and part confederates, under the conduct of Cimon made war on Cyprus. Of these there went sixty sail into Egypt, sent for by Amyrtaeus that reigned in the fens; and the rest lay at the siege of Citium. But Cimon there dying and a famine arising in the army, they left Citium and when they had passed Salamis in Cyprus, fought at once both by sea and land against the…"
+    },
+    {
+      "author": "Aeschylus",
+      "title": "Seven Against Thebes",
+      "source_file": "data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+      "word_offset": 6500,
+      "modules": [
+        "maritime_polity",
+        "water_catastrophe",
+        "erased_place",
+        "moral_judgment"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "king"
+        ],
+        "water_catastrophe": [
+          "sea",
+          "carried away"
+        ],
+        "erased_place": [
+          "city",
+          "carried away"
+        ],
+        "moral_judgment": [
+          "retribution",
+          "gods"
+        ]
+      },
+      "excerpt": "in its retribution. It remains even into the third generation, ever since Laius—in defiance of Apollo who, at his Pythian oracle at the earth’s center, said three times that the king would save his city if he died without offspring— Chorus Ever since he, overcome by the thoughtlessness of his longing, fathered his own death, the parricide Oedipus, who sowed his mother’s sacred field, where he was nurtured, and…"
+    },
+    {
+      "author": "Euripides",
+      "title": "Orestes",
+      "source_file": "data/tlg0006/tlg016/tlg0006.tlg016.perseus-eng2.xml",
+      "word_offset": 12750,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "erased_place",
+        "moral_judgment"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "palace"
+        ],
+        "engineered_center": [
+          "circles",
+          "palace"
+        ],
+        "erased_place": [
+          "city",
+          "destroyed"
+        ],
+        "moral_judgment": [
+          "retribution",
+          "gods"
+        ]
+      },
+      "excerpt": "the house, or hear the news from one of her attendants; for I know a part of the tragedy, of the rest I am not sure. In justice, retribution from the gods has come to Helen; for she filled all Hellas with tears, through that accursed, accursed Paris of Ida, who drew Hellas to Troy . Chorus Leader But the bolts of the palace-doors rattle; be silent; for one of the Phrygians is coming out, from whom we will inquire of…"
+    },
+    {
+      "author": "Euripides",
+      "title": "Orestes",
+      "source_file": "data/tlg0006/tlg016/tlg0006.tlg016.perseus-eng2.xml",
+      "word_offset": 12875,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "imperial_war",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "city"
+        ],
+        "engineered_center": [
+          "circles",
+          "city"
+        ],
+        "imperial_war": [
+          "war",
+          "Hellas"
+        ],
+        "erased_place": [
+          "city",
+          "destroyed"
+        ]
+      },
+      "excerpt": "Alas! You foreign women, where can I escape, flying through the clear sky or over the sea, which bull-headed Ocean rolls about as he circles the world in his embrace? Chorus Leader What is it, Helen’s slave, creature from Ida? Phrygian Ilium , Ilium , oh me! city of Phrygia , and Ida’s holy hill with fruitful soil, how I mourn for your destruction a shrill song with barbarian cry; destroyed through her beauty, born…"
+    },
+    {
+      "author": "Herodotus",
+      "title": "The Histories",
+      "source_file": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+      "word_offset": 12125,
+      "modules": [
+        "maritime_polity",
+        "imperial_war",
+        "water_catastrophe",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "island",
+          "King"
+        ],
+        "imperial_war": [
+          "invaded",
+          "Greece"
+        ],
+        "water_catastrophe": [
+          "water",
+          "returned"
+        ],
+        "erased_place": [
+          "island",
+          "destroy"
+        ]
+      },
+      "excerpt": "late, and learning that Sardis [28.0167,38.475] (Perseus) Sardis and Croesus were taken, sold it in Nisos Samos [26.8,37.75] (island), Samos, Aegean Islands, Greece, Europe Samos to certain private men, who set it up in the the temple of Hera . And it may be that the sellers of the bowl, when they returned to Sparta [22.4417,37.0667] (Perseus) Sparta , said that they had been robbed of it by the Samians . Such are…"
+    },
+    {
+      "author": "Herodotus",
+      "title": "The Histories",
+      "source_file": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+      "word_offset": 29750,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "imperial_war",
+        "western_geography"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "king"
+        ],
+        "engineered_center": [
+          "circuit",
+          "walls"
+        ],
+        "imperial_war": [
+          "attacked",
+          "Greeks"
+        ],
+        "western_geography": [
+          "Tartessus"
+        ]
+      },
+      "excerpt": "their walls and then build earthworks against the walls and so take the cities. Foca [26.75,38.666] (inhabited place), Izmir Ili, Ege kiyilari, Turkey, Asia Phocaea was the first Ionian town that he attacked. These Phocaeans were the earliest of the Greeks to make long sea-voyages, and it was they who discovered the Adriatic Sea [16,43] (sea), Europe Adriatic Sea , and Etruria (region (general)), Italy, Europe…"
+    },
+    {
+      "author": "Herodotus",
+      "title": "The Histories",
+      "source_file": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+      "word_offset": 79125,
+      "modules": [
+        "maritime_polity",
+        "water_catastrophe",
+        "erased_place",
+        "moral_judgment"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "Sea",
+          "king"
+        ],
+        "water_catastrophe": [
+          "Sea",
+          "drowned"
+        ],
+        "erased_place": [
+          "land",
+          "destroyed"
+        ],
+        "moral_judgment": [
+          "injustice",
+          "heaven"
+        ]
+      },
+      "excerpt": "[53,32] (nation), Asia Persia and told him that Smerdis sitting on the royal throne touched heaven with his head. Fearing therefore for himself, lest his brother might slay him and so be king, he sent Prexaspes , the most trusted of his Persians , to Iran [53,32] (nation), Asia Persia to kill him. Prexaspes went up to Shush [48.333,32.2] (inhabited place), Khuzestan, Iran, Asia Susa and killed Smerdis ; some say…"
+    },
+    {
+      "author": "Herodotus",
+      "title": "The Histories",
+      "source_file": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+      "word_offset": 107875,
+      "modules": [
+        "maritime_polity",
+        "water_catastrophe",
+        "western_geography",
+        "egypt_archive"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "sea",
+          "king"
+        ],
+        "water_catastrophe": [
+          "sea",
+          "return"
+        ],
+        "western_geography": [
+          "Pillars of Heracles"
+        ],
+        "egypt_archive": [
+          "Egypt",
+          "Pillars"
+        ]
+      },
+      "excerpt": "hundred and twenty-five miles; that is, a thousand stades; but after this narrow part, the peninsula which is called Libya [17,25] (nation), Africa Libya is very broad. I wonder, then, at those who have mapped out and divided the world into Libya [17,25] (nation), Africa Libya , Asia (continent) Asia , and Europe (continent) Europe ; for the difference between them is great, seeing that in length Europe (continent)…"
+    }
+  ],
+  "reported_joint_window_limit": 10,
+  "goal_status": "active"
+}

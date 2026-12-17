@@ -1,0 +1,647 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "blind-coasts-17",
+  "asOf": "2026-12-17",
+  "question": "Do unprompted picks support a historically diagnostic feature?",
+  "sources": [
+    {
+      "id": "sA1",
+      "originFamily": "sensor:S2-A",
+      "originKeys": [
+        "sensor:S2-A"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Sado · Abul","temporal":"2025-05-25T11:31:00.730000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sA2",
+      "originFamily": "sensor:S2-A",
+      "originKeys": [
+        "sensor:S2-A"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250803T112951_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Sado · Abul","temporal":"2025-08-03T11:31:00.640000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sA3",
+      "originFamily": "sensor:S2-A",
+      "originKeys": [
+        "sensor:S2-A"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20180808T112558_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Sado · Abul","temporal":"2018-08-08T11:30:43.548000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sB1",
+      "originFamily": "sensor:S2-B",
+      "originKeys": [
+        "sensor:S2-B"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"2025-05-22T11:21:26.493000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sB2",
+      "originFamily": "sensor:S2-B",
+      "originKeys": [
+        "sensor:S2-B"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250830T112018_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"2025-08-30T11:21:24.605000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sC1",
+      "originFamily": "sensor:S2-C",
+      "originKeys": [
+        "sensor:S2-C"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Loukkos · Lixus","temporal":"2025-05-25T11:21:25.874000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sC2",
+      "originFamily": "sensor:S2-C",
+      "originKeys": [
+        "sensor:S2-C"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250902T111924_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Loukkos · Lixus","temporal":"2025-09-02T11:21:24.499000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sC3",
+      "originFamily": "sensor:S2-C",
+      "originKeys": [
+        "sensor:S2-C"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQV_20180805T111514_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Loukkos · Lixus","temporal":"2018-08-05T11:21:24.536000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sD1",
+      "originFamily": "sensor:S2-D",
+      "originKeys": [
+        "sensor:S2-D"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"2025-05-20T11:21:26.688000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sD2",
+      "originFamily": "sensor:S2-D",
+      "originKeys": [
+        "sensor:S2-D"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"2025-08-08T11:21:27.021000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sE1",
+      "originFamily": "sensor:S2-E",
+      "originKeys": [
+        "sensor:S2-E"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250525T111321_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Tinto · Domingo Rubio","temporal":"2025-05-25T11:20:59.958000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "sE2",
+      "originFamily": "sensor:S2-E",
+      "originKeys": [
+        "sensor:S2-E"
+      ],
+      "kind": "Sentinel-2 MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250803T111812_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Tinto · Domingo Rubio","temporal":"2025-08-03T11:20:59.305000Z","collection":"Sentinel-2 MSI","completeness":"RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."},
+      "limitations": [
+        "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+      ]
+    },
+    {
+      "id": "B1956",
+      "originFamily": "flight:AMS_1956-1957",
+      "originKeys": [
+        "flight:AMS_1956-1957"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=749220,4072980,754420,4077180&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"1956–57","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "B2022",
+      "originFamily": "flight:PNOA2022",
+      "originKeys": [
+        "flight:PNOA2022"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=749220,4072980,754420,4077180&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Mesas de Asta","temporal":"2022","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "D2004",
+      "originFamily": "flight:2004",
+      "originKeys": [
+        "flight:2004"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"2004","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "D1956",
+      "originFamily": "flight:AMS_1956-1957",
+      "originKeys": [
+        "flight:AMS_1956-1957"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"1956–57","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "D2022",
+      "originFamily": "flight:PNOA2022",
+      "originKeys": [
+        "flight:PNOA2022"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"2022","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "E1956",
+      "originFamily": "flight:AMS_1956-1957",
+      "originKeys": [
+        "flight:AMS_1956-1957"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=682800,4117000,688000,4121200&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Tinto · Domingo Rubio","temporal":"1956–57","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "E2022",
+      "originFamily": "flight:PNOA2022",
+      "originKeys": [
+        "flight:PNOA2022"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=682800,4117000,688000,4121200&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Tinto · Domingo Rubio","temporal":"2022","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "D1973",
+      "originFamily": "flight:inter",
+      "originKeys": [
+        "flight:inter"
+      ],
+      "kind": "IGN aerial",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Interministerial_1973-1986&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"Barbate","temporal":"1973–86","collection":"IGN aerial","completeness":"Display grid; exact day and water stage unknown."},
+      "limitations": [
+        "Display grid; exact day and water stage unknown."
+      ]
+    },
+    {
+      "id": "dem",
+      "originFamily": "grid:MDT05",
+      "originKeys": [
+        "grid:MDT05"
+      ],
+      "kind": "IGN WCS",
+      "capability": "direct",
+      "locator": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(215300,217600)&SUBSET=y(4075100,4077950)&FORMAT=image/tiff",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"B profile subset","temporal":"unknown","collection":"IGN WCS","completeness":"Whole metre heights."},
+      "limitations": [
+        "Whole metre heights."
+      ]
+    },
+    {
+      "id": "plan",
+      "originFamily": "map:Larache",
+      "originKeys": [
+        "map:Larache"
+      ],
+      "kind": "Ajanaf et al. fig. 1B",
+      "capability": "direct",
+      "locator": "https://ddd.uab.cat/pub/geoact/geoact_a2020v18/geoact_a2020v18a12.pdf",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"C","temporal":"2020","collection":"Ajanaf et al. fig. 1B","completeness":"Generalised geology map after Haddane, not a surveyed layout."},
+      "limitations": [
+        "Generalised geology map after Haddane, not a surveyed layout."
+      ]
+    },
+    {
+      "id": "gre",
+      "originFamily": "project:GREPOM",
+      "originKeys": [
+        "project:GREPOM"
+      ],
+      "kind": "Saltworks manager report",
+      "capability": "direct",
+      "locator": "https://www.grepom.org/salines-lixus-oiseaux/",
+      "accessedAt": "2026-12-17",
+      "coverage": {"spatial":"C","temporal":"2020","collection":"Saltworks manager report","completeness":"Not a cell plan."},
+      "limitations": [
+        "Not a cell plan."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "A",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Triangular corner repeats; the water streak is less stable.",
+      "scope": {
+        "spatial": "A1 and A2",
+        "temporal": "Named surveys 1956–2025 with date limits in sources",
+        "population": "Five selected windows, eight reader proposals",
+        "source": [
+          "sA1",
+          "sA2",
+          "sA3"
+        ]
+      },
+      "evidence": [{"sourceId":"sA1","locator":"A1 and A2","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"sA2","locator":"A1 and A2","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"sA3","locator":"A1 and A2","note":"Sentinel-2 MSI","relation":"supports"}],
+      "counterEvidence": [
+        "Uneven masking and no tidal match."
+      ],
+      "alternatives": [
+        "Bed-driven flow and clearing edges."
+      ],
+      "whatWouldChange": "Repeat in images matched for tide and turbidity.",
+      "unsearched": [
+        "Buried levels, individual land-use archives and unselected dates."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": true,
+        "controls": [
+          "Unlabelled first read, comparison dates and within-window rivals."
+        ],
+        "stoppingRule": "All original choices checked. No promotion on persistence alone."
+      }
+    },
+    {
+      "id": "B",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A high planted surface is associated with the scalloped border. The long pale strip is cultivated in the early flight.",
+      "scope": {
+        "spatial": "B1–B2, checks.json row 207",
+        "temporal": "Named surveys 1956–2025 with date limits in sources",
+        "population": "Five selected windows, eight reader proposals",
+        "source": [
+          "sB1",
+          "sB2",
+          "B1956",
+          "B2022",
+          "dem"
+        ]
+      },
+      "evidence": [{"sourceId":"sB1","locator":"B1–B2, checks.json row 207","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"sB2","locator":"B1–B2, checks.json row 207","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"B1956","locator":"B1–B2, checks.json row 207","note":"IGN aerial","relation":"supports"},{"sourceId":"B2022","locator":"B1–B2, checks.json row 207","note":"IGN aerial","relation":"supports"},{"sourceId":"dem","locator":"B1–B2, checks.json row 207","note":"IGN WCS","relation":"supports"}],
+      "counterEvidence": [
+        "No date for the first land division."
+      ],
+      "alternatives": [
+        "Slope and planting, or reused older border."
+      ],
+      "whatWouldChange": "Dated survey linking boundaries to earlier phases.",
+      "unsearched": [
+        "Buried levels, individual land-use archives and unselected dates."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": true,
+        "controls": [
+          "Unlabelled first read, comparison dates and within-window rivals."
+        ],
+        "stoppingRule": "All original choices checked. No promotion on persistence alone."
+      }
+    },
+    {
+      "id": "C",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A regular block recurs inside the Loukkos bend at the mapped saltworks locality.",
+      "scope": {
+        "spatial": "C1, fig. 1B and GREPOM",
+        "temporal": "Named surveys 1956–2025 with date limits in sources",
+        "population": "Five selected windows, eight reader proposals",
+        "source": [
+          "sC1",
+          "sC2",
+          "sC3",
+          "plan",
+          "gre"
+        ]
+      },
+      "evidence": [{"sourceId":"sC1","locator":"C1, fig. 1B and GREPOM","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"sC2","locator":"C1, fig. 1B and GREPOM","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"sC3","locator":"C1, fig. 1B and GREPOM","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"plan","locator":"C1, fig. 1B and GREPOM","note":"Ajanaf et al. fig. 1B","relation":"supports"},{"sourceId":"gre","locator":"C1, fig. 1B and GREPOM","note":"Saltworks manager report","relation":"supports"}],
+      "counterEvidence": [
+        "Regional map cannot assign an individual embankment."
+      ],
+      "alternatives": [
+        "Agricultural plots or water-control banks."
+      ],
+      "whatWouldChange": "A contemporary, georeferenced plan of basins.",
+      "unsearched": [
+        "Buried levels, individual land-use archives and unselected dates."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": true,
+        "controls": [
+          "Unlabelled first read, comparison dates and within-window rivals."
+        ],
+        "stoppingRule": "All original choices checked. No promotion on persistence alone."
+      }
+    },
+    {
+      "id": "grid",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "With ±2 pixel search, three targets and six shifted tests pass on the 2018 image.",
+      "scope": {
+        "spatial": "C1 checkpoints, checks.json C3",
+        "temporal": "Named surveys 1956–2025 with date limits in sources",
+        "population": "Five selected windows, eight reader proposals",
+        "source": [
+          "sC3"
+        ]
+      },
+      "evidence": [{"sourceId":"sC3","locator":"C1 checkpoints, checks.json C3","note":"Sentinel-2 MSI","relation":"supports"}],
+      "counterEvidence": [
+        "All exact target pixels fail the strict cross rule."
+      ],
+      "alternatives": [
+        "Multiple nearby edges mimic a positive result."
+      ],
+      "whatWouldChange": "Separate validation of an exact intersection detector.",
+      "unsearched": [
+        "Buried levels, individual land-use archives and unselected dates."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": true,
+        "controls": [
+          "Unlabelled first read, comparison dates and within-window rivals."
+        ],
+        "stoppingRule": "All original choices checked. No promotion on persistence alone."
+      }
+    },
+    {
+      "id": "D",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A curving branch is visible through the flights; the 2004 and 2022 cell layouts differ from earlier branching ground.",
+      "scope": {
+        "spatial": "D1, D2 and southwest comparison",
+        "temporal": "Named surveys 1956–2025 with date limits in sources",
+        "population": "Five selected windows, eight reader proposals",
+        "source": [
+          "sD1",
+          "sD2",
+          "D1956",
+          "D1973",
+          "D2004",
+          "D2022"
+        ]
+      },
+      "evidence": [{"sourceId":"sD1","locator":"D1, D2 and southwest comparison","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"sD2","locator":"D1, D2 and southwest comparison","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"D1956","locator":"D1, D2 and southwest comparison","note":"IGN aerial","relation":"supports"},{"sourceId":"D1973","locator":"D1, D2 and southwest comparison","note":"IGN aerial","relation":"supports"},{"sourceId":"D2004","locator":"D1, D2 and southwest comparison","note":"IGN aerial","relation":"supports"},{"sourceId":"D2022","locator":"D1, D2 and southwest comparison","note":"IGN aerial","relation":"supports"}],
+      "counterEvidence": [
+        "Banks change and some channels may have been modified previously."
+      ],
+      "alternatives": [
+        "Managed basins on a natural drainage network."
+      ],
+      "whatWouldChange": "Detailed works plans and earlier photographs.",
+      "unsearched": [
+        "Buried levels, individual land-use archives and unselected dates."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": true,
+        "controls": [
+          "Unlabelled first read, comparison dates and within-window rivals."
+        ],
+        "stoppingRule": "All original choices checked. No promotion on persistence alone."
+      }
+    },
+    {
+      "id": "E",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A narrow hook is visible in both aerial series beside the marsh.",
+      "scope": {
+        "spatial": "E1",
+        "temporal": "Named surveys 1956–2025 with date limits in sources",
+        "population": "Five selected windows, eight reader proposals",
+        "source": [
+          "sE1",
+          "sE2",
+          "E1956",
+          "E2022"
+        ]
+      },
+      "evidence": [{"sourceId":"sE1","locator":"E1","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"sE2","locator":"E1","note":"Sentinel-2 MSI","relation":"supports"},{"sourceId":"E1956","locator":"E1","note":"IGN aerial","relation":"supports"},{"sourceId":"E2022","locator":"E1","note":"IGN aerial","relation":"supports"}],
+      "counterEvidence": [
+        "Stepped SCL mask and variable waterline."
+      ],
+      "alternatives": [
+        "Vegetation alongside an already managed creek."
+      ],
+      "whatWouldChange": "Tide-matched sections and mapped engineering.",
+      "unsearched": [
+        "Buried levels, individual land-use archives and unselected dates."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": true,
+        "controls": [
+          "Unlabelled first read, comparison dates and within-window rivals."
+        ],
+        "stoppingRule": "All original choices checked. No promotion on persistence alone."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The newly selected shapes locate a historic source of Atlantis.",
+      "scope": {
+        "spatial": "All five present-day windows",
+        "temporal": "Named surveys 1956–2025 with date limits in sources",
+        "population": "Five selected windows, eight reader proposals",
+        "source": [
+          "sA1",
+          "sB1",
+          "sC1",
+          "sD1",
+          "sE1"
+        ]
+      },
+      "evidence": [{"sourceId":"sA1","locator":"All five present-day windows","note":"Sentinel-2 MSI","relation":"context"},{"sourceId":"sB1","locator":"All five present-day windows","note":"Sentinel-2 MSI","relation":"context"},{"sourceId":"sC1","locator":"All five present-day windows","note":"Sentinel-2 MSI","relation":"context"},{"sourceId":"sD1","locator":"All five present-day windows","note":"Sentinel-2 MSI","relation":"context"},{"sourceId":"sE1","locator":"All five present-day windows","note":"Sentinel-2 MSI","relation":"context"}],
+      "counterEvidence": [
+        "Neither chronology nor narrative transmission is measured."
+      ],
+      "alternatives": [
+        "Ordinary coastal activity, natural drainage, later reuse."
+      ],
+      "whatWouldChange": "An independent dated chain tying occupied ground, water change and transmission to a particular source.",
+      "unsearched": [
+        "Buried levels, individual land-use archives and unselected dates."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": true,
+        "controls": [
+          "Unlabelled first read, comparison dates and within-window rivals."
+        ],
+        "stoppingRule": "All original choices checked. No promotion on persistence alone."
+      },
+      "referenceClass": "Coastal origin claims",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive reader windows.",
+        "implication": "No probability."
+      },
+      "identityGates": [
+        {
+          "id": "age",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Age, connected water depth, previous footprints of modern works and applicability to a narrative."
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

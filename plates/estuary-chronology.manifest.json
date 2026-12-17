@@ -1,0 +1,18 @@
+{
+  "title": "One shell, six calibrations. No dated destruction layer.",
+  "date": "2026-12-12",
+  "artifact": "plates/estuary-chronology.svg",
+  "render": "plates/estuary-chronology.png",
+  "renderSha256": "bdd4fa129aa6e01c2b273567a5317dd5f9e624b5c76110575f67d973282c74ad",
+  "type": "derived-visualization",
+  "disclosure": "public",
+  "fieldwork_authorized": false,
+  "sha256": "2822fdcd553d4fb787d6c8abcf996634275c4d083451385aac36498daa87b008",
+  "inputs": {
+    "research/phase2/car21-dates.json": "8b80ae62ab2a772bc3aaa4e7c38a2a5f0da3d10acbf41b523245d8b09c235422",
+    "research/phase2/pradillo-check.json": "ef7e176c9f24bf3ebecc29f6cb81180f46348128aba6e2a928f51f904eafb8a8"
+  },
+  "threshold": "Highest density sets for CAR21, published 95% ranges of selected bulk sediment for EP. No shared sampling location or chronology assumed.",
+  "layout": "x = 407 + 0.68 × (3400 − cal BP), SVG units rounded to nearest integer; displayed years similarly rounded. Upper bars in scenarios order, lower bars in the prose checks order. S1 band 3185–3140 cal BP (López-Sáez et al. 2018), line at 3099 cal BP.",
+  "origin": "Original chart of numeric results; not a site image or reconstruction. Schirrmacher et al. (2026) Table 3, CC BY; bibliographic and lab record links in estuary-source-checks.json."
+}

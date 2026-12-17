@@ -1,0 +1,303 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "marcellus",
+  "question": "Does the Marcellus report independently anchor either island?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"f1","originFamily":"transmission:Proclus","originKeys":["transmission:Proclus"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/proclidiadochii04procgoog/page/n235.jpg","accessedAt":"2026-12-12","coverage":{"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","collection":"Diehl I.177.3–30 and apparatus","completeness":"Named entries and passages only."},"limitations":["Indirect speech; exemplar of the lost work not available."]},
+    {"id":"f2","originFamily":"transmission:Proclus","originKeys":["transmission:Proclus"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/proclidiadochii04procgoog/page/n239.jpg","accessedAt":"2026-12-12","coverage":{"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","collection":"Diehl I.181.6–19","completeness":"Named entries and passages only."},"limitations":["Height and shadow, not another island."]},
+    {"id":"sch","originFamily":"transmission:Proclus","originKeys":["transmission:Proclus"],"kind":"research record","capability":"direct","locator":"https://eulogikon.org/works/plato-comm-scholia-timaeus-uqe-bg","accessedAt":"2026-12-12","coverage":{"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","collection":"Scholion to Tim. 25a","completeness":"Named entries and passages only."},"limitations":["Explicitly excerpted from Proclus."]},
+    {"id":"taylor","originFamily":"transmission:Proclus","originKeys":["transmission:Proclus"],"kind":"research record","capability":"direct","locator":"https://resources.warburg.sas.ac.uk/pdf/akh780b32559604v.1.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","collection":"Taylor pp. 148, 151","completeness":"Named entries and passages only."},"limitations":["English translation; check Heraclitus against Greek."]},
+    {"id":"plato","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"research/phase2/plato-target-freeze.json","accessedAt":"2026-12-12","coverage":{"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","collection":"Timaeus 24e–25d, Critias 113c","completeness":"Named entries and passages only."},"limitations":["Comparison target; possible source for later literature."]},
+    {"id":"marinus","originFamily":"author:Marinus","originKeys":["author:Marinus"],"kind":"research record","capability":"direct","locator":"https://assets.cambridge.org/97805218/48718/excerpt/9780521848718_excerpt.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","collection":"Life 13 via Cambridge introduction, p. 3 n.10","completeness":"Named entries and passages only."},"limitations":["Date by which a version existed, not a proven date of the lemma."]},
+    {"id":"date","originFamily":"author:Nesselrath","originKeys":["author:Nesselrath"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1093/gromej/cxi003","accessedAt":"2026-12-12","coverage":{"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","collection":"2005 pp. 168–171","completeness":"Named entries and passages only."},"limitations":["Interpretation, not another fragment."]},
+    {"id":"strabo","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:15.1/","accessedAt":"2026-12-12","coverage":{"spatial":"Greek geographic prose","temporal":"Ancient evidence and later reception","collection":"15.1.15; controls 14.1.15, 19 and 14.2.19","completeness":"Named entries and passages only."},"limitations":["Not a universal definition of size."]},
+    {"id":"geo","originFamily":"model:GSHHG","originKeys":["model:GSHHG"],"kind":"research record","capability":"direct","locator":"https://github.com/GenericMappingTools/gshhg-gmt/releases/download/2.3.7/gshhg-bin-2.3.7.zip","accessedAt":"2026-12-12","coverage":{"spatial":"Macaronesia","temporal":"Modern reference only","collection":"Wessel and Smith, 2.3.7, level 1 full, high, intermediate","completeness":"Named entries and passages only."},"limitations":["One shoreline lineage."]},
+    {"id":"measures","originFamily":"model:GSHHG","originKeys":["model:GSHHG"],"kind":"research record","capability":"direct","locator":"research/phase2/marcellus-sizes.json","accessedAt":"2026-12-12","coverage":{"spatial":"Macaronesia","temporal":"Modern reference only","collection":"Modern scenarios and Aegean controls","completeness":"Named entries and passages only."},"limitations":["Chosen after seeing the tradition."]},
+    {"id":"survey","originFamily":"survey:Canarias","originKeys":["survey:Canarias"],"kind":"research record","capability":"direct","locator":"https://www.gobiernodecanarias.org/transparencia/temas/institucional-organizativa/instituciones/informacion-sobre-las-islas-canarias/geografia-canarias/index.html","accessedAt":"2026-12-12","coverage":{"spatial":"Macaronesia","temporal":"Modern reference only","collection":"Canary 2011 1:5,000 table","completeness":"Named entries and passages only."},"limitations":["Different tracing detail, not a reconstruction."]},
+    {"id":"sheet","originFamily":"series:Santana","originKeys":["series:Santana","sample:Beta571823"],"kind":"research record","capability":"direct","locator":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.sd01.xlsx","accessedAt":"2026-12-12","coverage":{"spatial":"Gran Canaria","temporal":"Ancient evidence and later reception","collection":"Dataset 1, Gran Canaria; columns C, H, L, M, P–R, X","completeness":"Named entries and passages only."},"limitations":["Not laboratory certificates."]},
+    {"id":"model","originFamily":"series:Santana","originKeys":["series:Santana"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1073/pnas.2302924121","accessedAt":"2026-12-12","coverage":{"spatial":"Gran Canaria","temporal":"Ancient evidence and later reception","collection":"Table 2 and SI §§6.2.5/6.4.3/6.5.3","completeness":"Named entries and passages only."},"limitations":["Printed input not a frozen execution."]},
+    {"id":"older","originFamily":"series:Serrano","originKeys":["series:Serrano","sample:Beta571823"],"kind":"research record","capability":"direct","locator":"https://pmc-oa-opendata.s3.amazonaws.com/PMC10427657.1/41467_2023_40198_MOESM4_ESM.xlsx","accessedAt":"2026-12-12","coverage":{"spatial":"Gran Canaria","temporal":"Ancient evidence and later reception","collection":"Supplementary Data 1, rows 12 and 15–18","completeness":"Named entries and passages only."},"limitations":["Some same laboratory codes."]},
+    {"id":"archive","originFamily":"series:Moreno","originKeys":["series:Santana","series:Moreno"],"kind":"research record","capability":"direct","locator":"https://revistas.usal.es/uno/index.php/0514-7336/it/article/download/30029/28492/110990","accessedAt":"2026-12-12","coverage":{"spatial":"Gran Canaria","temporal":"Ancient evidence and later reception","collection":"2022 annex pp. 2–3","completeness":"Named entries and passages only."},"limitations":["Two code collisions, author of publication not necessarily origin of error."]},
+    {"id":"age","originFamily":"series:Santana","originKeys":["series:Santana","sample:Beta571823"],"kind":"research record","capability":"direct","locator":"research/phase2/marcellus-dates.json","accessedAt":"2026-12-12","coverage":{"spatial":"Gran Canaria","temporal":"Ancient evidence and later reception","collection":"Crosswalk and individual calibrations","completeness":"Named entries and passages only."},"limitations":["Not a Bayesian boundary or independent sample."]}
+  ],
+  "claims": [
+    {
+      "id": "referent",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1,000 stades refer to the inhabited Poseidon island, whose people recall another island, Atlantis.",
+      "scope": {"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","population":"Passage in indirect speech","source":["f1","taylor"]},
+      "evidence": [
+        {"sourceId":"f1","locator":"177.12–21","note":"One island has the size and inhabitants, the other is the object of memory.","relation":"supports"},
+        {"sourceId":"taylor","locator":"p. 148","note":"Same distinction.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both islands share a dedication."
+      ],
+      "alternatives": [
+        "Literary division of an invented geography."
+      ],
+      "whatWouldChange": "A variant merging the two grammatically.",
+      "unsearched": [
+        "No new manuscript collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate Plato lemma from commentary."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "scholion",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The scholion supplies an independent report.",
+      "scope": {"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","population":"Parallel textual witnesses","source":["sch","f1"]},
+      "evidence": [
+        {"sourceId":"sch","locator":"Timaeus 25a","note":"Says it excerpted Proclus.","relation":"contradicts"},
+        {"sourceId":"f1","locator":"note to 10–21","note":"Same admission.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "It does preserve a parallel version."
+      ],
+      "alternatives": [
+        "A copy may preserve variants without a new observation."
+      ],
+      "whatWouldChange": "An independent source notice for this report.",
+      "unsearched": [
+        "Uncollated witnesses."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Trace the direction of dependency."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "parallel",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The other fragment explicitly identifies the island and quotes Heraclitus.",
+      "scope": {"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","population":"Atlas passage","source":["f2","taylor"]},
+      "evidence": [
+        {"sourceId":"f2","locator":"181.6–16","note":"Heracles, not Heraclitus; the mountain, not a second island location.","relation":"contradicts"},
+        {"sourceId":"taylor","locator":"151","note":"Older translation prints Heraclitus.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An earlier edition may differ."
+      ],
+      "alternatives": [
+        "A textual or translation difference."
+      ],
+      "whatWouldChange": "Collate the earlier Greek edition.",
+      "unsearched": [
+        "Taylor’s exact exemplar."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep the two passages distinct."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "axis",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "At least one modern Atlantic island in this set spans 1,000 stades for the tested units.",
+      "scope": {"spatial":"Macaronesia","temporal":"Modern reference only","population":"41 mapped islands","source":["measures","geo"]},
+      "evidence": [
+        {"sourceId":"measures","locator":"islands.span","note":"Maximum 98.1154 km, less than 157.5.","relation":"contradicts"},
+        {"sourceId":"geo","locator":"Full-resolution polygons","note":"One data family.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The term might instead mean circuit."
+      ],
+      "alternatives": [
+        "Rounded extent, different coast or fictional geography."
+      ],
+      "whatWouldChange": "A different georeferenced extent.",
+      "unsearched": [
+        "Past shorelines and smaller islands."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not equate this with the size of Atlantis."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "stable",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "Gran Canaria alone fits across three shoreline resolutions at 185 km ±10%.",
+      "scope": {"spatial":"Macaronesia","temporal":"Modern reference only","population":"Tested modern circuits","source":["measures","survey","strabo"]},
+      "evidence": [
+        {"sourceId":"measures","locator":"runs and canaries","note":"Full resolution chooses competitors.","relation":"contradicts"},
+        {"sourceId":"survey","locator":"1:5,000 coast lengths","note":"Both Canary candidates outside the band.","relation":"contradicts"},
+        {"sourceId":"strabo","locator":"15.1.15","note":"Size can be imprecise.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Two resolutions admit it."
+      ],
+      "alternatives": [
+        "Resolution sensitivity."
+      ],
+      "whatWouldChange": "Independent route and explicit metric.",
+      "unsearched": [
+        "Ancient navigational practice."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use three Aegean controls."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "table",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "Published Gran Canaria single-phase sample count equals both the eligible sheet count and the printed phase listing.",
+      "scope": {"spatial":"Gran Canaria","temporal":"2024","population":"Source extracts","source":["age","model","sheet"]},
+      "evidence": [
+        {"sourceId":"age","locator":"counts, publishedTable2, bySection","note":"322 versus 319 versus 319.","relation":"contradicts"},
+        {"sourceId":"model","locator":"Table 2","note":"Summary count.","relation":"context"},
+        {"sourceId":"sheet","locator":"Dataset 1","note":"Classes 1 and 2.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The difference may be editorial."
+      ],
+      "alternatives": [
+        "Unreleased run or typographical error."
+      ],
+      "whatWouldChange": "Archived execution inputs.",
+      "unsearched": [
+        "Lab and run archives."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Retain exact IDs and separate nonmatches."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "collision",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 2022 annex prints two differing records each for 041796 and 041797.",
+      "scope": {"spatial":"Gran Canaria","temporal":"2022","population":"Source tables","source":["archive"]},
+      "evidence": [
+        {"sourceId":"archive","locator":"pp. 2–3","note":"Animal and human material, different dates.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Same code is not proof of same physical sample."
+      ],
+      "alternatives": [
+        "Publication label errors."
+      ],
+      "whatWouldChange": "Original certificate and specimen register.",
+      "unsearched": [
+        "Private accession records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not choose a value from the duplicated string alone."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "enamel",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "In the 13% scenario only one of 141 mixed dates has more than half of its calendar mass by 440 CE.",
+      "scope": {"spatial":"Gran Canaria","temporal":"Ancient evidence and later reception","population":"Class 2 mixed rows","source":["age","sheet","older"]},
+      "evidence": [
+        {"sourceId":"age","locator":"mixed13","note":"Beta-571823 strongest, Beta-571821 next.","relation":"supports"},
+        {"sourceId":"sheet","locator":"Dataset 1 row 307","note":"1720 ±30.","relation":"context"},
+        {"sourceId":"older","locator":"Supplementary Data 1 row 16","note":"Same lab ID, ±27.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different dietary assumptions change the result."
+      ],
+      "alternatives": [
+        "Individual diet differs from the group model."
+      ],
+      "whatWouldChange": "Paired independent samples and appropriate offsets.",
+      "unsearched": [
+        "Specimen-level chemistry and mobility."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare both errors and remove the strongest date."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "prior",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Marcellus transmits information independent of Plato.",
+      "scope": {"spatial":"Northeast Atlantic","temporal":"Ancient evidence and later reception","population":"Transmission routes","source":["f1","date","marinus","plato"]},
+      "evidence": [
+        {"sourceId":"f1","locator":"177.3–21","note":"Named attribution in Plato commentary.","relation":"context"},
+        {"sourceId":"date","locator":"pp. 168–71","note":"Chronology uncertain.","relation":"context"},
+        {"sourceId":"marinus","locator":"Life 13","note":"Commentary date not author date.","relation":"context"},
+        {"sourceId":"plato","locator":"24e–25d, 113c","note":"Shared features already present.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The extra island grouping is absent from the quoted Platonic lemma."
+      ],
+      "alternatives": [
+        "Later elaboration of Plato or independent inheritance."
+      ],
+      "whatWouldChange": "Earlier external text preserving the same relations.",
+      "unsearched": [
+        "Lost Aithiopika."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Limit late echoes to one tradition."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Transmission routes",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Gran Canaria is the reporting community’s island and independently locates Plato’s Atlantis.",
+      "scope": {"spatial":"Gran Canaria","temporal":"Ancient evidence and later reception","population":"Geography, date and transmission","source":["f1","age","measures"]},
+      "evidence": [
+        {"sourceId":"f1","locator":"177.10–21","note":"No route joining the places.","relation":"context"},
+        {"sourceId":"age","locator":"screen","note":"Material, not community date.","relation":"context"},
+        {"sourceId":"measures","locator":"joint","note":"Model-sensitive.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Some island layouts and sample ages fit."
+      ],
+      "alternatives": [
+        "Unrelated occupation, remote tradition or literary elaboration."
+      ],
+      "whatWouldChange": "Locally anchored early witness to the linked islands, cults and event.",
+      "unsearched": [
+        "Ancient shorelines and community documents."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Independent identification and transmission required."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Geography, date and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "location",
+          "state": "not-supported"
+        },
+        {
+          "id": "date",
+          "state": "not-supported"
+        },
+        {
+          "id": "local-tradition",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        },
+        {
+          "id": "loss",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Date of the lost work",
+    "Meaning of the dimension",
+    "Location of either island",
+    "Independent transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

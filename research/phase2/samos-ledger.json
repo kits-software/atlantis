@@ -1,0 +1,468 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "samos",
+  "question": "Do the Samian offerings identify a particular western voyage or an independently dated loss at the Pillars?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"book","originFamily":"excavation:Heraion","originKeys":["excavation:Heraion"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/books/dai/catalog/view/432/653/1654","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"pp. 8–9, 41–44, 100, 107–110, 167","completeness":"Named entries, dates or passages only."},"limitations":["Synthesis; interpretation and excavation dates are not independent."]},
+    {"id":"flood","originFamily":"excavation:Heraion","originKeys":["excavation:Heraion"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/journals/aa/article/download/3618/7518","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"§8","completeness":"Named entries, dates or passages only."},"limitations":["Same excavation reasoning."]},
+    {"id":"webb","originFamily":"excavation:Heraion","originKeys":["excavation:Heraion"],"kind":"research record","capability":"direct","locator":"https://real.mtak.hu/237319/1/AePIX_Webb.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 326 n. 34","completeness":"Named entries, dates or passages only."},"limitations":["Dates credited to Niemeier."]},
+    {"id":"male","originFamily":"excavation:Heraion","originKeys":["excavation:Heraion"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/35367962/Figuras_fenicias_del_Mediterr%C3%A1neo_caracterizaci%C3%B3n_y_novedades","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"pp. 208–209","completeness":"Named entries, dates or passages only."},"limitations":["Attribution disputed."]},
+    {"id":"figure","originFamily":"excavation:Heraion","originKeys":["excavation:Heraion"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/books/dai/catalog/view/63/3276/6708","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 122 n. 727","completeness":"Named entries, dates or passages only."},"limitations":["Typology, no custody ledger."]},
+    {"id":"diehl","originFamily":"excavation:Heraion","originKeys":["excavation:Heraion"],"kind":"research record","capability":"direct","locator":"https://www.degruyterbrill.com/document/doi/10.1515/9783112319956-006/html","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"Contents and pagination","completeness":"Named entries, dates or passages only."},"limitations":["Body inaccessible."]},
+    {"id":"expo","originFamily":"catalogue:Freyer","originKeys":["catalogue:Freyer"],"kind":"research record","capability":"direct","locator":"https://www.amth.gr/sites/amth.gr/files/attachments/publications/ellines_kai_foinikes_sta_stayrodromia_tis_mesogeioy_low_.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"No. 94","completeness":"Named entries, dates or passages only."},"limitations":["Comparative dating."]},
+    {"id":"aubet","originFamily":"catalogue:Freyer","originKeys":["catalogue:Freyer"],"kind":"research record","capability":"direct","locator":"https://uvadoc.uva.es/bitstream/handle/10324/12496/BSAA-1978-44-MarfilesFeniciosBajoGuadalquivir.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"pp. 26, 65–69","completeness":"Named entries, dates or passages only."},"limitations":["Indexed passages; no firsthand Samian examination."]},
+    {"id":"med","originFamily":"catalogue:Freyer","originKeys":["catalogue:Freyer"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/33453141/La_necr%C3%B3polis_de_Medell%C3%ADn_II_Estudio_de_los_hallazgos_Badajoz_Extremadura_Spain_","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"Nos. 13–16","completeness":"Named entries, dates or passages only."},"limitations":["Catalogue comparison, not a joined excavation."]},
+    {"id":"later","originFamily":"excavation:E158","originKeys":["excavation:E158"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/books/dai/catalog/view/2085/2748/4944","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"IV 7","completeness":"Named entries, dates or passages only."},"limitations":["Separate excavation."]},
+    {"id":"six","originFamily":"catalogue:Freyer","originKeys":["catalogue:Freyer"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/127852740/","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 75 n. 70","completeness":"Named entries, dates or passages only."},"limitations":["Total without a sixth concordance."]},
+    {"id":"griffin","originFamily":"excavation:Heraion","originKeys":["excavation:Heraion"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/journals/aa/article/download/4796/9175","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"Table 1 and §§6–8","completeness":"Named entries, dates or passages only."},"limitations":["Estimated use lives for bronze, not combs."]},
+    {"id":"voyage","originFamily":"text:Herodotus","originKeys":["text:Herodotus"],"kind":"research record","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"4.151–158; 2.182","completeness":"Named entries, dates or passages only."},"limitations":["One author, not a cargo record."]},
+    {"id":"colon","originFamily":"chronology:Cyrene","originKeys":["chronology:Cyrene"],"kind":"research record","capability":"direct","locator":"https://helios.eie.gr/helios/bitstream/10442/8103/1/A01.012.0.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cyrene","temporal":"Seventh century BCE","collection":"p. 61","completeness":"Named entries, dates or passages only."},"limitations":["Competing foundation dates."]},
+    {"id":"scenario","originFamily":"text:Herodotus","originKeys":["text:Herodotus"],"kind":"research record","capability":"direct","locator":"https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1729775869021392&disposition=inline","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 51","completeness":"Named entries, dates or passages only."},"limitations":["Model based on Herodotus."]},
+    {"id":"inventory","originFamily":"stone:IG261","originKeys":["stone:IG261"],"kind":"research record","capability":"direct","locator":"https://xmlpublic.bbaw.de/legacy/apps/ig/IG%20XII%206%2C%201%2C%20261?xml=true","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"346/5 BCE","collection":"IG XII 6,1 261","completeness":"Named entries, dates or passages only."},"limitations":["Broken and selective; refers to separate record."]},
+    {"id":"first","originFamily":"vessel:N854","originKeys":["vessel:N854"],"kind":"research record","capability":"direct","locator":"https://mc.dlib.nyu.edu/files/books/ifa_egypt000234/ifa_egypt000234_lo.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Naukratis","temporal":"Sixth century BCE","collection":"p. 67 and plate XXII","completeness":"Named entries, dates or passages only."},"limitations":["No full name or explicit letter sequence naming Hera."]},
+    {"id":"current","originFamily":"vessel:N854","originKeys":["vessel:N854"],"kind":"research record","capability":"direct","locator":"https://paperzz.com/doc/9460312/read-full-chapter","accessedAt":"2026-12-12","coverage":{"spatial":"Naukratis","temporal":"Sixth century BCE","collection":"pp. 13–14, 50–51","completeness":"Named entries, dates or passages only."},"limitations":["Indexed copy with imperfect Greek."]},
+    {"id":"caption","originFamily":"vessel:N854","originKeys":["vessel:N854"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/figures/9940226/figure-10-vac-ybano-dedication-by-hyblesios-at-the-sanctuary","accessedAt":"2026-12-12","coverage":{"spatial":"Naukratis","temporal":"Sixth century BCE","collection":"Fig. 10","completeness":"Named entries, dates or passages only."},"limitations":["Retrospective attribution."]},
+    {"id":"italy","originFamily":"vessel:Gravisca225","originKeys":["vessel:Gravisca225"],"kind":"research record","capability":"direct","locator":"https://pure.uva.nl/ws/files/755640/70414_text.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Gravisca","temporal":"Sixth century BCE","collection":"pp. 137 and 284","completeness":"Named entries, dates or passages only."},"limitations":["Band-cup, distinct vessel."]},
+    {"id":"claim","originFamily":"review:Hyblesios","originKeys":["review:Hyblesios"],"kind":"research record","capability":"direct","locator":"https://journal.phaselis.org/wp-content/uploads/2023/12/Pha.23006.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Naukratis","temporal":"Sixth century BCE","collection":"p. 73","completeness":"Named entries, dates or passages only."},"limitations":["Inferred same merchant."]},
+    {"id":"paus","originFamily":"text:Pausanias","originKeys":["text:Pausanias"],"kind":"research record","capability":"direct","locator":"https://www.theoi.com/Text/Pausanias6B.html","accessedAt":"2026-12-12","coverage":{"spatial":"Olympia and Iberia","temporal":"Classical and Roman periods","collection":"6.19.1–4","completeness":"Named entries, dates or passages only."},"limitations":["Roman-period account."]},
+    {"id":"arch","originFamily":"monument:IvO649","originKeys":["monument:IvO649"],"kind":"research record","capability":"direct","locator":"https://www.ascsa.edu.gr/uploads/media/hesperia/3182028.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Olympia","temporal":"Classical and Roman periods","collection":"p. 271 n. 39","completeness":"Named entries, dates or passages only."},"limitations":["Building fragment, not chamber."]},
+    {"id":"strabo","originFamily":"text:Strabo","originKeys":["text:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3B%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"3.2.11 and 3.2.14","completeness":"Named entries, dates or passages only."},"limitations":["Different presentation in Greek note."]},
+    {"id":"mela","originFamily":"tradition:Carteia","originKeys":["tradition:Carteia"],"kind":"research record","capability":"direct","locator":"https://magalia.wiki/impression-litus/fulltext/mela-chorographia.html","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"2.85 in extraction","completeness":"Named entries, dates or passages only."},"limitations":["Attribution to some."]},
+    {"id":"pliny","originFamily":"tradition:Carteia","originKeys":["tradition:Carteia"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/3%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"3.7","completeness":"Named entries, dates or passages only."},"limitations":["Attribution to Greeks."]},
+    {"id":"core","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://recyt.fecyt.es/index.php/CUGEO/article/download/31978/pdf_7","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"pp. 142, 145–154","completeness":"Named entries, dates or passages only."},"limitations":["Four profiles discussed."]},
+    {"id":"thesis","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/3179517/El_paisaje_antiguo_de_Carteia_San_Roque_C%C3%A1diz_Estudio_diacr%C3%B3nico_de_%C3%A9poca_fenicia_p%C3%BAnica_y_romana_Tesis_Doctoral_Universidad_Aut%C3%B3noma_de_Madrid","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"pp. 337–342","completeness":"Named entries, dates or passages only."},"limitations":["Preliminary S-8 interpretation."]},
+    {"id":"table","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://repositorio.uam.es/bitstream/handle/10486/660382/jimenez_vialas_helena.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"Fig. 36","completeness":"Named entries, dates or passages only."},"limitations":["Table of eight, disclosure not a full log."]},
+    {"id":"pot","originFamily":"survey:Prado","originKeys":["survey:Prado"],"kind":"research record","capability":"direct","locator":"https://tp.revistas.csic.es/index.php/tp/article/download/398/406/408","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"pp. 158, 163–164","completeness":"Named entries, dates or passages only."},"limitations":["Imports do not date shoaling."]},
+    {"id":"region","originFamily":"review:Andalucia","originKeys":["review:Andalucia"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/aaiicc/enclaves/noticias/carteia-puerto-p%C3%BAnico-y-ciudad-romana","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","collection":"Site history","completeness":"Named entries, dates or passages only."},"limitations":["No individual log."]}
+  ],
+  "claims": [
+    {
+      "id": "keys",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The crosswalk contains five distinct Samian comb keys; E 89 alone is assigned to G.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Keyed records","source":["aubet","med","expo","later","six"]},
+      "evidence": [
+        {"sourceId":"aubet","locator":"S.1–4","note":"Four keys.","relation":"supports"},
+        {"sourceId":"med","locator":"13–16","note":"Reordered descriptions.","relation":"supports"},
+        {"sourceId":"expo","locator":"94","note":"A 590 = E 89.","relation":"supports"},
+        {"sourceId":"later","locator":"IV 7","note":"E 158.","relation":"supports"},
+        {"sourceId":"six","locator":"n. 70","note":"Six without six keys.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Three motifs disagree."
+      ],
+      "alternatives": [
+        "Differences in coverage and numbering."
+      ],
+      "whatWouldChange": "Original plate and join registry.",
+      "unsearched": [
+        "Unpublished accessions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check numbers against contexts."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "well",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The excavators interpret G as gradually filled with offerings, including over 400 whole vessels.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Group XVII","source":["book"]},
+      "evidence": [
+        {"sourceId":"book","locator":"p. 100","note":"Gradual deposition.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Some entries could have been deposited together."
+      ],
+      "alternatives": [
+        "Multiple deposits of grouped offerings."
+      ],
+      "whatWouldChange": "A sealed subcontext.",
+      "unsearched": [
+        "Layer sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check the Bothros separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "pair",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Diehl’s two chronological comparators were B 1212 and B 1216.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Bronzes with a published Well G association","source":["book","diehl","male","figure"]},
+      "evidence": [
+        {"sourceId":"book","locator":"n. 131","note":"Two statuettes.","relation":"context"},
+        {"sourceId":"diehl","locator":"listing","note":"Chapter unavailable.","relation":"context"},
+        {"sourceId":"male","locator":"nn. 39 and 41","note":"B 1212 and B 1219, competing assignments.","relation":"context"},
+        {"sourceId":"figure","locator":"n. 727","note":"B 1216.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A third candidate shares the context; workshop attribution disputed."
+      ],
+      "alternatives": [
+        "A different pair."
+      ],
+      "whatWouldChange": "Explicit inventory numbers in original discussion.",
+      "unsearched": [
+        "Diehl body, original plates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not select a pair by location."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Bronzes with a published Well G association",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "synchrony",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "Well G closed in Flood II with the objects from one voyage.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Wells and flood layers","source":["book","flood"]},
+      "evidence": [
+        {"sourceId":"book","locator":"pp. 42, 100","note":"Later fill.","relation":"context"},
+        {"sourceId":"flood","locator":"§8","note":"No attributed flood deposits in wells F and G.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The proposed end of G is later than the second flood."
+      ],
+      "alternatives": [
+        "Multiple offerings or mixing."
+      ],
+      "whatWouldChange": "Independent simultaneous contact and provenance.",
+      "unsearched": [
+        "Layer records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare later wall damage."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Wells and flood layers",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "time",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Adding eight stated years to 631/630 gives 639/638 BCE as a conditional marker.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Two date scenarios","source":["voyage","colon","scenario","webb"]},
+      "evidence": [
+        {"sourceId":"voyage","locator":"4.157–158","note":"Two then six, move in seventh.","relation":"supports"},
+        {"sourceId":"colon","locator":"p. 61","note":"Conventional anchor.","relation":"supports"},
+        {"sourceId":"scenario","locator":"p. 51","note":"Alternative ten-year reconstruction.","relation":"context"},
+        {"sourceId":"webb","locator":"n. 34","note":"Alternative endpoint.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Earlier intervals and return are unmeasured."
+      ],
+      "alternatives": [
+        "Alternative foundation dates."
+      ],
+      "whatWouldChange": "Independent date of ship or offering.",
+      "unsearched": [
+        "Specific layer date."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check both signs of the margin."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "ship",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The road and bases identify the ship and cauldron of Kolaios.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Two ship settings and proposed bronze bases","source":["book","voyage","griffin"]},
+      "evidence": [
+        {"sourceId":"book","locator":"pp. 108–110, 167","note":"Competing installations.","relation":"context"},
+        {"sourceId":"voyage","locator":"4.152","note":"No ship dedication.","relation":"context"},
+        {"sourceId":"griffin","locator":"§7","note":"Display intervals vary.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No named association or diagnostic mount geometry."
+      ],
+      "alternatives": [
+        "Other ships or war trophies."
+      ],
+      "whatWouldChange": "An in-context inscription naming the event.",
+      "unsearched": [
+        "Mounts and dated joints."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not use height as width."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two ship settings and proposed bronze bases",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "miss",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The tested Kolaios name stems were not found in the retained edition of IG 261.",
+      "scope": {"spatial":"Samian Heraion","temporal":"346/5 BCE","population":"One itemized transfer","source":["inventory"]},
+      "evidence": [
+        {"sourceId":"inventory","locator":"lines 1–79","note":"No κωλαι or κολαι prefix.","relation":"fails-to-find"}
+      ],
+      "counterEvidence": [
+        "The list refers to a sealed book and omits items."
+      ],
+      "alternatives": [
+        "Damage or a different administrative remit."
+      ],
+      "whatWouldChange": "A matching text or corrected edition.",
+      "unsearched": [
+        "Earlier lists."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check Herodotos and the named ivory furnishing."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A donor name next to a named surviving gift.",
+        "expectationBasis": "Some donors are specified; no general requirement.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Object replaced",
+          "Broken list",
+          "Transfer by reference"
+        ],
+        "attempts": [
+          {
+            "sourceId": "inventory",
+            "date": "2026-12-12",
+            "operation": "Normalize edition lines only, join split words, include bracketed restorations and check stems.",
+            "coverage": "One published inscription, numbered through 79.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Not a temple archive."
+          }
+        ],
+        "contrast": {
+          "target": "A real offering by the crew",
+          "rival": "A later story",
+          "ifTarget": "Later selective inventory may omit it.",
+          "ifRival": "Name may also be absent.",
+          "opportunity": "One late handover.",
+          "basis": "Different remit and survival.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "heading",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Gardner lists N854 under the Hera temenos heading.",
+      "scope": {"spatial":"Naukratis","temporal":"1888","population":"One printed list","source":["first","caption","current"]},
+      "evidence": [
+        {"sourceId":"first","locator":"p. 67 §§53–54","note":"854 in other sites.","relation":"contradicts"},
+        {"sourceId":"caption","locator":"fig. 10","note":"Later localization.","relation":"context"},
+        {"sourceId":"current","locator":"figs. 8 and 62","note":"Museum identifier.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Nearby earlier numbers are under Hera."
+      ],
+      "alternatives": [
+        "Later reattribution."
+      ],
+      "whatWouldChange": "A corrected original list.",
+      "unsearched": [
+        "Museum register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare 841–848."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "traveller",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The dedicator of the Gravisca cup left the Naukratis inscription.",
+      "scope": {"spatial":"Naukratis","temporal":"Sixth century BCE","population":"Two vessels","source":["italy","first","claim"]},
+      "evidence": [
+        {"sourceId":"italy","locator":"225","note":"Name and Hera.","relation":"context"},
+        {"sourceId":"first","locator":"pl. XXII","note":"Five signs.","relation":"context"},
+        {"sourceId":"claim","locator":"p. 73","note":"Proposed same merchant.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different cup types and incomplete naming."
+      ],
+      "alternatives": [
+        "Another person or completion."
+      ],
+      "whatWouldChange": "Matching patronymic and primary provenance.",
+      "unsearched": [
+        "Museum sherd images."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Differentiate the proposed .214."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two vessels",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "metals",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Pausanias attributes the Tartessian origin of the bronze to the inscriptions.",
+      "scope": {"spatial":"Olympia","temporal":"Classical and Roman periods","population":"6.19.1–4","source":["paus","arch"]},
+      "evidence": [
+        {"sourceId":"paus","locator":"2 and 4","note":"Eleans, with explicit doubt; inscriptions concern weight and donors.","relation":"contradicts"},
+        {"sourceId":"arch","locator":"n. 39","note":"Separate inscription.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "He does report other inscriptions."
+      ],
+      "alternatives": [
+        "Elean local interpretation."
+      ],
+      "whatWouldChange": "A different critical reading.",
+      "unsearched": [
+        "Other inscriptions not included in account."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate building and objects."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "name",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Later writers transmit a Carteia naming tradition with differing attribution.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","population":"Named city comparisons","source":["pliny","mela","strabo","paus"]},
+      "evidence": [
+        {"sourceId":"pliny","locator":"3.7","note":"Attributed to Greeks.","relation":"supports"},
+        {"sourceId":"mela","locator":"2.85","note":"Some think.","relation":"supports"},
+        {"sourceId":"strabo","locator":"3.2.14","note":"Note variant.","relation":"context"},
+        {"sourceId":"paus","locator":"6.19.3","note":"Carpia, distinct spelling.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Independent origin not established."
+      ],
+      "alternatives": [
+        "Literary harmonization."
+      ],
+      "whatWouldChange": "An early self-identification.",
+      "unsearched": [
+        "Manuscript collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep the Baetis account separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "core",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The 2015 profile selection includes the S-7 log at the earlier settlement.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"2015","population":"Eight designated cores","source":["core","table"]},
+      "evidence": [
+        {"sourceId":"core","locator":"§5 and p. 154","note":"S-5–8 explicitly reserved for further study.","relation":"contradicts"},
+        {"sourceId":"table","locator":"fig. 36","note":"Station list, not profiles.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Its station is mapped."
+      ],
+      "alternatives": [
+        "Confusion of presence and analysis."
+      ],
+      "whatWouldChange": "Additional appendix with log.",
+      "unsearched": [
+        "Preliminary report."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check all four headings."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "move",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "S-8 proves a sudden pre-Platonic port closure caused the relocation.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Classical and Roman periods","population":"Preliminary reports and occupation evidence","source":["thesis","core","region","pot"]},
+      "evidence": [
+        {"sourceId":"thesis","locator":"pp. 338–339","note":"Disturbed then likely recent.","relation":"context"},
+        {"sourceId":"core","locator":"pp. 142 and 151–154","note":"Strategic rival; later marine interpretation.","relation":"context"},
+        {"sourceId":"region","locator":"history","note":"Mid fourth century.","relation":"context"},
+        {"sourceId":"pot","locator":"p. 158","note":"Older alluviation explanation.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The section cannot establish water depth in the target period."
+      ],
+      "alternatives": [
+        "Political reorganization, gradual shoaling or overlap."
+      ],
+      "whatWouldChange": "Independent dating at the final landing surface.",
+      "unsearched": [
+        "S-7 and older samples."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate the Roman episode."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Preliminary reports and occupation evidence",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The Samian offerings and Carteia sequence jointly identify a loss transmitted to Plato.",
+      "scope": {"spatial":"Mediterranean","temporal":"Classical and Roman periods","population":"Linked testimony","source":["voyage","book","core"]},
+      "evidence": [
+        {"sourceId":"voyage","locator":"4.152","note":"No named cargo.","relation":"context"},
+        {"sourceId":"book","locator":"p. 167","note":"Proposed linkage.","relation":"context"},
+        {"sourceId":"core","locator":"p. 142","note":"Competing causes.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Objects, causes and transmission are not tied."
+      ],
+      "alternatives": [
+        "Separate contacts or literary construction."
+      ],
+      "whatWouldChange": "Independent dated report of a specific loss at a named place.",
+      "unsearched": [
+        "Primary dedication and sedimentary contacts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check donors, deposition and event separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Linked testimony",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "E 89 layer",
+    "N854 context",
+    "S-7 section",
+    "Transported account"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

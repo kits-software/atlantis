@@ -1,0 +1,82 @@
+{
+  "inputSha256": "fcf47ad631bd8be50c3a002686b3f68504e59848bc0e0152b90de48560f4d2d1",
+  "curves": {
+    "IntCal20": {"file": "ic20.14c", "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/intcal20.14c", "pin_register": "research/phase2/gades-inputs.json"},
+    "Marine20": {"file": "intcal-marine20.14c", "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/marine20.14c", "pin_register": "scripts/donana_calibration.py"}
+  },
+  "condition": "Uniform calendar age prior. Output is material age, not chance of a tsunami. No stratigraphic constraint, shell residence time, charcoal inbuilt age or error in association imposed.",
+  "simpleSubtractionBce": [580, 420],
+  "event426": {"calBP": 2375, "predictedMarine14C": 2838.0, "curveSD": 55.0, "centralDeltaRIfRaw": -388.0, "standardizedDifferenceIfZero": -3.997},
+  "T": {
+    "raw": {
+      "yrStep": 0.25,
+      "conventionalInput": 2450,
+      "curve": "Marine20",
+      "dR": [0, 0],
+      "basis": "Assume 2450 is conventional, no local adjustment",
+      "hpdCalBPEdges": [[1682.25, 2170.75]],
+      "signed95_45": [[-222, 268]],
+      "formedByEndOfSignedYear": {"-426": 5.5054708e-05, "-347": 0.0011993046, "1": 0.4074489, "105": 0.73256829, "201": 0.92369635, "400": 0.99917231, "551": 0.99999564}
+    },
+    "noti": {
+      "yrStep": 0.25,
+      "conventionalInput": 2450,
+      "curve": "Marine20",
+      "dR": [-58, 85],
+      "basis": "Published Aegean comparison, not a local estimate",
+      "hpdCalBPEdges": [[1691.5, 2315.75]],
+      "signed95_45": [[-367, 258]],
+      "formedByEndOfSignedYear": {"-426": 0.0077193361, "-347": 0.028203073, "1": 0.61115088, "105": 0.82346744, "201": 0.93846134, "400": 0.99777191, "551": 0.99993746}
+    },
+    "psatha": {
+      "yrStep": 0.25,
+      "conventionalInput": 2450,
+      "curve": "Marine20",
+      "dR": [154, 52],
+      "basis": "Published Psatha choice only, older offset provenance",
+      "hpdCalBPEdges": [[1466.5, 2001.75]],
+      "signed95_45": [[-53, 483]],
+      "formedByEndOfSignedYear": {"-426": 7.8312893e-07, "-347": 2.709819e-05, "1": 0.056062972, "105": 0.20436867, "201": 0.45493815, "400": 0.92054888, "551": 0.99501346}
+    },
+    "undo320": {
+      "yrStep": 0.25,
+      "conventionalInput": 2770,
+      "curve": "Marine20",
+      "dR": [0, 0],
+      "basis": "Only if an undocumented 320-year subtraction like that at the hill preceded reporting",
+      "hpdCalBPEdges": [[2070.75, 2609.5]],
+      "signed95_45": [[-660, -122]],
+      "formedByEndOfSignedYear": {"-426": 0.34347211, "-347": 0.58836036, "1": 0.99865938, "105": 0.99994276, "201": 0.99999824, "400": 1.0, "551": 1.0}
+    },
+    "undo320noti": {
+      "yrStep": 0.25,
+      "conventionalInput": 2770,
+      "curve": "Marine20",
+      "dR": [-58, 85],
+      "basis": "Combined sensitivity, not a preferred model",
+      "hpdCalBPEdges": [[2085.0, 2718.25]],
+      "signed95_45": [[-769, -136]],
+      "formedByEndOfSignedYear": {"-426": 0.5684343, "-347": 0.74522772, "1": 0.99684276, "105": 0.99963193, "201": 0.99996486, "400": 0.99999994, "551": 1.0}
+    },
+    "alreadyAtmospheric": {
+      "yrStep": 0.25,
+      "conventionalInput": 2450,
+      "curve": "IntCal20",
+      "dR": [0, 0],
+      "basis": "Only if an appropriate total reservoir correction already made this air-equivalent",
+      "hpdCalBPEdges": [[2349.25, 2724.0]],
+      "signed95_45": [[-775, -400]],
+      "formedByEndOfSignedYear": {"-426": 0.9204397, "-347": 0.99242647, "1": 0.99999997, "105": 1.0, "201": 1.0, "400": 1.0, "551": 1.0}
+    }
+  },
+  "B1": {
+    "yrStep": 0.25,
+    "conventionalInput": 1870,
+    "curve": "IntCal20",
+    "dR": [0, 0],
+    "basis": "Conditional on terrestrial carbon.",
+    "hpdCalBPEdges": [[1645.75, 1650.75], [1703.0, 1884.25]],
+    "signed95_45": [[66, 247], [299, 304]],
+    "formedByEndOfSignedYear": {"-426": 6.3689299e-37, "-347": 1.9088267e-15, "1": 0.00089506319, "105": 0.10057926, "201": 0.73191504, "400": 0.99999566, "551": 1.0}
+  }
+}

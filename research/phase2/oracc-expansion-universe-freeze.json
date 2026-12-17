@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-08-13",
+  "verifiedAt": "2026-08-13",
+  "status": "corpus_universe_frozen_relation_search_not_started",
+  "relationSearchStarted": false,
+  "claimBoundary": "This artifact freezes public corpus membership, metadata coverage, date admission, rights, and source-lineage rules only. It defines no Atlantis relation terms, inspects no candidate hits, and cannot support historical absence from a corpus non-observation.",
+  "sourceRoutes": {
+    "archiveIndex": "https://oracc.museum.upenn.edu/json/",
+    "jsonDocumentation": "https://build-oracc.museum.upenn.edu/doc/opendata/json/index.html",
+    "reuseGuidance": "https://oracc.museum.upenn.edu/doc/help/visitingoracc/reusingoracc/index.html",
+    "acquisitionRule": "Use the central ZIP archive route. On 2026-08-13 the documented per-project manifest.json, metadata.json, catalogue.json, corpus.json, and corpusjson ID routes returned HTTP 200 application/json with zero-byte bodies. That endpoint condition is not corpus absence."
+  },
+  "formatSemantics": {
+    "catalogue": "Count of catalogue.json members; may include records with no analyzable text.",
+    "corpus": "Count of corpus.json members resolving to corpusjson ID files.",
+    "atf": "Count of metadata.formats.atf IDs with transliteration source.",
+    "lemma": "Count of metadata.formats.lem IDs with linguistic annotation.",
+    "trEn": "Count of metadata.formats.tr-en IDs registered with English translation.",
+    "translationBoundary": "Bulk corpusjson contains transliteration and lemmatization but not translation nodes. English translation must be retrieved only for admitted IDs through official TEI or HTML after a separately sealed relation protocol."
+  },
+  "archives": [
+    {
+      "id": "ribo-babylon2",
+      "zipName": "ribo-babylon2.zip",
+      "projectPath": "ribo/babylon2",
+      "url": "https://oracc.museum.upenn.edu/json/ribo-babylon2.zip",
+      "bytes": 640282,
+      "httpLastModified": "Mon, 20 Mar 2023 09:19:22 GMT",
+      "internalUtcTimestamp": "2023-03-20T09:19:21",
+      "sha256": "6c4958bfd5cfe038bc3d88662c76d283d56254ab5ea66bd567e2fe7894ea18bb",
+      "counts": {"catalogue": 40, "catalogueOnly": 2, "corpus": 38, "atf": 38, "lemma": 38, "trEn": 38},
+      "scope": "Second Dynasty of Isin, ca. 1157-1026 BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 40}
+    },
+    {
+      "id": "ribo-babylon3",
+      "zipName": "ribo-babylon3.zip",
+      "projectPath": "ribo/babylon3",
+      "url": "https://oracc.museum.upenn.edu/json/ribo-babylon3.zip",
+      "bytes": 146323,
+      "httpLastModified": "Mon, 20 Mar 2023 09:21:00 GMT",
+      "internalUtcTimestamp": "2023-03-20T09:21:00",
+      "sha256": "5b3b8525f3eb3522d8d0bd48786e8bf26342f98e25418967e2ef5f17837bc42c",
+      "counts": {"catalogue": 4, "catalogueOnly": 0, "corpus": 4, "atf": 4, "lemma": 4, "trEn": 4},
+      "scope": "Second Dynasty of the Sealand, ca. 1025-1005 BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 4}
+    },
+    {
+      "id": "ribo-babylon4",
+      "zipName": "ribo-babylon4.zip",
+      "projectPath": "ribo/babylon4",
+      "url": "https://oracc.museum.upenn.edu/json/ribo-babylon4.zip",
+      "bytes": 73023,
+      "httpLastModified": "Mon, 20 Mar 2023 09:21:29 GMT",
+      "internalUtcTimestamp": "2023-03-20T09:21:28",
+      "sha256": "8cbecd9260c195fefb7809c6eb6fc1280bd6d9ffea4737f6d17fa651b49a57eb",
+      "counts": {"catalogue": 6, "catalogueOnly": 0, "corpus": 6, "atf": 6, "lemma": 6, "trEn": 6},
+      "scope": "Bazi Dynasty, ca. 1004-985 BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 6}
+    },
+    {
+      "id": "ribo-babylon5",
+      "zipName": "ribo-babylon5.zip",
+      "projectPath": "ribo/babylon5",
+      "url": "https://oracc.museum.upenn.edu/json/ribo-babylon5.zip",
+      "bytes": 22630,
+      "httpLastModified": "Mon, 20 Mar 2023 09:22:06 GMT",
+      "internalUtcTimestamp": "2023-03-20T09:22:06",
+      "sha256": "dec28532c8ac02b81f21400e112085ced2312276a69d03b7668a7d535a9d44a4",
+      "counts": {"catalogue": 1, "catalogueOnly": 0, "corpus": 1, "atf": 1, "lemma": 1, "trEn": 1},
+      "scope": "Elamite Dynasty, ca. 984-979 BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 1}
+    },
+    {
+      "id": "ribo-babylon6",
+      "zipName": "ribo-babylon6.zip",
+      "projectPath": "ribo/babylon6",
+      "url": "https://oracc.museum.upenn.edu/json/ribo-babylon6.zip",
+      "bytes": 2760489,
+      "httpLastModified": "Mon, 20 Mar 2023 09:24:31 GMT",
+      "internalUtcTimestamp": "2023-03-20T09:24:30",
+      "sha256": "cd3af9d086eca116eb574a2b3fcb7bc9ffac4b28f33f6da00244f4bb979981f0",
+      "counts": {"catalogue": 127, "catalogueOnly": 1, "corpus": 126, "atf": 126, "lemma": 125, "trEn": 125},
+      "scope": "Period of the Uncertain Dynasties, 978-626 BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 127}
+    },
+    {
+      "id": "ribo-babylon7",
+      "zipName": "ribo-babylon7.zip",
+      "projectPath": "ribo/babylon7",
+      "url": "https://oracc.museum.upenn.edu/json/ribo-babylon7.zip",
+      "bytes": 10151157,
+      "httpLastModified": "Wed, 08 May 2024 12:43:12 GMT",
+      "internalUtcTimestamp": "2024-05-08T12:43:09",
+      "sha256": "af1015a4067d0824642b60a55af34f861fff89e1b851b8318a3d454bdab59af0",
+      "counts": {"catalogue": 244, "catalogueOnly": 12, "corpus": 232, "atf": 232, "lemma": 214, "trEn": 214},
+      "scope": "Neo-Babylonian Dynasty, 625-539 BCE; current archive is explicitly partial",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 244}
+    },
+    {
+      "id": "ribo-babylon8",
+      "zipName": "ribo-babylon8.zip",
+      "projectPath": "ribo/babylon8",
+      "url": "https://oracc.museum.upenn.edu/json/ribo-babylon8.zip",
+      "bytes": 294257,
+      "httpLastModified": "Mon, 20 Mar 2023 09:25:46 GMT",
+      "internalUtcTimestamp": "2023-03-20T09:25:45",
+      "sha256": "58cc57a9738aabdf3586109c56cf4e4a6bf4a3db12c7be6cc982de3ce1c76528",
+      "counts": {"catalogue": 3, "catalogueOnly": 0, "corpus": 3, "atf": 3, "lemma": 3, "trEn": 3},
+      "scope": "Current archive contains only Cyrus II, 559-530 BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 3}
+    },
+    {
+      "id": "etcsri",
+      "zipName": "etcsri.zip",
+      "projectPath": "etcsri",
+      "url": "https://oracc.museum.upenn.edu/json/etcsri.zip",
+      "bytes": 13205491,
+      "httpLastModified": "Fri, 07 Aug 2026 18:04:54 GMT",
+      "internalUtcTimestamp": "2026-08-07T18:04:51",
+      "sha256": "9899024355300599e1a277c0385c420057374db7b9d1a4636d16cf94d3133826",
+      "counts": {"catalogue": 1802, "catalogueOnly": 345, "corpus": 1457, "atf": 1457, "lemma": 1457, "trEn": 1448},
+      "scope": "Sumerian royal inscriptions from the 25th through the 16th centuries BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "ORACC-default-CC-BY-SA-3.0-unless-project-specific", "annotatedBySaCreditCount": 0}
+    },
+    {
+      "id": "aemw-amarna",
+      "zipName": "aemw-amarna.zip",
+      "projectPath": "aemw/amarna",
+      "url": "https://oracc.museum.upenn.edu/json/aemw-amarna.zip",
+      "bytes": 8080058,
+      "httpLastModified": "Fri, 05 Jul 2024 11:22:10 GMT",
+      "internalUtcTimestamp": "2024-07-05T11:22:08",
+      "sha256": "aaccf5e85cf3454218bdca5787b9f1d4d213d211bcd3227e626d60809644f25d",
+      "counts": {"catalogue": 379, "catalogueOnly": 74, "corpus": 305, "atf": 305, "lemma": 305, "trEn": 305},
+      "scope": "Amarna diplomatic correspondence, mid-14th century BCE",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "CC-BY-SA-3.0", "annotatedBySaCreditCount": 379}
+    },
+    {
+      "id": "epsd2-literary",
+      "zipName": "epsd2-literary.zip",
+      "projectPath": "epsd2/literary",
+      "url": "https://oracc.museum.upenn.edu/json/epsd2-literary.zip",
+      "bytes": 39510771,
+      "httpLastModified": "Wed, 13 Mar 2024 09:36:46 GMT",
+      "internalUtcTimestamp": "2022-12-07T16:21:34",
+      "sha256": "7bc5b6d1ab4919cf64ce305fb33474d3ab2272a003ffe4d20928574f0151ea31",
+      "counts": {"catalogue": 1254, "catalogueOnly": 232, "corpus": 1022, "atf": 1022, "lemma": 1006, "trEn": 90},
+      "scope": "Sumerian literary corpus; admission is by surviving-witness period, not presumed composition date",
+      "rights": {"packageData": "CC0-1.0", "annotatedEdition": "ORACC-default-CC-BY-SA-3.0-unless-project-specific", "annotatedBySaCreditCount": 0}
+    }
+  ],
+  "rawTotals": {"archiveCount": 10, "catalogue": 3860, "catalogueOnly": 666, "corpus": 3194, "atf": 3194, "lemma": 3159, "trEn": 2234},
+  "lineageReferences": {
+    "purpose": "Validate exact RIBo Babylon 6 overlap with the already frozen RINAP universe; these four archives are reference inputs and are not part of the ten-archive expansion count.",
+    "rinapArchives": [
+      {"id": "rinap2", "projectPath": "rinap/rinap2", "url": "https://oracc.museum.upenn.edu/json/rinap-rinap2.zip", "sha256": "fc753e90bb736479354bdc80ccf013053585786cd5755e6fc6ef8fd6838cf2b1"},
+      {"id": "rinap3", "projectPath": "rinap/rinap3", "url": "https://oracc.museum.upenn.edu/json/rinap-rinap3.zip", "sha256": "d8041d9c9fdef51402d7470b0b64993545dda65a1838f3a389620d9e548fc98c"},
+      {"id": "rinap4", "projectPath": "rinap/rinap4", "url": "https://oracc.museum.upenn.edu/json/rinap-rinap4.zip", "sha256": "39560c632a1d5e7261f6006ff4fb32e37a9f8edc1f155393949c7acff3fbb1da"},
+      {"id": "rinap5", "projectPath": "rinap/rinap5", "url": "https://oracc.museum.upenn.edu/json/rinap-rinap5.zip", "sha256": "b720987c3a2001599d11ead9a3740a642816ab90b9ba3c1810440f3979db5df6"}
+    ]
+  },
+  "exclusions": {
+    "outsideDateUniverse": [
+      {"zipName": "ribo-babylon10.zip", "reason": "Antiochus I Soter, 281-261 BCE, after the pre-400 cutoff"},
+      {"zipName": "ribo-babylon9.zip", "reason": "No such package is present in the official archive index"}
+    ],
+    "catalogueOnlyRule": "Exclude every catalogue member not present in corpus.json.members.",
+    "rinapExactDuplicates": {
+      "archiveId": "ribo-babylon6",
+      "count": 87,
+      "lemmaAndTranslationCount": 86,
+      "groups": [
+        {"rinapProject": "rinap3", "ranges": [["Q004037", "Q004038"]], "ids": []},
+        {"rinapProject": "rinap4", "ranges": [["Q003333", "Q003368"], ["Q003373", "Q003376"]], "ids": ["Q003382"]},
+        {"rinapProject": "rinap5", "ranges": [["Q003799", "Q003821"], ["Q003840", "Q003855"], ["Q003857", "Q003861"]], "ids": []}
+      ],
+      "unlemmatizedId": "Q003344"
+    },
+    "sameAuthorityRinapLineage": {
+      "archiveId": "ribo-babylon6",
+      "reason": "Sargon II Babylonian inscriptions share the RINAP king and Grant Frame/RIMB editorial lineage despite having no exact RINAP 2 QID overlap.",
+      "ids": ["Q006323", "Q006324", "Q006325", "Q006326", "Q006327", "Q006328"]
+    },
+    "crossArchiveDuplicates": [
+      {"id": "Q000376", "archives": ["etcsri", "epsd2-literary"], "canonicalArchive": "etcsri", "reason": "Same Utu-hegal composition; ePSD2 copy is excluded"}
+    ],
+    "epsd2UndatedPeriods": ["Unknown", "Uncertain", "[unset]"],
+    "epsd2LayerRule": "Do not pool ePSD2 P physical witnesses, Q composite compositions, and X supplementary records as independent observations. X records are excluded because all eight have Unknown period."
+  },
+  "dateLayers": {
+    "etcsriCorpus": {"Early Dynastic": 344, "Old Akkadian": 64, "Lagaš II": 257, "Ur III": 698, "Early Old Babylonian": 88, "Old Babylonian": 6},
+    "etcsriTranslation": {"Early Dynastic": 338, "Old Akkadian": 64, "Lagaš II": 256, "Ur III": 697, "Early Old Babylonian": 87, "Old Babylonian": 6},
+    "aemwAmarnaCorpus": {"Middle Babylonian": 305},
+    "epsd2Corpus": {"Old Babylonian": 999, "Middle Babylonian": 4, "Neo-Babylonian": 3, "Ur III": 1, "Uncertain": 2, "Unknown": 8, "[unset]": 5},
+    "epsd2Lemma": {"Old Babylonian": 985, "Middle Babylonian": 4, "Neo-Babylonian": 3, "Uncertain": 1, "Unknown": 8, "[unset]": 5},
+    "epsd2Translation": {"Old Babylonian": 82, "Middle Babylonian": 1, "Neo-Babylonian": 1, "Unknown": 2, "[unset]": 4},
+    "caveats": [
+      "Archive and internal UTC timestamps are digital-build dates, not ancient dates.",
+      "RIBo project scope dates the ruler or composition, while catalogue period can date a later surviving copy; retain both layers.",
+      "ePSD2 period normally dates the surviving witness and cannot by itself establish first composition.",
+      "AEMW/Amarna is an Egyptian find/archive context but an Akkadian diplomatic corpus, not an Egyptian-language corpus.",
+      "RIBo Babylon 7 is partial; corpus silence is not dynastic or historical absence.",
+      "RIBo Babylon 8 is frozen to its three current Cyrus II IDs because future successors could alter date coverage."
+    ]
+  },
+  "lineageBlocks": [
+    {
+      "id": "ribo2_5_post_kassite_babylonian",
+      "archives": ["ribo-babylon2", "ribo-babylon3", "ribo-babylon4", "ribo-babylon5"],
+      "selection": {"kind": "all"},
+      "coverage": {"corpus": 49, "lemma": 49, "trEn": 49},
+      "independence": "independent_from_rinap_one_block_not_four",
+      "reason": "Different Babylonian dynasties but one RIMB 2/Grant Frame editorial and royal-inscription lineage."
+    },
+    {
+      "id": "ribo6_babylonian_residual",
+      "archives": ["ribo-babylon6"],
+      "selection": {"kind": "excludeSets", "excludeSets": ["rinapExactDuplicates", "sameAuthorityRinapLineage"]},
+      "coverage": {"corpus": 33, "lemma": 33, "trEn": 33},
+      "independence": "conditional_secondary_block",
+      "reason": "Admitted only after removing 87 exact RINAP duplicates and six Sargon II same-authority records."
+    },
+    {
+      "id": "ribo7_neo_babylonian",
+      "archives": ["ribo-babylon7"],
+      "selection": {"kind": "all"},
+      "coverage": {"corpus": 232, "lemma": 214, "trEn": 214},
+      "independence": "independent_from_rinap_one_royal_block"
+    },
+    {
+      "id": "ribo8_cyrus_current",
+      "archives": ["ribo-babylon8"],
+      "selection": {"kind": "exact", "ids": ["Q006653", "Q006654", "Q006655"]},
+      "coverage": {"corpus": 3, "lemma": 3, "trEn": 3},
+      "independence": "independent_small_achaemenid_block"
+    },
+    {
+      "id": "etcsri_early_sumerian_royal",
+      "archives": ["etcsri"],
+      "selection": {"kind": "all"},
+      "coverage": {"corpus": 1457, "lemma": 1457, "trEn": 1448},
+      "independence": "independent_from_rinap_but_period_ruler_formula_stratification_required"
+    },
+    {
+      "id": "aemw_amarna_diplomatic_network",
+      "archives": ["aemw-amarna"],
+      "selection": {"kind": "all"},
+      "coverage": {"corpus": 305, "lemma": 305, "trEn": 305},
+      "independence": "strongest_independent_documentary_control_sender_network_clustering_required"
+    },
+    {
+      "id": "epsd2_q_composition_primary",
+      "archives": ["epsd2-literary"],
+      "selection": {"kind": "prefix", "prefix": "Q", "excludeSets": ["crossArchiveDuplicates"]},
+      "coverage": {"corpus": 389, "lemma": 386, "trEn": 0},
+      "independence": "separate_literary_block_not_fully_independent_of_etcsri_sumerian_tradition"
+    },
+    {
+      "id": "epsd2_p_witness_sensitivity",
+      "archives": ["epsd2-literary"],
+      "selection": {"kind": "prefixPeriod", "prefix": "P", "excludedPeriods": ["Unknown", "Uncertain", "[unset]"]},
+      "coverage": {"corpus": 617, "lemma": 605, "trEn": 84},
+      "independence": "sensitivity_layer_not_poolable_with_q_compositions"
+    }
+  ],
+  "preregisteredUniverses": {
+    "compositionPrimary": {
+      "blocks": ["ribo2_5_post_kassite_babylonian", "ribo6_babylonian_residual", "ribo7_neo_babylonian", "ribo8_cyrus_current", "etcsri_early_sumerian_royal", "aemw_amarna_diplomatic_network", "epsd2_q_composition_primary"],
+      "mechanicalTotalsNotIndependentEvidenceCounts": {"corpus": 2468, "lemma": 2447, "trEn": 2052}
+    },
+    "physicalWitnessSensitivity": {
+      "replaces": "epsd2_q_composition_primary",
+      "with": "epsd2_p_witness_sensitivity",
+      "mechanicalTotalsNotIndependentEvidenceCounts": {"corpus": 2696, "lemma": 2666, "trEn": 2136}
+    }
+  },
+  "rightsSplit": {
+    "generatedPackageData": "All ten metadata.json files declare CC0-1.0.",
+    "annotatedEditions": "All 425 RIBo and all 379 AEMW catalogue credits state CC-BY-SA-3.0. ETCSRI and ePSD2 have no member credit strings in these packages, so retain ORACC's default CC-BY-SA-3.0 boundary unless a project page states otherwise.",
+    "thirdParty": "PDFs, object images, museum images, copies, and other third-party assets require their own rights checks and are outside this freeze.",
+    "reuseRule": "Use package-declared CC0 for generated catalogue and lemma data; preserve project/editor attribution and CC-BY-SA for reused annotated text or translation."
+  },
+  "validation": {
+    "script": "scripts/freeze_oracc_expansion_universe.py",
+    "method": "Verify official index membership, HTTP size and Last-Modified, archive SHA-256, internal timestamp, catalogue/corpus/format counts, rights credits, exact RINAP intersections, cross-archive duplicate IDs, date-layer counts, and lineage-block totals without reading corpusjson text content.",
+    "lastResult": "pass"
+  }
+}

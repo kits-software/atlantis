@@ -1,0 +1,112 @@
+{
+  "question": "Does Hera/Autolala fit both the near-Atlas and the onward journey constraints better than other enumerated island positions?",
+  "target": "L95",
+  "testedCount": 9,
+  "classification": "inconclusive-empty-run",
+  "gate": "pass",
+  "declared": "inconclusive-empty-run",
+  "targetFitChanges": false,
+  "targetAloneChanges": false,
+  "runs": [
+    {
+      "id": "one-M24-L23-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "one-M24-L23-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "one-M24-L2-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "one-M24-L2-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "one-M9-L23-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "one-M9-L23-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "one-M9-L2-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "one-M9-L2-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M24-L23-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M24-L23-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M24-L2-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M24-L2-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M9-L23-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M9-L23-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M9-L2-x1",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "mixed-M9-L2-x2",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    }
+  ],
+  "limitations": "Two explicit coastal Atlas entries only. All choices fail the joint test, so this cannot identify an island. Separate tests of other mountain referents are recorded outside this gate.",
+  "designSha256": "1212cd76b46448f760d358385631d633ec5f3dbe48da67fb3678805f07d4e2bf",
+  "resultSha256": "bf694e478c6182e68a259be9aad0c26f387c041a7f7089261003e274122a4b41",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

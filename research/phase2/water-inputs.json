@@ -1,0 +1,112 @@
+{
+  "caseId": "water",
+  "asOf": "2026-12-12",
+  "files": {
+    "station.pdf": {
+      "url": "https://www.puertodesevilla.com/images/mareas/Bonanza_Predc_anuario2026.pdf",
+      "sha256": "f08e1559207e89c67db16e59b472f1c199080b6c9f52fd8e8304983b93891cd3"
+    },
+    "maz.pdf": {
+      "url": "https://www.cultura.gob.es/dam/jcr%3Af0114dd3-368e-4803-aef3-ef2709f53116/nans2023-a1-n10.pdf",
+      "sha256": "ddb11f08f20da0503ed87f93e2fc738c075e8cf6b11e04b980a5770fc4f7115c"
+    },
+    "tarelo.pdf": {
+      "url": "https://www.juntadeandalucia.es/medioambiente/web/Bloques_Tematicos/Estado_Y_Calidad_De_Los_Recursos_Naturales/Ecosistemas/Humedales/Red_Control_%20Zonas_Humedas_Andalucia/Fichas_humedales/Ficha_Humedal_577CA.pdf",
+      "sha256": "d6f0eae099f617a0e4df1e7d3e850e861d589764bd217b45169cae2313fbe0e1"
+    },
+    "wells.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_AguasMineralesAndalucia/MapServer/0/query?where=1%3D1&outFields=OBJECTID%2Ctoponimia%2CDES_PRO%2CMunicipio%2CDES_NAT%2CDES_UTI&returnGeometry=true&outSR=25830&f=json",
+      "sha256": "dd5d88c47bb6ddb09163a893297103f369ec584adf04291813c933fa32b02490"
+    },
+    "types.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_AguasMineralesAndalucia/MapServer/0/query?where=1%3D1&outFields=OBJECTID%2CCodigo_Ca%2CDec_AGMA%2CDES_NAT%2CDES_PRO%2CMunicipio%2CDES_UTI&returnGeometry=false&f=json",
+      "sha256": "c0aa658d6ff90b2f95a36ba0e9d7455599e29033c46eb3d27a588de3e6afb20c"
+    },
+    "igcount.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_AguasMineralesAndalucia/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+      "sha256": "f5a58a0d470ef2a4f6c049e9505477ff8200940bc090e7b7d2402929d99aeffd"
+    },
+    "labels.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_AguasMineralesAndalucia/MapServer/0/query?objectIds=13%2C14%2C30&outFields=OBJECTID%2CCodigo_Ca%2Ctoponimia%2CCota%2CURL_N1%2CURL_N2&returnGeometry=false&f=json",
+      "sha256": "8a107bbe0f65ff4fbc0fa52052d20de64e745a20cdc2e54c70d941121e50020f"
+    },
+    "springs.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_AguasMineralesAndalucia/MapServer/0?f=pjson",
+      "sha256": "764756f416d12da82ad359a019dec97d08d77cd809bb229837d7dc755eec6ad6"
+    },
+    "11-032-01.pdf": {
+      "url": "https://mapas.igme.es/AMYT-Andalucia/FN1/11-032-01.pdf",
+      "sha256": "e8f9ce63d291232c78631563d1b1effac40f9db10b7322f31e6df86289dbb598"
+    },
+    "11-032-02.pdf": {
+      "url": "https://mapas.igme.es/AMYT-Andalucia/FN1/11-032-02.pdf",
+      "sha256": "be6823c361c2212db06857079dd6fc9bc5f3334c387fdbea252565563221eacf"
+    },
+    "11-015-01.pdf": {
+      "url": "https://mapas.igme.es/AMYT-Andalucia/FN1/11-015-01.pdf",
+      "sha256": "d36ac9c296627281aae6ca8efb167e98b55e8dd40508ac9f2a1449ea22388741"
+    },
+    "villar.pdf": {
+      "url": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+      "sha256": "8f7c311dd3289b7c163f2080eca7632cc26c1c1e951e7f60c6fa7a62edc48c00"
+    },
+    "campaign.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36785/1/AAA_2023_460_suarezpadilla_cerrovillar_malaga.pdf",
+      "sha256": "e08e9f1c49b89605c7b59bbd56f726c53c18f481c0a40f650642abbbf4fd7523"
+    },
+    "book.pdf": {
+      "url": "https://aguasmineralesytermales.igme.es/Info/Publicaciones/2022-Andalucia.pdf",
+      "sha256": "a1dc301c4cb9346cd79ca0e8a577cd028be4f609162520125b793e61b2212713"
+    },
+    "workshops.pdf": {
+      "url": "https://www.exofficinahispana.org/wp-content/uploads/2026/03/editorial_secah_16.pdf",
+      "sha256": "6f0b0c350dce9d191b657bc031a632c996ed4934e069201458bd8973d5e21569"
+    },
+    "philo.pdf": {
+      "url": "https://univerlag.uni-goettingen.de/bitstream/handle/3/isbn-978-3-86395-581-6.9/ZELTForum12_09_nesselrath.pdf?isAllowed=y&sequence=1",
+      "sha256": "9443046383b6af427aa0c78ae5c4d901a1ed8fb616d88cb2fd6f5482624c47db"
+    },
+    "peat-abad-2019.pdf": {
+      "url": "https://estudiosgeol.revistas.csic.es/index.php/estudiosgeol/article/download/981/1198/2790",
+      "sha256": "5f7255de1eec984354367ccf774f1dc60cd48b28480ac22a03d51f714f5e3a89"
+    },
+    "arteaga-roos-1992.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8371/1/AAA_1992_039_arteagamatute_sevilla.pdf",
+      "sha256": "1f28359b078a7071a3cbe9af65639456798e59ec89dbbac216a2dc1c3e80fb39"
+    },
+    "spal.pdf": {
+      "url": "https://idus.us.es/server/api/core/bitstreams/eac32cb4-9328-4843-a998-a8432d33f6a9/content",
+      "sha256": "503744166a8be2d2e353bc124ce5da98ab60c8ced3cb2d8a16b28922652edda9"
+    },
+    "comparison.pdf": {
+      "url": "https://rodin.uca.es/bitstream/handle/10498/33771/OA_2024_0740.pdf?sequence=1",
+      "sha256": "13af6af3d4d77e7a1e27d50f91dd2e53ac9c34ea23e3bb5477a673f744010098"
+    }
+  },
+  "external": {
+    "cartare/abril.pdf": {
+      "sha256": "9f161f1480265582c2dd20c9ad06493f255277e000d014c67e6d34d4183f3894",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Abril2013.pdf"
+    },
+    "cartare/csic.pdf": {
+      "sha256": "e324eade2f7eb3000c350d496f33f9f1d731d53629110ae561cea58aebc8a52a",
+      "url": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf"
+    }
+  },
+  "draftsM": [
+    0.55,
+    0.6,
+    1.5
+  ],
+  "sillDepthsM": [
+    -0.5,
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2
+  ],
+  "note": "Source: © NC Geological Survey of Spain (IGME) for inventory and cards. Public-source retrieval ledger, no redistribution of raw data. Elevation relative to each separate model zero. Sills hypothetical, not measured."
+}

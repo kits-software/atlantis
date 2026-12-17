@@ -1,0 +1,379 @@
+{
+  "schemaVersion": "1.0",
+  "disclosure": "public",
+  "job": {
+    "schemaVersion": "1.0",
+    "disclosure": "public",
+    "title": "The bend below Doña Blanca",
+    "question": "Does the strip follow a hollow or the foot of a slope?",
+    "observation": "The narrow field edge in 2022 follows part of a broader arc visible in 1956–57.",
+    "alternative": "Drainage and farming can follow the same break in slope.",
+    "interpretation": "The red guide follows the 2022 strip. It is not a surveyed bank.",
+    "nextTest": "Compare dated subsurface sections on both sides of the bend.",
+    "accuracyNote": "The grid rounds heights to whole metres. Contours are exploratory; exact flight days unknown.",
+    "focus": [
+      216,
+      245
+    ],
+    "radiusM": 480,
+    "trace": [
+      [
+        67.5,
+        221.5
+      ],
+      [
+        87.5,
+        214.70000000000002
+      ],
+      [
+        107.5,
+        209.9
+      ],
+      [
+        127.5,
+        207.5
+      ],
+      [
+        143.5,
+        202.70000000000002
+      ],
+      [
+        160.3,
+        199.5
+      ],
+      [
+        177.9,
+        201.5
+      ],
+      [
+        194.3,
+        206.70000000000002
+      ],
+      [
+        217.5,
+        220.3
+      ],
+      [
+        241.9,
+        231.10000000000002
+      ],
+      [
+        260.7,
+        242.3
+      ],
+      [
+        278.3,
+        253.5
+      ],
+      [
+        288.7,
+        262.3
+      ],
+      [
+        299.1,
+        275.90000000000003
+      ],
+      [
+        311.5,
+        298.3
+      ],
+      [
+        322.3,
+        316.70000000000005
+      ]
+    ],
+    "section": [
+      [
+        159.5,
+        155.5
+      ],
+      [
+        159.5,
+        276.5
+      ]
+    ],
+    "sources": {
+      "photo": {
+        "role": "orthophoto",
+        "file": "PNOA2022.jpg",
+        "sha256": "06c26ceb759b0072b6da5d5e5837310bd785e0e01e5c1733997d731824b35c85",
+        "provider": "IGN Spain",
+        "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+        "acquiredAt": "unknown",
+        "license": "CC BY 4.0 scne.es",
+        "credit": "PNOA 2022 · IGN CC BY 4.0 scne.es",
+        "derivativeUseAuthorized": true,
+        "publicUseAuthorized": true,
+        "crs": "EPSG:25830",
+        "bounds": [
+          216000,
+          4056600,
+          219000,
+          4059000
+        ],
+        "size": [
+          1500,
+          1200
+        ],
+        "pixelM": 2
+      },
+      "terrain": {
+        "role": "terrain",
+        "file": "ground.f32",
+        "sha256": "621fb091fbf20c2fc2d4fdeb3bb02104623700b3eec2c3fdd24374a65f035d1b",
+        "provider": "IGN Spain",
+        "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(216000,219000)&SUBSET=y(4056600,4059000)&FORMAT=image/tiff",
+        "acquiredAt": "unknown",
+        "license": "CC BY 4.0 scne.es",
+        "credit": "MDT05 · IGN CC BY 4.0 scne.es",
+        "derivativeUseAuthorized": true,
+        "publicUseAuthorized": true,
+        "crs": "EPSG:25830",
+        "bounds": [
+          216000,
+          4056600,
+          219000,
+          4059000
+        ],
+        "size": [
+          600,
+          480
+        ],
+        "pixelM": 5,
+        "verticalDatum": "Orthometric; not tide level"
+      },
+      "comparison": {
+        "role": "comparison",
+        "file": "AMS_1956-1957.jpg",
+        "sha256": "d5f6eb46d4d1edc7aa885a24532c2610a08f863e402e134b7da6021b4e735d03",
+        "provider": "IGN Spain",
+        "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+        "acquiredAt": "unknown",
+        "license": "CC BY 4.0 scne.es",
+        "credit": "AMS 1956–57 · IGN CC BY 4.0 scne.es",
+        "derivativeUseAuthorized": true,
+        "publicUseAuthorized": true,
+        "crs": "EPSG:25830",
+        "bounds": [
+          216000,
+          4056600,
+          219000,
+          4059000
+        ],
+        "size": [
+          1500,
+          1200
+        ],
+        "pixelM": 2
+      }
+    }
+  },
+  "inputSha256": "afa6867bea8fa1690f965f1701254d1fc330e57e65c10f39cfe379e33f9fd18f",
+  "outputs": [
+    {
+      "file": "plate.png",
+      "role": "analytical-plate",
+      "sha256": "03ffae0a7ee94be9566a493e8b4fb70eb84f7237527f181212e0893689a78dfa"
+    },
+    {
+      "file": "01-reveal.jpg",
+      "role": "interpretation",
+      "sha256": "86cb18dd72d91a34b0052279e80914e209075380729b708dbcaaeb223e28f054",
+      "frame": {
+        "size": [
+          1800,
+          1200
+        ],
+        "terrainPixelEdges": [
+          0,
+          45.5,
+          600,
+          445.5
+        ],
+        "bounds": [
+          216000,
+          4056772.5,
+          219000,
+          4058772.5
+        ],
+        "metresPerDisplayPixel": 1.6666666666666667
+      }
+    },
+    {
+      "file": "01-source.jpg",
+      "role": "orthophoto",
+      "sha256": "c7fd7655f83d9c97eba9f5dfd281b7d4b0e6fb6cb697e6de8e04654600e876e3",
+      "frame": {
+        "size": [
+          1800,
+          1200
+        ],
+        "terrainPixelEdges": [
+          0,
+          45.5,
+          600,
+          445.5
+        ],
+        "bounds": [
+          216000,
+          4056772.5,
+          219000,
+          4058772.5
+        ],
+        "metresPerDisplayPixel": 1.6666666666666667
+      }
+    },
+    {
+      "file": "02-photo.jpg",
+      "role": "orthophoto",
+      "sha256": "cd075ae98a63fcfd9afb7010e74ce9a653356841fab2a93553a3048f239fe720",
+      "frame": {
+        "size": [
+          1800,
+          1200
+        ],
+        "terrainPixelEdges": [
+          32.328,
+          127.88533333333335,
+          358.472,
+          345.3146666666667
+        ],
+        "bounds": [
+          216161.64,
+          4057273.4266666668,
+          217792.36,
+          4058360.5733333332
+        ],
+        "metresPerDisplayPixel": 0.9059555555555556
+      }
+    },
+    {
+      "file": "03-relief.jpg",
+      "role": "derived-relief",
+      "sha256": "243b5f2e7be823975c1ba35409e3c3b4acfcc4b32ab31384a9fc85bc0c0d33f7",
+      "frame": {
+        "size": [
+          1800,
+          1200
+        ],
+        "terrainPixelEdges": [
+          32.328,
+          127.88533333333335,
+          358.472,
+          345.3146666666667
+        ],
+        "bounds": [
+          216161.64,
+          4057273.4266666668,
+          217792.36,
+          4058360.5733333332
+        ],
+        "metresPerDisplayPixel": 0.9059555555555556
+      }
+    },
+    {
+      "file": "04-reading.jpg",
+      "role": "interpretation",
+      "sha256": "2b54a846b9d0a2386ac97726cab58affed3b23b6ebdf06ba86db6782dc3ff23c",
+      "frame": {
+        "size": [
+          1800,
+          1200
+        ],
+        "terrainPixelEdges": [
+          32.328,
+          127.88533333333335,
+          358.472,
+          345.3146666666667
+        ],
+        "bounds": [
+          216161.64,
+          4057273.4266666668,
+          217792.36,
+          4058360.5733333332
+        ],
+        "metresPerDisplayPixel": 0.9059555555555556
+      }
+    },
+    {
+      "file": "05-comparison.jpg",
+      "role": "comparison",
+      "sha256": "9f4ac0e028330d2dca3169954344f7bcb0f264e3b6c4d7705b21786621121cd7",
+      "frame": {
+        "size": [
+          1800,
+          1200
+        ],
+        "terrainPixelEdges": [
+          32.328,
+          127.88533333333335,
+          358.472,
+          345.3146666666667
+        ],
+        "bounds": [
+          216161.64,
+          4057273.4266666668,
+          217792.36,
+          4058360.5733333332
+        ],
+        "metresPerDisplayPixel": 0.9059555555555556
+      }
+    }
+  ],
+  "printDetail": {
+    "size": [
+      900,
+      646
+    ],
+    "terrainPixelEdges": [
+      32.328,
+      119.55054222222225,
+      358.472,
+      353.6494577777778
+    ],
+    "bounds": [
+      216161.64,
+      4057231.752711111,
+      217792.36,
+      4058402.247288889
+    ],
+    "metresPerDisplayPixel": 1.8119111111111112
+  },
+  "printContext": {
+    "size": [
+      575,
+      416
+    ],
+    "terrainPixelEdges": [
+      0,
+      28.456521739130437,
+      600,
+      462.54347826086956
+    ],
+    "bounds": [
+      216000,
+      4056687.282608696,
+      219000,
+      4058857.717391304
+    ],
+    "metresPerDisplayPixel": 5.217391304347826
+  },
+  "profile": {"lengthM":605,"distanceM":[0,2.5,5,7.5,10,12.5,15,17.5,20,22.5,25,27.5,30,32.5,35,37.5,40,42.5,45,47.5,50,52.5,55,57.5,60,62.5,65,67.5,70,72.5,75,77.5,80,82.5,85,87.5,90,92.5,95,97.5,100,102.5,105,107.5,110,112.5,115,117.5,120,122.5,125,127.5,130,132.5,135,137.5,140,142.5,145,147.5,150,152.5,155,157.5,160,162.5,165,167.5,170,172.5,175,177.5,180,182.5,185,187.5,190,192.5,195,197.5,200,202.5,205,207.5,210,212.5,215,217.5,220,222.5,225,227.5,230,232.5,235,237.5,240,242.5,245,247.5,250,252.5,255,257.5,260,262.5,265,267.5,270,272.5,275,277.5,280,282.5,285,287.5,290,292.5,295,297.5,300,302.5,305,307.5,310,312.5,315,317.5,320,322.5,325,327.5,330,332.5,335,337.5,340,342.5,345,347.5,350,352.5,355,357.5,360,362.5,365,367.5,370,372.5,375,377.5,380,382.5,385,387.5,390,392.5,395,397.5,400,402.5,405,407.5,410,412.5,415,417.5,420,422.5,425,427.5,430,432.5,435,437.5,440,442.5,445,447.5,450,452.5,455,457.5,460,462.5,465,467.5,470,472.5,475,477.5,480,482.5,485,487.5,490,492.5,495,497.5,500,502.5,505,507.5,510,512.5,515,517.5,520,522.5,525,527.5,530,532.5,535,537.5,540,542.5,545,547.5,550,552.5,555,557.5,560,562.5,565,567.5,570,572.5,575,577.5,580,582.5,585,587.5,590,592.5,595,597.5,600,602.5,605],"heightM":[24,24,23.5,23,23,23,23,23,23,23,23,23,23,23,22.5,22,22,22,22,22,22,22,22,22,21.5,21,21,21,21.25,21.5,21.75,22,22,22,21.5,21,21,21,20.5,20,19.5,19,18.5,18,17.75,17.5,17.25,17,16,15,14.5,14,12.75,11.5,10.75,10,10,10,9.5,9,9,9,8.5,8,7.5,7,6.5,6,5.5,5,5,5,4.5,4,4,4,4,4,3.5,3,3,3,3,3,2.5,2,2,2,2.5,3,3,3,3,3,2.5,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],"changeM":-22},
+  "contourIntervalM": 2,
+  "method": {
+    "orientation": "grid north up",
+    "units": "metres",
+    "registration": "Shared declared edges. No positional accuracy inferred.",
+    "relief": "Grid minus local box mean, shaded from upper left; pale positive.",
+    "windowCells": 5,
+    "contrastScaleM": 0.5199995040893555,
+    "contours": "Grid resampled for display. Every fifth contour emphasized.",
+    "section": "Bilinear samples on original grid; no smoothing.",
+    "guide": "Fading open trace or dashed closed hypothesis; no probability."
+  },
+  "software": {
+    "render_field_plate.py": "80417733a79e01473243fd9941b7830642f3ee92e2ba392b204d8c925ff8c115",
+    "plate_inputs.py": "e04366c1f80c26f5a7c47cff74dcabde87a0fb050585854d860d32c768239a6f",
+    "plate_profile.py": "d6a9959d043bdbc54d9e75313bc90dc5db3025bd5ea7e5b0c3a9609258199026"
+  }
+}

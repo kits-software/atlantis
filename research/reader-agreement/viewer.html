@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where five readers agree</title>
+<style>
+*{box-sizing:border-box}body{max-width:1512px;margin:auto;background:#f7f5ed;color:#173c39;font:16px/1.45 system-ui,sans-serif;padding:24px 4vw}header,nav,.row,#choice,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+small,footer,header{font:12px/1.42 ui-monospace,monospace;letter-spacing:1px}header{color:#8e402d;padding-bottom:14px;border-bottom:1px solid #bec5b9}nav{margin:18px 0}
+h1,h2{font:normal clamp(27px,3vw,44px)/1.07 Georgia,serif;margin:0}h2{font-size:clamp(23px,2.1vw,32px);margin:7px 0 12px}
+button{background:transparent;color:inherit;cursor:pointer;font:600 14px system-ui;padding:9px 13px;border:1px solid #99aaa0;border-radius:4px}button:hover,button:focus-visible{outline:2px solid #a34a24}
+button[aria-pressed=true],#show{background:#154f47;color:#fff;border-color:#154f47}
+#tabs,#choice{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-start}#tabs button{font:16px ui-monospace,monospace;width:41px;padding:9px 4px}main{display:grid;grid-template-columns:minmax(0,min(60vw,82vh)) minmax(330px,1fr);gap:3vw}
+#photo{position:relative;overflow:hidden;aspect-ratio:520/420;background:#d7dfd9}
+img,svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#scale{display:inline-block;width:19.23077%;border:solid currentColor;border-width:0 1px 2px;height:7px;margin:0 6px 2px 0}
+#credit{font-size:12px;margin:9px 0;color:#425650}
+#titleInfo{font-weight:bold;letter-spacing:1.2px;color:#8e402d}
+aside{padding:10px 0}article{border-top:1px solid #b7c8bb;padding:10px 0 3px}aside p{margin:8px 0 13px}#panel{font-size:14px}
+#panel summary{cursor:pointer;line-height:1.5;padding:6px 0}a{color:#175a54}#panel details p{margin:5px 0 12px}
+#marks text{font:700 11px system-ui;paint-order:stroke;stroke:#18302e;stroke-width:3}
+#tag{position:absolute;left:12px;bottom:12px;background:#102e2ce8;color:white;border-radius:3px;padding:5px 8px;font-size:13px}
+footer{border-top:1px solid #b7c8bb;margin-top:18px;padding:15px 0;letter-spacing:.1px}#choice button{padding:6px 10px}
+[hidden]{display:none!important}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:1px solid #697b71;margin-right:5px;vertical-align:-1px}
+@media(max-width:820px){body{padding:14px}main{display:flex;flex-direction:column;gap:9px}#tabs{width:100%;gap:3px}#tabs button{flex:1;min-width:24px;font-size:13px}header{font-size:10px}nav{margin:14px 0}aside{padding-top:0}.row button{padding:7px 10px}}
+</style>
+<header><span>FIELD NOTES　/　17 DEC 2026</span><span>5 READERS　·　10 WINDOWS</span></header>
+<nav><h1>Where do five readers agree?</h1><div id="tabs"></div></nav>
+<main><section><div id="photo"><img alt="Unlabelled 5.2 by 4.2 km satellite window" id="image"><svg viewBox="0 0 520 420" id="marks"></svg><div id="tag" hidden></div></div>
+<div id="credit">Contains modified Copernicus Sentinel data 2025 · 10 m pixels · grey = excluded</div>
+<div class="row"><div style="width:100%"><span id="scale"></span><small>1 km　 /　 grid north ↑</small></div>
+<button id="show">Reveal the five readings</button><button id="date" hidden>Compare second date</button></div>
+</section><aside><small id="titleInfo"></small><h2 id="title"></h2><div id="choice" hidden></div><div id="panel"></div></aside></main>
+<footer><span>Each colour is one reader. A shared location is not an identification.</span><button id="next">Next window →</button></footer>
+<script>
+const data=/*DATA*/[], $=id=>document.getElementById(id);
+const colors=["#ffdd60","#54e2fa","#ff9877","#c7f781","#eeabff"], order=[7,3,1,6,0,9,2,4,8,5];
+let i=0,shown=false,date=0,filter="All";
+const e=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+function draw(){
+ const d=data[order[i]],row=d.result;
+ $("image").src=d.images[date];$("tag").textContent=d.dates[date];$("date").textContent=date?"Back to first date":"Compare second date";
+ $("marks").innerHTML="";$("choice").innerHTML="";
+ const allowed=(k)=>filter==="All"||filter===k[0]||(filter==="Shared"&&row.allMajorities.some(g=>g.ids.includes(k)));
+ if(!shown)return;
+ for(const f of ["All","Shared","1","2","3","4","5","Off"]){
+  const b=document.createElement("button");b.innerHTML=f.length===1?'<span class="dot" style="background:'+colors[+f-1]+'"></span>'+f:f;
+  b.setAttribute("aria-pressed",filter===f);b.onclick=()=>{filter=f;draw()};$("choice").append(b);
+ }
+ let message=row.box20>=3?"Largest overlap: "+row.box20+" of 5 readers.":"No majority. Largest overlap: "+row.box20+" of 5.";
+ $("panel").innerHTML='<p><b>'+message+'</b> '+row.total+' marks. First choices alone: '+row.first+' of 5.</p><p>'+e(d.comment)+'</p>';
+ for(let n=1;n<=5;n++){
+   const all=Object.entries(d.votes).filter(([id])=>+id[0]===n);
+   if(filter.length===1&&+filter!==n)continue;
+   if(filter==="Shared"&&!all.some(([id])=>allowed(id)))continue;
+   if(!all.length)$("panel").insertAdjacentHTML("beforeend","<p>Reader "+n+" · no selection</p>");
+   for(const [id,[box,what,alt,pred]] of all){
+     let [x,y,r,b]=box,col=colors[n-1];
+     if(filter==="Shared"&&!allowed(id))continue;
+     if(allowed(id)) $("marks").innerHTML+='<rect x="'+x+'" y="'+y+'" width="'+(r-x)+'" height="'+(b-y)+'" fill="none" stroke="#111b" stroke-width="2.7"/><rect x="'+x+'" y="'+y+'" width="'+(r-x)+'" height="'+(b-y)+'" fill="none" stroke="'+col+'" stroke-width="1.45"/><text x="'+Math.max(1,Math.min(x,495))+'" y="'+Math.max(12,y-3)+'" fill="'+col+'">'+id+'</text>';
+     $("panel").insertAdjacentHTML("beforeend",'<details><summary><span class="dot" style="background:'+col+'"></span><b>'+id+'</b> '+e(what)+'</summary><p><b>Alternative:</b> '+e(alt)+'</p><p><b>Prediction:</b> '+e(pred)+'</p><a href="'+d.links[d.code+"-"+id]+'" target="_blank" rel="noopener">Box centre ↗</a></details>');
+   }
+ }
+}
+function paint(){
+ const d=data[order[i]];
+ $("titleInfo").textContent="VIEW "+(i+1)+"　 /　"+(shown?(d.code<"F"?"PRIOR AREA":"RANDOM CONTROL"):"BLIND");
+ $("title").textContent=shown?d.name:"What would you pick?";
+ $("panel").innerHTML=shown?"":"<p>Five readers saw exactly this image, in different sequences. Each could choose up to two features or pass.</p><p>Make your own selection before revealing their marks. Then switch dates to see what holds up.</p>";
+ $("show").textContent=shown?"Hide the readings":"Reveal the five readings";
+ for(const k of ["choice","date","tag"])$(k).hidden=!shown;
+ Array.from($("tabs").children).forEach((b,j)=>b.setAttribute("aria-pressed",j===i));draw()
+}
+function go(n){i=n;shown=false;date=0;filter="All";paint()}
+order.forEach((v,j)=>{let b=document.createElement("button");b.textContent=j+1;b.onclick=()=>go(j);$("tabs").append(b)});
+$("show").onclick=()=>{shown=!shown;date=0;filter="All";paint()};
+$("date").onclick=()=>{date=1-date;draw()};
+$("next").onclick=()=>{go((i+1)%10);scrollTo(0,0)};
+paint();
+</script></html>

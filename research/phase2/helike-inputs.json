@@ -1,0 +1,107 @@
+{
+  "caseId": "helike-373",
+  "asOf": "2026-12-12",
+  "version": 1,
+  "scope": "Public evidence, already selected for resemblance. Dates signed BCE negative, CE positive; no year zero. No common vertical datum assumed.",
+  "files": {
+    "met.xml": {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml",
+      "sha256": "9d89e0724097b51c0b1639926a442ee3fb6ae9e1a51951ba58f8a8d6f0818cbf"
+    },
+    "metold.xml": {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml",
+      "sha256": "0fdbe3bde804237e2621ba3918b75cab589ec41d11290da189dc180408b522f7"
+    },
+    "seneca.html": {
+      "url": "https://www.thelatinlibrary.com/sen/sen.qn6.shtml",
+      "sha256": "865e0c0c48ff3cb58dfe4fbee11f1c94885678c9e69fa17a70ad7280d48655ba"
+    },
+    "diod15.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/15C%2A.html",
+      "sha256": "94a96fa5832bcb8b5c0be356b22e3be3b085ba944e8f91709789d0ea1b31d26f"
+    },
+    "strabo8.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/8G%2A.html",
+      "sha256": "6027bce11795f1902d9c14b331c659960eb239b1879a99a7c5d85fd9004049bd"
+    }
+  },
+  "curves": "gades-inputs.json",
+  "study": {
+    "url": "https://www.researchgate.net/publication/294578762_New_Sediment_Cores_Reveal_Environmental_Changes_Driven_by_Tectonic_Processes_at_Ancient_Helike_Greece",
+    "doi": "10.1002/gea.21540",
+    "unit": "mm below the local modern surface, HEL 22 combined profile",
+    "locator": "Engel et al., Table I, Figs. 4–8, pp. 147–152. Printed calendar endpoints, not unrounded cal BP. Age labels reproduced as printed.",
+    "columns": [
+      "UtC",
+      "HEL",
+      "sample",
+      "top",
+      "bottom",
+      "material",
+      "14C BP",
+      "sigma",
+      "older 2sigma",
+      "younger 2sigma"
+    ],
+    "samples": [
+      [15374,1,10,3850,4000,"plant fragment",909,39,1033,1210],
+      [15375,1,15,5190,5240,"plant fragment",1696,34,255,416],
+      [15377,8,7,3330,3380,"peat",447,37,1410,1615],
+      [15378,8,10,3500,3550,"peat",390,41,1437,1634],
+      [15379,8,19,6600,6600,"plant fragment",2070,60,-348,64],
+      [15380,11,8,2510,2550,"plant fragment",124,34,1677,1941],
+      [15387,22,12,6850,6850,"charcoal",4200,70,-2914,-2578],
+      [15388,22,14,7600,7600,"seed",4120,50,-2875,-2504]
+    ],
+    "contact": {
+      "1": 6400,
+      "8": 6800,
+      "22": 7770
+    }
+  },
+  "fan": {
+    "url": "https://www.researchgate.net/publication/344019449_Earthquake-triggered_landslides_and_mudflows_Was_this_the_wave_that_engulfed_Ancient_Helike",
+    "locator": "Koukouvelas et al., Figs. 2–6, Table 2. Entire catchment as generous upper bound on area feeding a dam.",
+    "basinKm2": 4.1,
+    "rainMmDay": 150,
+    "scenarios": [
+      [
+        "west",
+        34,
+        42246
+      ],
+      [
+        "east",
+        60,
+        401985
+      ],
+      [
+        "both",
+        64,
+        507720
+      ]
+    ],
+    "units": [
+      "proposed dam",
+      "height m",
+      "impounded m³"
+    ]
+  },
+  "probes": [
+    -600,
+    -500,
+    -400,
+    -373,
+    -372,
+    -350,
+    -300,
+    -250,
+    -200,
+    -150,
+    -100,
+    -50,
+    1,
+    50,
+    100
+  ]
+}

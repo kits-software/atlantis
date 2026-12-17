@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Kerne and the Atlantic sailing accounts</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="carthage">
+      <name>Carthage</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.850000%2C10.320000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Reference for distance test]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>10.32000000,36.85000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="europa">
+      <name>Europa Point</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.109660%2C-5.344840">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Reference for distance test]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.34484000,36.10966000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="spartel">
+      <name>Cap Spartel</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=35.791078%2C-5.923890">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Reference for distance test]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.92389000,35.79107800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="lixus">
+      <name>Lixus</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=35.199700%2C-6.111000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Reference for distance test]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11100000,35.19970000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="draa">
+      <name>Lower Drâa</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.681000%2C-11.117000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Reference for distance test]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-11.11700000,28.68100000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="mogador">
+      <name>Mogador</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=31.495120%2C-9.785190">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Published island hypothesis]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.78519000,31.49512000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="herne">
+      <name>Herné</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=23.870930%2C-15.785900">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Published island hypothesis]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-15.78590000,23.87093000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="arguin">
+      <name>Arguin</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=20.597440%2C-16.462670">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Published island hypothesis]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-16.46267000,20.59744000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="map">
+      <name>Regional map context</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@29.000000,-4.500000,16z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/kerne/comparison.png<br/>Image source: kerne-comparison<br/>Image caption: Modern context; not a sailing track.<br/>Observation: Reference for distance test]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -22.00000000,18.00000000,0
+              13.00000000,18.00000000,0
+              13.00000000,40.00000000,0
+              -22.00000000,40.00000000,0
+              -22.00000000,18.00000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Parcels already surround the A4 reference",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "sill-AMS_1956-1957",
+    "provider": "IGN Spain",
+    "product": "AMS_1956-1957",
+    "sensor": "Orthophotography",
+    "acquiredAt": "1956–1957",
+    "resolution": "1 m source GSD at A4",
+    "license": "CC BY 4.0",
+    "attribution": "© Instituto Geográfico Nacional de España · scne.es · Ortofotografías IGN",
+    "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "publicLocator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "derived-visualization",
+    "orientation": "Grid north up",
+    "locationLabel": "La Algaida | ETRS89 / UTM 30N | x 202400–205400 m, y 4079950–4082950 m",
+    "processing": [
+      "IGN WMS derivative, 2 m output pixels, unmodified left frame",
+      "Right: hand annotation, not a feature boundary or dating test"
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "ellipse",
+      "points": [
+        [
+          695,
+          800
+        ],
+        [
+          791,
+          896
+        ]
+      ],
+      "label": "A4 vicinity",
+      "observation": "Regular field boundaries and a darker central block. The core itself is not visible.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#d44322"
+    },
+    {
+      "id": "2",
+      "kind": "rectangle",
+      "points": [
+        [
+          733,
+          144
+        ],
+        [
+          1075,
+          362
+        ]
+      ],
+      "label": "Repeating blocks",
+      "observation": "Rectilinear parcels east of the woods; no ancient date assigned.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#116692"
+    }
+  ]
+}

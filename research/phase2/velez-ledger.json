@@ -1,0 +1,466 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "velez",
+  "question": "Do the Vélez landing, channel and imported writing demonstrate a pre-Platonic blocked route or its transmission?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"section","originFamily":"excavation:Toscanos44","originKeys":["excavation:Toscanos44","survey:KielVelez"],"kind":"research record","capability":"direct","locator":"https://oai.e-spacio.uned.es/server/api/core/bitstreams/c707668a-7564-4764-8025-f1473e0feedf/content","accessedAt":"2026-12-13","coverage":{"spatial":"Western bank","temporal":"Archaic through Roman","collection":"pp. 47, 62–68","completeness":"Named entries, dates or passages only."},"limitations":["1984 cut through a local cove."]},
+    {"id":"atlas","originFamily":"excavation:Toscanos44","originKeys":["excavation:Toscanos44"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"Fig. 161.05","completeness":"Named entries, dates or passages only."},"limitations":["Reuses earlier drawing."]},
+    {"id":"review","originFamily":"excavation:Toscanos44","originKeys":["excavation:Toscanos44","survey:KielVelez"],"kind":"research record","capability":"direct","locator":"https://journals.ub.uni-heidelberg.de/index.php/bjb/article/view/62546/55063","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"Dupré p. 711","completeness":"Named entries, dates or passages only."},"limitations":["Review, not unit register."]},
+    {"id":"bores","originFamily":"survey:KielVelez","originKeys":["survey:KielVelez"],"kind":"research record","capability":"direct","locator":"https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"pp. 76–77 and appendix","completeness":"Named entries, dates or passages only."},"limitations":["Model, not ancient soundings."]},
+    {"id":"geo","originFamily":"survey:Benavente","originKeys":["survey:Benavente"],"kind":"research record","capability":"direct","locator":"https://sge.usal.es/archivos/geogacetas/Geo37/Geo37-32.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"2003","collection":"Fig. 2","completeness":"Named entries, dates or passages only."},"limitations":["Modern hydrology only."]},
+    {"id":"chart","originFamily":"chart:Salomon","originKeys":["chart:Salomon"],"kind":"research record","capability":"direct","locator":"https://ws205.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1988000057","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"April 1781","collection":"IECA1988000057","completeness":"Named entries, dates or passages only."},"limitations":["Metadata for late chart."]},
+    {"id":"east","originFamily":"excavation:Cerro9-10","originKeys":["excavation:Cerro9-10"],"kind":"research record","capability":"direct","locator":"https://aeaa.es/wp-content/uploads/2021/05/baja-epoca-cultura-iberica.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Eastern bank","temporal":"Classical","collection":"pp. 120–125, 145–146","completeness":"Named entries, dates or passages only."},"limitations":["Limited cuts in west slope."]},
+    {"id":"cs","originFamily":"catalogue:IberiaGraeca","originKeys":["catalogue:IberiaGraeca","excavation:Cerro9-10"],"kind":"research record","capability":"direct","locator":"https://bd.iberiagraeca.net/yacimientos/94/reportPDF","accessedAt":"2026-12-13","coverage":{"spatial":"Eastern bank","temporal":"Classical","collection":"Site 94 and 14 linked entries","completeness":"Named entries, dates or passages only."},"limitations":["Selective records with indeterminate contexts."]},
+    {"id":"cw","originFamily":"catalogue:IberiaGraeca","originKeys":["catalogue:IberiaGraeca","excavation:Toscanos44"],"kind":"research record","capability":"direct","locator":"https://bd.iberiagraeca.net/yacimientos/24/reportPDF","accessedAt":"2026-12-13","coverage":{"spatial":"Western bank","temporal":"Archaic through Roman","collection":"Site 24 and 58 linked entries","completeness":"Named entries, dates or passages only."},"limitations":["Published sample only."]},
+    {"id":"graff","originFamily":"object:TM671521018","originKeys":["object:TM671521018"],"kind":"research record","capability":"direct","locator":"https://riull.ull.es/xmlui/bitstream/handle/915/22058/F_32_%282020%29_02.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"p. 27 §3.1","completeness":"Named entries, dates or passages only."},"limitations":["Epigraphic account, not accession proof."]},
+    {"id":"fig","originFamily":"object:TM671521018","originKeys":["object:TM671521018"],"kind":"research record","capability":"direct","locator":"https://dialnet.unirioja.es/descarga/articulo/6009757.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"pp. 147, 149","completeness":"Named entries, dates or passages only."},"limitations":["Unclear find number in adjacent note."]},
+    {"id":"card","originFamily":"catalogue:IberiaGraeca","originKeys":["catalogue:IberiaGraeca","object:TM671521018"],"kind":"research record","capability":"direct","locator":"https://bd.iberiagraeca.net/pdf/2579","accessedAt":"2026-12-13","coverage":{"spatial":"Western bank","temporal":"Archaic through Roman","collection":"CIG 2579","completeness":"Named entries, dates or passages only."},"limitations":["Two numbers on one card."]},
+    {"id":"control","originFamily":"campaign:DAI1964","originKeys":["campaign:DAI1964"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/books/dai/catalog/download/1690/1838/3086","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"p. 59","completeness":"Named entries, dates or passages only."},"limitations":["1964 campaign, not 1967."]},
+    {"id":"hec","originFamily":"fragment:Hecataeus42","originKeys":["fragment:Hecataeus42"],"kind":"research record","capability":"direct","locator":"https://ifc.dpz.es/recursos/publicaciones/20/39/_ebook.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"p. 133 [4]","completeness":"Named entries, dates or passages only."},"limitations":["Preserved by a later author."]},
+    {"id":"strabo","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-eng4%3A3.4/","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"3.4.2","completeness":"Named entries, dates or passages only."},"limitations":["Relative positions, late source."]},
+    {"id":"pin","originFamily":"catalogue:ToposText","originKeys":["catalogue:ToposText"],"kind":"research record","capability":"direct","locator":"https://topostext.org/place/367-41UMai","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic through Roman","collection":"367-41UMai","completeness":"Named entries, dates or passages only."},"limitations":["Explicitly uncertain name."]},
+    {"id":"plato","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Beyond the Pillars","temporal":"Fourth century BCE","collection":"24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Literary comparator."]}
+  ],
+  "claims": [
+    {
+      "id": "surface",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The reported sequence is a paved surface followed by sediment and cut by later graves.",
+      "scope": {"spatial":"Western bank","temporal":"Archaic through Roman","population":"Trench 44","source":["section","atlas"]},
+      "evidence": [
+        {"sourceId":"section","locator":"62–68","note":"Platform and grave cuts.","relation":"supports"},
+        {"sourceId":"atlas","locator":"161.05","note":"3 then 4–5, later 6.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The caption omits a unit label."
+      ],
+      "alternatives": [
+        "Working area not necessarily a berth."
+      ],
+      "whatWouldChange": "Revised cut diagram.",
+      "unsearched": [
+        "Original contact log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare plan and section."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "imports",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Three 600–575 BCE catalogue entries correspond to drawings in the last platform phase.",
+      "scope": {"spatial":"Western bank","temporal":"Archaic through Roman","population":"Figure 3.1.9","source":["cw","section"]},
+      "evidence": [
+        {"sourceId":"cw","locator":"2683–85, 6a/f/g","note":"Published profiles.","relation":"supports"},
+        {"sourceId":"section","locator":"65","note":"Later reproduction, same letters.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Context fields indeterminate."
+      ],
+      "alternatives": [
+        "Reillustration not fresh dating."
+      ],
+      "whatWouldChange": "Original find labels.",
+      "unsearched": [
+        "Object cards."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep construction rubble separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "seal",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The first fill over the paving sealed it before 350 BCE.",
+      "scope": {"spatial":"Western bank","temporal":"Archaic through Roman","population":"Sediments 4 and 5","source":["review","section"]},
+      "evidence": [
+        {"sourceId":"review","locator":"711","note":"Traces over pavement, broad dates.","relation":"context"},
+        {"sourceId":"section","locator":"63–68","note":"No comparable occupation sequence; much later grave cuts.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Published accounts differ about the traces."
+      ],
+      "alternatives": [
+        "Later redeposition or construction."
+      ],
+      "whatWouldChange": "In-place dated horizon across unit 3.",
+      "unsearched": [
+        "1988 cut and lot records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Reject 1967 finds as trench dates."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Sediments 4 and 5",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "depth",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The two 6–7 m figures both measure navigable water.",
+      "scope": {"spatial":"Lower Vélez","temporal":"Archaic through Roman","population":"Datum comparison","source":["section","review"]},
+      "evidence": [
+        {"sourceId":"section","locator":"47","note":"Burial below plain.","relation":"contradicts"},
+        {"sourceId":"review","locator":"711","note":"Reconstructed gulf depth.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Same numerical interval."
+      ],
+      "alternatives": [
+        "Vertical offsets from different reference surfaces."
+      ],
+      "whatWouldChange": "Survey datum tying the values.",
+      "unsearched": [
+        "Bar crest."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare reported platform altitude."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "closure",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Sea vessels lost passage through the mouth before 350 BCE.",
+      "scope": {"spatial":"Lower Vélez","temporal":"Fourth century BCE","population":"Entrance profile","source":["review","bores","geo"]},
+      "evidence": [
+        {"sourceId":"review","locator":"711","note":"Broad basin.","relation":"context"},
+        {"sourceId":"bores","locator":"76–77","note":"Regional stages.","relation":"context"},
+        {"sourceId":"geo","locator":"2","note":"Modern logs.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A local cove can fill before the estuary."
+      ],
+      "alternatives": [
+        "Shoal with navigable bypass."
+      ],
+      "whatWouldChange": "Synchronous sill profile with draft.",
+      "unsearched": [
+        "Sediment at channel centre."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate all feasible routes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Entrance profile",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "chart",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The matching chart catalogue dates the survey to April 1781.",
+      "scope": {"spatial":"Lower Vélez","temporal":"1780s","population":"Chart title","source":["chart","bores"]},
+      "evidence": [
+        {"sourceId":"chart","locator":"E-XL-15","note":"Month and surveyor.","relation":"supports"},
+        {"sourceId":"bores","locator":"appendix map 5","note":"Conflicting list year.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "List gives 1784; prose approximately 1785."
+      ],
+      "alternatives": [
+        "Copy or indexing difference."
+      ],
+      "whatWouldChange": "Original dated register.",
+      "unsearched": [
+        "Archive recto."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Title and signatory."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "sherds",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The excavator reports two red-figure fragments in deeper levels and two in the following phase.",
+      "scope": {"spatial":"Eastern bank","temporal":"Late fifth to fourth century BCE","population":"Cuts 9–10","source":["east"]},
+      "evidence": [
+        {"sourceId":"east","locator":"124,145–146","note":"Two campaigns and phases.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Limited excavated area."
+      ],
+      "alternatives": [
+        "Older material reused."
+      ],
+      "whatWouldChange": "Original context log.",
+      "unsearched": [
+        "Individual deposits."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Match 1976 and 1978 captions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "pair",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The drawings labelled 5a and 5b correspond to the images on CIG 1984 and 1985 respectively.",
+      "scope": {"spatial":"Eastern bank","temporal":"Fourth century BCE","population":"Two painted outlines","source":["east","cs"]},
+      "evidence": [
+        {"sourceId":"east","locator":"146","note":"1976 plate.","relation":"supports"},
+        {"sourceId":"cs","locator":"1984, 1985","note":"Matching curves and broken edges.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The cards cite a different publication."
+      ],
+      "alternatives": [
+        "Reproduced images, not further sherds."
+      ],
+      "whatWouldChange": "Original inventory contradicting image.",
+      "unsearched": [
+        "Object-level conservation records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Swap both matches."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "trade",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "Imported Greek pottery reached the opposite settlement in a later period than the platform group.",
+      "scope": {"spatial":"Lower Vélez","temporal":"Archaic through Roman","population":"Classified imported pottery","source":["east","section","cs"]},
+      "evidence": [
+        {"sourceId":"east","locator":"124–125","note":"Red-figure imports in Punic assemblages.","relation":"supports"},
+        {"sourceId":"section","locator":"65","note":"Earlier associated imports.","relation":"supports"},
+        {"sourceId":"cs","locator":"1984–85","note":"Typology and dates.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No documented sailing path."
+      ],
+      "alternatives": [
+        "Exchange by an intermediary or over land."
+      ],
+      "whatWouldChange": "Revised chronologies or provenance.",
+      "unsearched": [
+        "Last use of old berth."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish manufacture from arrival."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Classified imported pottery",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "mark",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "CIG 2579 and the epigraphic publication disagree over dating and institutional attribution of TM 67/152/1018.",
+      "scope": {"spatial":"Western bank","temporal":"Archaic through Roman","population":"Inscribed neck","source":["graff","card"]},
+      "evidence": [
+        {"sourceId":"graff","locator":"27","note":"Seventh century, MAN.","relation":"supports"},
+        {"sourceId":"card","locator":"2579","note":"600–550 BCE, Málaga.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A loan might explain a museum discrepancy."
+      ],
+      "alternatives": [
+        "Institutional and typological recataloguing."
+      ],
+      "whatWouldChange": "Signed find and accession registers.",
+      "unsearched": [
+        "Transfer records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare both illustrations."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "wrong",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The 1964 catalogue group starting at no. 1018 is this same 1967 inscribed rim.",
+      "scope": {"spatial":"Western bank","temporal":"Archaic through Roman","population":"Catalogue numbers","source":["control","graff"]},
+      "evidence": [
+        {"sourceId":"control","locator":"59","note":"Different campaigns and body fragments.","relation":"contradicts"},
+        {"sourceId":"graff","locator":"27","note":"Full number.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Numeric suffix coincides."
+      ],
+      "alternatives": [
+        "Different identifier namespaces."
+      ],
+      "whatWouldChange": "Explicit concordance.",
+      "unsearched": [
+        "Field register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare number prefixes and anatomy."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "absence",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "None of the fourteen Cerro del Mar detail pages displayed a filled inscription section.",
+      "scope": {"spatial":"Eastern bank","temporal":"December 2026 snapshot","population":"CIG 94 detail pages","source":["cs","card"]},
+      "evidence": [
+        {"sourceId":"cs","locator":"14 listed IDs","note":"All templates present.","relation":"fails-to-find"},
+        {"sourceId":"card","locator":"2579","note":"Populated comparison.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The corpus omits finds and does not consistently document context."
+      ],
+      "alternatives": [
+        "Unreported marks or other corpora."
+      ],
+      "whatWouldChange": "A populated record on replay.",
+      "unsearched": [
+        "Unlisted objects."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare blank template with CIG 2579."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A populated mark section for a catalogued mark in this template.",
+        "expectationBasis": "Same site software renders mark and language fields for 2579.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Selective publication",
+          "Incomplete metadata",
+          "Unlisted sherds"
+        ],
+        "attempts": [
+          {
+            "sourceId": "cs",
+            "date": "2026-12-13",
+            "operation": "Reconcile list and detail pages; distinguish HTML comment and visible fields",
+            "coverage": "All fourteen list entries, incomplete assemblage.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Not a survey of objects."
+          }
+        ],
+        "contrast": {
+          "target": "A recorded mark on a listed page",
+          "rival": "Empty visible mark field",
+          "ifTarget": "Expect mark section.",
+          "ifRival": "Only a template comment.",
+          "opportunity": "One catalogue export and fourteen detail views.",
+          "basis": "Language fields visible in same schema on the other bank.",
+          "traceMoreLikelyUnder": "target"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "speech",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The graffito demonstrates that Greek was written locally.",
+      "scope": {"spatial":"Western bank","temporal":"Archaic through Roman","population":"Incision history","source":["fig","card"]},
+      "evidence": [
+        {"sourceId":"fig","locator":"147","note":"Attic dispatcher possible.","relation":"context"},
+        {"sourceId":"card","locator":"2579","note":"Inscribed imported item.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Alternate Phoenician reading."
+      ],
+      "alternatives": [
+        "Inscribed before shipment."
+      ],
+      "whatWouldChange": "Local production and secure in-place inscription.",
+      "unsearched": [
+        "Original field card."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate arrival and inscription."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Incision history",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "name",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "Hecataeus securely identifies this river as the location of Greek Mainake.",
+      "scope": {"spatial":"Lower Vélez","temporal":"Archaic through Roman","population":"Transmitted names","source":["hec","strabo","pin"]},
+      "evidence": [
+        {"sourceId":"hec","locator":"F42","note":"Mastienian Mainobora.","relation":"context"},
+        {"sourceId":"strabo","locator":"3.4.2","note":"Relative positions, different name.","relation":"context"},
+        {"sourceId":"pin","locator":"367-41UMai","note":"Modern uncertainty.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Pin near Toscanos."
+      ],
+      "alternatives": [
+        "Different coastal names or later conflation."
+      ],
+      "whatWouldChange": "In-place dated civic name.",
+      "unsearched": [
+        "Direct ancient locator."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare spelling and geographical precision."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Transmitted names",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The lower Vélez identifies the source of the obstruction described in Atlantis.",
+      "scope": {"spatial":"Lower Vélez","temporal":"Fourth century BCE","population":"Source candidates","source":["plato","east","bores"]},
+      "evidence": [
+        {"sourceId":"plato","locator":"24e–25d","note":"Outer sea and cause.","relation":"context"},
+        {"sourceId":"east","locator":"124","note":"Trade evidence.","relation":"context"},
+        {"sourceId":"bores","locator":"76","note":"Infill model.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No dated isolation or narrative connection."
+      ],
+      "alternatives": [
+        "Change of landing, trade via intermediaries or literary synthesis."
+      ],
+      "whatWouldChange": "Independent dated closure and early textual link.",
+      "unsearched": [
+        "Associated polity."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test reach, timing and mechanism."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Source candidates",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "First seal",
+    "Minimum channel depth",
+    "Incision origin",
+    "Ancient place names"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

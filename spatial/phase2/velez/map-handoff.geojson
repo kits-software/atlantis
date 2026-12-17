@@ -1,0 +1,76 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -4.1145,
+          36.7355
+        ],
+        "type": "Point"
+      },
+      "id": "toscanos",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735500%2C-4.114500",
+        "locationClass": "known-public",
+        "name": "Toscanos \u00b7 Getty TGN 8723802, settlement reference, not the position of trench 44",
+        "observation": "Getty TGN 8723802, settlement reference, not the position of trench 44",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "Getty TGN 8723802",
+        "sourceUrl": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=bern&nation=switzerland&place=&subjectid=8723802"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.10848,
+          36.73592
+        ],
+        "type": "Point"
+      },
+      "id": "cerro",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735920%2C-4.108480",
+        "locationClass": "known-public",
+        "name": "Cerro del Mar \u00b7 East-bank site reference, not the location of any excavation cut.",
+        "observation": "East-bank site reference, not the location of any excavation cut.",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "Iberia Graeca 94",
+        "sourceUrl": "https://bd.iberiagraeca.net/yacimientos/94/reportPDF"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.1143,
+          36.7352
+        ],
+        "type": "Point"
+      },
+      "id": "name",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735200%2C-4.114300",
+        "locationClass": "known-public",
+        "name": "Mainake? \u00b7 Uncertain gazetteer attribution; not a fourth-century location fix.",
+        "observation": "Uncertain gazetteer attribution; not a fourth-century location fix.",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 367-41UMai",
+        "sourceUrl": "https://topostext.org/place/367-41UMai"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

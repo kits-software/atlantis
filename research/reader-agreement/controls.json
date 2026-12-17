@@ -1,0 +1,122 @@
+{
+  "F": {
+    "name": "Aiguillon, France",
+    "epsg": 32630,
+    "box": [
+      638760,
+      5128580,
+      643960,
+      5132780
+    ],
+    "dates": [
+      {
+        "item": "S2A_T30TXS_20250429T110413_L2A",
+        "at": "2025-04-29T11:08:32.951000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250429T110413_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-1.16800,46.31100,-1.16000,46.31900&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2A_T30TXS_20250807T110049_L2A",
+        "at": "2025-08-07T11:08:33.969000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250807T110049_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-1.16800,46.31100,-1.16000,46.31900&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "G": {
+    "name": "Santander Bay, Spain",
+    "epsg": 32630,
+    "box": [
+      433300,
+      4806100,
+      438500,
+      4810300
+    ],
+    "dates": [
+      {
+        "item": "S2B_T30TVP_20250425T111809_L2A",
+        "at": "2025-04-25T11:19:06.550000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250425T111809_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-3.79600,43.42000,-3.78800,43.42800&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2B_T30TVP_20250823T111814_L2A",
+        "at": "2025-08-23T11:19:07.958000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250823T111814_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-3.79600,43.42000,-3.78800,43.42800&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "H": {
+    "name": "Seudre, France",
+    "epsg": 32630,
+    "box": [
+      647720,
+      5070760,
+      652920,
+      5074960
+    ],
+    "dates": [
+      {
+        "item": "S2A_T30TXR_20250429T110413_L2A",
+        "at": "2025-04-29T11:08:47.339000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXR_20250429T110413_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-1.07000,45.78900,-1.06200,45.79700&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2A_T30TXR_20250807T110049_L2A",
+        "at": "2025-08-07T11:08:48.371000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXR_20250807T110049_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-1.07000,45.78900,-1.06200,45.79700&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "I": {
+    "name": "Vilaine estuary, France",
+    "epsg": 32630,
+    "box": [
+      541840,
+      5258020,
+      547040,
+      5262220
+    ],
+    "dates": [
+      {
+        "item": "S2A_T30TWT_20250402T111240_L2A",
+        "at": "2025-04-02T11:18:15.587000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TWT_20250402T111240_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-2.41400,47.48900,-2.40600,47.49700&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2A_T30TWT_20250810T111159_L2A",
+        "at": "2025-08-10T11:18:18.526000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TWT_20250810T111159_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-2.41400,47.48900,-2.40600,47.49700&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "J": {
+    "name": "Authie, France",
+    "epsg": 32631,
+    "box": [
+      398900,
+      5578040,
+      404100,
+      5582240
+    ],
+    "dates": [
+      {
+        "item": "S2A_T31UCR_20250429T110413_L2A",
+        "at": "2025-04-29T11:07:29.629000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T31UCR_20250429T110413_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=1.61100,50.36100,1.61900,50.36900&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2A_T31UCR_20250817T110342_L2A",
+        "at": "2025-08-17T11:07:28.670000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T31UCR_20250817T110342_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=1.61100,50.36100,1.61900,50.36900&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  }
+}

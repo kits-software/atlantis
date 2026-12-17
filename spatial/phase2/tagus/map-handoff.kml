@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Tagus: three flood observations and the island described by Strabo</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="tower">
+      <name>Praia da Torre</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.675260%2C-9.322690">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.32269000,38.67526000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cova">
+      <name>Cova do Vapor</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.664550%2C-9.256720">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.25672000,38.66455000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="santarem">
+      <name>Santarém · Portas do Sol</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.233760%2C-8.676200">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.67620000,39.23376000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="tapada">
+      <name>Tapada · test centre</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.230540%2C-8.656510">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.65651000,39.23054000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="almeirim">
+      <name>Almeirim · town reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.208370%2C-8.626140">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.62613950,39.20837010,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="lisbon">
+      <name>Lisbon · Olisipo</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.710000%2C-9.133700">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.13370000,38.71000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="povoa">
+      <name>Póvoa de Santa Iria · station</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.859320%2C-9.064240">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.06424000,38.85932000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="marsh">
+      <name>0501.013 · GrA-32586</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.260142%2C-8.633679">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.63367874,39.26014245,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="pot1">
+      <name>0501.010 · pottery 1</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.256361%2C-8.629074">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.62907396,39.25636138,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="pot2">
+      <name>0501.012 · pottery 2</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.249166%2C-8.621869">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.62186877,39.24916563,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="sev">
+      <name>Santarém Entre Valas · SEV</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.271149%2C-8.646802">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.64680220,39.27114909,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rib">
+      <name>0501.042 · GrA-32647</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.166133%2C-8.745660">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.74566049,39.16613324,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="bar">
+      <name>0501.044 · GrA-32645</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.037535%2C-8.828782">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.82878190,39.03753530,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="val">
+      <name>0601.301 · VAL</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.158460%2C-8.731487">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.73148672,39.15846017,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="bank">
+      <name>0601.002 · UtC-14745</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.145730%2C-8.695673">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.69567348,39.14572980,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="channel">
+      <name>0501.030 · GrA-32650</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.151247%2C-8.714409">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sediment section only]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71440938,39.15124687,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="sea">
+      <name>Mouth midpoint · comparison only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.669910%2C-9.289703">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Comparative position, not evidence of origin.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.28970265,38.66990969,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="flood">
+      <name>Tapada · flood and terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@39.230208,-8.656655,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/tagus/flood.png<br/>Image source: EMSR864-AOI03<br/>Image caption: Observed flood polygons and two derived connection tests.<br/>Observation: Analysis window only]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.74297737,39.17577560,0
+              -8.56939600,39.17655480,0
+              -8.57006580,39.28464040,0
+              -8.74391363,39.28385821,0
+              -8.74297737,39.17577560,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="route">
+      <name>Tagus · water occurrence grid</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.977435,-8.948871,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Analysis window only]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -9.36152587,38.60792878,0
+              -8.52348404,38.61372578,0
+              -8.52753120,39.34694207,0
+              -9.37425772,39.34099237,0
+              -9.36152587,38.60792878,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="patch">
+      <name>Tapada · 7 February test envelope</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@39.220244,-8.655652,12z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Observation: Analysis window only]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.67674795,39.20123399,0
+              -8.63426321,39.20142449,0
+              -8.63453227,39.23925417,0
+              -8.67703981,39.23906342,0
+              -8.67674795,39.20123399,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="other">
+      <name>7 February · comparison envelope</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@39.260746,-8.610533,12z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Observation: Analysis window only]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.62816316,39.23946156,0
+              -8.59260465,39.23960727,0
+              -8.59288170,39.28203051,0
+              -8.62846165,39.28188458,0
+              -8.62816316,39.23946156,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

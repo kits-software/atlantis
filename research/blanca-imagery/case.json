@@ -1,0 +1,276 @@
+{
+  "authorization": {
+    "authenticatedPlatforms": [],
+    "fieldActions": false,
+    "publicWeb": true,
+    "writeActions": false
+  },
+  "candidates": [
+    {
+      "candidateId": "bend",
+      "publicLocation": {
+        "precision": "Hand-read crest of surface strip, not a berth.",
+        "label": "36.625490, -6.166898",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62549022%2C-6.16689841"
+      },
+      "observations": [
+        "Curve in old and new photography."
+      ],
+      "derivedSignals": [
+        "See measures.json."
+      ],
+      "interpretations": [
+        "Potential inherited drainage edge; unknown age."
+      ],
+      "alternatives": [
+        "Modern ditch.",
+        "Foot of natural slope."
+      ],
+      "corroboration": [],
+      "sensitivity": "public",
+      "nextAction": "Look for dated sections crossing both banks."
+    }
+  ],
+  "caseId": "ij_dfdaddf3cb01",
+  "claims": [
+    {
+      "id": "bend",
+      "proposition": "The hand-read 1956–57 edge and 2022 strip differ by a median 10.6 m north–south in the tested interval.",
+      "state": "supported",
+      "sourceIds": [
+        "ams",
+        "pn22"
+      ]
+    },
+    {
+      "id": "fields",
+      "proposition": "Rectilinear parcels cut across the broader pattern of ground tones.",
+      "state": "supported",
+      "sourceIds": [
+        "ams",
+        "inter",
+        "pn04",
+        "pn22"
+      ]
+    },
+    {
+      "id": "rail",
+      "proposition": "A mapped railway crosses this area on the 1917 sheet.",
+      "state": "supported",
+      "sourceIds": [
+        "mtn"
+      ]
+    },
+    {
+      "id": "season",
+      "proposition": "The guide is greener than its field-side comparison at 21/21 positions in May and 6/21 in August.",
+      "state": "supported",
+      "sourceIds": [
+        "may",
+        "aug"
+      ]
+    },
+    {
+      "id": "surface",
+      "proposition": "Only one of 21 guide samples is strictly lower than both flanks at 50 m.",
+      "state": "supported",
+      "sourceIds": [
+        "dem"
+      ]
+    },
+    {
+      "id": "channel",
+      "proposition": "The observed arc represents a navigable pre-Platonic waterway.",
+      "state": "unknown",
+      "sourceIds": [
+        "ams",
+        "pn22",
+        "dem",
+        "draft"
+      ]
+    }
+  ],
+  "createdAt": "2026-12-17T00:46:12Z",
+  "decisionLog": [
+    {
+      "stage": "framing",
+      "choice": "Use the existing public Guadalete window and compare across dates.",
+      "rationale": "Pre-grid imagery can weaken a wholly recent explanation.",
+      "alternativesConsidered": [
+        "Single modern image."
+      ],
+      "targetLabelsState": "visible",
+      "affectedArtifacts": [
+        "first-look.json"
+      ]
+    },
+    {
+      "stage": "visualization",
+      "choice": "Retain fixed colour scales and compare shifted positions.",
+      "rationale": "Parcel phenology can reverse contrast.",
+      "alternativesConsidered": [
+        "A single high-contrast frame."
+      ],
+      "targetLabelsState": "visible",
+      "affectedArtifacts": [
+        "measures.json"
+      ]
+    }
+  ],
+  "derivedArtifacts": [],
+  "missingEvidence": [
+    "Age of the broad band, nature of channel fill, ancient depth and connection to sea."
+  ],
+  "question": "Can a broad sinuous surface trace south of the settlement be distinguished from the current drainage grid?",
+  "rejectedExplanations": [],
+  "researchFrame": {
+    "alternativeExplanations": [
+      "Parcel changes, engineered drainage, a natural tidal creek, mosaic seam."
+    ],
+    "decisionRule": "Compare earlier orthophoto first, then later fields, check straight ditches and wide surroundings. Keep coherent traces as undated leads.",
+    "expectedProxy": "Continuous curving strip or paired margins across fields on different flights.",
+    "falsifier": "A trace confined to a new rectilinear grid, a photographic boundary or a structure visibly constructed between dates.",
+    "interpretivePrior": "Settlement and former-channel hypothesis already known from project; internal traces not selected. No blind site discovery.",
+    "targetScale": "30–300 m wide, more than 300 m long",
+    "visibilityConditions": [
+      "Exposed soil or vegetation contrast, cloud-free at 2 m or finer display."
+    ]
+  },
+  "schemaVersion": "1.1",
+  "scope": {
+    "disclosure": "public",
+    "intent": "candidate survey",
+    "publicPrecision": "case-defined",
+    "studyArea": "Spain, El Puerto de Santa María, Cádiz. Junta 2596. ETRS89 UTM 30N E216000–219000 N4056600–4059000."
+  },
+  "sources": [
+    {
+      "sourceId": "ams",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:46:34Z",
+      "sha256": "d5f6eb46d4d1edc7aa885a24532c2610a08f863e402e134b7da6021b4e735d03",
+      "license": "CC BY 4.0 scne.es",
+      "acquiredAt": "1956–1957",
+      "sensor": "Aerial ortho",
+      "crs": "EPSG:25830",
+      "resolution": "1 m ortho, 2 m display",
+      "notes": "Survey year or range, exact date unknown. See inputs.json."
+    },
+    {
+      "sourceId": "inter",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Interministerial_1973-1986&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:46:34Z",
+      "sha256": "b28d77daf373f1a0d28e22608618f53b128e5558fa0aae8d8de77c8ac8a5bcb0",
+      "license": "CC BY 4.0 scne.es",
+      "acquiredAt": "1973–1986",
+      "sensor": "Aerial ortho",
+      "crs": "EPSG:25830",
+      "resolution": "0.50 m ortho, 2 m display; gaps",
+      "notes": "Survey year or range, exact date unknown. See inputs.json."
+    },
+    {
+      "sourceId": "pn04",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:46:34Z",
+      "sha256": "1d0ff20e4ba432abc94f882e51b659ddeba8777875af41377dd6bd5e5159de29",
+      "license": "CC BY 4.0 scne.es",
+      "acquiredAt": "2004",
+      "sensor": "Aerial ortho",
+      "crs": "EPSG:25830",
+      "resolution": "0.50 m ortho, 2 m display",
+      "notes": "Survey year or range, exact date unknown. See inputs.json."
+    },
+    {
+      "sourceId": "pn22",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:46:34Z",
+      "sha256": "06c26ceb759b0072b6da5d5e5837310bd785e0e01e5c1733997d731824b35c85",
+      "license": "CC BY 4.0 scne.es",
+      "acquiredAt": "2022",
+      "sensor": "Aerial ortho",
+      "crs": "EPSG:25830",
+      "resolution": "0.22 m ortho, 2 m display",
+      "notes": "Survey year or range, exact date unknown. See inputs.json."
+    },
+    {
+      "sourceId": "mtn",
+      "kind": "authoritative-record",
+      "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:48:04Z",
+      "sha256": "eb333724aefedacb5bc773be9410e6147d9cafa1ea6c94e257841c426ff8e906",
+      "license": "CC BY 4.0 ign.es",
+      "acquiredAt": "1917",
+      "sensor": "Historic map",
+      "crs": "EPSG:25830",
+      "resolution": "1:50,000, sheet 1062",
+      "notes": "Survey year or range, exact date unknown. See inputs.json."
+    },
+    {
+      "sourceId": "draft",
+      "kind": "authoritative-record",
+      "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:48:04Z",
+      "sha256": "eedc0f986b486579f73d5556862f2f67ee8e6395334bfeea785ec5d354d7cfe8",
+      "license": "CC BY 4.0 ign.es",
+      "acquiredAt": "unknown",
+      "sensor": "Historic map",
+      "crs": "EPSG:25830",
+      "resolution": "Sheet 1062; date not returned",
+      "notes": "Survey year or range, exact date unknown. See inputs.json."
+    },
+    {
+      "sourceId": "dem",
+      "kind": "primary-measurement",
+      "locator": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(216000,219000)&SUBSET=y(4056600,4059000)&FORMAT=image/tiff",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:48:04Z",
+      "sha256": "e2655d9569b5c7df9e3e45a2c1fce89120276dbc120e2704186147e2cdbe9f26",
+      "license": "CC BY 4.0 scne.es",
+      "acquiredAt": "unknown",
+      "sensor": "MDT05",
+      "crs": "EPSG:25830",
+      "resolution": "5 m, whole metre heights",
+      "notes": "Survey year or range, exact date unknown. See inputs.json."
+    },
+    {
+      "sourceId": "may",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:49:47Z",
+      "sha256": "19f1c7deaf32e5c923f1e3fae0b25defc075f709a48d8bac95c6152f336f8cae",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-05-20",
+      "sensor": "Sentinel-2C MSI",
+      "crs": "EPSG:32630",
+      "resolution": "10 m, 20 m SCL",
+      "notes": "Hash for local NIR window; all bands in inputs.json."
+    },
+    {
+      "sourceId": "aug",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17T00:49:47Z",
+      "sha256": "1596fa6c176e78a7e284451764a34c0902f12ad1ee8b31e8cb0dab00ec464fe1",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-08",
+      "sensor": "Sentinel-2C MSI",
+      "crs": "EPSG:32630",
+      "resolution": "10 m, 20 m SCL",
+      "notes": "Hash for local NIR window; all bands in inputs.json."
+    }
+  ],
+  "status": "research-active",
+  "title": "Doña Blanca · field grid and former water"
+}

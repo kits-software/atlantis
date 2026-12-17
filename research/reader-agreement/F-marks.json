@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "title": "F   /   Aiguillon, France",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "F-first",
+    "provider": "Copernicus via Earth Search",
+    "product": "Sentinel-2 C1",
+    "sensor": "MSI",
+    "acquiredAt": "2025-04-29",
+    "resolution": "10 m",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250429T110413_L2A",
+    "publicLocator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250429T110413_L2A",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "Grid north",
+    "locationLabel": "Aiguillon, France · EPSG:32630",
+    "processing": [
+      "L2A RGB fixed stretch; grey = excluded. Median boxes show location agreement, not features."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "rectangle",
+      "points": [
+        [
+          205,
+          247
+        ],
+        [
+          245,
+          305
+        ]
+      ],
+      "label": "3 of 5 readers",
+      "observation": "One narrow winding trace remains distinct as it leaves the green surface for the tan one, making a tight offset at the transition.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#ffdd60"
+    }
+  ]
+}

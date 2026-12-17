@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "auditId": "spartel-so175-vertical-reference-audit-2026-08-23",
+  "asOf": "2026-08-23",
+  "status": "published_reprocessing_sensitivity_supports_shape_fragility_absolute_vertical_class_unknown",
+  "claimBoundary": "SO175 v1, v2, and raw records are one acquisition family. Their differences test processing sensitivity; they do not provide independent corroboration or a calibrated transformation to chart datum, mean sea level, or an ellipsoidal/geoid datum.",
+  "frozenTarget": {
+    "center": {"longitude": -5.980576780639242, "latitude": 35.907861113157566},
+    "radiusM": 1000,
+    "relativeThresholdsM": [-55, -60, -65]
+  },
+  "rawVerticalDiagnostics": {
+    "file": "https://hs.pangaea.de/bathy/so175/EM120_raw/0610_SO175_EM120_20031215_082205.all?download=1",
+    "doi": "10.1594/PANGAEA.905699",
+    "configuration": {"Z": -4.13, "S1Z": 3.92, "S2Z": 3.92, "nominalTransducerToWaterlineM": 8.05},
+    "transmitDepthRelativeToWaterlineM": {"minimum": 7.22, "median": 7.89, "maximum": 8.51, "nearestFrozenHighBeam": 7.76, "pingCount": 3183},
+    "rawDatagramCorrections": ["heave", "roll", "pitch", "transducer sound speed", "ray bending"],
+    "tideDatagrams": 0,
+    "heightAtVerticalDatumDatagrams": 0,
+    "ggaHeightFieldM": {"minimum": 68.8, "maximum": 70.6, "nearestFrozenHighBeam": 69.3, "geoidalSeparation": 0.0, "decision": "unusable_as_calibrated_msl_or_ellipsoidal_height"},
+    "soundSpeed": {"realTimeTransducerMPerS": 1515.8, "profileEntryCount": 203, "profileSourceDate": 0, "profileSourceTimeState": "invalid"},
+    "limits": ["Configured and motion-derived waterline values are not an independent draft survey", "The GGA height and lever-arm combination is physically implausible", "No trustworthy vessel ellipsoidal height or direct tide record is encoded"]
+  },
+  "publishedProducts": [
+    {
+      "version": "v1",
+      "doi": "10.1594/PANGAEA.905700",
+      "depthUrl": "https://hs.pangaea.de/bathy/so175/EM120_grid/2003_SO175_EM120_A2F1C7E40m_20180815.grd?download=1",
+      "processing": {"svp": "CTD profiles reported for ray-bending correction", "tide": "no tide correction reported", "additionalPitchHeave": "none", "tpu": "none", "embeddedMbSystem": "5.5.2334", "recordMbSystem": "5.6"},
+      "oneKilometreAudit": {"finiteCells": 712, "atOrAboveMinus55": 0, "atOrAboveMinus60": 1, "atOrAboveMinus65": 17, "minus65FullThreeByThreeMedianCells": 11, "minus65FullThreeByThreeCoreCells": 0, "shallowestM": -57.9375}
+    },
+    {
+      "version": "v2",
+      "doi": "10.1594/PANGAEA.921872",
+      "depthUrl": "https://hs.pangaea.de/bathy/so175/EM120_grid_v2/2003_SO175_EM120_A2F1C7E40m.grd?download=1",
+      "sampleCountUrl": "https://hs.pangaea.de/bathy/so175/EM120_grid_v2/2003_SO175_EM120_A2F1C7E40m_num.grd?download=1",
+      "withinCellStandardDeviationUrl": "https://hs.pangaea.de/bathy/so175/EM120_grid_v2/2003_SO175_EM120_A2F1C7E40m_sd.grd?download=1",
+      "processing": {"svp": "modeled Levitus/DelGrosso with surface sound speed adapted from cruise readings", "tide": "modeled OTPS correction", "additionalRollPitchHeave": "none", "tpu": "none", "embeddedMbSystem": "5.7.5"},
+      "oneKilometreAudit": {"finiteCells": 496, "atOrAboveMinus55": 0, "atOrAboveMinus60": 1, "atOrAboveMinus65": 15, "minus65EightNeighborComponents": 2, "minus65FullThreeByThreeMedianCells": 5, "minus65FullThreeByThreeCoreCells": 0, "shallowestM": -58.555492},
+      "minus60Singleton": {"sameCellAsV1": false, "withinCellStandardDeviationM": 3.527314, "standardDeviationRole": "within-cell dispersion, not total propagated or absolute-datum uncertainty"}
+    }
+  ],
+  "versionSensitivity": {
+    "sharedFiniteCells": 493,
+    "v2MinusV1M": {"minimum": -1.7169, "median": 0.8961, "maximum": 6.217},
+    "interpretation": "The difference combines sound-velocity, modeled-tide, editing, and software changes and is not a tide estimate.",
+    "shapeResult": "Both versions have zero cells at or above -55 m, an unstable one-cell -60 m result, limited -65 m support, and no complete 3x3 -65 m core."
+  },
+  "metadataConflicts": [
+    "v1 and the cruise report describe a 60-70 degree swath while v2 and SeaDataNet describe 135-140 degrees",
+    "v1 record says MB-System 5.6 while the embedded grid says 5.5.2334",
+    "v2 and SeaDataNet say 35 m while filenames, dimensions, and coordinate spacing are 40 m",
+    "v2 says the CTDs were both insufficient and sufficient within the same lineage",
+    "v1 reports no tide correction while v2 reports modeled OTPS tide correction",
+    "SeaDataNet CDI 3768492 gives vertical datum as sea level with scope not known"
+  ],
+  "externalVerticalControls": {
+    "puertosDatumExplanation": "https://www.puertos.es/en/services/oceanography/faqs",
+    "tarifa2003Catalogue": {"url": "https://opendap.puertos.es/thredds/catalog/tidegauge_tari/2003/catalog.xml", "december15DirectObservationFound": false, "scope": "current public route only"},
+    "algecirasCatalogue": {"url": "https://opendap.puertos.es/thredds/catalog/tidegauge_alge/catalog.xml", "starts": 2009},
+    "iocGibraltar": {"station": "https://www.ioc-sealevelmonitoring.org/ssc/stationdetails.php?id=SSC-gibr", "qualityAssessment": "https://uhslc.soest.hawaii.edu/rqds/atlantic/doc/qa289a.dmt", "2003DataPercent": 0},
+    "hamsomTargetDay": {"url": "https://opendap.puertos.es/thredds/fileServer/nivmar_large_nivmar/2003/12/RES-20031215-HC.nc", "role": "modeled high-frequency air-pressure and wind residual only; not astronomical tide or datum"}
+  },
+  "reproducibility": {
+    "method": "Remote NetCDF header and coordinate-range audit over the frozen circle; v1 values cross-checked against the existing complete-grid audit.",
+    "fullObjectHashes": "not_recorded_for_v2",
+    "limit": "The exact public versioned URLs, counts, values, and processing conflicts are preserved, but this record is not a full-object byte seal."
+  },
+  "decision": {
+    "absoluteMinus55Class": "unknown",
+    "absoluteMinus60Class": "unknown",
+    "absoluteMinus65Class": "unknown",
+    "withinPublishedGridMinus55Observation": "supported_zero_in_both_versions",
+    "withinPublishedGridMinus60Observation": "supported_unstable_singleton_in_both_versions",
+    "withinPublishedGridMinus65Observation": "supported_limited_patch_no_complete_three_by_three_core",
+    "atlantisEstablished": false,
+    "whatWouldChange": "A datum-resolved reprocessing with trustworthy vessel reference, observed or validated astronomical tide, installation offsets, geoid or chart-datum transformation, and propagated uncertainty, tested against an independent TV-GIB surface."
+  }
+}

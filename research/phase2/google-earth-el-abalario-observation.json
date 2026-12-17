@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.3",
+  "observationId": "ge_ref_el_abalario_20260724",
+  "sourceRole": "manual-reference_not_used",
+  "product": "Google Earth on web",
+  "officialUrl": "https://earth.google.com/web/",
+  "deepLink": null,
+  "accessedAt": "2026-07-24T19:38:42Z",
+  "accessClass": "signed_in_session_not_authorized",
+  "authorization": {
+    "platform": "Google Earth",
+    "session": "available_signed_in_session_not_authorized",
+    "purpose": "bounded read-only comparison of persistent landforms and modern disturbance at El Abalario",
+    "mutationsAllowed": []
+  },
+  "studyArea": {
+    "publicLabel": "El Abalario-Carrizosa-Vetalarena provenance and primary-context AOI",
+    "restrictedLocationStoredElsewhere": false,
+    "navigated": false
+  },
+  "view": {
+    "basemap": null,
+    "detailPreset": null,
+    "mode": null,
+    "heading": null,
+    "tilt": null,
+    "cameraAltitudeText": null,
+    "historicalImagery": false,
+    "selectedDateText": null
+  },
+  "displayedMetadata": {
+    "imageryDateText": null,
+    "coordinatesRecorded": false,
+    "groundElevationText": null,
+    "attributionText": null,
+    "providers": []
+  },
+  "catalogLayer": {
+    "used": false,
+    "title": null,
+    "sourceOrCustodian": null,
+    "coverage": null,
+    "lastUpdatedText": null,
+    "terms": null,
+    "requiredPlan": null,
+    "experimental": null,
+    "styles": [],
+    "filters": [],
+    "canonicalSourceUrls": []
+  },
+  "importedData": {
+    "used": false,
+    "sourcePathOrUrl": null,
+    "custodian": null,
+    "license": null,
+    "sha256": null,
+    "earthMode": null,
+    "uploaded": false
+  },
+  "detectChange": {
+    "used": false,
+    "experimental": true,
+    "modelOrDatasetText": null,
+    "comparisonYears": [],
+    "aoiPublicLabel": null,
+    "nominalResolutionText": null,
+    "areaLimitText": null,
+    "generatedLayerTitle": null,
+    "projectMutationAuthorized": false,
+    "verificationViews": []
+  },
+  "nativeAnalysis": {
+    "used": false,
+    "tool": null,
+    "experimental": null,
+    "promptOrLabelsTransmitted": false,
+    "authorizationRecorded": false,
+    "scope": null,
+    "requiredPlan": null,
+    "modelOrDatasetText": null,
+    "resultCount": null,
+    "displayedLimitations": [],
+    "verificationViews": []
+  },
+  "measurement": {
+    "used": false,
+    "featureType": null,
+    "displayedValue": null,
+    "displayedUnit": null,
+    "terrainStatistics": null,
+    "estimateCaveatRecorded": false
+  },
+  "observation": {
+    "observed": [
+      "Google Earth opened into an available signed-in profile.",
+      "The pass stopped before searching, reading projects, opening account-scoped layers, measuring, or navigating to the AOI."
+    ],
+    "inferred": [],
+    "alternatives": [
+      "Use a clean unauthenticated Earth session for a later bounded manual pass.",
+      "Use canonical licensed IGME and historical air-photo or orthophoto sources for reproducible analysis."
+    ],
+    "limits": [
+      "No El Abalario imagery, date, provider, attribution, historical view, measurement, or absence claim was inspected.",
+      "This record is an authorization block, not Earth evidence."
+    ]
+  },
+  "capture": {
+    "kind": "none_retained",
+    "path": null,
+    "sha256": null,
+    "useBasis": null,
+    "visibleAttributionPreserved": null
+  },
+  "exploratoryLocalAnalysis": {
+    "used": false,
+    "capturePermitted": null,
+    "useBasis": null,
+    "inputPath": null,
+    "inputSha256": null,
+    "sourceType": null,
+    "operation": null,
+    "providers": [],
+    "attributionPreserved": null,
+    "derivedOutputPaths": [],
+    "systematicDatasetCreated": false,
+    "limitations": []
+  },
+  "followUp": {
+    "canonicalSourceUrls": [
+      "https://info.igme.es/cartografiadigital/datos/geomorfologico50/memorias/MMagna1017.pdf",
+      "https://doi.org/10.17811/er.0.1998.165-182"
+    ],
+    "requiresLicensedAnalysisSource": true,
+    "earth_authorization_needed": "Explicit authorization naming Google Earth and the available signed-in browser session is required before a future live pass."
+  },
+  "disclosureClass": "public"
+}

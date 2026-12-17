@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "MTN50.json",
+    "sha256": "c6d104c2568a91cd33ab8ffac01393de2e9fea811e407336f0ad5aca3f8570c4",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "MTN50.png",
+    "height": 2048,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "bb75ffe3608c946bd49b831b9840b279bc1a7c88f416f2ac4662802d24a55379",
+    "width": 3144
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "1942 at well",
+    "attribution": "\u00a9 Instituto Geogr\u00e1fico Nacional de Espa\u00f1a \u00b7 ign.es",
+    "imageFileName": "MTN50.png",
+    "imageSha256": "397d79a018176136204a1da5dff745e96a876bca39fe912ba7f1853387b0842d",
+    "license": "CC BY 4.0",
+    "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "product": "MTN50",
+    "provider": "IGN Spain",
+    "resolution": "1:50,000; sheet 1033 at the well",
+    "sensor": "Cartographic scan",
+    "sourceId": "sill-MTN50",
+    "sourceRole": "analysis"
+  },
+  "title": "The same name on the first edition"
+}

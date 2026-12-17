@@ -1,0 +1,547 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "passage-change",
+  "question": "Which western or Athenian accounts show a passage becoming impassable for the stated cause?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"men","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg028/tlg0059.tlg028.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0059.tlg028.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0059.tlg031.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"cri","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0059.tlg032.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"th","originFamily":"author:Thucydides","originKeys":["author:Thucydides"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0003.tlg001.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"hd","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0016.tlg001.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"eur","originFamily":"author:Euripides","originKeys":["author:Euripides"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0006/tlg005/tlg0006.tlg005.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0006.tlg005.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"nem","originFamily":"author:Pindar","originKeys":["author:Pindar"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0033/tlg003/tlg0033.tlg003.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0033.tlg003.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"py","originFamily":"author:Pindar","originKeys":["author:Pindar"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0033/tlg002/tlg0033.tlg002.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0033.tlg002.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"od","originFamily":"author:Homer","originKeys":["author:Homer"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0012.tlg002.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"str","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0099.tlg001.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"av","originFamily":"text:Avienus","originKeys":["text:Avienus"],"kind":"Edition or commentary","capability":"direct","locator":"https://open.unive.it/mqdq/testo/testo/ordinata/pf1445571","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic approaches","temporal":"Fourth-century CE poem","collection":"Ora maritima","completeness":"Cited sections or edition only."},"limitations":["Indirect attribution, not an original voyage journal."]},
+    {"id":"holder","originFamily":"text:Avienus","originKeys":["text:Avienus"],"kind":"Edition or commentary","capability":"direct","locator":"https://upload.wikimedia.org/wikipedia/commons/3/3d/Carmina%3B_%28IA_carmina00avie%29.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic approaches","temporal":"Fourth-century CE poem","collection":"Ora maritima","completeness":"Cited sections or edition only."},"limitations":["Indirect attribution, not an original voyage journal."]},
+    {"id":"print","originFamily":"text:Avienus","originKeys":["text:Avienus"],"kind":"Edition or commentary","capability":"direct","locator":"https://archive.org/details/hiccodexauieniic00avie","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic approaches","temporal":"Fourth-century CE poem","collection":"Ora maritima","completeness":"Cited sections or edition only."},"limitations":["Indirect attribution, not an original voyage journal."]},
+    {"id":"comm","originFamily":"text:Avienus","originKeys":["text:Avienus"],"kind":"Edition or commentary","capability":"direct","locator":"https://www.openstarts.units.it/server/api/core/bitstreams/3e873162-b192-4722-affc-23f1c115f19e/content","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic approaches","temporal":"Fourth-century CE poem","collection":"Ora maritima","completeness":"Cited sections or edition only."},"limitations":["Indirect attribution, not an original voyage journal."]},
+    {"id":"scy","originFamily":"text:Scymnus","originKeys":["text:Scymnus","text:Avienus"],"kind":"Verse periplus","capability":"direct","locator":"https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0068/tlg001/tlg0068.tlg001.1st1K-grc1.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic approaches","temporal":"Hellenistic","collection":"139–151","completeness":"Cited sections or edition only."},"limitations":["Possible shared transmission."]},
+    {"id":"pl","originFamily":"text:Pliny","originKeys":["text:Pliny"],"kind":"Latin","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/2%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic approaches","temporal":"Classical and later testimony","collection":"Natural History 2.169","completeness":"Cited sections or edition only."},"limitations":["Mission not securely dated."]},
+    {"id":"astro","originFamily":"text:Ptolemy","originKeys":["text:Ptolemy"],"kind":"Greek edition","capability":"direct","locator":"https://www.wilbourhall.org/pdfs/heibergalmagestcomplete.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Classical and later testimony","collection":"Almagest III.1","completeness":"Cited sections or edition only."},"limitations":["Astronomy only."]},
+    {"id":"d4","originFamily":"text:Diodorus","originKeys":["text:Diodorus"],"kind":"Translation","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/4B%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Classical and later testimony","collection":"Library 4.18","completeness":"Cited sections or edition only."},"limitations":["Two opposite claims."]},
+    {"id":"d11","originFamily":"text:Diodorus","originKeys":["text:Diodorus"],"kind":"Translation","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/11D%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Classical and later testimony","collection":"Library 11.77","completeness":"Cited sections or edition only."},"limitations":["Late account."]},
+    {"id":"ct","originFamily":"text:Ctesias","originKeys":["text:Ctesias"],"kind":"Epitome translation","capability":"direct","locator":"https://www.livius.org/sources/content/ctesias-overview-of-the-works/photius-excerpt-of-ctesias-persica","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Classical and later testimony","collection":"Photius §§36–39","completeness":"Cited sections or edition only."},"limitations":["Survives indirectly."]},
+    {"id":"ath","originFamily":"object:Ma863","originKeys":["object:Ma863"],"kind":"Edition","capability":"direct","locator":"https://www.atticinscriptions.com/inscription/ClairmontPatriosNomos/20a","accessedAt":"2026-12-12","coverage":{"spatial":"Egypt and Greek cities","temporal":"Fifth century BCE","collection":"IG I³ 1147","completeness":"Cited sections or edition only."},"limitations":["Cannot allocate every casualty to one battle."]},
+    {"id":"mus","originFamily":"object:Ma863","originKeys":["object:Ma863"],"kind":"Museum record","capability":"direct","locator":"https://collections.louvre.fr/ark:/53355/cl010279161","accessedAt":"2026-12-12","coverage":{"spatial":"Egypt and Greek cities","temporal":"Fifth century BCE","collection":"MR 1060 / Ma 863","completeness":"Cited sections or edition only."},"limitations":["Same monument."]},
+    {"id":"sam","originFamily":"object:IG468","originKeys":["object:IG468"],"kind":"Inscription","capability":"direct","locator":"https://telota.bbaw.de/ig/digitale-edition/inschrift/IG%20XII%206%2C%201%2C%20468","accessedAt":"2026-12-12","coverage":{"spatial":"Egypt and Greek cities","temporal":"Fifth century BCE","collection":"Samos IG XII 6.1 468","completeness":"Cited sections or edition only."},"limitations":["Editorial gaps in title."]},
+    {"id":"man","originFamily":"object:Manawir5446","originKeys":["object:Manawir5446"],"kind":"Secondary assessment","capability":"direct","locator":"https://ora.ox.ac.uk/objects/uuid%3A4ef56c2b-805d-46d3-987f-73d03b643033/files/me82319c95f62d69975efc966399cbd2e","accessedAt":"2026-12-12","coverage":{"spatial":"Egypt and Greek cities","temporal":"Persian period","collection":"Year two ostrakon","completeness":"Cited sections or edition only."},"limitations":["No primary collation; disputed epithet."]},
+    {"id":"jhs","originFamily":"object:Manawir5446","originKeys":["object:Manawir5446"],"kind":"Later assessment","capability":"direct","locator":"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DB14D94CD6FE39C0E08622053C52DF0D/S0075426925000059a.pdf/egyptian_grain_to_athens_contexts_of_philochoros_328_f_119.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Egypt and Greek cities","temporal":"Persian period","collection":"Same contract and Samian restoration","completeness":"Cited sections or edition only."},"limitations":["Not a second contract."]},
+    {"id":"panel","originFamily":"corpus:comparison","originKeys":["corpus:comparison"],"kind":"Derived concordance","capability":"direct","locator":"research/phase2/passage-greek.json","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Classical and later testimony","collection":"255 Greek editions","completeness":"Cited sections or edition only."},"limitations":["Known cases, lexical misses and homonyms; not a new ancient witness."]},
+    {"id":"in","originFamily":"planning:Desamparados","originKeys":["planning:Desamparados"],"kind":"City notice","capability":"direct","locator":"https://www.bopcadiz.es/.boletines_pdf/2002/10_octubre/BOP240_16-10-02.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz","temporal":"2002","collection":"BOP 240 item 9978","completeness":"Cited sections or edition only."},"limitations":["Planning only."]},
+    {"id":"out","originFamily":"planning:Desamparados","originKeys":["planning:Desamparados"],"kind":"City notice","capability":"direct","locator":"https://www.bopcadiz.es/.boletines_pdf/2003/02_febrero/BOP027_03-02-03.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz","temporal":"2002–03","collection":"BOP 27 item 115","completeness":"Cited sections or edition only."},"limitations":["Same planning case."]},
+    {"id":"report","originFamily":"report:Arcotierra","originKeys":["report:Arcotierra"],"kind":"Archaeological discussion","capability":"direct","locator":"https://www.academia.edu/38711080/EL_SEGUNDO_PUENTE_ROMANO_DE_C%C3%81DIZ","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz","temporal":"2003 works","collection":"Footnote 30","completeness":"Cited sections or edition only."},"limitations":["No borehole log."]}
+  ],
+  "claims": [
+    {
+      "id": "targets",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Plato separates the army entering earth from the island entering water; the latter supplies the obstruction.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Before Plato vs later reception","population":"Dialogues","source":["tim","cri"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"24e–25d","note":"Separate agents and later event.","relation":"supports"},
+        {"sourceId":"cri","locator":"108e–109a","note":"Compressed sequel.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both losses occur together."
+      ],
+      "alternatives": [
+        "A shared event does not imply the same victims or location."
+      ],
+      "whatWouldChange": "A materially different text.",
+      "unsearched": [
+        "Variant apparatus."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep order and patient distinct."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "limit",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Hippolytus chorus dates a physical closure of the Strait.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Before Plato vs later reception","population":"Western poetic limits","source":["eur","nem","hd"]},
+      "evidence": [
+        {"sourceId":"eur","locator":"742–747","note":"Sailors reach a limit in a wish.","relation":"context"},
+        {"sourceId":"nem","locator":"3.20–25 and 4.69–72","note":"Navigation and limits of a song.","relation":"context"},
+        {"sourceId":"hd","locator":"4.152.2","note":"A successful crossing in another setting.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The negative adverb allows a temporal reading."
+      ],
+      "alternatives": [
+        "Poetic boundary, not a narrated transition."
+      ],
+      "whatWouldChange": "Explicit former crossing, dated loss and cause.",
+      "unsearched": [
+        "Lost models and variants."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Ask where the Pillars are actually named."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Western poetic limits",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "homer",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Odyssey narrates a completed burial of the Phaeacian city.",
+      "scope": {"spatial":"Aegean","temporal":"Before Plato vs later reception","population":"Phaeacian episode","source":["od"]},
+      "evidence": [
+        {"sourceId":"od","locator":"13.152–187","note":"Ship changes, mountain feared, prayer follows.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Traditional 158 allows the mountain."
+      ],
+      "alternatives": [
+        "Threat, not a completed action."
+      ],
+      "whatWouldChange": "Explicit account of the city's fate.",
+      "unsearched": [
+        "Variant tradition."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate prophecy, divine plan, execution and request."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Phaeacian episode",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "opposite",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The reported changes include a danger ending and water passages opening as well as being narrowed.",
+      "scope": {"spatial":"Eastern Mediterranean and western sea","temporal":"Classical and later testimony","population":"Geographic accounts","source":["py","hd","d4","str"]},
+      "evidence": [
+        {"sourceId":"py","locator":"4.207–212","note":"End to moving rocks.","relation":"supports"},
+        {"sourceId":"hd","locator":"7.129–130","note":"Outlet opens; dam hypothetical.","relation":"supports"},
+        {"sourceId":"d4","locator":"4.18.4–7","note":"Narrowing or opening.","relation":"supports"},
+        {"sourceId":"str","locator":"1.3.4, 1.3.20","note":"Outburst or newly navigable breach.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The mechanisms vary."
+      ],
+      "alternatives": [
+        "Similar geographical puzzles attract different explanations."
+      ],
+      "whatWouldChange": "A different reading of agency or outcome.",
+      "unsearched": [
+        "Unquoted sources."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Code direction rather than counting change."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "atarisk",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Locrian island disappeared completely during Thucydides' event.",
+      "scope": {"spatial":"Aegean","temporal":"Fifth century BCE","population":"Locrian fort","source":["th","str"]},
+      "evidence": [
+        {"sourceId":"th","locator":"2.32.1; 3.89.2–3; 5.18.7","note":"Damage at fort; land conversion at Orobiae; later treaty list.","relation":"context"},
+        {"sourceId":"str","locator":"1.3.20","note":"Rift permits sailing in later report.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Damage and separate later changes are possible."
+      ],
+      "alternatives": [
+        "Partial loss and continued strategic role."
+      ],
+      "whatWouldChange": "Direct dated evidence for whole-island loss.",
+      "unsearched": [
+        "Submerged surfaces and chronology."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["2.100.3 names a different place."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Locrian fort",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "euctemon",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The same account that restricts loaded ships also says no boat can approach the shrines.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Fourth-century CE poem","population":"Ora 350–369","source":["av","comm"]},
+      "evidence": [
+        {"sourceId":"av","locator":"364–369","note":"Light skiff workaround.","relation":"contradicts"},
+        {"sourceId":"comm","locator":"pp.77–78","note":"Report to narrative shift.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Loaded vessels are excluded."
+      ],
+      "alternatives": [
+        "Local draft threshold."
+      ],
+      "whatWouldChange": "Different substantive reading.",
+      "unsearched": [
+        "Earlier geographic text."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test the next five lines."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "chronology",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The astronomical date establishes the age and source of the mud advice.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Before Plato vs later reception","population":"Reports attributed to Euctemon","source":["astro","av","scy"]},
+      "evidence": [
+        {"sourceId":"astro","locator":"3.1 p.205","note":"Observational tradition.","relation":"context"},
+        {"sourceId":"av","locator":"337,350–369","note":"Named Athenian and change in syntax.","relation":"context"},
+        {"sourceId":"scy","locator":"139–151","note":"Two islands roughly thirty stades apart.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An earlier common source may exist."
+      ],
+      "alternatives": [
+        "Later literary amplification or shared source."
+      ],
+      "whatWouldChange": "Dated direct geographical witness.",
+      "unsearched": [
+        "Original work and intermediate text."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep parallel spacing distinct from mud."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Reports attributed to Euctemon",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "himilco",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "Pliny and Avienus independently verify a blocked sea created by a lost western island.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Before Plato vs later reception","population":"Himilco tradition","source":["pl","av","print","holder"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"2.169","note":"Mission; departure from Gades attached to Hanno.","relation":"context"},
+        {"sourceId":"av","locator":"117–129; 380–415","note":"Hazards and claimed annals.","relation":"context"},
+        {"sourceId":"print","locator":"PDF pp.109–110","note":"Surviving printed tradition.","relation":"context"},
+        {"sourceId":"holder","locator":"pp.158–159","note":"Later edition of same poem.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The voyage may be early."
+      ],
+      "alternatives": [
+        "Real sailing hazards elaborated in writing."
+      ],
+      "whatWouldChange": "Independent datable account with the same cause.",
+      "unsearched": [
+        "Punic records and intermediaries."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate Hanno and Himilco."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Himilco tradition",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "distance",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "A 100-line proximity test connects Gadir to several distinct mud notices that a 50-line test does not.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Fourth-century CE poem","population":"713 verse slots","source":["av"]},
+      "evidence": [
+        {"sourceId":"av","locator":"85,192,210,267–272,365,409,593","note":"Verse-distance sensitivity with transposed 469.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Nearby narrative may share a regional frame."
+      ],
+      "alternatives": [
+        "Loose textual windows conflate speakers."
+      ],
+      "whatWouldChange": "Another edition with altered placement.",
+      "unsearched": [
+        "Lacunae and synonyms."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare repeated ruin language near 593."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "expedition",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "Athenian military activity in Egypt is attested independently in narrative and civic casualties.",
+      "scope": {"spatial":"Egypt and Greek cities","temporal":"Fifth century BCE","population":"Athenian military expeditions","source":["ath","mus","th"]},
+      "evidence": [
+        {"sourceId":"ath","locator":"IG I³ 1147 heading","note":"Egypt in the list of war deaths.","relation":"supports"},
+        {"sourceId":"mus","locator":"Ma 863","note":"Same monument.","relation":"supports"},
+        {"sourceId":"th","locator":"1.104 and 1.109–110","note":"Expedition and fighting in Egypt.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Exact synchronism with a final defeat is not demonstrated."
+      ],
+      "alternatives": [
+        "The inscription can belong to opening operations."
+      ],
+      "whatWouldChange": "A new attribution of the monument or force.",
+      "unsearched": [
+        "Other tribal lists."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require overlap only at campaign setting, not episode."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Athenian military expeditions",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "corroborated": true
+    },
+    {
+      "id": "title",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The Egyptian geographic stem after Inaros survives without editorial supplement in IG XII 6.1 468.",
+      "scope": {"spatial":"Egypt and Greek cities","temporal":"Fifth century BCE","population":"Samian base","source":["sam","jhs"]},
+      "evidence": [
+        {"sourceId":"sam","locator":"line 1","note":"Stem inside editorial brackets.","relation":"contradicts"},
+        {"sourceId":"jhs","locator":"p.45 n.5","note":"Conditional restoration.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Name and king survive."
+      ],
+      "alternatives": [
+        "Restoration may be plausible."
+      ],
+      "whatWouldChange": "New join preserving the letters.",
+      "unsearched": [
+        "Autopsy."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read bracket markup, not translation alone."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "regnal",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Manawir contract independently describes the Prosopitis siege.",
+      "scope": {"spatial":"Egypt and Greek cities","temporal":"Fifth century BCE","population":"Contract traditions","source":["man","jhs"]},
+      "evidence": [
+        {"sourceId":"man","locator":"p.108 n.35","note":"Year of a leader and disputed epithet.","relation":"context"},
+        {"sourceId":"jhs","locator":"p.45","note":"Same document revisited.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The leader may be the rebel."
+      ],
+      "alternatives": [
+        "Local political authority or namesake."
+      ],
+      "whatWouldChange": "Field edition reporting action and site.",
+      "unsearched": [
+        "Original object and first edition."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Political title is not a military narrative."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Contract traditions",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "drain",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Thucydides says the Egyptian island sank into the sea.",
+      "scope": {"spatial":"Egypt and Greek cities","temporal":"Fifth century BCE","population":"Prosopitis","source":["th","d11","ct"]},
+      "evidence": [
+        {"sourceId":"th","locator":"1.109.4","note":"Drained channel connects much of the island to land.","relation":"contradicts"},
+        {"sourceId":"d11","locator":"11.77","note":"Same direction, different conclusion.","relation":"context"},
+        {"sourceId":"ct","locator":"37–38","note":"Only terms at Byblos.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both models can strand ships."
+      ],
+      "alternatives": [
+        "Loss of water access by human intervention."
+      ],
+      "whatWouldChange": "Text reversing the hydraulic direction.",
+      "unsearched": [
+        "Earlier authors consulted by later writers."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate first force and relief fleet."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "formula",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The exact few-out-of-many sequence occurs in three reviewed Thucydidean episodes, including Ambracia.",
+      "scope": {"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","population":"255 editions","source":["panel","th"]},
+      "evidence": [
+        {"sourceId":"panel","locator":"few probe","note":"1.110.1, 3.112.8 and 7.87.6.","relation":"supports"},
+        {"sourceId":"th","locator":"Same three locations","note":"Different forces and places.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The Egyptian and Sicilian losses have wider thematic parallels."
+      ],
+      "alternatives": [
+        "Recurring phrasing for defeat."
+      ],
+      "whatWouldChange": "Changed text, boundaries or additional matching editions.",
+      "unsearched": [
+        "Greek texts beyond the panel."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep near misses and homonyms separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "commemoration",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Menexenus summary establishes how the Egyptian expedition ended.",
+      "scope": {"spatial":"Egypt and Greek cities","temporal":"Before Plato vs later reception","population":"Athenian military expeditions","source":["men","th"]},
+      "evidence": [
+        {"sourceId":"men","locator":"241d–e and 242e–243a","note":"Commemoration of Egypt and Sicily.","relation":"context"},
+        {"sourceId":"th","locator":"1.110.1; 7.87.6","note":"Very different framing.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The eulogy does acknowledge participation."
+      ],
+      "alternatives": [
+        "The genre selects what a city honours."
+      ],
+      "whatWouldChange": "Explicit outcome and same episode.",
+      "unsearched": [
+        "Other Egyptian operations."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not turn silence into denial."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Athenian military expeditions",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "parcel",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Both published decisions concern Desamparados 6 and 8 and Arbolí 31.",
+      "scope": {"spatial":"Cádiz","temporal":"2002–2003","population":"Estudio de Detalle","source":["in","out"]},
+      "evidence": [
+        {"sourceId":"in","locator":"240 pp.17–18 no.9978","note":"Initial.","relation":"supports"},
+        {"sourceId":"out","locator":"27 p.3 no.115","note":"Definitive.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Same historical planning scope, not necessarily common drilling."
+      ],
+      "alternatives": [
+        "One plan can encompass several works."
+      ],
+      "whatWouldChange": "A correction or changed footprint.",
+      "unsearched": [
+        "Original licence plan."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require both numbers and the cross street in each."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "drill",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The 14 m material was drilled specifically on the Arbolí frontage.",
+      "scope": {"spatial":"Cádiz","temporal":"2003","population":"Planning and drill records","source":["out","report"]},
+      "evidence": [
+        {"sourceId":"out","locator":"115","note":"Study, not a sounding plan.","relation":"context"},
+        {"sourceId":"report","locator":"n.30","note":"Cites Desamparados.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The development includes Arbolí."
+      ],
+      "alternatives": [
+        "Another point within or beyond these parcels."
+      ],
+      "whatWouldChange": "Georeferenced works annex cross-referenced to pottery.",
+      "unsearched": [
+        "Sánchez Aragón report and Arcotierra logs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Avoid assigning a marker from a shared address."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Planning and drill records",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "These accounts identify one real historical source for the war, island loss and ensuing impassable mud.",
+      "scope": {"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","population":"Same event and carrier","source":["tim","th","av","hd"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"24e–25d","note":"Target only.","relation":"context"},
+        {"sourceId":"th","locator":"1.109; 3.89; 7.59","note":"Different agents or direction.","relation":"context"},
+        {"sourceId":"av","locator":"267–272; 350–415","note":"Different claims in a later poem.","relation":"context"},
+        {"sourceId":"hd","locator":"4.152; 7.129","note":"Different settings.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Several components existed in earlier accounts."
+      ],
+      "alternatives": [
+        "Multiple traditions, generic analogy or invention."
+      ],
+      "whatWouldChange": "An independent pre-dialogue carrier plus event-specific physical linkage.",
+      "unsearched": [
+        "Lost circulation and original sediments."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["All necessary links required."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Same event and carrier",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "polity",
+          "state": "not-supported"
+        },
+        {
+          "id": "same-loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "route-change",
+          "state": "not-supported"
+        },
+        {
+          "id": "pre-dialogue-carrier",
+          "state": "unknown"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Punic text",
+    "First Egyptian document edition",
+    "Borehole location",
+    "Transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "specific-source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      },
+      {
+        "id": "drill-link",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "drill"
+        ]
+      }
+    ]
+  }
+}

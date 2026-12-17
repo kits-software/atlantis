@@ -1,0 +1,354 @@
+{
+  "caseId": "guadalete",
+  "asOf": "2026-12-13",
+  "question": "Do the published ages independently date a loss of passage at the Guadalete, and could an older local report have reached Athens?",
+  "files": {
+    "thesis-extract.pdf": {"bytes":419421,"sha256":"cc1a91791b2073a3de492ead2296bb0cf605bdf91e0220d784ac937189aef04e","url":"https://oai.e-spacio.uned.es/server/api/core/bitstreams/38dfb105-fa96-48c2-a78a-dcef040ebc59/content"},
+    "anthropic.pdf": {
+      "bytes": 717702,
+      "sha256": "73db30c0bd8d974f22862222f3bb2f6030bc8a8965306cc631e1e58f24b8166c",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/20557/6.-%20Enrique_Perez_Fernandez%20maquetado.pdf?sequence=1"
+    },
+    "athens.html": {
+      "bytes": 27136,
+      "sha256": "7c9b042a1505fbb6fd09d5c32ac011e61794eed0489b7b5c1f44e7b6caa61327",
+      "url": "https://topostext.org/place/380237PAth"
+    },
+    "castillo.html": {
+      "bytes": 110896,
+      "sha256": "bdb9e205d62162cee28576a6205b7532fdd85249e30ba972d0d292d5636229e2",
+      "url": "https://es.wikipedia.org/wiki/Castillo_de_Do%C3%B1a_Blanca"
+    },
+    "ceramic.pdf": {
+      "bytes": 934657,
+      "sha256": "cfc44ce1f3bdf1dca60a49c4f5f5c0034bda8113dc7aa38dcb19f0157225b478",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisCadiz-Luque2002.pdf"
+    },
+    "corinth.pdf": {
+      "bytes": 242436,
+      "sha256": "e7ce5e84ee40bcaaeffab3d6308438054dc56ec463d10a30b666aeb55ca71f7c",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/657838d1-b495-4e6d-992c-8df6731d9b1e/content"
+    },
+    "crossref.json": {
+      "bytes": 40909,
+      "sha256": "9dfcbe03b94877045fcb56549202c4ec45de3015acd27e47b799ebe5c17d2653",
+      "url": "https://api.crossref.org/works/10.1016/j.geomorph.2024.109232"
+    },
+    "dabrio-clip.pdf": {
+      "bytes": 515016,
+      "sha256": "1f559045200666b3a3014f975496837ab12c5c44f08bf8c28cf3af10de30e973",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/CadizHuelva-Dabrio2000.pdf"
+    },
+    "dabrio.pdf": {
+      "bytes": 15122422,
+      "sha256": "f54b523439c73d3ffef21d9016f33890b9154817ff2b7a1e3996532dedcb2b83",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/CadizHuelva-Dabrio2000.pdf"
+    },
+    "data.json": {
+      "bytes": 1545775,
+      "sha256": "d99cfa58286673def1d25ce3949cd38409a20741c25ad1b0780cd1dde73ef5f5",
+      "url": "https://dist.altervista.org/seaproxy/cadiz/data_test.json"
+    },
+    "delta.html": {
+      "bytes": 26004,
+      "sha256": "3b9a44778e7a6e0e36578a561f26abdf17fdce4c982bf9f7d6a4a215cdd2e101",
+      "url": "https://rodin.uca.es/handle/10498/9133"
+    },
+    "dig24-pages.pdf": {
+      "bytes": 78353,
+      "sha256": "1d7f66db183338c02a3bd378479a57aaf9a5b1a971febc8025a41657a5e91058",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/38984/AAA_DB003_v5.pdf?isAllowed=y&sequence=1"
+    },
+    "dig24.pdf": {
+      "bytes": 2258492,
+      "sha256": "866922a72f621e7c3525e84d24d181766cfd515f1ed1a39832f9add8b98c9250",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/38984/AAA_DB003_v5.pdf?isAllowed=y&sequence=1"
+    },
+    "evidence.pdf": {
+      "bytes": 2240358,
+      "sha256": "42389617b58b242f4b08d16756e8d376f81db8ee37f9fb14b0641d97c8a80844",
+      "url": "https://repositorio.iaph.es/bitstream/11532/364570/1/Marismas_alfares_y_salinas_Indic.BCA_Alonso_04.pdf"
+    },
+    "gadir.html": {
+      "bytes": 20139,
+      "sha256": "2f5ee0123777c53aa68715c8cc960e1b45709f389a3a902ab96e0abda5ae56aa",
+      "url": "https://topostext.org/place/365-063PGad"
+    },
+    "geoportal.html": {
+      "bytes": 31652,
+      "sha256": "c4a4327b62af474bffa58fd91c3ac7019b3f8c6e18e130d8ee21af3a0de15158",
+      "url": "https://rodin.uca.es/xmlui/handle/10498/33771?show=full"
+    },
+    "gpr-pages.pdf": {
+      "bytes": 70813,
+      "sha256": "9814bbd90f869e2d08dd95ffa9aa3f20454bdd7dce144453f1ef53478c11cfe5",
+      "url": "https://rodin.uca.es/bitstream/10498/30033/4/P%c3%a1ginas%20desdeNon-Intrusive%20Methodologies%20for%20Large%20Area%20Urban%20Research-1.pdf"
+    },
+    "gpr.html": {
+      "bytes": 32588,
+      "sha256": "3c37f136255e52892f54f9b71b3f88decc356c743664dec3ea4a169c0bc69fa9",
+      "url": "https://rodin.uca.es/handle/10498/30033"
+    },
+    "gpr.pdf": {
+      "bytes": 1739006,
+      "sha256": "a11a1effd4e67d9976050d863b4043de5ade9daeb6cbe7d3f020081f45d77963",
+      "url": "https://rodin.uca.es/bitstream/10498/30033/4/P%c3%a1ginas%20desdeNon-Intrusive%20Methodologies%20for%20Large%20Area%20Urban%20Research-1.pdf"
+    },
+    "herit.html": {
+      "bytes": 38469,
+      "sha256": "e1e95197edf248757b2cb88b84fca70dd0811488b447ee0ce159e3466bb0b43e",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2001-10245&lang=es"
+    },
+    "kiel.pdf": {
+      "bytes": 17753837,
+      "sha256": "11705cda30223dff3131d1204c6e059f3cb3a801a2a93b0789d114c200db08a2",
+      "url": "https://rodin.uca.es/bitstream/10498/9133/1/34588103.pdf"
+    },
+    "kor.html": {
+      "bytes": 22536,
+      "sha256": "e3457f110d91151e96d3aaa5f1ecbd48837467af4c64dcd17c82ee5249ec3253",
+      "url": "https://topostext.org/place/379229PKor"
+    },
+    "lario.pdf": {
+      "bytes": 421402,
+      "sha256": "e12b3fc8679ab96016d5e8abb140eb532fa7c26ccdd04aabaec19fd78e51191b",
+      "url": "https://ocot.usal.es/wp-content/uploads/sites/30/2017/10/lario2002.pdf"
+    },
+    "llave.pdf": {
+      "bytes": 591080,
+      "sha256": "fa714fdc72e1b8d3a478d4287ce24b849282ce79ba76d044fb35879f0ebb14ad",
+      "url": "https://repositorio.iaph.es/bitstream/11532/328298/1/1999_Llave_et-al_Geogaceta_26_Art11.pdf"
+    },
+    "maps.pdf": {
+      "bytes": 2123882,
+      "sha256": "47def15bc96abdb39a7d6e66e5f99e91c130f67cacbfc79633c95653e1773fda",
+      "url": "https://rodin.uca.es/bitstream/10498/29643/1/2023_0526.pdf"
+    },
+    "marikas.html": {
+      "bytes": 44498,
+      "sha256": "fdd706a720d818167f79ed284046cd133759fb8f68ac2006622fc7e436228473",
+      "url": "https://stephanos.symmachus.org/headword_121775.html"
+    },
+    "marts.pdf": {
+      "bytes": 26758135,
+      "sha256": "388bb5bb60a34bd279bb54fefc8d831ee04dec425505e72c513eafb6eb6a7eef",
+      "url": "https://www.archaeopress.com/Archaeopress/download/9781803274461"
+    },
+    "modell.pdf": {
+      "bytes": 317145,
+      "sha256": "ac2654543faa92c75e531a5b0f170800198041e0a23c0873545cfc995034355f",
+      "url": "https://repositorio.iaph.es/bitstream/11532/329177/1/SiModelo%20Evol%20Valdelagrana_Alonsoetal.2014.pdf"
+    },
+    "palaeo-pages.pdf": {
+      "bytes": 372657,
+      "sha256": "bd5c3bc5b0d8fd363590b89b1c80f874bbfb76758f8eccaa8675b4af5e222931",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/DonaBlancaLaMartela%26SanPedro-Caporizzo2021.pdf"
+    },
+    "palaeo.pdf": {
+      "bytes": 24714697,
+      "sha256": "b7d66c41d62d7c86e209b359bc0e70c261070b3cade76ae465790258bee27744",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/DonaBlancaLaMartela%26SanPedro-Caporizzo2021.pdf"
+    },
+    "papyrus.pdf": {
+      "bytes": 4754341,
+      "sha256": "2049718e8d6f4ef514e6986868480fd8b25c0168640f5262104ef75d133ad723",
+      "url": "https://edoc.hu-berlin.de/server/api/core/bitstreams/d70528dc-6c1c-488c-a849-7c10b36d5c84/content"
+    },
+    "philost.html": {
+      "bytes": 725576,
+      "sha256": "c237c4e258bd70826075b55b46f1c32ee5ce1af702796f389794c053a57db306",
+      "url": "https://ancientlibrary.net/philostratus-life-of-apollonius-of-tyana/5/"
+    },
+    "primary.pdf": {
+      "bytes": 319457,
+      "sha256": "d1957030886bcc2b895830b300f4d3671ac7e0dfdad2ba724794b15fda7d9c1c",
+      "url": "https://open.rstfen.cnr.it/index.php/rsf/article/download/78/47/287"
+    },
+    "repo.html": {
+      "bytes": 50965,
+      "sha256": "0db89368b9cb6118a8de893508119401bda2fc05382cf8f1aa868820631cc6aa",
+      "url": "https://repositorio.iaph.es/handle/11532/328298"
+    },
+    "rsl-pages.pdf": {
+      "bytes": 333923,
+      "sha256": "73de6f0a45ac55db92e3ded69080c14129dc50247464578003e3017a067dda2e",
+      "url": "https://www.vliz.be/imisdocs/publications/408890.pdf"
+    },
+    "rsl.pdf": {
+      "bytes": 13809135,
+      "sha256": "f66e53e54c33e677ed58013428a82b778dd83f4c66b1ec74a77f0c565191627b",
+      "url": "https://www.vliz.be/imisdocs/publications/408890.pdf"
+    },
+    "seamap.html": {
+      "bytes": 13777,
+      "sha256": "48303f73359a66ff7f091983dbf5ec025b9eab4419501da60b237e0536b820e4",
+      "url": "https://dist.altervista.org/seaproxy/cadiz/index.html"
+    },
+    "seaproxy.html": {
+      "bytes": 3437,
+      "sha256": "454c07625d7793e8df631ef4d56612167099c4bdcbb1e8431b11112f3250b664",
+      "url": "https://dist.altervista.org/seaproxy/"
+    },
+    "spur.pdf": {
+      "bytes": 5202339,
+      "sha256": "61c72a14402f7dcf535b120136703431bf330c2dc79e560198a511fad82b18d0",
+      "url": "https://rodin.uca.es/xmlui/bitstream/handle/10498/39727/6ab80841-fa3f-362f-30a2-9a1681790a4a.pdf?isAllowed=y&sequence=1"
+    },
+    "stra.html": {
+      "bytes": 33119,
+      "sha256": "b25d8fd5712d9f966b264cb7bb5fa75dbde697fdd3255c868264fd2379ab29a2",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3A%2A.html"
+    },
+    "strb.html": {
+      "bytes": 75115,
+      "sha256": "578becef730d1ed53b46e690f7b97abfc5d3888c43edda20ed2594e6fdfb8bfd",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3B%2A.html"
+    },
+    "textstudy.pdf": {
+      "bytes": 616776,
+      "sha256": "186ffbd8ef71635184bdd6ba083ee80148101c093e891f28175692131f3a41af",
+      "url": "https://revistas.usal.es/index.php/0213-2052/article/download/shha202139107134/26333"
+    },
+    "thesis-pages.pdf": {
+      "bytes": 210079,
+      "sha256": "b7f20d7b8cbea2b5e9509d007737da643413b3eefbf18922a50243a0bbf5c43e",
+      "url": "https://oai.e-spacio.uned.es/server/api/core/bitstreams/38dfb105-fa96-48c2-a78a-dcef040ebc59/content"
+    },
+    "thesis.pdf": {
+      "bytes": 51597087,
+      "sha256": "407d7c69c3db91166f17b8120274db8e242552b3a2086d0689ef522c7926f1f0",
+      "url": "https://oai.e-spacio.uned.es/server/api/core/bitstreams/38dfb105-fa96-48c2-a78a-dcef040ebc59/content"
+    },
+    "tsunami-clip.pdf": {
+      "bytes": 707125,
+      "sha256": "e46ed57860c6dc200399a778d539fe3d86b9603b349b2ace095edef400c04392",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisCadiz-Alonso2015.pdf"
+    },
+    "tsunami.pdf": {
+      "bytes": 3471541,
+      "sha256": "966aca446e16bdc709adf0823c5580889278acf044d186bc3eef268ddf792103",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisCadiz-Alonso2015.pdf"
+    }
+  },
+  "extracts": {
+    "thesis-extract.pdf": ["thesis.pdf",186,200],
+    "thesis-pages.pdf": [
+      "thesis.pdf",
+      186
+    ],
+    "dabrio-clip.pdf": [
+      "dabrio.pdf",
+      5,
+      8,
+      10,
+      11
+    ],
+    "rsl-pages.pdf": [
+      "rsl.pdf",
+      5,
+      8,
+      9,
+      11
+    ],
+    "palaeo-pages.pdf": [
+      "palaeo.pdf",
+      9,
+      10,
+      13,
+      15
+    ],
+    "tsunami-clip.pdf": [
+      "tsunami.pdf",
+      8,
+      10,
+      13
+    ],
+    "gpr-pages.pdf": [
+      "gpr.pdf",
+      6
+    ],
+    "dig24-pages.pdf": [
+      "dig24.pdf",
+      19
+    ]
+  },
+  "columns": [
+    "Unique_sample_ID",
+    "Id",
+    "Longitude",
+    "Latitude",
+    "Corrected_age",
+    "Corrected_age_uncertainty",
+    "Age",
+    "Age_due_sigma_uncertainty_piu",
+    "Sample_elevation_m_MSL",
+    "RSL",
+    "Type_descri",
+    "Dated_facies"
+  ],
+  "selection": "All IDs beginning PSM, plus all S-number_a-number in the Cádiz subset, longitude string starts with -6. Literal snapshot; publication equivalence not assumed.",
+  "rows": [
+    ["S1_a2","553","-6.20513","36.5688","2895","50","2580","198","-3.7","-4.645","Index Point","shell in living position"],
+    ["S4_a1","556","-6.20785","36.5853","2995","45","2724","195","-1.7","-2.645","Index Point","shell in living position"],
+    ["S4_a2","557","-6.20785","36.5853","2270","40","1827","187","-0.2","-1.145","Index Point","shell in living position"],
+    ["S5_a1","558","-6.19496","36.5581","3100","70","2884","223","-3.8","-4.79","Index Point","shell in living position"],
+    ["S7_a1","559","-6.1488","36.5661","6090","50","6447","185","-3.3","-4.245","Index Point","Gastropods"],
+    ["S8_a1","560","-6.15603","36.5709","6240","45","6592","193","-6","-6","Marine limiting point","shells in living position"],
+    ["S8_a2","561","-6.15603","36.5709","6380","50","6757","205","-4.6","-5.59","Index Point","shell in living position"],
+    ["S8_a3","562","-6.15603","36.5709","6090","45","6446","179","-4.2","-5.145","Index Point","shell in living position"],
+    ["S10_a1","564","-6.16861","36.4899","6590","50","6992","204","-19.28","-20.225","Index Point","shell in living position"],
+    ["S10_a2","565","-6.16861","36.4899","2560","35","2175","172","-6.7","-7.645","Index Point","shell in living position"],
+    ["S12_a1","567","-6.16951","36.4383","2500","35","2123","181","-2.4","-3.345","Index Point","shell in living position"],
+    ["S15_a1","568","-6.19226","36.4565","3205","35","2974","188","-4.4","-5.345","Index Point","Gastropods"],
+    ["S15_a2","569","-6.19226","36.4565","2940","45","2651","194","-2.7","-3.645","Index Point","shell in living position"],
+    ["PSM104_C0","571","-6.18227","36.5905","3065","140","3220","342","-3.75","-3.75","Terrestrial limiting point","plant debris"],
+    ["PSM104_C5","572","-6.18227","36.5905","5540","180","5858","408","-10.5","-10.5","Terrestrial limiting point","shell in living position"],
+    ["PSM104_C9","573","-6.18227","36.5905","6740","185","7132","409","-14.15","-14.15","Marine limiting point","shells in living position"],
+    ["PSM104_C11","574","-6.18227","36.5905","6960","180","7349","390","-18.95","-18.95","Marine limiting point","shell in living position"],
+    ["PSM104_C15","582","-6.18227","36.5905","7160","185","7559","381","-20.45","-20.45","Marine limiting point","shell in living position"],
+    ["PSM104_C20","583","-6.18227","36.5905","8475","185","185","8993","-23.72","-23.72","terrestrial limiting point","peat"],
+    ["PSM104_C21","584","-6.18227","36.5905","9055","425","10175","1145","-23.9","-23.9","terrestrial limiting point","peat"],
+    ["PSM102_18","585","-6.18771","36.5973","5525","210","5818","471","-1.95","-2","Index point","shell in living position"],
+    ["PSM102_3","586","-6.18771","36.5973","5540","190","5856","428","-7.45","-7.45","TerrestriaL limiting point","shell"],
+    ["PSM106_5","587","-6.18489","36.562","4800","775","5371","1877","-0.95","-0.95","Terrestrial limiting point","plant debris"],
+    ["PSM107_1","588","-6.19946","36.5645","9180","255","10384","754","-27.75","-27.75","Terrestrial limiting point","plant debris"],
+    ["PSM108_6","589","-6.20083","36.5613","2105","185","1675","445","-5.75","-5.75","Terrestrial limiting point","shell "],
+    ["PSM109_4","590","-6.19946","36.5645","9620","260","10371","880","-26.75","-26.75","Terrestrial limiting point","plant debris"],
+    ["PSM109_7","591","-6.19946","36.5645","3330","190","3155","476","-8.45","-8.45","Terrestrial limiiting  point","shell"],
+    ["PSM110_1","592","-6.17738","36.5517","4870","185","5084","470","-2.77","-2.77","Terrestrial limiting point","shell"],
+    ["PSM110_2","593","-6.17738","36.5517","5300","185","5572","458","-3.95","-4.01","Index Point","shell"]
+  ],
+  "S1": [
+    [
+      4.8,
+      2895,
+      50,
+      [
+        973,
+        729
+      ],
+      [
+        2997,
+        2729
+      ]
+    ],
+    [
+      6,
+      2615,
+      50,
+      [
+        702,
+        357
+      ],
+      [
+        2695,
+        2357
+      ]
+    ]
+  ],
+  "controls": [
+    "PSM102_18",
+    "PSM108_6",
+    "PSM110_2"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "question": "Does the Marine98 −440 ±85 intersection replay uniquely reproduce the 2004 table across tolerances and missing-endpoint allowances?",
+  "artifact": "curve98-check.json",
+  "sha256": "90e7facfdff3b0f05ab9c1c5283afc0b17569d659e7dcc4ea8c051ecde6d6fbb",
+  "target": "marine98.neg.band",
+  "alternatives": [
+    "marine98.neg.band",
+    "marine98.neg.hpd",
+    "marine98.none.band",
+    "marine98.none.hpd",
+    "marine98.pos.band",
+    "marine98.pos.hpd",
+    "marine98.negExact.band",
+    "marine98.negExact.hpd",
+    "marine98.nearZero.band",
+    "marine98.nearZero.hpd",
+    "marine98.zeroWide.band",
+    "marine98.zeroWide.hpd",
+    "intcal98.neg.band",
+    "intcal98.neg.hpd",
+    "intcal98.none.band",
+    "intcal98.none.hpd",
+    "intcal98.pos.band",
+    "intcal98.pos.hpd",
+    "intcal98.negExact.band",
+    "intcal98.negExact.hpd",
+    "intcal98.nearZero.band",
+    "intcal98.nearZero.hpd",
+    "intcal98.zeroWide.band",
+    "intcal98.zeroWide.hpd"
+  ],
+  "runs": [
+    {
+      "id": "within2on9",
+      "basis": "Maximum 2 calendar years difference on at least 9 of 10 printed endpoints.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "within2on9"
+      ]
+    },
+    {
+      "id": "within10on9",
+      "basis": "Maximum 10 calendar years difference on at least 9 of 10 printed endpoints.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "within10on9"
+      ]
+    },
+    {
+      "id": "within20on9",
+      "basis": "Maximum 20 calendar years difference on at least 9 of 10 printed endpoints.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "within20on9"
+      ]
+    },
+    {
+      "id": "within2on10",
+      "basis": "Maximum 2 calendar years difference on at least 10 of 10 printed endpoints.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "within2on10"
+      ]
+    },
+    {
+      "id": "within65on10",
+      "basis": "Maximum 65 calendar years difference on at least 10 of 10 printed endpoints.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "within65on10"
+      ]
+    }
+  ],
+  "declared": "inconclusive-empty-run",
+  "limitations": "Exploratory tolerance and convention search; two endpoints of one assay are related. Includes counterfactual signs and curves, not a local reservoir estimate. One empty run is preserved."
+}

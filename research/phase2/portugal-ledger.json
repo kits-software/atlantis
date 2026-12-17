@@ -1,0 +1,625 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "portugal",
+  "question": "Which Atlantic settlement lost maritime access in a dated episode available to Plato?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"ports","originFamily":"survey:Wachsmann","originKeys":["survey:Wachsmann"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Portugal-Wachsmann2009.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Portugal, Atlantic estuaries","temporal":"First millennium BCE","collection":"Figs.4–23, table 3","completeness":"Named entries, dates or passages only."},"limitations":["Facies not soundings; average datum approximate."]},
+    {"id":"arr","originFamily":"author:Imperial","originKeys":["survey:Wachsmann","author:Imperial"],"kind":"research record","capability":"direct","locator":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/105/85","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia","temporal":"Second century BCE claim","collection":"p.107","completeness":"Named entries, dates or passages only."},"limitations":["Earlier map transferred between periods."]},
+    {"id":"rocha","originFamily":"survey:Rocha","originKeys":["survey:Rocha"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/portugalia2190unse/portugalia2190unse_djvu.txt","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia","temporal":"Early twentieth century account","collection":"pp.310–313,320–321","completeness":"Named entries, dates or passages only."},"limitations":["Ditch construction unknown."]},
+    {"id":"ind","originFamily":"excavation:Pereira","originKeys":["excavation:Pereira"],"kind":"research record","capability":"direct","locator":"https://www.museunacionalarqueologia.gov.pt/wp-content/uploads/Cat-De-Ulisses-Viriato-COMP.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia","temporal":"First millennium BCE","collection":"p.63","completeness":"Named entries, dates or passages only."},"limitations":["Ceramic dating of industrial area."]},
+    {"id":"inter","originFamily":"excavation:Silva","originKeys":["excavation:Silva"],"kind":"research record","capability":"direct","locator":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/87/73","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia","temporal":"Second to first centuries BCE","collection":"pp.189,203","completeness":"Named entries, dates or passages only."},"limitations":["Northern sequence only."]},
+    {"id":"abul","originFamily":"excavation:Abul","originKeys":["excavation:Abul"],"kind":"research record","capability":"direct","locator":"https://www.museunacionalarqueologia.gov.pt/wp-content/uploads/Cat-De-Ulisses-Viriato-COMP.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Abul","temporal":"First millennium BCE","collection":"pp.53–57","completeness":"Named entries, dates or passages only."},"limitations":["Fire not a tsunami observation."]},
+    {"id":"hydro","originFamily":"survey:IH","originKeys":["survey:IH"],"kind":"research record","capability":"direct","locator":"https://dados.gov.pt/api/1/datasets/modelo-batimetrico-estuario-do-sado/","accessedAt":"2026-12-13","coverage":{"spatial":"Abul","temporal":"1992–2011","collection":"25 m model extent","completeness":"Named entries, dates or passages only."},"limitations":["Rectangle, not all surveys."]},
+    {"id":"arade","originFamily":"excavation:Rocha","originKeys":["excavation:Rocha"],"kind":"research record","capability":"direct","locator":"https://ceur-ws.org/Vol-2024/IberCrono_18.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Arade","temporal":"First millennium BCE","collection":"section 2.16 table VI","completeness":"Named entries, dates or passages only."},"limitations":["Chronological model."]},
+    {"id":"model","originFamily":"cores:Fletcher","originKeys":["cores:Fletcher"],"kind":"research record","capability":"direct","locator":"https://pure.manchester.ac.uk/ws/portalfiles/portal/33615144/FULL_TEXT.PDF","accessedAt":"2026-12-13","coverage":{"spatial":"Arade","temporal":"Holocene","collection":"pp.59,64,67,95,108–112","completeness":"Named entries, dates or passages only."},"limitations":["Age model sensitivity in brackish sediment."]},
+    {"id":"sea","originFamily":"cores:Feist","originKeys":["cores:Feist"],"kind":"research record","capability":"direct","locator":"https://www.sciencedirect.com/science/article/pii/S0037073823000416","accessedAt":"2026-12-13","coverage":{"spatial":"Offshore Algarve","temporal":"Holocene","collection":"Offshore event around 3600 cal BP","completeness":"Named entries, dates or passages only."},"limitations":["Not a dated layer in the valleys."]},
+    {"id":"hist","originFamily":"event:Salgados","originKeys":["event:Salgados"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1177/0959683611434227","accessedAt":"2026-12-13","coverage":{"spatial":"Salgados","temporal":"1755 CE","collection":"Sand deposit","completeness":"Named entries, dates or passages only."},"limitations":["Later process control."]},
+    {"id":"hill","originFamily":"site:Moliao","originKeys":["site:Moliao"],"kind":"research record","capability":"direct","locator":"https://www.uniarq.net/uploads/4/7/1/5/4715235/arruda_et_al_2008.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Monte Molião","temporal":"First millennium BCE","collection":"Excavation synthesis","completeness":"Named entries, dates or passages only."},"limitations":["No synchronous loss implied."]},
+    {"id":"dtm","originFamily":"DGT:2024","originKeys":["DGT:2024"],"kind":"research record","capability":"direct","locator":"https://www.dgterritorio.gov.pt/atividades/cartografia/cartografia-topografica/modelos-digitais","accessedAt":"2026-12-13","coverage":{"spatial":"Portugal, Atlantic estuaries","temporal":"2024–2026","collection":"Continental 10 m MDT","completeness":"Named entries, dates or passages only."},"limitations":["Modern altered surface."]},
+    {"id":"road","originFamily":"cartography:OSM","originKeys":["cartography:OSM"],"kind":"research record","capability":"direct","locator":"https://api.openstreetmap.org/api/0.6/map?bbox=-8.726,40.166,-8.712,40.176","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia","temporal":"2024–2026","collection":"Mapped centrelines","completeness":"Named entries, dates or passages only."},"limitations":["No road age or width implied."]},
+    {"id":"opt","originFamily":"sensor:S2C","originKeys":["sensor:S2C"],"kind":"research record","capability":"direct","locator":"https://registry.opendata.aws/sentinel-2-l2a-cogs/","accessedAt":"2026-12-13","coverage":{"spatial":"Portugal, Atlantic estuaries","temporal":"2025-08-21","collection":"Seven windows orbit 037","completeness":"Named entries, dates or passages only."},"limitations":["Narrow water unresolved."]},
+    {"id":"landsat","originFamily":"JRC:GSW15","originKeys":["JRC:GSW15"],"kind":"research record","capability":"direct","locator":"https://global-surface-water.appspot.com/download","accessedAt":"2026-12-13","coverage":{"spatial":"Portugal, Atlantic estuaries","temporal":"1984–2024","collection":"Four occurrence grids","completeness":"Named entries, dates or passages only."},"limitations":["Multidecadal composite, not stage or depth."]},
+    {"id":"emod","originFamily":"EMODnet:2024","originKeys":["EMODnet:2024"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1","accessedAt":"2026-12-13","coverage":{"spatial":"Portugal, Atlantic estuaries","temporal":"2024–2026","collection":"Four means and eight source queries","completeness":"Named entries, dates or passages only."},"limitations":["Coarse land and sea product."]},
+    {"id":"file","originFamily":"collection:MSH","originKeys":["collection:MSH"],"kind":"research record","capability":"direct","locator":"https://catalogue.frantiq.fr/cgi-bin/koha/opac-detail.pl?biblionumber=13434","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa","temporal":"1998","collection":"Frantiq item 13434","completeness":"Named entries, dates or passages only."},"limitations":["Catalogue only."]},
+    {"id":"early","originFamily":"author:Polybius","originKeys":["author:Polybius"],"kind":"research record","capability":"direct","locator":"https://droitromain.univ-grenoble-alpes.fr/Varia/Foedus_Cartha1.gr.html","accessedAt":"2026-12-13","coverage":{"spatial":"Mediterranean","temporal":"First millennium BCE","collection":"3.22–23","completeness":"Named entries, dates or passages only."},"limitations":["Translation from archaic Latin."]},
+    {"id":"late","originFamily":"author:Polybius","originKeys":["author:Polybius"],"kind":"research record","capability":"direct","locator":"https://droitromain.univ-grenoble-alpes.fr/Varia/Foedus_Cartha2.gr.html","accessedAt":"2026-12-13","coverage":{"spatial":"Mediterranean","temporal":"First millennium BCE","collection":"3.24","completeness":"Named entries, dates or passages only."},"limitations":["Names and dating disputed."]},
+    {"id":"paton","originFamily":"author:Polybius","originKeys":["author:Polybius"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Mediterranean","temporal":"First millennium BCE","collection":"3.22–24","completeness":"Named entries, dates or passages only."},"limitations":["Translation of same Greek work."]},
+    {"id":"livy","originFamily":"author:Livy","originKeys":["author:Livy"],"kind":"research record","capability":"direct","locator":"https://www.thelatinlibrary.com/livy/liv.7.shtml","accessedAt":"2026-12-13","coverage":{"spatial":"Rome","temporal":"First millennium BCE","collection":"7.26–27","completeness":"Named entries, dates or passages only."},"limitations":["No clause text."]},
+    {"id":"diod","originFamily":"author:Diodorus","originKeys":["author:Diodorus"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/16D%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Rome","temporal":"First millennium BCE","collection":"16.69.1","completeness":"Named entries, dates or passages only."},"limitations":["Synchronism and numbering disagree."]},
+    {"id":"mir","originFamily":"story:Island","originKeys":["story:Island"],"kind":"research record","capability":"direct","locator":"https://users.ntua.gr/dimour/greats/aristoteles/peri_thaumasion_akousmaton.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Outer sea","temporal":"First millennium BCE","collection":"Mirabilia 84","completeness":"Named entries, dates or passages only."},"limitations":["Anonymous transmission."]},
+    {"id":"isle","originFamily":"story:Island","originKeys":["story:Island"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Outer sea","temporal":"First millennium BCE","collection":"Diodorus 5.19–20","completeness":"Named entries, dates or passages only."},"limitations":["Possible literary dependence."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Literary Atlantic","temporal":"First millennium BCE","collection":"24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Comparison not independent witness."]}
+  ],
+  "claims": [
+    {
+      "id": "ditch",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The historical account describes a ditch, bridges and a potable spring nearby.",
+      "scope": {"spatial":"Santa Olaia","temporal":"Survey period","population":"Eastern depression","source":["rocha"]},
+      "evidence": [
+        {"sourceId":"rocha","locator":"pp.310–313","note":"Water and a possible artificial cut.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Spring continuity assumed, not recorded."
+      ],
+      "alternatives": [
+        "Later drainage intervention."
+      ],
+      "whatWouldChange": "Earlier survey contradicting the description.",
+      "unsearched": [
+        "Benchmarked ditch profiles."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate flowing fresh water and tide."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "burial",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1.75–2 m depth attached to Beta-174231 measures burial, not navigable water.",
+      "scope": {"spatial":"Santa Olaia","temporal":"First millennium BCE","population":"SO-02","source":["ports","arr"]},
+      "evidence": [
+        {"sourceId":"ports","locator":"p.249 and fig.5","note":"Below surface.","relation":"supports"},
+        {"sourceId":"arr","locator":"p.107","note":"Inferred navigability.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An earlier estimate also gives shallow water."
+      ],
+      "alternatives": [
+        "Independent later depth may happen to be similar."
+      ],
+      "whatWouldChange": "A coeval sounding on a measured datum.",
+      "unsearched": [
+        "Main palaeochannel."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare axes and periods."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "contact",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The drawing places the wood marker below the depicted tidal-flat contact.",
+      "scope": {"spatial":"Santa Olaia","temporal":"First millennium BCE","population":"SO-02","source":["ports"]},
+      "evidence": [
+        {"sourceId":"ports","locator":"p.230 fig.5","note":"Boundary near 1.56 m versus 1.75–2.00 m sample.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Text associates the date with the shift."
+      ],
+      "alternatives": [
+        "Generalized drawing or spread of plant debris."
+      ],
+      "whatWouldChange": "Primary surveyed log and caliper depths.",
+      "unsearched": [
+        "Detailed field sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check two metre tick and line-width sensitivity."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "age",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Two atmospheric calibrations both leave separate earlier and later windows for the wood.",
+      "scope": {"spatial":"Santa Olaia","temporal":"First millennium BCE","population":"Beta-174231","source":["ports"]},
+      "evidence": [
+        {"sourceId":"ports","locator":"p.249","note":"2290 plus or minus 40 conventional BP.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Table flags even the wood for a reservoir correction."
+      ],
+      "alternatives": [
+        "Reworked wood or unexplained correction."
+      ],
+      "whatWouldChange": "Original assay certificate.",
+      "unsearched": [
+        "Carbon source and ring position."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["IntCal13 and IntCal20 over two grid steps."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "inversions",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Two adjacent shell pairs have non-overlapping reversed published calendar intervals.",
+      "scope": {"spatial":"Santa Olaia","temporal":"Holocene","population":"SO-02 and SO-04","source":["ports"]},
+      "evidence": [
+        {"sourceId":"ports","locator":"p.249","note":"174236/7 and 174239/40.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Conventional ages for the second pair run in the other direction."
+      ],
+      "alternatives": [
+        "Different corrections or reporting error."
+      ],
+      "whatWouldChange": "Individual certificates and model inputs.",
+      "unsearched": [
+        "Raw carbonate results."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Only compare within a core."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "closure",
+      "causal": {"cause":"Shoaling along the last working route","effect":"Industrial decline at Santa Olaia","temporalOrderEvidence":{"state":"unknown","reason":"The wood can be later than industrial decline; no upper bracket."},"mechanismEvidence":{"state":"unknown","reason":"The SO-02 facies do not locate the main channel or demonstrate loss of the limiting depth."},"sameEventEvidence":{"state":"unknown","reason":"No shared marker seals channel and final industrial occupation."},"testableConsequence":"Synchronous loss of workable depth on both approaches and a dated industry break after the channel change.","consequenceEvidence":{"state":"unknown","reason":"Northern later deposits do not establish depth during the hypothesized closure."},"alternatives":["Industrial relocation","Changes in commerce","Channel migration with continued access elsewhere"]},
+      "type": "causal",
+      "state": "unknown",
+      "proposition": "Shoaling caused the final industrial decline at Santa Olaia.",
+      "scope": {"spatial":"Santa Olaia","temporal":"First millennium BCE","population":"Occupation break","source":["ports","ind","inter"]},
+      "evidence": [
+        {"sourceId":"ports","locator":"p.232","note":"Local fill, unknown main channel.","relation":"context"},
+        {"sourceId":"ind","locator":"p.63","note":"Ceramics date decline.","relation":"context"},
+        {"sourceId":"inter","locator":"p.189","note":"Subsequent intertidal setting.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Plausible later deposition and continuing occupation."
+      ],
+      "alternatives": [
+        "Industrial relocation or declining trade."
+      ],
+      "whatWouldChange": "Sealed terminal surface with matched cross-channel date.",
+      "unsearched": [
+        "Mota survey files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep northern sediment distinct from southern core."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Occupation break",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "fire",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Burned mudbrick occurs in the final rubble of the Abul trading post.",
+      "scope": {"spatial":"Abul","temporal":"First millennium BCE","population":"Layer 4","source":["abul"]},
+      "evidence": [
+        {"sourceId":"abul","locator":"pp.53–57","note":"Collapse, some burned material.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Later nearby activity."
+      ],
+      "alternatives": [
+        "Local fire and dismantling."
+      ],
+      "whatWouldChange": "Revised excavated sequence.",
+      "unsearched": [
+        "All associated contexts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate building from harbour."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "abul",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Access at Abul ended with that building.",
+      "scope": {"spatial":"Abul","temporal":"First millennium BCE","population":"Southern basin","source":["ports","abul"]},
+      "evidence": [
+        {"sourceId":"ports","locator":"pp.234–237 and table 3","note":"Only local shell much older.","relation":"context"},
+        {"sourceId":"abul","locator":"pp.53–57","note":"Floor not necessarily a quay.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Later estuary use and no direct tie."
+      ],
+      "alternatives": [
+        "Gradual shallowing or a different function."
+      ],
+      "whatWouldChange": "Dated landing section at the collapse horizon.",
+      "unsearched": [
+        "Upper unit dates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import regional uncalibrated age."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Southern basin",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "sado",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The official Abul reference lies about 7.4 km outside the published IH model rectangle.",
+      "scope": {"spatial":"Abul","temporal":"2024–2026","population":"Model extent","source":["hydro"]},
+      "evidence": [
+        {"sourceId":"hydro","locator":"geometry","note":"Southeast of the box.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Other charts may cover it."
+      ],
+      "alternatives": [
+        "An upstream survey is a different product."
+      ],
+      "whatWouldChange": "Revised coverage polygon.",
+      "unsearched": [
+        "1995 upstream chart."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare in national projection."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "switch",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The P5 coarse transition near 525 cm shifts more than 600 years between two interpolation scenarios.",
+      "scope": {"spatial":"Arade","temporal":"Holocene","population":"P5s-4","source":["model","sea"]},
+      "evidence": [
+        {"sourceId":"model","locator":"pp.64,67,95,109–112","note":"481 and 885 cm tie points; conditional knot at 645.","relation":"supports"},
+        {"sourceId":"sea","locator":"Offshore age","note":"Comparison only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No dated sample at that transition."
+      ],
+      "alternatives": [
+        "Fluvial coarsening or episodic erosion."
+      ],
+      "whatWouldChange": "Direct age across the contact.",
+      "unsearched": [
+        "Archived P5 coarse sediment."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep both interpolations and common depth."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "shelf",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The offshore event dates destruction at the excavated Rocha Branca settlement.",
+      "scope": {"spatial":"Arade","temporal":"Second millennium BCE","population":"Event linkage","source":["sea","arade","model"]},
+      "evidence": [
+        {"sourceId":"sea","locator":"Offshore age","note":"Approximately 3600 cal BP.","relation":"context"},
+        {"sourceId":"arade","locator":"Table VI","note":"Model start much later.","relation":"context"},
+        {"sourceId":"model","locator":"p.59","note":"Analytical coverage of P2.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both spatial and chronological separation."
+      ],
+      "alternatives": [
+        "Unrelated events."
+      ],
+      "whatWouldChange": "Older sealed on-site horizon tied to a marine deposit.",
+      "unsearched": [
+        "On-site cores."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import the 1755 sand sheet."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Event linkage",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "castle",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The historical island south of the coastal settlement is separate from the castle ridge.",
+      "scope": {"spatial":"Castro Marim","temporal":"Sixteenth to seventeenth centuries","population":"Coastal maps","source":["ports"]},
+      "evidence": [
+        {"sourceId":"ports","locator":"figs.16–23","note":"Distinct southern feature.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Map symbolism is approximate."
+      ],
+      "alternatives": [
+        "An islet at particularly high tide."
+      ],
+      "whatWouldChange": "Measured historical survey tying rock to ridge.",
+      "unsearched": [
+        "Georectification of early views."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare relative position, not toponym."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "roads",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "At the eastern neck the apparent connection drops from 4.91 to 2.06–2.51 m under a 20 m centreline exclusion.",
+      "scope": {"spatial":"Santa Olaia","temporal":"2024–2026","population":"Modern terrain","source":["dtm","road"]},
+      "evidence": [
+        {"sourceId":"dtm","locator":"ola-dtm","note":"Threshold traversal.","relation":"supports"},
+        {"sourceId":"road","locator":"way 144134907","note":"EM 601 within 6 m.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Mask can break a real natural link."
+      ],
+      "alternatives": [
+        "Relief predates road."
+      ],
+      "whatWouldChange": "Pre-road elevations across same saddle.",
+      "unsearched": [
+        "Engineering sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Four and eight neighbours; buffers from 10 to 50 m."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "island",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The hill at Santa Olaia was a permanently detached Iron Age island.",
+      "scope": {"spatial":"Santa Olaia","temporal":"First millennium BCE","population":"Eastern neck","source":["rocha","ports","road"]},
+      "evidence": [
+        {"sourceId":"rocha","locator":"pp.310–313","note":"Water-filled ditch in later period.","relation":"context"},
+        {"sourceId":"ports","locator":"fig.4","note":"Reconstructed promontory.","relation":"context"},
+        {"sourceId":"road","locator":"EM 601","note":"Modern disturbance.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Cut and beds are undated."
+      ],
+      "alternatives": [
+        "Seasonal isolation or recent drainage."
+      ],
+      "whatWouldChange": "Pre-road section with dated marine flow across the sill.",
+      "unsearched": [
+        "Bedrock saddle survey."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Current DTM cannot be back-flooded as a palaeomap."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Eastern neck",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "connection",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "At the 50 percent occurrence threshold the Guadiana sea link is sensitive to diagonal contact; the Sado result at Abul is not.",
+      "scope": {"spatial":"Portugal, Atlantic estuaries","temporal":"1984–2024","population":"Fixed masks","source":["landsat","opt"]},
+      "evidence": [
+        {"sourceId":"landsat","locator":"cas and abu clips","note":"Same thresholds, two adjacency rules.","relation":"supports"},
+        {"sourceId":"opt","locator":"21 August 2025","note":"Modern context only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Cells need not have contained water simultaneously."
+      ],
+      "alternatives": [
+        "Salt production or drainage infrastructure."
+      ],
+      "whatWouldChange": "Dated synchronous water surface.",
+      "unsearched": [
+        "Tide-resolved observations."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Independent traversal on the full Guadiana grid."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "quiet",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The nearest negative-height probes returned no source features in four EMODnet queries.",
+      "scope": {"spatial":"Portugal, Atlantic estuaries","temporal":"2024–2026","population":"Four inner grid probes","source":["emod"]},
+      "evidence": [
+        {"sourceId":"emod","locator":"neg versus sea queries","note":"Four empty inner, four populated offshore.","relation":"fails-to-find"}
+      ],
+      "counterEvidence": [
+        "A complete coast survey was not performed."
+      ],
+      "alternatives": [
+        "Land model, boundary or retrieval effect."
+      ],
+      "whatWouldChange": "A valid survey reference at one probe.",
+      "unsearched": [
+        "Underlying sounding catalogues."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Same query on four offshore controls."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A covered marine cell may return a source identifier.",
+        "expectationBasis": "Four positive checks offshore.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different land mask",
+          "Rasterization",
+          "Missing catalogue polygon"
+        ],
+        "attempts": [
+          {
+            "sourceId": "emod",
+            "date": "2026-12-13",
+            "operation": "Query source features at four inner cells",
+            "coverage": "Four single-cell queries only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "No information on unindexed surveys."
+          }
+        ],
+        "contrast": {
+          "target": "Independent sounding exists",
+          "rival": "No sounding exists",
+          "ifTarget": "Product may not use that sounding.",
+          "ifRival": "No source required.",
+          "opportunity": "Depends on product lineage.",
+          "basis": "Source records exist offshore but land coverage differs.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "controls",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The documented Salgados event and Monte Molião occupation test different mechanisms.",
+      "scope": {"spatial":"Portugal, Atlantic estuaries","temporal":"Iron Age to 1755 CE","population":"Controls","source":["hist","hill"]},
+      "evidence": [
+        {"sourceId":"hist","locator":"1755 study","note":"Sand deposit.","relation":"supports"},
+        {"sourceId":"hill","locator":"p.2","note":"Iron Age activity.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both have undergone modern change."
+      ],
+      "alternatives": [
+        "Different local hydrology."
+      ],
+      "whatWouldChange": "Revised dating of the respective records.",
+      "unsearched": [
+        "Complete channel history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Neither control supplies the missing combination."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "registry",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1998 Banasa campaign report is catalogued with reserved access.",
+      "scope": {"spatial":"Banasa","temporal":"1998","population":"Campaign file","source":["file"]},
+      "evidence": [
+        {"sourceId":"file","locator":"13434","note":"MAE/1999 4.405, barcode 500005408.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Not evidence of contents of registers."
+      ],
+      "alternatives": [
+        "Unit sheets may be separate."
+      ],
+      "whatWouldChange": "Inventory listing itemized sheets.",
+      "unsearched": [
+        "Field files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate contemporary reports from publications."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "actions",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The two transmitted treaty clauses describe different restricted actions.",
+      "scope": {"spatial":"Mediterranean","temporal":"First millennium BCE","population":"Polybius clauses","source":["early","late","paton"]},
+      "evidence": [
+        {"sourceId":"early","locator":"3.22–23","note":"Sailing and exceptions.","relation":"supports"},
+        {"sourceId":"late","locator":"3.24","note":"Raiding, trade and settlement.","relation":"supports"},
+        {"sourceId":"paton","locator":"3.22.5","note":"Translation incorporates long ships.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The geographic boundary itself is disputed."
+      ],
+      "alternatives": [
+        "Revision, translation or editorial interpretation."
+      ],
+      "whatWouldChange": "Latin original with exact terms.",
+      "unsearched": [
+        "Full ancient text."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare explanations with quoted rules."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "precedence",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The Mastia clause predates the composition of the Atlantis account.",
+      "scope": {"spatial":"Mediterranean","temporal":"First millennium BCE","population":"Treaty date","source":["late","livy","diod"]},
+      "evidence": [
+        {"sourceId":"late","locator":"3.24.1","note":"Only relative order.","relation":"context"},
+        {"sourceId":"livy","locator":"7.26–27","note":"No terms.","relation":"context"},
+        {"sourceId":"diod","locator":"16.69.1","note":"Different numbering and chronology.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The conventional date nearly coincides with Plato’s death."
+      ],
+      "alternatives": [
+        "Later agreement."
+      ],
+      "whatWouldChange": "Independent dated literal quotation.",
+      "unsearched": [
+        "Authenticated clause copy."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import the first treaty date."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Treaty date",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "ban",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The unnamed island accounts describe human restrictions rather than collapse.",
+      "scope": {"spatial":"Outer sea","temporal":"Later transmissions","population":"Reported bans","source":["mir","isle"]},
+      "evidence": [
+        {"sourceId":"mir","locator":"84","note":"Threatened penalty.","relation":"supports"},
+        {"sourceId":"isle","locator":"5.20","note":"Settlers turned away.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The affected people differ."
+      ],
+      "alternatives": [
+        "Shared island motif."
+      ],
+      "whatWouldChange": "Earlier dated parallel with geological mechanism.",
+      "unsearched": [
+        "Common source reconstruction."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Treat as one possible transmission."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "One of these four estuaries is independently identifiable as the source of Plato’s account.",
+      "scope": {"spatial":"Portugal, Atlantic estuaries","temporal":"First millennium BCE","population":"Four locations","source":["tim","ports","model"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"24e–25d","note":"Narrative comparison.","relation":"context"},
+        {"sourceId":"ports","locator":"p.249","note":"No single synchronized physical sequence.","relation":"context"},
+        {"sourceId":"model","locator":"figs.5.2–3","note":"Dating gap and sensitivity.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No earlier named witness or synchronous loss."
+      ],
+      "alternatives": [
+        "Repeated estuarine change plus literary synthesis."
+      ],
+      "whatWouldChange": "Independent name, event and route corroboration.",
+      "unsearched": [
+        "Unpublished sections and transmitted texts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Settlement and flooding must be linked, not accumulated."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Four locations",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Saddle before road construction",
+    "SO-02 lab adjustment",
+    "Abul upper-core dates",
+    "P5 boundary age",
+    "Prior transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

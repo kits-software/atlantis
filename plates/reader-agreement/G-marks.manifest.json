@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "G-marks.json",
+    "sha256": "995f9c555e8e6d803c962f488208cd72fb40410cbd484866433ddf588b2bae4b",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "G-marks.png",
+    "height": 766,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "f38b85a227a0b45ec104dae51cc0dd696c47c1d929a3c8256c7d3e232ed11a21",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-04-25",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "G1.png",
+    "imageSha256": "0843a857eb5dbde844bb4a0affc025c2e59e4317f3f53674c9e8ce2056501f7f",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250425T111809_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "G-first",
+    "sourceRole": "analysis"
+  },
+  "title": "G   /   Santander Bay, Spain"
+}

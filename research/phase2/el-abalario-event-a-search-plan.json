@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-12",
+  "goal_status": "active",
+  "goal_complete": false,
+  "atlantis_found": false,
+  "fieldwork_authorized": false,
+  "decision": {
+    "original_imagery_city": "rejected",
+    "live_role": "priority_one_provenance_and_primary_context_test",
+    "question": "Can transported prehistoric material at Carrizosa-Vetalarena be traced to one or more primary occupied contexts, and can any such context be independently tied to the circa-4-ka high-energy sequence?",
+    "boundary": "This is an ordinal desk-research priority, not a probability of Atlantis and not a settlement boundary."
+  },
+  "claim_grades": [
+    {
+      "claim": "prehistoric people used the wider Donana-El Abalario landscape",
+      "grade": "independently_supported_landscape_use",
+      "origin_families": [
+        "OF-IB-CAMPOS-DONANA",
+        "OF-IB-HINOJOS"
+      ]
+    },
+    {
+      "claim": "Carrizosa-Vetalarena contains small reworked Neolithic-Copper Age sherds",
+      "grade": "E1_displaced_archaeology",
+      "origin_families": [
+        "OF-IB-HINOJOS"
+      ]
+    },
+    {
+      "claim": "Event A is correlated across several Donana cores",
+      "grade": "E2_hinojos_family_correlated_event_interpretation",
+      "origin_families": [
+        "OF-IB-HINOJOS"
+      ]
+    },
+    {
+      "claim": "Event A destroyed a settlement that became Atlantis",
+      "grade": "E0_unsupported"
+    }
+  ],
+  "time_slices": [
+    {
+      "id": "T1",
+      "range_cal_bp": [
+        4500,
+        4200
+      ],
+      "model": "exposed dune-barrier, interdune wetlands, and Copper Age landscape use",
+      "targets": [
+        "primary surfaces on stable landforms",
+        "occupation near persistent water",
+        "residual lithic scatters"
+      ],
+      "confounders": [
+        "broad dates",
+        "later deflation"
+      ]
+    },
+    {
+      "id": "T2",
+      "range_cal_bp": [
+        4200,
+        3800
+      ],
+      "model": "Published Event A synthesis window and possible transport into chenier or shoreline sinks",
+      "targets": [
+        "erosional contacts",
+        "shell-rich high-energy facies",
+        "displaced ceramics",
+        "directional grain and clast evidence"
+      ],
+      "confounders": [
+        "calibration and reservoir sensitivity",
+        "shell reworking and disputed sample-to-bed associations",
+        "recurrent events"
+      ]
+    },
+    {
+      "id": "T3",
+      "range_cal_bp": [
+        4000,
+        3500
+      ],
+      "model": "early post-event marsh recovery and reduced archaeological signal",
+      "targets": [
+        "abandonment",
+        "mobility",
+        "renewed wetland use",
+        "sediment sealing"
+      ],
+      "confounders": [
+        "4.2-ka aridification",
+        "social reorganization"
+      ]
+    },
+    {
+      "id": "T4",
+      "range": "historical-modern",
+      "model": "chenier migration, agriculture, canals, forestry, and surface modification",
+      "targets": [
+        "geometric marks",
+        "later material",
+        "shallow resistivity contrasts"
+      ],
+      "confounders": [
+        "false ancient-city morphology"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "One or more primary prehistoric occupied contexts survive north or northwest of the transported sink or on older stable surfaces.",
+      "discriminator": "Catalogue-level fabric or refit patterns and lawful archive evidence converge on a stratified primary surface."
+    },
+    {
+      "id": "H2",
+      "statement": "The finds represent dispersed episodic landscape activity rather than a major settlement.",
+      "discriminator": "Sparse multi-period scatters lack architecture, enclosure, midden, floor, or coherent production evidence."
+    },
+    {
+      "id": "H3",
+      "statement": "Older residual material was repeatedly transported and mixed by chenier and shoreline processes.",
+      "discriminator": "Mixed ages and fabrics, abrasion, no directional convergence, and transport signatures span more than one event."
+    },
+    {
+      "id": "H4",
+      "statement": "Regional settlement decline mainly reflects aridification, mobility, and reorganization, with Event A secondary.",
+      "discriminator": "Independent settlement chronology tracks hydroclimate better than the high-energy horizon."
+    },
+    {
+      "id": "H5",
+      "statement": "The original satellite geometry is later, modern, or natural.",
+      "status": "strongly_supported_negative_control",
+      "discriminator": "No matching central surface archaeology, later R-1 material, non-diagnostic tomography anomalies, age-depth conflict, and independent 1956-2022 official orthophotos that do not reproduce stable foundations or an engineered ring-capital. Shallow radar penetration leaves deeper contexts unresolved."
+    },
+    {
+      "id": "H0",
+      "statement": "No recoverable Atlantis city exists here; at most the landscape supplied fragments for a composite tradition.",
+      "discriminator": "No rare joint evidence for polity, engineered capital, coeval destruction, and pre-Platonic transmission."
+    }
+  ],
+  "ranked_desk_cells": [
+    {
+      "rank": 1,
+      "id": "CARRIZOSA_SOURCE_SINK_TRANSECT",
+      "name": "Carrizosa S6 and So2-So3-So4 source-sink desk transect",
+      "role": "provenance_and_mixing_test_not_site_boundary",
+      "anchors": [
+        {
+          "id": "S6_CV1",
+          "label": "Published S6 geological core (legacy ID)",
+          "physical_context_equivalence": false,
+          "latitude": 36.975833,
+          "longitude": -6.411389
+        },
+        {
+          "id": "So2",
+          "latitude": 36.975833,
+          "longitude": -6.408333
+        },
+        {
+          "id": "So3",
+          "latitude": 36.987222,
+          "longitude": -6.399167
+        },
+        {
+          "id": "So4",
+          "latitude": 37.005833,
+          "longitude": -6.380556
+        }
+      ],
+      "required_evidence": [
+        "complete pottery catalogue and item key for the published Carrizosa group photograph",
+        "recovery unit and depth",
+        "laboratory submission form, sample-bag ID, box and subsampling sheet, and CV1 shallow log or a dated correction",
+        "abrasion state",
+        "fabric and petrography",
+        "joins and refits",
+        "vessel forms",
+        "sedimentary direction indicators"
+      ],
+      "coordinate_limit": "The S6 DMS point and later raw UTM representation differ by about 408 m under a provisional WGS84 conversion. Use a 500 m desk uncertainty. The public S6 point neither locates CV1 nor proves any sherd location or transport bearing."
+    },
+    {
+      "rank": 2,
+      "id": "EL_ABALARIO_STABLE_SURFACES",
+      "name": "north and northwest El Abalario stable-surface control",
+      "role": "independent_primary_context_test",
+      "public_boundary": "Protected coordinates remain non-public unless already released by the competent authority.",
+      "origin_family": "OF-IB-CAMPOS-DONANA",
+      "public_archive_result": {
+        "iaph_search_retrieved_at": "2026-07-24",
+        "prehistoric_hinojos_record_found": false,
+        "iaph_archaeological_record": "La Alqueria, Middle Ages",
+        "catalogue_boundary": "The 1992-1993 protection project re-located existing Hinojos records but its public article omits the entry list.",
+        "absence_limit": "The public-register negative does not prove buried, protected, unindexed, or non-public records are absent."
+      }
+    },
+    {
+      "rank": 3,
+      "id": "EVENT_A_PROCESS_LANE",
+      "name": "S7-S9-S11-PN-ML process-correlation lane",
+      "role": "process_correlation_not_site_search",
+      "public_anchor": {
+        "id": "S7",
+        "latitude": 36.943611,
+        "longitude": -6.411389
+      },
+      "coordinate_caveat": "An alternate published S7 DMS point is about 277 m away. S9, S11, PN, and ML have raw UTM Zone 29N values but no published datum; do not expose them as exact WGS84 points.",
+      "chronology_test": "research/phase2/event-a-dates.json",
+      "chronology_limit": "The five published ages do not support pooling under a common-offset, lab-error-only model. S7 and S9 have the strongest bed-specific links. Resolve S11 shell picking and the ML assay/depth crosswalk and seek independent terrestrial brackets before fitting a joint event age."
+    },
+    {
+      "rank": 4,
+      "id": "PACIL_IMAGERY_NEGATIVE_CONTROL",
+      "name": "Pacil de Cardales original imagery AOI",
+      "role": "confirmation_bias_and_remote_sensing_negative_control",
+      "status": "rejected_as_ancient_city_evidence",
+      "bbox_wgs84": [
+        -6.394444,
+        36.940278,
+        -6.3625,
+        36.961111
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "YOUNGER_DISTURBANCE_CONTROLS",
+      "name": "younger chenier and disturbance controls",
+      "role": "formation_process_control",
+      "evidence": [
+        "IGME sheet 1017 maps a mostly shallow aeolian sheet and fixed-dune system with degraded morphology and mixed sediment inputs.",
+        "A 1998 air-photo, satellite, archive, and field study documents major 1956-1987 drainage and wetland change.",
+        "The canadas network decreased by about 30 percent and mapped western stream lengths by more than 60 percent.",
+        "Forestry and stump removal altered microtopography and hydrology.",
+        "Independent official IGN WMS frames dated 1956-1957, 1981, 2002, 2004, 2010, and 2022 reproduce persistent landforms with changing wetness and vegetation but not stable claimed foundations."
+      ],
+      "decision": "Present surface geometry and wetness cannot be projected unchanged into the Copper Age; the official time series rejects the visible ancient-city reading while leaving different buried contexts open.",
+      "origin_families": [
+        "OF-IB-ABALARIO-LANDFORM",
+        "OF-IB-PNOA-HIST"
+      ]
+    }
+  ],
+  "graphs": {
+    "measurement_graph": {
+      "node_order": [
+        "core_or_test_identifier",
+        "sampled_depth",
+        "facies_or_material",
+        "laboratory_sample",
+        "published_coordinate",
+        "analytical_result"
+      ],
+      "confirmed_alias": null,
+      "shared_assay": {
+        "sample_id": "B-287646",
+        "laboratory_submission_label": "S6",
+        "laboratory_submission_depth_cm": 500,
+        "published_2014_label": "S6",
+        "published_2014_depth_cm": 50,
+        "published_2015_label": "CV1",
+        "published_2015_depth_cm": 50,
+        "resolved_depth_cm": null,
+        "physical_context_equivalence": false,
+        "artifact": "research/phase2/hinojos-source-lineage-audit.json"
+      },
+      "alias_limit": "The 2014 S6 and 2015 CV1 entries reuse one lab ID. Neither a shared physical context nor a link to the photographed or individual sherds is established."
+    },
+    "stratigraphic_transport_graph": {
+      "node_order": [
+        "possible_primary_source_areas",
+        "erosion_or_reworking",
+        "transport_direction_and_energy",
+        "chenier_or_shallow_test_sink",
+        "later_disturbance"
+      ],
+      "edge_rule": "The order describes competing transport hypotheses, not observed stratigraphy. Every link requires sedimentological or artefact-condition evidence; proximity, resemblance, and broad age overlap are insufficient."
+    },
+    "evidence_independence_graph": {
+      "origin_families": [
+        {
+          "id": "OF-IB-HINOJOS",
+          "role": "one Atlantis-facing origin family with within-program spatial replication",
+          "independent_for_atlantis_corroboration": false
+        },
+        {
+          "id": "OF-IB-CAMPOS-DONANA",
+          "role": "independent pre-Hinojos wider-landscape archaeology"
+        },
+        {
+          "id": "OF-IB-DONANA-HERITAGE-CATALOG",
+          "role": "separate 1992-1993 heritage verification family, partly dependent on provincial records and Campos advice",
+          "independence_upgrade": "Recover entry-level field observations, material descriptions, and record genealogy."
+        },
+        {
+          "id": "OF-IB-BAR-4KA",
+          "role": "independent regional circa-4-ka high-energy process class, not Event A identity"
+        },
+        {
+          "id": "OF-IB-ABALARIO-LANDFORM",
+          "role": "independent official geology and historical drainage-vegetation formation-process control"
+        },
+        {
+          "id": "OF-IB-PNOA-HIST",
+          "role": "independent official historical-imagery control for visible foundations, not deeper buried contexts"
+        }
+      ]
+    }
+  },
+  "execution_order": [
+    "Reconcile recovered field and laboratory records with published identifiers, coordinates, depths, and age tables. Preserve raw UTM coordinates where the datum is unpublished and do not resolve B-287646 by a depth preference.",
+    "Seek lawful archive access to the final 1992-1993 protection catalogue, original Hinojos site cards, restricted reports, missing field-to-lab mapping and CV1 shallow log, and the item-level pottery catalogue.",
+    "Build a sample-level table before drawing any source polygon.",
+    "Test one-source, multi-source, and residual-mixing models.",
+    "Refit Event A under explicit chronology, reservoir, elevation, and formation-process alternatives.",
+    "Compare source results with the independent Campos landscape and younger disturbance controls.",
+    "Only after a primary context survives, test settlement scale, function, destruction, polity, and transmission as separate gates."
+  ],
+  "upgrade_gate": [
+    "lawful documentation of a primary surface",
+    "catalogue-level material provenience",
+    "independent occupation and event chronology",
+    "tested formation-process alternatives",
+    "at least one supporting family without the Hinojos Atlantis selection prior"
+  ],
+  "sources": [
+    {
+      "id": "HIN_RETRO",
+      "url": "https://proyectohinojos.es/wp-content/uploads/2018/01/RodriguezVillarias_Longhand_11Jan2018.pdf"
+    },
+    {
+      "id": "HIN_REP_2009",
+      "url": "https://web.archive.org/web/20120130215125id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2009.pdf"
+    },
+    {
+      "id": "HIN_2014",
+      "url": "https://diposit.ub.edu/items/db31d5d2-9a8b-4ad7-a67f-35de9adf3fed"
+    },
+    {
+      "id": "HIN_2015",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0612C9EBDB0F84224C09B208B383AD6B/S0033589400027897a.pdf/atlantic_extreme_wave_events_during_the_last_four_millennia_in_the_guadalquivir_estuary_sw_spain.pdf"
+    },
+    {
+      "id": "HIN_DIGITAL_CSIC",
+      "url": "https://digital.csic.es/browse?type=author&value=Proyecto+Hinojos%2C+Tesoro+de+Do%C3%B1ana&authority_lang=es_ES"
+    },
+    {
+      "id": "HIN_CEL_2016",
+      "url": "https://proyectohinojos.es/wp-content/uploads/2018/02/Celestinoetal_RazonesConservDonnana_2016.pdf#page=8"
+    },
+    {
+      "id": "CAMPOS_1993",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8229/1/AAA_1991_033_camposcarrasco_huelva.pdf"
+    },
+    {
+      "id": "DONANA_CATALOG_1993",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8584"
+    },
+    {
+      "id": "IAPH_PUBLIC_GUIDE",
+      "url": "https://guiadigital.iaph.es/"
+    },
+    {
+      "id": "IGME_1017",
+      "url": "https://info.igme.es/cartografiadigital/datos/geomorfologico50/memorias/MMagna1017.pdf"
+    },
+    {
+      "id": "ABALARIO_DRAINAGE_1998",
+      "url": "https://doi.org/10.17811/er.0.1998.165-182"
+    },
+    {
+      "id": "PNOA_HISTORICAL",
+      "url": "https://pnoa.ign.es/pnoa-imagen/fotogramas-y-ortofotos-historicas"
+    },
+    {
+      "id": "PNOA_WMS",
+      "url": "https://www.ign.es/wms/pnoa-historico?Request=GetCapabilities&Service=WMS"
+    }
+  ]
+}

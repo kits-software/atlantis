@@ -1,0 +1,403 @@
+{
+  "areaCount": 6,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 11,
+  "features": [
+    {
+      "featureId": "locator-2004-WGS84",
+      "featureRole": "image-point",
+      "geometry": {
+        "coordinates": [
+          -6.382777778,
+          36.956944444
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.956944%2C-6.382778",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "2004 claim under WGS84",
+      "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "locator-2011-WGS84",
+      "featureRole": "image-point",
+      "geometry": {
+        "coordinates": [
+          -6.385,
+          36.9575
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.957500%2C-6.385000",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "2011 claim under WGS84",
+      "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "box-WGS84",
+      "featureRole": "research-aoi",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.385,
+              36.955277778
+            ],
+            [
+              -6.380555556,
+              36.955277778
+            ],
+            [
+              -6.380555556,
+              36.958611111
+            ],
+            [
+              -6.385,
+              36.958611111
+            ],
+            [
+              -6.385,
+              36.955277778
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.956944,-6.382778,15z",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "2004 position range under WGS84",
+      "precision": "Printed plus/minus notation as bounds. Neither footprint nor confidence interval.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "locator-2004-ED50",
+      "featureRole": "image-point",
+      "geometry": {
+        "coordinates": [
+          -6.384112379,
+          36.95577097
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.955771%2C-6.384112",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "2004 claim under ED50",
+      "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "locator-2011-ED50",
+      "featureRole": "image-point",
+      "geometry": {
+        "coordinates": [
+          -6.386334638,
+          36.956326506
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.956327%2C-6.386335",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "2011 claim under ED50",
+      "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "box-ED50",
+      "featureRole": "research-aoi",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.3863346,
+              36.954104263
+            ],
+            [
+              -6.381890101,
+              36.954104312
+            ],
+            [
+              -6.381890159,
+              36.957437677
+            ],
+            [
+              -6.386334657,
+              36.957437627
+            ],
+            [
+              -6.3863346,
+              36.954104263
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.955771,-6.384112,15z",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "2004 position range under ED50",
+      "precision": "Printed plus/minus notation as bounds. Neither footprint nor confidence interval.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "aerial",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.391436655,
+              36.950881537
+            ],
+            [
+              -6.377982088,
+              36.951265458
+            ],
+            [
+              -6.378459622,
+              36.962064004
+            ],
+            [
+              -6.391916082,
+              36.961679933
+            ],
+            [
+              -6.391436655,
+              36.950881537
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.956473,-6.384949,15z",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "Four official orthophoto exports",
+      "precision": "1 m display, four grid corners",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "aerial-crop",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.387962321,
+              36.954810115
+            ],
+            [
+              -6.381795338,
+              36.954986103
+            ],
+            [
+              -6.382014452,
+              36.959935417
+            ],
+            [
+              -6.388181833,
+              36.959759397
+            ],
+            [
+              -6.387962321,
+              36.954810115
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.957373,-6.384989,15z",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "Plate crop at the two claim locators",
+      "precision": "550 m square in grid metres",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "second-approximation",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.386757,
+          36.953765
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.953765%2C-6.386757",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates"
+      },
+      "locationClass": null,
+      "name": "Second outline: inferred southwest reference only",
+      "precision": "Earlier spherical approximation from nominal 2004 point. Not a published coordinate or in the plate crop.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "wcs",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.400085906,
+              36.943425867
+            ],
+            [
+              -6.366452592,
+              36.944385103
+            ],
+            [
+              -6.367642536,
+              36.971381773
+            ],
+            [
+              -6.401287683,
+              36.970421601
+            ],
+            [
+              -6.400085906,
+              36.943425867
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.957404,-6.383870,15z",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-MDT05"
+      },
+      "locationClass": null,
+      "name": "IGN MDT05 WCS grid extent",
+      "precision": "Outer grid corners, includes any masked cells. Plate shows a subset only.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    },
+    {
+      "featureId": "api",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.397367958,
+              36.94526134
+            ],
+            [
+              -6.369283498,
+              36.946062348
+            ],
+            [
+              -6.370277886,
+              36.968604506
+            ],
+            [
+              -6.398370597,
+              36.967802846
+            ],
+            [
+              -6.397367958,
+              36.94526134
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@36.956933,-6.383827,15z",
+      "image": {
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-MDT05"
+      },
+      "locationClass": null,
+      "name": "IGN MDT05 API grid extent",
+      "precision": "Outer grid corners, includes any masked cells. Plate shows a subset only.",
+      "sensitivity": "public",
+      "fieldwork_authorized": false
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.956944%2C-6.382778",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.956944%2C-6.382778",
+    "https://www.google.com/maps/search/?api=1&query=36.957500%2C-6.385000",
+    "https://www.google.com/maps/@36.956944,-6.382778,15z",
+    "https://www.google.com/maps/search/?api=1&query=36.955771%2C-6.384112",
+    "https://www.google.com/maps/search/?api=1&query=36.956327%2C-6.386335",
+    "https://www.google.com/maps/@36.955771,-6.384112,15z",
+    "https://www.google.com/maps/@36.956473,-6.384949,15z",
+    "https://www.google.com/maps/@36.957373,-6.384989,15z",
+    "https://www.google.com/maps/search/?api=1&query=36.953765%2C-6.386757",
+    "https://www.google.com/maps/@36.957404,-6.383870,15z",
+    "https://www.google.com/maps/@36.956933,-6.383827,15z"
+  ],
+  "imageLinkedFeatureCount": 11,
+  "kml": "map-handoff.kml",
+  "pointCount": 5,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Hinojos — published claim locators and data coverage"
+}

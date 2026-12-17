@@ -1,0 +1,71 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 3,
+  "features": [
+    {
+      "featureId": "toscanos",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.1145,
+          36.7355
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735500%2C-4.114500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Toscanos \u00b7 Getty TGN 8723802, settlement reference, not the position of trench 44"
+    },
+    {
+      "featureId": "cerro",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.10848,
+          36.73592
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735920%2C-4.108480",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Cerro del Mar \u00b7 East-bank site reference, not the location of any excavation cut."
+    },
+    {
+      "featureId": "name",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.1143,
+          36.7352
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735200%2C-4.114300",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Mainake? \u00b7 Uncertain gazetteer attribution; not a fourth-century location fix."
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735500%2C-4.114500",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.735500%2C-4.114500",
+    "https://www.google.com/maps/search/?api=1&query=36.735920%2C-4.108480",
+    "https://www.google.com/maps/search/?api=1&query=36.735200%2C-4.114300"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 3,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Lower V\u00e9lez: two banks and an uncertain name"
+}

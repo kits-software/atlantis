@@ -1,0 +1,76 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          23.72793,
+          37.9718
+        ],
+        "type": "Point"
+      },
+      "id": "ath",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.971800%2C23.727930",
+        "locationClass": "known-public",
+        "name": "Athens \u00b7 City reference, not a performance site.",
+        "observation": "City reference, not a performance site.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 380237PAth",
+        "sourceUrl": "https://topostext.org/place/380237PAth"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          11.9636,
+          42.0152
+        ],
+        "type": "Point"
+      },
+      "id": "pyr",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=42.015200%2C11.963600",
+        "locationClass": "known-public",
+        "name": "Pyrgi \u00b7 Port settlement label, not a harbour entrance or excavation.",
+        "observation": "Port settlement label, not a harbour entrance or excavation.",
+        "precision": "Published reference as supplied, not a resurvey or reconstructed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 410120UPyr",
+        "sourceUrl": "https://topostext.org/place/410120UPyr"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.95,
+          37.26
+        ],
+        "type": "Point"
+      },
+      "id": "hue",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.260000%2C-6.950000",
+        "locationClass": "known-public",
+        "name": "Huelva \u00b7 Regional centre only, not a trench, shoreline or channel.",
+        "observation": "Regional centre only, not a trench, shoreline or channel.",
+        "precision": "Analyst-selected centre of the earlier regional comparison, not a coordinate reported by the excavation.",
+        "sensitivity": "public",
+        "sourceCredit": "AOI 1 regional window; eastern district context: Cano et al. 2026",
+        "sourceUrl": "https://www.researchgate.net/publication/408792368_Nuevos_datos_para_la_comprension_del_puerto_protohistorico_de_Huelva"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

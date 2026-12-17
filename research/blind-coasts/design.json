@@ -1,0 +1,35 @@
+{
+  "purpose": "Public non-invasive comparison of five open coastal or estuarine windows. No site or water-shape target in the independent briefs. No other session/field activity.",
+  "date": "2026-12-17",
+  "plan": "Separate context: present coast, twentieth-century intervention where aerials are available, earlier history undated. Working hypothesis: a structure or boundary independent of current management; alternatives: modern use, natural landform, single-date tone, ordinary background. A single persistent mark is not identification. Fixed 5.2 x 4.2 km, check matching forms in same window. End with a second date, targeted orthophotos where available, and review of competing readings. No labels or expected objects for first-pass readers; all receive identical task, zero picks allowed. Area selection not blind.",
+  "poolRule": "A single draw, 8-byte OS seed big endian mod 4 after writing this file. No redraw. Four further public Iberian estuaries outside selected focus areas, known a priori, not representative.",
+  "pool": [
+    [
+      "Lower Piedras, El Rompido",
+      -7.129,
+      37.221
+    ],
+    [
+      "Barbate estuary",
+      -5.91,
+      36.204
+    ],
+    [
+      "Tavira / Gilão outlet",
+      -7.621,
+      37.105
+    ],
+    [
+      "Mira, Vila Nova de Milfontes",
+      -8.766,
+      37.717
+    ]
+  ],
+  "fixed": [
+    "Lower Loukkos",
+    "Sado near Abul",
+    "Tinto / Domingo Rubio",
+    "Mesas de Asta"
+  ],
+  "dateRule": "Use low scene cloud, fully covered windows from 2025, first spring, withheld late summer. Use other dates only for data/quality gaps, not to improve the appearance of a feature. Preserve fails and comparable controls."
+}

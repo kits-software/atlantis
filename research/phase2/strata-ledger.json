@@ -1,0 +1,514 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "strata",
+  "question": "Can the Guadarranque sherd date a destructive event, or the Guadiaro cores demonstrate a contemporaneous port relocation?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"bed","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://recyt.fecyt.es/index.php/CUGEO/article/download/31978/pdf_7","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"pp. 146–151, figs. 5–6","completeness":"Named entries, dates or passages only."},"limitations":["One text, no specimen crosswalk."]},
+    {"id":"early","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8998/1/AAA_2011_505_roldangomez_pgicarteia_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"p. 11, fig. 9","completeness":"Named entries, dates or passages only."},"limitations":["Earlier project summary."]},
+    {"id":"thesis","originFamily":"project:Carteia","originKeys":["project:Carteia","excavation:VillaVictoria"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/3179517/El_paisaje_antiguo_de_Carteia_San_Roque_C%C3%A1diz_Estudio_diacr%C3%B3nico_de_%C3%A9poca_fenicia_p%C3%BAnica_y_romana_Tesis_Doctoral_Universidad_Aut%C3%B3noma_de_Madrid","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"pp. 368–370, 644–645","completeness":"Named entries, dates or passages only."},"limitations":["Related projects and synthesis; dates not independent."]},
+    {"id":"catalog","originFamily":"ceramics:Carteia","originKeys":["ceramics:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/29474/1/Estudio%20hist%C3%B3rico-arqueol%C3%B3gico%20de%20la%20ciudad%20de%20Carteia.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"pp. 357–358, 366, 370","completeness":"Named entries, dates or passages only."},"limitations":["Not the core fragment."]},
+    {"id":"corinth","originFamily":"petrology:Corinth","originKeys":["petrology:Corinth"],"kind":"research record","capability":"direct","locator":"https://diposit.ub.edu/server/api/core/bitstreams/657838d1-b495-4e6d-992c-8df6731d9b1e/content","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth","temporal":"Classical period","collection":"pp. 7–15","completeness":"Named entries, dates or passages only."},"limitations":["Comparative composition only."]},
+    {"id":"lixus","originFamily":"petrology:Lixus","originKeys":["petrology:Lixus"],"kind":"research record","capability":"direct","locator":"https://diposit.ub.edu/server/api/core/bitstreams/f9fb6f0f-11f1-4964-b923-18292978c7ee/content","accessedAt":"2026-12-13","coverage":{"spatial":"Lixus","temporal":"Early first century CE","collection":"pp. 124, 127, 130–131","completeness":"Named entries, dates or passages only."},"limitations":["Not the same vessel or site."]},
+    {"id":"cut","originFamily":"excavation:VillaVictoria","originKeys":["excavation:VillaVictoria"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7994/1/AAA_2003_021_roldangomez_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"p. 152","completeness":"Named entries, dates or passages only."},"limitations":["Report on the workshop, not the cores."]},
+    {"id":"synthesis","originFamily":"excavation:VillaVictoria","originKeys":["excavation:VillaVictoria"],"kind":"research record","capability":"direct","locator":"https://institutoecg.es/wp-content/uploads/2019/03/Almoraima33-235-249.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"p. 247","completeness":"Named entries, dates or passages only."},"limitations":["Same production sequence."]},
+    {"id":"landing","originFamily":"excavation:Landing","originKeys":["excavation:Landing"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/6058906/BERNAL_CASASOLA_D_ROLD%C3%81N_G%C3%93MEZ_L_BL%C3%81NQUEZ_P%C3%89REZ_J_D%C3%8DAZ_RODR%C3%8DGUEZ_J_J_y_PRADOS_MART%C3%8DNEZ_F_Del_marisqueo_a_la_producci%C3%B3n_de_p%C3%BArpura_Estudio_arqueol%C3%B3gico_del_conchero_tardorromano_de_Villa_Victoria_Carteia_San_Roque_C%C3%A1diz_","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"pp. 206–210, 218–221, 247","completeness":"Named entries, dates or passages only."},"limitations":["Two cuts and different phases."]},
+    {"id":"port","originFamily":"synthesis:Landing","originKeys":["excavation:Landing","project:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2010.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"p. 74","completeness":"Named entries, dates or passages only."},"limitations":["Wave interpretation relies on earlier study."]},
+    {"id":"tank","originFamily":"excavation:Cetaria","originKeys":["excavation:Cetaria"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/143053828/","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"pp. 49–66, figs. 5–7","completeness":"Named entries, dates or passages only."},"limitations":["No marine bed identified."]},
+    {"id":"gear","originFamily":"excavation:Cetaria","originKeys":["excavation:Cetaria"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/143295053/El_utillaje_pesquero_romano_en_contexto_salazonero_en_la_bah%C3%ADa_de_Algeciras_estado_de_la_cuesti%C3%B3n_y_%C3%BAltimas_novedades","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","collection":"Sondeo 2, UUEE 223–224","completeness":"Named entries, dates or passages only."},"limitations":["Same excavation."]},
+    {"id":"storm","originFamily":"weather:SanRoque","originKeys":["weather:SanRoque"],"kind":"research record","capability":"direct","locator":"https://www.sanroque.es/content/incidencias-del-temporal-en-el-municipio","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"1 March 2018","collection":"Municipal notice","completeness":"Named entries, dates or passages only."},"limitations":["Water on a street, not sediment provenance."]},
+    {"id":"erosion","originFamily":"weather:SanRoque","originKeys":["weather:SanRoque"],"kind":"research record","capability":"direct","locator":"https://sanroque.es/content/el-temporal-sigue-afectando-san-roque-especialmente-en-el-litoral-de-bah","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"5 March 2018","collection":"Municipal inspection","completeness":"Named entries, dates or passages only."},"limitations":["Same storm period."]},
+    {"id":"profiles","originFamily":"survey:Palmones","originKeys":["survey:Palmones"],"kind":"research record","capability":"direct","locator":"https://gdocu.upv.es/alfresco/service/api/node/content/workspace/SpacesStore/48621da7-7683-4f28-b550-8620cad2a52c/6734.pdf?guest=true","accessedAt":"2026-12-13","coverage":{"spatial":"Palmones","temporal":"2015–2019","collection":"pp. 9–11","completeness":"Named entries, dates or passages only."},"limitations":["Beach erosion, not emplacement at the core."]},
+    {"id":"bar","originFamily":"management:APBA","originKeys":["management:APBA"],"kind":"research record","capability":"direct","locator":"https://www.apba.es/uploads/files/memoria_sostenibilidad/2024/memoria-de-sostenibilidad-2024.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadarranque estuary","temporal":"2024","collection":"pp. 108–109","completeness":"Named entries, dates or passages only."},"limitations":["Indexed report; modern interventions."]},
+    {"id":"old","originFamily":"survey:Bremen","originKeys":["survey:Bremen"],"kind":"research record","capability":"direct","locator":"https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Montilla","temporal":"1988","collection":"Monograph pp. 19–21, 102–103, 150","completeness":"Named entries, dates or passages only."},"limitations":["Numerical age codes are upper bounds."]},
+    {"id":"later","originFamily":"survey:Guadiaro","originKeys":["survey:Guadiaro"],"kind":"research record","capability":"direct","locator":"https://onlinelibrary.wiley.com/doi/full/10.1002/gea.21943","accessedAt":"2026-12-13","coverage":{"spatial":"Guadiaro","temporal":"Holocene","collection":"Table 1, figs. 8–12, pp. 134–152","completeness":"Named entries, dates or passages only."},"limitations":["Single programme, discontinuous sampling."]},
+    {"id":"surface","originFamily":"survey:Oliva","originKeys":["survey:Oliva"],"kind":"research record","capability":"direct","locator":"https://dialnet.unirioja.es/descarga/articulo/3822093.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Barbesula","temporal":"First millennium BCE to Roman period","collection":"p. 225, plate V","completeness":"Named entries, dates or passages only."},"limitations":["Surface scatter."]},
+    {"id":"review","originFamily":"review:Martin","originKeys":["survey:Oliva"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/1217478/La_presencia_fenicia_entre_los_r%C3%ADos_Guadalhorce_y_Guadiaro_su_evoluci%C3%B3n_e_implantaci%C3%B3n_territorial","accessedAt":"2026-12-13","coverage":{"spatial":"Barbesula","temporal":"First millennium BCE to Roman period","collection":"pp. 240–241 and n. 25","completeness":"Named entries, dates or passages only."},"limitations":["Includes the earlier survey; not a second excavation."]},
+    {"id":"carbon","originFamily":"calibration:IntCal","originKeys":["calibration:IntCal"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/intcal20.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Global","temporal":"Holocene","collection":"IntCal20","completeness":"Named entries, dates or passages only."},"limitations":["Carbon source conditional."]},
+    {"id":"marine","originFamily":"calibration:Marine","originKeys":["calibration:Marine"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/journals/radiocarbon/article/marine20the-marine-radiocarbon-age-calibration-curve-055000-cal-bp/B3013899914A3198D4B884B7B6E5CE66","accessedAt":"2026-12-13","coverage":{"spatial":"Global","temporal":"Holocene","collection":"Marine20","completeness":"Named entries, dates or passages only."},"limitations":["Regional correction not specimen specific."]}
+  ],
+  "claims": [
+    {
+      "id": "layer",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 209b report places marine remains and a Punic-tradition fragment deeper than 203.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","population":"Named core","source":["bed"]},
+      "evidence": [
+        {"sourceId":"bed","locator":"p. 150","note":"Deeper observation in S-2 text.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Caption conflict; section combines levels."
+      ],
+      "alternatives": [
+        "Photo may show another sample."
+      ],
+      "whatWouldChange": "Original annotated log.",
+      "unsearched": [
+        "Box inventory."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate upper gravel and cockle observations."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "dating",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The ceramic description establishes burial before Plato.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","population":"Ceramic attribution","source":["bed","catalog","corinth","lixus"]},
+      "evidence": [
+        {"sourceId":"bed","locator":"§5.2.2","note":"Broad attribution.","relation":"context"},
+        {"sourceId":"catalog","locator":"pp. 357–370","note":"Wide local range.","relation":"context"},
+        {"sourceId":"corinth","locator":"pp. 13–15","note":"Shared forms across workshops.","relation":"context"},
+        {"sourceId":"lixus","locator":"p. 124","note":"Context versus manufacture.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No individual diagnostic and primary context."
+      ],
+      "alternatives": [
+        "Later burial of old material."
+      ],
+      "whatWouldChange": "Dated seal and specimen-specific context.",
+      "unsearched": [
+        "Inventory and drawings."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare a much later dated context."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Ceramic attribution",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "rim",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The named Drag. 27 rim is reported in ash rather than the intervening sand.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"First century CE","population":"Cut 5","source":["cut","synthesis","thesis"]},
+      "evidence": [
+        {"sourceId":"cut","locator":"p. 152","note":"Ash deposit.","relation":"supports"},
+        {"sourceId":"synthesis","locator":"p. 247","note":"Phase II lacks objective age.","relation":"supports"},
+        {"sourceId":"thesis","locator":"pp. 368–369","note":"Reports marbled ware in sand.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Another sherd could be in sand."
+      ],
+      "alternatives": [
+        "Unresolved specimen reuse."
+      ],
+      "whatWouldChange": "Catalogue crosswalk.",
+      "unsearched": [
+        "Bags and cut archive."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish two phases of activity from three stratigraphic phases."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "coin",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Nero coin and the inlet sands have different cut and unit designations.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"First to second century CE","population":"Landing","source":["landing","port"]},
+      "evidence": [
+        {"sourceId":"landing","locator":"pp. 209, 219–221, 247","note":"Cut 1 UE 104/124 versus Cut 2 UE 202/48.","relation":"supports"},
+        {"sourceId":"port","locator":"p. 74","note":"Broad event proposal.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Related harbour activity."
+      ],
+      "alternatives": [
+        "Potential overlap across cuts."
+      ],
+      "whatWouldChange": "Explicit cross-section correlation.",
+      "unsearched": [
+        "Original section."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate UE numbers."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "tank",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Cetaria VI fill independently confirms marine inundation.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"First century CE","population":"Industrial deposits","source":["tank","gear"]},
+      "evidence": [
+        {"sourceId":"tank","locator":"figs. 5–7","note":"Occupation change.","relation":"context"},
+        {"sourceId":"gear","locator":"UE 223–224","note":"Reuse of the same excavation.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Human dumping documented."
+      ],
+      "alternatives": [
+        "Industrial disuse for another reason."
+      ],
+      "whatWouldChange": "Same-age marine sheet on operating floor.",
+      "unsearched": [
+        "Sediment register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare tank and passage deposits separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Industrial deposits",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "storm",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Heavy surf flooded a street at Puente Mayorga and the same storm period saw sand losses.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"March 2018","population":"Two related reports","source":["storm","erosion"]},
+      "evidence": [
+        {"sourceId":"storm","locator":"1 March","note":"Water on street.","relation":"supports"},
+        {"sourceId":"erosion","locator":"5 March","note":"Loss of sand.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No matched layer."
+      ],
+      "alternatives": [
+        "Other tides and storm paths."
+      ],
+      "whatWouldChange": "Revised local observation.",
+      "unsearched": [
+        "Storm deposits."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Treat municipal reports as one weather sequence."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "event",
+      "causal": {
+        "cause": "Tsunami", "effect": "Deposition at S-2 and persistent harbour loss",
+        "temporalOrderEvidence": {"state":"unknown","reason":"No direct age or order relative to last use."},
+        "mechanismEvidence": {"state":"not-supported","reason":"Marine material need not imply tsunami transport."},
+        "sameEventEvidence": {"state":"unknown","reason":"No dated continuation across the shore."},
+        "testableConsequence": "A correlated high-energy horizon interrupts working surfaces with no immediate recovery.",
+        "consequenceEvidence": {"state":"not-supported","reason":"Disuse and sands occur in separate contexts."},
+        "alternatives": ["Storm deposition","Gradual restriction","Anthropogenic fill"]
+      },
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "A tsunami caused the deeper marine trace and permanent loss of port access.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"First millennium BCE to Roman period","population":"Marine occurrence and use change","source":["bed","early","thesis","storm","profiles","bar"]},
+      "evidence": [
+        {"sourceId":"bed","locator":"p. 150","note":"Marine material.","relation":"context"},
+        {"sourceId":"early","locator":"fig. 9","note":"Related project.","relation":"context"},
+        {"sourceId":"thesis","locator":"p. 369","note":"Disputed S-1 summary.","relation":"context"},
+        {"sourceId":"storm","locator":"Puente Mayorga","note":"Rival flooding.","relation":"context"},
+        {"sourceId":"profiles","locator":"pp. 9–11","note":"Erosion and recovery.","relation":"context"},
+        {"sourceId":"bar","locator":"pp. 108–109","note":"Seasonal bar.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No cross-dated onshore damage or closure."
+      ],
+      "alternatives": [
+        "Ordinary transport, storm, or independent bar migration."
+      ],
+      "whatWouldChange": "Marine sheet bracketed against the last use of a landing and physically distinct from storms.",
+      "unsearched": [
+        "Contacts and background samples."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use nearby modern controls for mechanism only."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Marine occurrence and use change",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "head",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The eight table pairs imply +3.60 m, versus +4.20 m from the later description of the base.",
+      "scope": {"spatial":"Montilla","temporal":"Holocene","population":"Published bore 39 numbers","source":["old","later"]},
+      "evidence": [
+        {"sourceId":"old","locator":"Table 17","note":"Eight depth and height pairs.","relation":"supports"},
+        {"sourceId":"later","locator":"pp. 134, 151","note":"Recounts older profile.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Not the same object or proven reference."
+      ],
+      "alternatives": [
+        "Separate report conventions."
+      ],
+      "whatWouldChange": "Original level book.",
+      "unsearched": [
+        "Journal full text."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check all eight pairs."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "distance",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The plot separates 39 from the combined M7/8 mark by about 37 m.",
+      "scope": {"spatial":"Montilla","temporal":"Fig. 12","population":"Two plotted symbols","source":["later"]},
+      "evidence": [
+        {"sourceId":"later","locator":"Fig. 12","note":"Lower plan bar.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Unknown survey accuracy."
+      ],
+      "alternatives": [
+        "One mark for two cores."
+      ],
+      "whatWouldChange": "Field coordinates.",
+      "unsearched": [
+        "Survey files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Stress scale ends and centres."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "miss",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The team reports no pottery in the examined M7 lagoon unit.",
+      "scope": {"spatial":"Montilla","temporal":"Holocene","population":"Facies C in M7","source":["later","old"]},
+      "evidence": [
+        {"sourceId":"later","locator":"p. 151","note":"No pottery documented below alluvium.","relation":"fails-to-find"},
+        {"sourceId":"old","locator":"p. 103","note":"Deep finds reported elsewhere.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Nearby earlier recovery."
+      ],
+      "alternatives": [
+        "Localized deposits or carry-down."
+      ],
+      "whatWouldChange": "Catalogued fragment from that interval.",
+      "unsearched": [
+        "Raw recovery sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Pottery higher in same core."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Fragments in mud if widespread synchronous deposition and adequate recovery.",
+        "expectationBasis": "Upper alluvium yielded pottery but basal interval may predate use.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different hole",
+          "Partial overlap",
+          "Uneven scatter"
+        ],
+        "attempts": [
+          {
+            "sourceId": "later",
+            "date": "2026-12-13",
+            "operation": "Inspect published comparison and facies description",
+            "coverage": "M7 lower unit only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Small sample and offset."
+          }
+        ],
+        "contrast": {
+          "target": "A local landing",
+          "rival": "A more distant channel",
+          "ifTarget": "Scatter may miss the core.",
+          "ifRival": "Earlier mud may also lack pottery.",
+          "opportunity": "Single offset hole.",
+          "basis": "Neither requires a find.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "chronology",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 21 selected laboratory rows include 14 in B; the nearest printed M7 and M1 limits differ by 1666 years.",
+      "scope": {"spatial":"Guadiaro","temporal":"Holocene","population":"Selected table rows","source":["later"]},
+      "evidence": [
+        {"sourceId":"later","locator":"Table 1 and p. 147","note":"Fourteen labelled B rows despite prose count.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Prose states thirteen."
+      ],
+      "alternatives": [
+        "Different intended sample subset."
+      ],
+      "whatWouldChange": "Corrigendum.",
+      "unsearched": [
+        "Original submission sheet."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Count lab IDs, not typological codes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "gap",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 12 cm G2 sample separation spans 4368 conventional radiocarbon years.",
+      "scope": {"spatial":"Guadiaro","temporal":"Holocene","population":"G2/17 and G2/20","source":["later"]},
+      "evidence": [
+        {"sourceId":"later","locator":"Table 1 and p. 142","note":"Depth from prose; ages from table.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Depth blank in table."
+      ],
+      "alternatives": [
+        "Reworked fragments at the contact."
+      ],
+      "whatWouldChange": "Original sampling sheet.",
+      "unsearched": [
+        "Contact photographs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["M4 charcoal versus deeper leaf."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "calibration",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The conditional annual-grid replay leaves M1 distinct from both channel samples.",
+      "scope": {"spatial":"Guadiaro","temporal":"Holocene","population":"Selected material ages","source":["later","carbon","marine"]},
+      "evidence": [
+        {"sourceId":"later","locator":"Table 1","note":"Conventional ages and marine offset.","relation":"supports"},
+        {"sourceId":"carbon","locator":"IntCal20","note":"Terrestrial curve.","relation":"supports"},
+        {"sourceId":"marine","locator":"Marine20","note":"Shell control.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Material may be intrusive or inherited."
+      ],
+      "alternatives": [
+        "Different effective reservoir or old wood."
+      ],
+      "whatWouldChange": "Contemporaneous short-lived material.",
+      "unsearched": [
+        "Original laboratory data."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Preserve multimodal age intervals and published extremes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "access",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The river channel allowed boats to approach occupied Montilla.",
+      "scope": {"spatial":"Montilla","temporal":"Early Iron Age","population":"Routes to the sea","source":["later","old"]},
+      "evidence": [
+        {"sourceId":"later","locator":"pp. 150–152","note":"Proposed river access.","relation":"context"},
+        {"sourceId":"old","locator":"p. 103","note":"Alternative lagoon proposal.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No matched navigable depth or demonstrably continuous reach."
+      ],
+      "alternatives": [
+        "Overland transfer."
+      ],
+      "whatWouldChange": "Contemporaneous controlling depth and used bank.",
+      "unsearched": [
+        "Channel continuity."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate nearby mooring from direct access."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Routes to the sea",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "transfer",
+      "causal": {
+        "cause": "River migration", "effect": "Population or trade transfer to Barbesula",
+        "temporalOrderEvidence": {"state":"unknown","reason":"Receiving horizon not fixed to the seventh century."},
+        "mechanismEvidence": {"state":"unknown","reason":"Former channels exist; relative access change not measured."},
+        "sameEventEvidence": {"state":"unknown","reason":"No cross-bank date tie."},
+        "testableConsequence": "A newly accessible bank acquires occupation just as the old one loses access.",
+        "consequenceEvidence": {"state":"not-supported","reason":"Surface pottery cannot demonstrate transition; hypothesized southern course untested."},
+        "alternatives": ["Overlapping use","Independent settlement","Overland trade"]
+      },
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "A southwest shift caused relocation from Montilla to Barbesula in the seventh century BCE.",
+      "scope": {"spatial":"Guadiaro","temporal":"Eighth–seventh centuries BCE","population":"Two banks","source":["later","surface","review"]},
+      "evidence": [
+        {"sourceId":"later","locator":"pp. 150, 152","note":"Assumption; southern sector not sampled.","relation":"context"},
+        {"sourceId":"surface","locator":"p. 225","note":"Surface material.","relation":"context"},
+        {"sourceId":"review","locator":"pp. 240–241","note":"Foundation unresolved.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Missing synchronized banks and transfer evidence."
+      ],
+      "alternatives": [
+        "Separately developing settlements."
+      ],
+      "whatWouldChange": "Dated foundation and channel movement.",
+      "unsearched": [
+        "Dated receiving horizon."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["B1 Roman material is not a test of the unsampled reach."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two banks",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Either estuary independently identifies the historical source of Atlantis.",
+      "scope": {"spatial":"Southern Iberia","temporal":"First millennium BCE to Roman period","population":"Loss and transmission","source":["bed","later"]},
+      "evidence": [
+        {"sourceId":"bed","locator":"p. 150","note":"Possible pulse.","relation":"context"},
+        {"sourceId":"later","locator":"pp. 150–152","note":"Changing river.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No diagnostic linked account."
+      ],
+      "alternatives": [
+        "Unrelated changes and literary synthesis."
+      ],
+      "whatWouldChange": "Independent witness linking the place, society, loss and transmission.",
+      "unsearched": [
+        "Contemporary narrative."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate the two estuaries."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Loss and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "S-2 specimen",
+    "Common datum for 39",
+    "Dated bank use",
+    "Barbesula foundation",
+    "Transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

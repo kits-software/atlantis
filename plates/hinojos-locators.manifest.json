@@ -1,0 +1,86 @@
+{
+  "disclosure": "public",
+  "viewType": "derived-visualization",
+  "sourceFrames": [
+    {
+      "layer": "AMS_1956-1957",
+      "sha256": "7fc6878884ac3f8b496351aa7a69f7f31d45a440221ca127ac7a1f31c78185bf",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE"
+    },
+    {
+      "layer": "PNOA2004",
+      "sha256": "794acd14f922dd013a51d22dfd78370a31ed3dd1b39e2722fa7c373c1f5c0935",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE"
+    },
+    {
+      "layer": "PNOA2010",
+      "sha256": "61a578a9cd87aa220880c4f26397497749a3586f2ea579040c16af1c4d4a56ad",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2010&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE"
+    },
+    {
+      "layer": "PNOA2022",
+      "sha256": "a3370794d5e913e76acbf8992da24c5310cd95b8a2540fc137b5dc29eeca01e2",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE"
+    }
+  ],
+  "terrain": {
+    "url": "https://api-coverages.idee.es/collections/EL.ElevationGridCoverage_25830_5_PB/coverage?f=COG&subset=x(197450:199950),y(4094200:4096700)",
+    "sha256": "65099ad90d978558f602c62c235872fcd435ba5b14fa8e6c39d435318288b900",
+    "epsg": 3042,
+    "shape": [
+      501,
+      501
+    ],
+    "origin": [
+      197449.39916010736,
+      4096700.070495259
+    ],
+    "type": "Float32",
+    "nodata": -32767,
+    "finite": 250000,
+    "masked": 1001,
+    "fractional": 41505,
+    "exactlyOneOrTwo": 208495,
+    "nearestWcsDistanceM": 0.605,
+    "roundedEqualToNearestWcs": 250000
+  },
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Ortofotografías IGN, scne.es, CC BY 4.0. WMS exports and comparisons by this project.",
+  "sourceCrop": [
+    325,
+    225,
+    875,
+    775
+  ],
+  "plateExtentEPSG25830": [
+    198325,
+    4095225,
+    198875,
+    4095775
+  ],
+  "orientation": "grid north up",
+  "acquisitions": "Dates and resolution at B from GetFeatureInfo. MDT05: first coverage, local flight date unknown.",
+  "processing": "Unstretched WMS crops, same extent. Markers on duplicate 2022 crop and nearest-cell terrain display only. JPEG compression.",
+  "annotationInputs": {
+    "WGS842004": [
+      795.22,
+      554.54
+    ],
+    "WGS842011": [
+      599.48,
+      485.85
+    ],
+    "ED502004": [
+      669.58,
+      690.64
+    ],
+    "ED502011": [
+      473.83,
+      621.94
+    ]
+  },
+  "annotationSourceSha256": "b060e22f16fcc0ecb39e82510bc62e0052b686205fc5237d6152a65988476467",
+  "scriptSha256": "d2da60a6fdd92ad40f3d379655c48519bbb8d7507cfbc1f0c0cac2f4d44a5a0b",
+  "plateSha256": "0874978f69f03b289b473d97db417022d4904d463184ca3d18e9a7ff84ac032d",
+  "limit": "Coordinates are published claims under two assumptions, not site identifications. Elevations cannot certify 30 cm relief."
+}

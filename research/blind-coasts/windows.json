@@ -1,0 +1,122 @@
+{
+  "A": {
+    "name": "Sado · Abul",
+    "epsg": 32629,
+    "box": [
+      525180,
+      4251320,
+      530380,
+      4255520
+    ],
+    "dates": [
+      {
+        "item": "S2A_T29SNC_20250525T112626_L2A",
+        "at": "2025-05-25T11:31:00.730000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-8.68576,38.42463,-8.67776,38.43263&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2A_T29SNC_20250803T112951_L2A",
+        "at": "2025-08-03T11:31:00.640000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250803T112951_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-8.68576,38.42463,-8.67776,38.43263&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "B": {
+    "name": "Mesas de Asta",
+    "epsg": 32629,
+    "box": [
+      749220,
+      4072980,
+      754420,
+      4077180
+    ],
+    "dates": [
+      {
+        "item": "S2A_T29SQA_20250522T112020_L2A",
+        "at": "2025-05-22T11:21:26.493000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.18200,36.78400,-6.17400,36.79200&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2A_T29SQA_20250830T112018_L2A",
+        "at": "2025-08-30T11:21:24.605000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250830T112018_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.18200,36.78400,-6.17400,36.79200&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "C": {
+    "name": "Loukkos · Lixus",
+    "epsg": 32629,
+    "box": [
+      760500,
+      3896920,
+      765700,
+      3901120
+    ],
+    "dates": [
+      {
+        "item": "S2B_T29SQV_20250525T111321_L2A",
+        "at": "2025-05-25T11:21:25.874000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.11421,35.19581,-6.10621,35.20381&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2B_T29SQV_20250902T111924_L2A",
+        "at": "2025-09-02T11:21:24.499000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250902T111924_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.11421,35.19581,-6.10621,35.20381&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "D": {
+    "name": "Barbate",
+    "epsg": 32630,
+    "box": [
+      235780,
+      4008400,
+      240980,
+      4012600
+    ],
+    "dates": [
+      {
+        "item": "S2C_T30STF_20250520T110940_L2A",
+        "at": "2025-05-20T11:21:26.688000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-5.91400,36.20000,-5.90600,36.20800&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2C_T30STF_20250808T111812_L2A",
+        "at": "2025-08-08T11:21:27.021000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-5.91400,36.20000,-5.90600,36.20800&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  },
+  "E": {
+    "name": "Tinto · Domingo Rubio",
+    "epsg": 32629,
+    "box": [
+      682800,
+      4117000,
+      688000,
+      4121200
+    ],
+    "dates": [
+      {
+        "item": "S2B_T29SPB_20250525T111321_L2A",
+        "at": "2025-05-25T11:20:59.958000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250525T111321_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.91500,37.19600,-6.90700,37.20400&datetime=2025-04-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=80"
+      },
+      {
+        "item": "S2B_T29SPB_20250803T111812_L2A",
+        "at": "2025-08-03T11:20:59.305000Z",
+        "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250803T111812_L2A",
+        "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.91500,37.19600,-6.90700,37.20400&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=80"
+      }
+    ]
+  }
+}

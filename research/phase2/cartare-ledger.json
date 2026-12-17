@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "cartare",
+  "question": "Do a named island, occupied centre, loss and prior transmission coincide?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"cores","originFamily":"study:algaida23","originKeys":["study:algaida23"],"kind":"research record","capability":"direct","locator":"https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"2023 preprint pp. 9–12, 24–33, 45–50","completeness":"Named entries, dates or passages only."},"limitations":["A3 and A4 without direct dates in Table 1."]},
+    {"id":"calc","originFamily":"study:algaida23","originKeys":["study:algaida23"],"kind":"research record","capability":"direct","locator":"research/phase2/cartare-dates.json","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Eight borehole assays","completeness":"Named entries, dates or passages only."},"limitations":["Replays not new dates."]},
+    {"id":"q16","originFamily":"series:Qshells","originKeys":["series:Qshells"],"kind":"research record","capability":"direct","locator":"https://diposit.ub.edu/server/api/core/bitstreams/41bf1c20-c4a9-4304-ba34-ac328555996b/content","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"2016 table including Q1","completeness":"Named entries, dates or passages only."},"limitations":["Beach shell not settlement."]},
+    {"id":"q23","originFamily":"series:Qshells","originKeys":["series:Qshells","work:Geomorphology2023"],"kind":"research record","capability":"direct","locator":"https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Table 1 six Q rows","completeness":"Named entries, dates or passages only."},"limitations":["Legacy series."]},
+    {"id":"qfit","originFamily":"series:Qshells","originKeys":["series:Qshells"],"kind":"research record","capability":"direct","locator":"research/phase2/cartare-dates.json","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Calendar comparison","completeness":"Named entries, dates or passages only."},"limitations":["Different assumptions on the same assays."]},
+    {"id":"new","originFamily":"study:Offsets25","originKeys":["study:Offsets25"],"kind":"research record","capability":"direct","locator":"https://recyt.fecyt.es/index.php/CUGEO/article/download/117029/85880","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Later Holocene","collection":"Table 1","completeness":"Named entries, dates or passages only."},"limitations":["Regional pairs, not local ground truth."]},
+    {"id":"wave","originFamily":"model:Abril","originKeys":["model:Abril"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Abril2013.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Table 1, Figures 2 and 4","completeness":"Named entries, dates or passages only."},"limitations":["Two model times, not ancient measurements."]},
+    {"id":"plot","originFamily":"model:Abril","originKeys":["model:Abril"],"kind":"research record","capability":"direct","locator":"research/phase2/cartare-wave.json","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Figure 4 lower panel","completeness":"Named entries, dates or passages only."},"limitations":["Not solver output."]},
+    {"id":"box","originFamily":"geometry:AOI","originKeys":["geometry:AOI"],"kind":"research record","capability":"direct","locator":"spatial/atlantis-aoi-features.geojson","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Algaida polygon","completeness":"Named entries, dates or passages only."},"limitations":["Analyst envelope."]},
+    {"id":"map","originFamily":"study:algaida23","originKeys":["study:algaida23"],"kind":"research record","capability":"direct","locator":"research/phase2/cartare-map.json","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Bounds and coordinates","completeness":"Named entries, dates or passages only."},"limitations":["Unknown original horizontal datum."]},
+    {"id":"terrain","originFamily":"grid:MDT05","originKeys":["grid:MDT05"],"kind":"research record","capability":"direct","locator":"https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(201500,209500)&SUBSET=y(4078500,4089500)&FORMAT=image/tiff","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Modern","collection":"IGN MDT05 5 m","completeness":"Named entries, dates or passages only."},"limitations":["Integer modern heights only."]},
+    {"id":"poem","originFamily":"author:Avienius","originKeys":["author:Avienius"],"kind":"research record","capability":"direct","locator":"https://public-pages-files-2025.frontiersin.org/articles/1379920/file/presentation_1.pdf/1379920_supplementary-materials_presentations_1_pdf/1","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Late antiquity","collection":"vv. 255–290","completeness":"Named entries, dates or passages only."},"limitations":["Late witness and emendations."]},
+    {"id":"print","originFamily":"author:Avienius","originKeys":["author:Avienius"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/hiccodexauieniic00avie/page/n105.jpg","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"1488","collection":"1488 leaf n105","completeness":"Named entries, dates or passages only."},"limitations":["Edition not independent of work."]},
+    {"id":"hyp","originFamily":"study:Cartare24","originKeys":["study:algaida23","author:Avienius"],"kind":"research record","capability":"direct","locator":"https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1379920/pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Later Holocene","collection":"§4, Figs. 8–9","completeness":"Named entries, dates or passages only."},"limitations":["Reconstruction using shared geological investigation."]},
+    {"id":"giles","originFamily":"archive:Sanlucar","originKeys":["archive:Sanlucar"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/24827/Rampas%202020%29%2022%2C%2011-41.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Giles §4","completeness":"Named entries, dates or passages only."},"limitations":["Participant recollection, not section or absolute dating."]},
+    {"id":"review","originFamily":"archive:Sanlucar","originKeys":["archive:Sanlucar"],"kind":"research record","capability":"direct","locator":"https://www.uhu.es/publicaciones/ojs/index.php/onoba/es/article/download/7670/6638/25366","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"Martín Ruiz 2023","completeness":"Named entries, dates or passages only."},"limitations":["Revisits excavated material."]},
+    {"id":"malta","originFamily":"archive:Sanlucar","originKeys":["archive:Sanlucar"],"kind":"research record","capability":"direct","locator":"https://www.um.edu.mt/media/um/docs/events/xippc2026/XIPPCCongressprogrammeandabstractsbook_FINAL_reduced.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"2026 abstract 219","completeness":"Named entries, dates or passages only."},"limitations":["Field reassessment reported, no independent date in abstract."]},
+    {"id":"loss","originFamily":"survey:Nora2015","originKeys":["survey:Nora2015"],"kind":"research record","capability":"direct","locator":"https://quaderninorensi.padovauniversitypress.it/2017/1/27","accessedAt":"2026-12-12","coverage":{"spatial":"Nora, Sardinia","temporal":"2012–15","collection":"Bonetto et al. pp. 195–197","completeness":"Named entries, dates or passages only."},"limitations":["Recent physical loss only."]},
+    {"id":"sol","originFamily":"author:Solinus","originKeys":["author:Solinus"],"kind":"research record","capability":"direct","locator":"https://www.thelatinlibrary.com/solinus1.html","accessedAt":"2026-12-12","coverage":{"spatial":"Nora, Sardinia","temporal":"Roman","collection":"4.1","completeness":"Named entries, dates or passages only."},"limitations":["Founding legend, not a local event."]},
+    {"id":"rsl","originFamily":"study:NoraRSL","originKeys":["study:NoraRSL"],"kind":"research record","capability":"direct","locator":"https://www.research.unipd.it/handle/11577/3627219","accessedAt":"2026-12-12","coverage":{"spatial":"Nora, Sardinia","temporal":"Later Holocene","collection":"Padua authors’ abstract","completeness":"Named entries, dates or passages only."},"limitations":["Original series not verified."]},
+    {"id":"H","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://lexundria.com/hdt/1.170/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Nora, Sardinia","temporal":"Classical","collection":"Histories 1.166, 170","completeness":"Named entries, dates or passages only."},"limitations":["Sardinia is not a named transmission."]}
+  ],
+  "claims": [
+    {
+      "id": "box",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The earlier rectangle includes every published borehole.",
+      "scope": {"spatial":"La Algaida","temporal":"2021 and earlier","population":"A1 through A4","source":["map","cores","box","terrain"]},
+      "evidence": [
+        {"sourceId":"map","locator":"references","note":"A2 and A3 east.","relation":"contradicts"},
+        {"sourceId":"cores","locator":"lines 226–234","note":"Coordinates.","relation":"context"},
+        {"sourceId":"box","locator":"original polygon","note":"Bounds.","relation":"context"},
+        {"sourceId":"terrain","locator":"IGN surface","note":"Context only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both central checks A1 and T5 are inside."
+      ],
+      "alternatives": [
+        "Originally only a search window."
+      ],
+      "whatWouldChange": "Revised control survey.",
+      "unsearched": [
+        "Unknown historical datum."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Never relabel the old area."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "latitude",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The printed T5 latitude agrees with the plot.",
+      "scope": {"spatial":"La Algaida","temporal":"Later Holocene","population":"Geographical anchors","source":["wave"]},
+      "evidence": [
+        {"sourceId":"wave","locator":"Table 1 and Fig. 2","note":"One-degree displacement.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "The minutes are plausible."
+      ],
+      "alternatives": [
+        "Typesetting error."
+      ],
+      "whatWouldChange": "Raw output position.",
+      "unsearched": [
+        "Model input files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare neighboring points and Coria."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "response",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The plotted peak at T5 is higher for 4000 BP than for 2200 BP.",
+      "scope": {"spatial":"La Algaida","temporal":"Later Holocene","population":"Two scenarios","source":["wave","plot"]},
+      "evidence": [
+        {"sourceId":"wave","locator":"Fig. 4","note":"Black and green traces.","relation":"supports"},
+        {"sourceId":"plot","locator":"peak","note":"Approximate height reading.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No intervening sixth-century trace."
+      ],
+      "alternatives": [
+        "Sensitivity to bathymetry."
+      ],
+      "whatWouldChange": "Source arrays or new figure.",
+      "unsearched": [
+        "Original solver."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Not damage at any building."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "legacy",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Six Q-series rows share IDs, ages and errors with the older table.",
+      "scope": {"spatial":"La Algaida","temporal":"Later Holocene","population":"Shoreline shells","source":["q16","q23","qfit"]},
+      "evidence": [
+        {"sourceId":"q16","locator":"Table 1","note":"Marine13 caption and six exact IDs.","relation":"supports"},
+        {"sourceId":"q23","locator":"Table 1","note":"Reused rows.","relation":"supports"},
+        {"sourceId":"qfit","locator":"legacy","note":"Endpoints within one calendar year.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Names and formatting vary by source."
+      ],
+      "alternatives": [
+        "Reprinting or recalculation."
+      ],
+      "whatWouldChange": "Evidence of distinct samples.",
+      "unsearched": [
+        "Laboratory sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare without a year zero."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "fit",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The tested Marine13 pair of offsets more closely approximates the published shell intervals than the tested Marine20 pair.",
+      "scope": {"spatial":"La Algaida","temporal":"Later Holocene","population":"Fourteen table rows","source":["calc","new"]},
+      "evidence": [
+        {"sourceId":"calc","locator":"fitDiagnostic","note":"Per-row favorable choice; median 1.75 versus 180 years.","relation":"supports"},
+        {"sourceId":"new","locator":"Table 1","note":"Other offsets are scenarios.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Marine04 is also close."
+      ],
+      "alternatives": [
+        "Unrecorded settings or transcription."
+      ],
+      "whatWouldChange": "Saved original calibration files.",
+      "unsearched": [
+        "No CALIB project."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Report fitted settings as exploratory."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "island",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The eastern inlet stayed open throughout the eighth through fifth centuries BCE.",
+      "scope": {"spatial":"La Algaida","temporal":"Later Holocene","population":"Outlet hypotheses","source":["cores","hyp"]},
+      "evidence": [
+        {"sourceId":"cores","locator":"A4 and §§6.2–3","note":"Facies not directly dated.","relation":"context"},
+        {"sourceId":"hyp","locator":"Figs. 7–9","note":"Insularity proposed.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Changing inlet topologies."
+      ],
+      "alternatives": [
+        "Detached, breached, joined or intermittently tidal."
+      ],
+      "whatWouldChange": "Independently dated continuous channel profiles.",
+      "unsearched": [
+        "Original A4 survey and closure dates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep wave and barrier separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Outlet hypotheses",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "same",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Cartare and the unnamed enclosed island have the same referent.",
+      "scope": {"spatial":"Lower Guadalquivir","temporal":"Ancient literary transmission","population":"Avienius and editors","source":["poem","print","hyp"]},
+      "evidence": [
+        {"sourceId":"poem","locator":"255, 283–90","note":"Name and description in separate places.","relation":"context"},
+        {"sourceId":"print","locator":"n105","note":"Uncertain river start.","relation":"context"},
+        {"sourceId":"hyp","locator":"§4","note":"Adds association.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Gadir discussion intervenes."
+      ],
+      "alternatives": [
+        "A different island or combined itinerary."
+      ],
+      "whatWouldChange": "Explicit independent equation.",
+      "unsearched": [
+        "Lost earlier source."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check variants."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Avienius and editors",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "loss",
+      "causal": {"cause":"A sixth-century BCE marine wave at La Algaida","effect":"End of a permanent urban occupation","temporalOrderEvidence":{"state":"unknown","reason":"No linked occupation and overlying event ages."},"mechanismEvidence":{"state":"not-supported","reason":"The excavator describes low-energy river flooding."},"sameEventEvidence":{"state":"unknown","reason":"The beach shell and wall damage have no demonstrated common bed."},"testableConsequence":"A sealed urban floor cut off by a dated landward marine event deposit with no continued use in that phase.","consequenceEvidence":{"state":"not-supported","reason":"Shrine use continued or resumed; no terminal urban context was established."},"alternatives":["Repeated fluvial flooding","Wind-blown cover and collapse","Damage without terminal occupation loss"]},
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "One sixth-century BCE marine wave ended an urban occupation here.",
+      "scope": {"spatial":"La Algaida","temporal":"Iron Age","population":"Excavated contexts","source":["giles","review","malta","plot"]},
+      "evidence": [
+        {"sourceId":"giles","locator":"pp. 14–15","note":"Low-energy fluvial reading.","relation":"context"},
+        {"sourceId":"review","locator":"pp. 127–8","note":"Later activity.","relation":"context"},
+        {"sourceId":"malta","locator":"219","note":"Shrine reassessment.","relation":"context"},
+        {"sourceId":"plot","locator":"T5","note":"No site measurement.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Water damage does not specify mechanism."
+      ],
+      "alternatives": [
+        "Recurring fluvial floods, shifting sand and later collapse."
+      ],
+      "whatWouldChange": "In-situ dated contact with marine signature.",
+      "unsearched": [
+        "Recent fieldwork sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require mechanism at same occupation."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Excavated contexts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "nora",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The modern documented Nora collapse is evidence for an ancient destruction transmitted to Plato.",
+      "scope": {"spatial":"Nora, Sardinia","temporal":"Later Holocene","population":"D001 bounded discovery","source":["loss","rsl","H","sol"]},
+      "evidence": [
+        {"sourceId":"loss","locator":"2012 photo versus 2015 survey","note":"Recent cliff failure.","relation":"context"},
+        {"sourceId":"rsl","locator":"summary","note":"Variable original elevations.","relation":"context"},
+        {"sourceId":"H","locator":"1.170","note":"Proposed migration.","relation":"context"},
+        {"sourceId":"sol","locator":"4.1","note":"Later founder.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Ancient physical remains, modern documented loss."
+      ],
+      "alternatives": [
+        "Gradual shore change and modern storms."
+      ],
+      "whatWouldChange": "Sealed ancient horizon with an early Greek narrative.",
+      "unsearched": [
+        "Underlying age models and missing archives."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate contact, place, event and transmission."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "D001 bounded discovery",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "La Algaida is independently identified as the site behind Plato’s lost city.",
+      "scope": {"spatial":"La Algaida","temporal":"Later Holocene","population":"Geography, archaeology and transmission","source":["cores","giles","poem"]},
+      "evidence": [
+        {"sourceId":"cores","locator":"6.3","note":"Barrier sequence.","relation":"context"},
+        {"sourceId":"giles","locator":"§4","note":"Shrine.","relation":"context"},
+        {"sourceId":"poem","locator":"255–290","note":"Late geographical comparison.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No secure shared event and identity."
+      ],
+      "alternatives": [
+        "Regional substrate, another centre or literary construction."
+      ],
+      "whatWouldChange": "Pre-dialogue linked record, settlement and dated loss.",
+      "unsearched": [
+        "Unpublished field records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate early finds with urban destruction."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Geography, archaeology and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "same-loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "First occupation",
+    "Inlet closure",
+    "Original model runs",
+    "Early event source"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

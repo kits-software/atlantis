@@ -1,0 +1,548 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "sybaris",
+  "question": "Do the watery end of Sybaris, Iapygian voyages or Persian waterways explain a historical source of Atlantis?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"hdt","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://lexundria.com/hdt/5.45/mcly","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"5.44–45, 6.21","completeness":"Named entries, dates or passages only."},"limitations":["Competing local accounts."]},
+    {"id":"hist","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/134","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"Books 1, 2, 3, 6–7","completeness":"Named entries, dates or passages only."},"limitations":["Same author; reported stories."]},
+    {"id":"strabo","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6A%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"6.1.12–13","completeness":"Named entries, dates or passages only."},"limitations":["Late; unnamed authority for flooding."]},
+    {"id":"other","originFamily":"author:Strabo","originKeys":["author:Strabo","author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6C%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"6.3.6","completeness":"Named entries, dates or passages only."},"limitations":["Credits Herodotus, divergent retelling."]},
+    {"id":"thuc","originFamily":"author:Thucydides","originKeys":["author:Thucydides"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/52","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"1.143, 4.109, 5.99, 7.33–35, 57, 84–87","completeness":"Named entries, dates or passages only."},"limitations":["Textual witness, no record of storytellers."]},
+    {"id":"eur","originFamily":"author:Euripides","originKeys":["author:Euripides"],"kind":"research record","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0006.tlg011.perseus-grc2%3A98-229/","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"Trojan Women 228","completeness":"Named entries, dates or passages only."},"limitations":["Drama, not hydrometry."]},
+    {"id":"laws","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/484","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"677–682 and 698–699","completeness":"Named entries, dates or passages only."},"limitations":["Same author as target."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"22–25","completeness":"Named entries, dates or passages only."},"limitations":["Target, not independent."]},
+    {"id":"crit","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/553","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"108–109, 113–118","completeness":"Named entries, dates or passages only."},"limitations":["Same author."]},
+    {"id":"iso","originFamily":"author:Isocrates","originKeys":["author:Isocrates"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/75","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"89–90, 132","completeness":"Named entries, dates or passages only."},"limitations":["Public rhetoric."]},
+    {"id":"lys","originFamily":"author:Funeral","originKeys":["author:Funeral"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/463","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"29–32","completeness":"Named entries, dates or passages only."},"limitations":["Disputed authorship."]},
+    {"id":"aes","originFamily":"author:Aeschines","originKeys":["author:Aeschines"],"kind":"research record","capability":"direct","locator":"https://plato-scroll.netlify.app/s/aeschines-speeches/","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"3.132","completeness":"Named entries, dates or passages only."},"limitations":["Late control."]},
+    {"id":"oath","originFamily":"object:Olympia","originKeys":["object:Olympia"],"kind":"research record","capability":"direct","locator":"https://www.arcait.it/en/lista-documenti/sibari-sibariti-serdaioi-treaty-550-500-c/","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"Olympia B 4750","completeness":"Named entries, dates or passages only."},"limitations":["Dating alternatives."]},
+    {"id":"ig","originFamily":"object:IG67","originKeys":["object:IG67"],"kind":"research record","capability":"direct","locator":"https://telota.bbaw.de/ig/digitale-edition/inschrift/IG%20I%C2%B3%2067","accessedAt":"2026-12-13","coverage":{"spatial":"Athens","temporal":"Greek literary tradition","collection":"Heading 2–3","completeness":"Named entries, dates or passages only."},"limitations":["Modern supplements."]},
+    {"id":"igxml","originFamily":"object:IG67","originKeys":["object:IG67"],"kind":"research record","capability":"direct","locator":"https://telota.bbaw.de/ig/api/xml/IG%20I%C2%B3%2067","accessedAt":"2026-12-13","coverage":{"spatial":"Athens","temporal":"Greek literary tradition","collection":"EpiDoc Greek lines","completeness":"Named entries, dates or passages only."},"limitations":["Same edition, with brackets."]},
+    {"id":"review","originFamily":"study:Tamiolaki","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://ims.forth.gr/en/download?url=%2Fuploads%2Fpubs%2Fherodotus_and_cretan_neutrality.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","collection":"pp. 80, 87 n. 59","completeness":"Named entries, dates or passages only."},"limitations":["Interpretation, not another expedition."]},
+    {"id":"canal","originFamily":"survey:Athos","originKeys":["survey:Athos"],"kind":"research record","capability":"direct","locator":"https://www.gein.noa.gr/services/vassilis/elsevier.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Athos","temporal":"1990s survey","collection":"pp. 39–42","completeness":"Named entries, dates or passages only."},"limitations":["Inferred seismic profile."]},
+    {"id":"summary","originFamily":"survey:Athos","originKeys":["survey:Athos"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/journals/annual-of-the-british-school-at-athens/article/abs/canal-of-xerxes-summary-of-investigations-19912001/35C2DDE7525BB541A8C97C8A6AAA8CC8","accessedAt":"2026-12-13","coverage":{"spatial":"Athos","temporal":"1991–2001","collection":"2003 abstract","completeness":"Named entries, dates or passages only."},"limitations":["Overlapping field studies."]},
+    {"id":"dz","originFamily":"object:Chalouf","originKeys":["object:Chalouf"],"kind":"research record","capability":"direct","locator":"https://collections.louvre.fr/en/ark%3A/53355/cl010147248","accessedAt":"2026-12-13","coverage":{"spatial":"Egypt","temporal":"Darius I","collection":"AO 2251","completeness":"Named entries, dates or passages only."},"limitations":["Royal self-report, not traffic counts."]},
+    {"id":"p3","originFamily":"trench:Plateia","originKeys":["trench:Plateia"],"kind":"research record","capability":"direct","locator":"https://acma-digitale.it/pub/index.php/QuACMA/article/download/37/34","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"pp. 30, 35–39","completeness":"Named entries, dates or passages only."},"limitations":["Local collapse and reworking."]},
+    {"id":"pots","originFamily":"study:Legacy","originKeys":["study:Legacy"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/journals/rm/article/download/4983/9387","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"pp. 133, 136–137, 152–153","completeness":"Named entries, dates or passages only."},"limitations":["Legacy material, not proof of continuity."]},
+    {"id":"cb","originFamily":"survey:CB","originKeys":["survey:CB"],"kind":"research record","capability":"direct","locator":"https://www.researchgate.net/publication/43902870_Sybaris-Thuri-Copia_trilogy_three_delta_coastal_sites_become_land-locked","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"§4, figs. 3–5","completeness":"Named entries, dates or passages only."},"limitations":["Two cores; only CB1 has the early marker."]},
+    {"id":"cbnew","originFamily":"survey:CB","originKeys":["survey:CB"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/ItalyWest/CalabriaSubsidence-Stanley2012.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"Fig. 2 and p. 195","completeness":"Named entries, dates or passages only."},"limitations":["Same cores."]},
+    {"id":"coarse","originFamily":"section:Bellotti","originKeys":["section:Bellotti"],"kind":"research record","capability":"direct","locator":"https://anticabibliotecacoriglianorossano.it/wp-content/uploads/2022/10/Ferrari-Kevin-La-Piana-di-Sibari-Cosenza.-Reciproche-influenze-tra-variazioni-morfologiche-e-popolamento.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"pp. 77–78 fig. 3","completeness":"Named entries, dates or passages only."},"limitations":["Different exposure, age uncertain."]},
+    {"id":"lyon","originFamily":"lab:Lyon","originKeys":["lab:Lyon"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD3AA34D9F73F893912545B5AE2C7EE/S003382220000237Xa.pdf/div-class-title-lyon-natural-radiocarbon-measurements-vi-div.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"pp. 60, 67–68","completeness":"Named entries, dates or passages only."},"limitations":["Age of objects, not flood."]},
+    {"id":"rate","originFamily":"study:Ferranti","originKeys":["lab:Lyon","field:GM"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/9519580/Punishment_for_the_Sinner_Holocene_episodic_subsidence_and_steady_tectonic_motion_at_ancient_Sybaris_Calabria_southern_Italy","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"Table 2, §5.2","completeness":"Named entries, dates or passages only."},"limitations":["Text extraction, no independent lab submission."]},
+    {"id":"bh","originFamily":"study:Cucci","originKeys":["field:GM"],"kind":"research record","capability":"direct","locator":"https://www.annalsofgeophysics.eu/index.php/annals/article/download/3251/3296","accessedAt":"2026-12-13","coverage":{"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","collection":"Fig. 7 and Table I","completeness":"Named entries, dates or passages only."},"limitations":["Earlier field sampling reused."]},
+    {"id":"intcal","originFamily":"curve:IntCal","originKeys":["curve:IntCal"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/intcal20.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Global","temporal":"Holocene","collection":"IntCal20","completeness":"Named entries, dates or passages only."},"limitations":["Terrestrial carbon only."]}
+  ],
+  "claims": [
+    {
+      "id": "capture",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Herodotus reports capture, survivors and the dry Crathis.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Fifth-century text","population":"Herodotus passages","source":["hdt"]},
+      "evidence": [
+        {"sourceId":"hdt","locator":"5.44–45, 6.21","note":"Accounts of help and loss.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Outside help disputed."
+      ],
+      "alternatives": [
+        "Sanctuary a retrospective claim."
+      ],
+      "whatWouldChange": "Revised edition.",
+      "unsearched": [
+        "Original local accounts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish mourning for Miletus."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "label",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 2025 n. 39 dry Crathis quotation belongs to 5.45.1, not 6.45.1.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Greek literary tradition","population":"Greek locators","source":["pots","hdt","hist"]},
+      "evidence": [
+        {"sourceId":"pots","locator":"p. 133 n. 39","note":"Printed reference.","relation":"supports"},
+        {"sourceId":"hdt","locator":"5.45.1","note":"Dry Crathis.","relation":"supports"},
+        {"sourceId":"hist","locator":"6.45.1","note":"Macedonia.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Quotation is recognizable."
+      ],
+      "alternatives": [
+        "Reference typo."
+      ],
+      "whatWouldChange": "Alternative numbering in cited edition.",
+      "unsearched": [
+        "Author corrigenda."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read both passages."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "flood",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A deliberate diversion was already a story before Plato.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Greek literary tradition","population":"Antecedents of Strabo","source":["hdt","strabo"]},
+      "evidence": [
+        {"sourceId":"hdt","locator":"5.45.1","note":"Dry reach only.","relation":"context"},
+        {"sourceId":"strabo","locator":"6.1.13","note":"Water after capture.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Attribution to Antiochus does not cover the clause."
+      ],
+      "alternatives": [
+        "Later elaboration."
+      ],
+      "whatWouldChange": "Secure earlier statement of agency.",
+      "unsearched": [
+        "Lost histories."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare explicit diversion in Herodotus 2.99."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Antecedents of Strabo",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "trench",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "P3 records burned roof collapse and mud reworking as an interpretation.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Late sixth century BCE","population":"P3 units","source":["p3"]},
+      "evidence": [
+        {"sourceId":"p3","locator":"pp. 35–39","note":"Roof and silty contexts.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Roman reworking and uncertain mechanism."
+      ],
+      "alternatives": [
+        "Repeated overbank flooding."
+      ],
+      "whatWouldChange": "Undisturbed fill profiles.",
+      "unsearched": [
+        "Full finds catalogue."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate installation and collapse."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "miss",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The authors report no coarse channel deposit immediately above the CB1 human horizons.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Archaic through Roman period","population":"Published CB1 record","source":["cb","cbnew","coarse"]},
+      "evidence": [
+        {"sourceId":"cb","locator":"§4","note":"Specific absence.","relation":"fails-to-find"},
+        {"sourceId":"cbnew","locator":"p. 195","note":"CB2 no early marker.","relation":"context"},
+        {"sourceId":"coarse","locator":"Fig. 3","note":"Different exposure.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Coarse deposits elsewhere."
+      ],
+      "alternatives": [
+        "Transport bypass or fine-grained inundation."
+      ],
+      "whatWouldChange": "Profile showing coarse contact.",
+      "unsearched": [
+        "Original core sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Coarse material detected deeper in CB1."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Coarse channel bed if a sediment-bearing channel crossed the exact section and deposited there.",
+        "expectationBasis": "Local river gravels, but unknown hydraulics.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different course",
+          "Scour",
+          "Fine overbank sediment"
+        ],
+        "attempts": [
+          {
+            "sourceId": "cb",
+            "date": "2026-12-13",
+            "operation": "Check the explicit facies test in section 4",
+            "coverage": "Published profile summary.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "CB2 cannot replicate the early level."
+          }
+        ],
+        "contrast": {
+          "target": "A diversion elsewhere in the complex",
+          "rival": "Ordinary inundation",
+          "ifTarget": "Sediment may bypass CB1.",
+          "ifRival": "Ordinary flooding can deposit fines.",
+          "opportunity": "A single relevant bore.",
+          "basis": "Either can miss this point.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "wood",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Lyon Ly-879 and Ferranti 29 match by locality, material, age and uncertainty; 2670 is assumed.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Published 1976 and 2011","population":"Two legacy assays","source":["lyon","rate"]},
+      "evidence": [
+        {"sourceId":"lyon","locator":"pp. 67–68","note":"Trunk and shells.","relation":"supports"},
+        {"sourceId":"rate","locator":"Table 2","note":"Two adjustments.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No custody concordance."
+      ],
+      "alternatives": [
+        "Matching samples reported indirectly."
+      ],
+      "whatWouldChange": "Original laboratory sheet.",
+      "unsearched": [
+        "1975 field log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Shell Ly-878 matches row 24."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "arithmetic",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Eight rows fit the simple rate quotient within rounding, except 29 in the retrieved text.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Greek literary tradition","population":"Table 2 rows 22–30","source":["rate"]},
+      "evidence": [
+        {"sourceId":"rate","locator":"p. 62","note":"Net displacement and model years.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Typeset original not verified."
+      ],
+      "alternatives": [
+        "Extraction or undocumented adjustment."
+      ],
+      "whatWouldChange": "Original computation.",
+      "unsearched": [
+        "Typeset table."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test all nine rows with rounding."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "date",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The material ages independently date the flood to 510 BCE.",
+      "scope": {"spatial":"Sybaris and Thurii","temporal":"Archaic","population":"Wood and charcoal","source":["lyon","bh","rate","intcal"]},
+      "evidence": [
+        {"sourceId":"lyon","locator":"Ly-879","note":"Wood.","relation":"context"},
+        {"sourceId":"bh","locator":"Fig. 7","note":"Basal soil.","relation":"context"},
+        {"sourceId":"rate","locator":"Table 2","note":"Historical prior.","relation":"context"},
+        {"sourceId":"intcal","locator":"IntCal20","note":"Carbon sensitivity.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Broad dates, no sealing flood sample."
+      ],
+      "alternatives": [
+        "Younger burial or inherited carbon."
+      ],
+      "whatWouldChange": "Secure flood sandwich.",
+      "unsearched": [
+        "Contact samples."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not apply terrestrial model to cockle."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Wood and charcoal",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "islands",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "Herodotus contrasts mainlanders and islanders only at 7.170.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","population":"Two demonyms","source":["review","hist"]},
+      "evidence": [
+        {"sourceId":"review","locator":"n. 59","note":"Exclusive claim.","relation":"supports"},
+        {"sourceId":"hist","locator":"6.49.1","note":"Both explicit about tribute.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "Only 7.170 here changes the people themselves."
+      ],
+      "alternatives": [
+        "A narrower reading confines the claim to transformation."
+      ],
+      "whatWouldChange": "Alternate reading or scope.",
+      "unsearched": [
+        "Other editions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Treat 7.22 as adjectival."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "return",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 7.170 Cretan expedition leaves for hunger before ship loss prevents its return.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","population":"One foundation story","source":["hist","other"]},
+      "evidence": [
+        {"sourceId":"hist","locator":"7.170.1–2","note":"Order and change.","relation":"supports"},
+        {"sourceId":"other","locator":"6.3.6","note":"Different framing.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Strabo places straying with Minos."
+      ],
+      "alternatives": [
+        "Foundation myth."
+      ],
+      "whatWouldChange": "Earlier independent source.",
+      "unsearched": [
+        "Fragmentary traditions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["3.138 scouts return."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "contact",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Thucydides names a Messapian contingent and movement to Thurii.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"413 BCE campaign","population":"Greek itinerary","source":["thuc"]},
+      "evidence": [
+        {"sourceId":"thuc","locator":"7.33–35, 57","note":"Contingents and river muster.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Contact does not preserve speech."
+      ],
+      "alternatives": [
+        "Logistics alone."
+      ],
+      "whatWouldChange": "Better reading of participants.",
+      "unsearched": [
+        "Letters."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish Artas from Artos."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "partner",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The extant IG I³ 67 heading independently identifies Artas.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","population":"Edition lines 2–3","source":["ig","igxml"]},
+      "evidence": [
+        {"sourceId":"ig","locator":"2–3","note":"Tentative restoration.","relation":"context"},
+        {"sourceId":"igxml","locator":"Greek edition","note":"Partner supplied.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Only fragments outside brackets."
+      ],
+      "alternatives": [
+        "Other contracting party."
+      ],
+      "whatWouldChange": "Joining fragments or a new reading.",
+      "unsearched": [
+        "Stone autopsy."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Olympia B 4750 actually names parties."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Edition lines 2–3",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "canal",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The programme reports a buried cut at Athos and the team favors a water passage.",
+      "scope": {"spatial":"Athos","temporal":"Survey to 2001","population":"Same research programme","source":["canal","summary"]},
+      "evidence": [
+        {"sourceId":"canal","locator":"p. 42","note":"Upper width about 30 m.","relation":"supports"},
+        {"sourceId":"summary","locator":"Abstract","note":"Southern survey, inferred depth.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Uncertain ends and bottom."
+      ],
+      "alternatives": [
+        "Local or partial excavation."
+      ],
+      "whatWouldChange": "Continuous surveyed section.",
+      "unsearched": [
+        "Raw profiles."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare probably modern depression 96-17."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "capacity",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Darius monument and seismic profiles verify Herodotus’s two-trireme capacity for both canals.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Persian period","population":"Two projects","source":["hist","dz","canal"]},
+      "evidence": [
+        {"sourceId":"hist","locator":"2.158, 7.24","note":"Two capacity descriptions.","relation":"context"},
+        {"sourceId":"dz","locator":"AO 2251","note":"Passage, not width.","relation":"context"},
+        {"sourceId":"canal","locator":"p. 42","note":"Top width.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Capacity depends on waterline, not surface cut."
+      ],
+      "alternatives": [
+        "Conventional expression."
+      ],
+      "whatWouldChange": "Cross-sections at working water level.",
+      "unsearched": [
+        "Vessel tolerances."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Critias 115e refers to an interior passage."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two projects",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "knowledge",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Laws 699a places Athos, bridge, fleet and fear of isolation in one Persian context.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","population":"Named passage","source":["laws"]},
+      "evidence": [
+        {"sourceId":"laws","locator":"698e–699c","note":"Direct authorial comparison.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Expectation differs from actual isolation."
+      ],
+      "alternatives": [
+        "Civic rhetoric."
+      ],
+      "whatWouldChange": "Revised textual reading.",
+      "unsearched": [
+        "Author drafts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare Timaeus 25c and avoid doubling Plato."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "formula",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Four texts in the panel put the two names four positions apart in engineering descriptions.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","population":"255 editions","source":["iso","lys","aes","laws","hist"]},
+      "evidence": [
+        {"sourceId":"iso","locator":"89","note":"Name pair.","relation":"supports"},
+        {"sourceId":"lys","locator":"29","note":"Name pair.","relation":"supports"},
+        {"sourceId":"aes","locator":"132","note":"Late parallel.","relation":"supports"},
+        {"sourceId":"laws","locator":"699a","note":"Same pair.","relation":"supports"},
+        {"sourceId":"hist","locator":"6.95.2","note":"Route avoidance.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Common verbal convention; late control."
+      ],
+      "alternatives": [
+        "Shared rhetorical formula."
+      ],
+      "whatWouldChange": "Other spellings or variants.",
+      "unsearched": [
+        "Unedited texts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Hdt 7.37 gives projects without both names."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "copy",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Plato adapted the specific Athos loss and canal account for Atlantis.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Greek literary tradition","population":"Sequence and agents","source":["laws","tim","crit","hist"]},
+      "evidence": [
+        {"sourceId":"laws","locator":"699a","note":"Knows Persian story.","relation":"context"},
+        {"sourceId":"tim","locator":"25b–d","note":"Political and loss sequence.","relation":"context"},
+        {"sourceId":"crit","locator":"115c–e","note":"Openings.","relation":"context"},
+        {"sourceId":"hist","locator":"6.44, 7.22–24, 7.122","note":"Loss followed by access.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Opposite effect on access, different chronology and participants."
+      ],
+      "alternatives": [
+        "Shared political vocabulary."
+      ],
+      "whatWouldChange": "Specific borrowing or authorial explanation.",
+      "unsearched": [
+        "Draft or earlier source."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep expected and actual isolation apart."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Sequence and agents",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Sybaris or the Athos crossing independently identifies the lost polity behind the account.",
+      "scope": {"spatial":"Aegean and central Mediterranean","temporal":"Archaic through Roman period","population":"Complete identity chain","source":["oath","p3","thuc","eur","tim"]},
+      "evidence": [
+        {"sourceId":"oath","locator":"B 4750","note":"Named polity.","relation":"context"},
+        {"sourceId":"p3","locator":"pp. 35–39","note":"Local fire.","relation":"context"},
+        {"sourceId":"thuc","locator":"7.33–35","note":"Later voyage.","relation":"context"},
+        {"sourceId":"eur","locator":"228","note":"Literary setting.","relation":"context"},
+        {"sourceId":"tim","locator":"25","note":"Target.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No matched society, persistent obstruction or route for this catastrophe."
+      ],
+      "alternatives": [
+        "Unrelated historical experiences and political construction."
+      ],
+      "whatWouldChange": "Earlier western account and dated physical loss.",
+      "unsearched": [
+        "Named transmission."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test aftermath reversal."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Complete identity chain",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "1975 register",
+    "Earlier flood narrative",
+    "Canal sailing width",
+    "Direct borrowing"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

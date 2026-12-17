@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Motya and the Sebou: water and sediment controls</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="motya">
+      <name>Motya · San Pantaleo</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.869800%2C12.470100">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public island reference, not a berth.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.47010000,37.86980000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST0">
+      <name>Marsala ST0</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.905167%2C12.456167">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 70 cm water, 50 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.45616667,37.90516667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST1">
+      <name>Marsala ST1</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.893667%2C12.457167">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 130 cm water, 59 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.45716667,37.89366667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST2">
+      <name>Marsala ST2</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.886000%2C12.460667">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 100 cm water, 77 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.46066667,37.88600000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST3">
+      <name>Marsala ST3</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.890000%2C12.447333">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 100 cm water, 57 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.44733333,37.89000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST6">
+      <name>Marsala ST6</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.852000%2C12.474500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 130 cm water, 56 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.47450000,37.85200000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST7">
+      <name>Marsala ST7</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.894500%2C12.466167">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 22 cm water, 73 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.46616667,37.89450000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST8">
+      <name>Marsala ST8</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.880167%2C12.482333">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 50 cm water, 42 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.48233333,37.88016667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST9">
+      <name>Marsala ST9</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.857500%2C12.474833">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 50 cm water, 45 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.47483333,37.85750000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST10">
+      <name>Marsala ST10</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.849333%2C12.452000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 17 cm water, 57 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.45200000,37.84933333,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST11">
+      <name>Marsala ST11</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.871000%2C12.451500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 50 cm water, 35 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.45150000,37.87100000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST12">
+      <name>Marsala ST12</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.878333%2C12.464167">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 40 cm water, 67 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.46416667,37.87833333,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ST13">
+      <name>Marsala ST13</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.868167%2C12.473667">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: 50 cm water, 59 cm recovery; decimal minutes, datum assumed.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>12.47366667,37.86816667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="thamusida">
+      <name>Thamusida</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.335249%2C-6.490348">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public town reference; not the opposite-bank section.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.49034800,34.33524900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="banasa">
+      <name>Banasa</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.601900%2C-6.115400">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public town reference, not an individual workshop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11540000,34.60190000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="THAM">
+      <name>Gharb · THAM</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.345194%2C-6.501463">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Opposite-bank section THA / THAM.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.50146300,34.34519400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PS3">
+      <name>Gharb · PS3</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.322580%2C-6.438791">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Published pair; map fits PS3, direction in prose disagrees.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.43879100,34.32258000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="BAN">
+      <name>Gharb · BAN</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.602992%2C-6.113055">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Riverside BAN-BS, not the southern quarter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11305500,34.60299200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PB1">
+      <name>Gharb · PB1</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.470674%2C-6.279924">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Approximate figure 8 PB1 symbol only, not a surveyed PB1b location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.27992400,34.47067400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PB2">
+      <name>Gharb · PB2</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.407347%2C-6.263593">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: PB2 comparison.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.26359300,34.40734700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="SJH">
+      <name>Gharb · SJH</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.470995%2C-5.920361">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: SJH comparison.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.92036100,34.47099500,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="OM">
+      <name>Gharb · OM</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.509139%2C-5.896445">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Oued el Mayit comparison.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.89644500,34.50913900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="PS1a">
+      <name>Gharb · PS1a</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.500220%2C-6.071945">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: PS1a coordinate versus grouped PS1A / PS1B symbol.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.07194500,34.50022000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="BANQS">
+      <name>Gharb · BANQS</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.600047%2C-6.117196">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Southern district core; not a find location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11719600,34.60004700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="scene">
+      <name>Stagnone · Sentinel-2 analysis window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.865208,12.461397,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/motya/lagoon.png<br/>Image source: 32SQH-20240125-20240130-20240822<br/>Image caption: 2024 modern classification check only.<br/>Observation: Same raster bounds on all three dates. 20 m scene classes are not bathymetry.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              12.41363180,37.81588824,0
+              12.50435632,37.81322095,0
+              12.50916238,37.91451804,0
+              12.41831403,37.91719502,0
+              12.41363180,37.81588824,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

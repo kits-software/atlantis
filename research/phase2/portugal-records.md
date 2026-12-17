@@ -1,0 +1,25 @@
+# Two other ways a route can disappear from the record
+
+These checks test **documentary access and political exclusion**, not additional geographic identifications. [Portuguese geography](portugal.md) · [Banasa inventory](banasa.md)
+
+## A closed archive is not an empty layer
+
+The three Frantiq entries below locate the campaign reports at MSH Mondes in Nanterre. Each holdings row marked access reserved and no loan. No scan of the unit records was presented. [Consultation and reproduction](https://www.mshmondes.cnrs.fr/accompagnement/archives/conditions-acces/) are separate; catalogue status alone is not proof of a specific legal embargo. No contact made.
+
+| Campaign | Record | Physical reference |
+|---|---|---|
+| 1997 | [13239](https://catalogue.frantiq.fr/cgi-bin/koha/opac-detail.pl?biblionumber=13239), barcode 500005213 | MAE/1998-4.405, MAFE153. Seven pages and 31 plates in the catalogue; [inventory](https://archives.mshmondes.cnrs.fr/index.php/europe-maghreb-sous-commission-4-3) gives 52 pages. Do not reconcile without the volume. |
+| 1998 | [13434](https://catalogue.frantiq.fr/cgi-bin/koha/opac-detail.pl?biblionumber=13434), barcode 500005408 | MAE/1999-4.405, MAFE173. [Finding aid pp. 170–171](https://archives.mae.cnrs.fr/downloads/missions-arch-ologiques-fran-aises-l-tranger.pdf#page=170): campaign 17 May–20 June and three-page planning note. |
+| 2006 | [316340](https://catalogue.frantiq.fr/cgi-bin/koha/opac-detail.pl?biblionumber=316340), barcode CEPAM500013062 | MAE/2007-4.405, [MAFE362](https://archives.mshmondes.cnrs.fr/index.php/informationobject/browse?collection=86884&page=2&repos=8233&sf_culture=fr&sort=referenceCode&sortDir=desc&topLod=0). Fascicle and plate, not the conference paper published that year. |
+
+The archive download timed out; the indexed finding aid was readable. [Kbiri Alaoui, pp. 151–152](https://auladelestrecho.uca.es/docs/AUE/Proyectos/Maarifa/2846.pdf#page=151) points back to the 2001 paper, p. 152 n. 37 for the Korba comparison. Its jewellery reference is **not** a secure cross-reference for BAN 98-287. [Moroccan legal deposit 2002-131](https://www.bnrm.ma/bnrm/images/pdf/2002/juillet-decembre/notice.pdf#page=30): 930.1/SMP, vol. 2, ISBN 9954-0-2048-9. Seek 1998 US 18/19/21/22 and the carbonized-wood sample register, then pages 152–159 of the proceedings if the lot sheets are unavailable. This is a more precise request, not independent confirmation.
+
+## Did a treaty close the Atlantic?
+
+[First Greek text, Polybius 3.22–23](https://droitromain.univ-grenoble-alpes.fr/Varia/Foedus_Cartha1.gr.html) puts a sailing restriction on Romans and allies beyond the Fair Promontory, with forced-entry exceptions. “Long ships” appears in the **explanation** at 3.23.2. The [English rendering at 3.22.5](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html#22) also places it in the quoted rule. That is a difference between the versions checked; it does not recover the precise original Latin. The old treaty does not say the sea at Gibraltar became impassable.
+
+[Second Greek text, 3.24.2–4](https://droitromain.univ-grenoble-alpes.fr/Varia/Foedus_Cartha2.gr.html) adds *Mastia Tarseion*. The summary mentions raiding and settlement; the clause also mentions trade. In the [digital Greek edition](https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml) the trading verb is split between sections 4 and 5 by quotation and numeral artifacts. Read both. The clause does not forbid every ship to pass the Pillars. [Ferrer Albelda, p. 442](https://revistas.uam.es/cupauam/article/download/1150/1110/2843#page=12) places two Iberian zones on either side of the Strait. [Moret, pp. 15–17](https://ojs.unica.it/index.php/caster/article/download/6686/6404#page=15) proposes a North African reading involving a letter correction; [Silva Reneses](https://doi.org/10.24894/978-3-7965-5417-9) proposes another African boundary. None supplies a naming inscription at the Portuguese sites.
+
+The conventional 348 BCE dating relates the undated text to [Livy 7.26–27](https://www.thelatinlibrary.com/livy/liv.7.shtml#27), who does not give the terms. [Diodorus 16.69.1](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/16D%2A.html#69) calls a treaty first and places it in Olympiad 109.1, later than [Plato’s reported death in 108.1](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/3/Plato%2A.html). A date securely before the dialogues does not follow.
+
+A different tradition deserves preservation: [*Mirabilia* 84](https://users.ntua.gr/dimour/greats/aristoteles/peri_thaumasion_akousmaton.pdf) reports visits and then a ban on sailing to an unnamed fertile island beyond the Pillars. [Diodorus 5.19–20](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html#20) says the Carthaginians prevented a Tyrrhenian colony. These differ on who was stopped and may share sources. Neither names an island submerged beneath its own mud. No invented location on the map.

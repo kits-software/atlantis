@@ -1,0 +1,31 @@
+{
+  "01": [
+    [[144,270,169,292], "A small, sharply bounded patch of vivid green, broken into squarish cells, stands out against the darker field.", "A set of small cultivated beds at different growth stages.", "The outer corners should stay put while the bright cells change in colour or swap with darker cells."]
+  ],
+  "02": [
+    [[167,154,211,211], "Short pale bars form a rough grid on the inside of the tight water bend; some lines run across the bars.", "Field divisions or drains made more conspicuous by pale, drying soil.", "At a similar water level the bars should retain their spacing even if the pale patches fade."]
+  ],
+  "03": [
+    [[236,179,298,252], "A brown lobe has a dark sinuous rim and a pale apron; its southern edge doubles back in several small hooks.", "The irregular cut edge of a worked or eroded bank.", "The hooks should be recognizable in the same positions even if the brown interior changes colour."],
+    [[43,151,232,185], "A long, narrow green strip runs almost straight across the brown parcels and appears to carry across a change in field colour.", "A retained strip of planting along a track or parcel boundary.", "The two long edges should stay parallel and aligned as the adjacent crops change."]
+  ],
+  "04": [
+    [[133,16,278,124], "A thin pale diagonal crosses otherwise dark water, almost ruler-straight, and meets a point on the right shore.", "A boat wake viewed under favourable lighting.", "A wake should not recur with both the same line and the same shore endpoint."]
+  ],
+  "05": [],
+  "06": [
+    [[205,251,245,305], "One narrow winding trace remains distinct as it leaves the green surface for the tan one, making a tight offset at the transition.", "A small drainage channel continuing across exposed mud.", "At comparable exposure the landward bend should recur; the continuation on the flat may shorten or shift."]
+  ],
+  "07": [
+    [[325,224,379,316], "Many narrow blue-green strips fit into a single tapered enclosure; their ends change length to meet its sloping edge.", "A banked group of shallow working ponds.", "The outer bank and dividers should recur while individual strips change brightness or fill level."]
+  ],
+  "08": [
+    [[137,162,178,204], "Two faint, relatively straight edges outline a wedge on the light inner margin, distinct from the broad curved dark band.", "Shallow drainage or a tongue of differently coloured sediment.", "At similar exposure a mobile sediment edge may have shifted; an exact repeat of the narrow wedge would merit another look."]
+  ],
+  "09": [
+    [[98,246,152,311], "A fan of close, parallel green and brown bands ends against an angled edge; similar rows nearby take different bearings.", "Rows of planting adapted to a bend in a hillside or parcel.", "The row bearings and angled edge should recur, but the contrast between neighbouring rows may change."]
+  ],
+  "10": [
+    [[502,89,519,111], "A nearly black oval with a conspicuously bright rim sits at the right edge among much less regular blue-grey patches.", "A small lined storage pond with a pale bank.", "The rim should recur in the same position; the darkness and apparent extent of its interior could vary."]
+  ]
+}

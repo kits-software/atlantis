@@ -1,0 +1,650 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlantis-huelva-records",
+  "question": "Can a Huelva destructive horizon, local channel record and specific transmission to the east be joined?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"osuna","originFamily":"Huelva-1998","originKeys":["Huelva:MN7/1998","Huelva:EAUH/98-5/501"],"kind":"excavators' account","capability":"direct","locator":"https://drac.cultura.gencat.cat/bitstream/handle/20.500.12368/35952/Cer%C3%A0miques%20j%C3%B2nies%20d%27%C3%A8poca%20arcaica.pdf?sequence=1&isAllowed=y","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"Osuna Ruiz, Bedia García & Domínguez Rico (2000), pp. 177–188; scan 179–190","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Firsthand summary, not unit sheets. Drawing credit and team in n.1; interpretation not a dated deposit."]},
+    {"id":"rey","originFamily":"Huelva-1998","originKeys":["Huelva:MN7/1998"],"kind":"excavator recollection","capability":"direct","locator":"https://www.huelvainformacion.es/opinion/articulos/terremoto-tsunami-Huelva-siglo-VII_0_535446794.html","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"Rey 2011; M.N.E.A.U.H.98.I, E.T. 311","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Retrospective report on the excavation; different parcel shorthand and century."]},
+    {"id":"arch","originFamily":"Huelva-1998","originKeys":["Huelva:MN7/1998"],"kind":"publication","capability":"secondary-summary","locator":"https://www.archaeopress.com/Archaeopress/download/9781803277400","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"Bermejo Meléndez et al. 2024 pp. 68, 78","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Reassessment of structures, not an independent exposure."]},
+    {"id":"cig218","originFamily":"Huelva-1998","originKeys":["Huelva:EAUH/98-5/501","Huelva:DJ7127"],"kind":"publication","capability":"authoritative-record","locator":"https://bd.iberiagraeca.net/fichas/218","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"CIG 218, Domus A/DJ07127; Osuna fig. 12","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Site-scale attribution only."]},
+    {"id":"cig12379","originFamily":"Huelva-1998","originKeys":["Huelva:EAUH/98-5/501","Huelva:DJ7127"],"kind":"publication","capability":"authoritative-record","locator":"https://bd.iberiagraeca.net/fichas/12379","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"CIG 12379, A/DJ 7127; Osuna fig. 12","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Different context heading and date; no unit crosswalk."]},
+    {"id":"cig13516","originFamily":"Huelva-1998","originKeys":["Huelva:MN7/1998","Huelva:MN7/1998/34a"],"kind":"publication","capability":"authoritative-record","locator":"https://bd.iberiagraeca.net/fichas/13516","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"CIG 13516 with caption for 34a/b and source no. 575","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Local vessel; reading conjectural. No unit assigned."]},
+    {"id":"site","originFamily":"Huelva-1998","originKeys":["Huelva:MN7/1998"],"kind":"publication","capability":"authoritative-record","locator":"https://bd.iberiagraeca.net/yacimientos/28","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"Iberia Graeca site 28 and linked contexts 57, 231, 1215","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Count entries, not distinct objects. An empty category is not an empty phase."]},
+    {"id":"ph","originFamily":"Huelva-1998","originKeys":["Huelva:MN7/1998"],"kind":"publication","capability":"authoritative-record","locator":"https://www.iaph.es/revistaph/index.php/revistaph/article/download/1142/1142","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"1998 submission","collection":"Revista PH 34 (2001), p. 137 n.25","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Submission is not proof of present custody."]},
+    {"id":"census","originFamily":"AHP-Huelva","originKeys":["AHP-Huelva:fonds-8604"],"kind":"publication","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/cultura/archivos/web_es/DetalleFonCol?id=8604","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Méndez Núñez 7–13","temporal":"1984–2001","collection":"Junta de Andalucía, Archivo Histórico Provincial, fonds 8604","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["A fonds, not a document locator."]},
+    {"id":"pendon","originFamily":"Tinto-Odiel-reused-core-series","originKeys":["Domingo-Rubio:VR-3","Domingo-Rubio:VR-17"],"kind":"accessible abstract","capability":"context","locator":"https://www.sciencedirect.com/science/article/pii/S0025322798000061","accessedAt":"2026-12-12","coverage":{"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","collection":"Pendón et al. 1998, Marine Geology 147, abstract","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Broad environmental phases, not a stratigraphic join to a city."]},
+    {"id":"lario","originFamily":"Tinto-Odiel-reused-core-series","originKeys":["Domingo-Rubio:VR-3"],"kind":"publication","capability":"authoritative-record","locator":"https://ocot.usal.es/wp-content/uploads/sites/30/2017/10/lario2002.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","collection":"Lario et al. 2002, Table 1, p. 173","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Cites Pendón for the sample; table gives a point, not a 2σ interval."]},
+    {"id":"qi","originFamily":"Tinto-Odiel-reused-core-series","originKeys":["Domingo-Rubio:VR-3"],"kind":"publication","capability":"authoritative-record","locator":"https://www.academia.edu/14133388/Correlation_between_foraminifera_and_sedimentary_environments_in_recent_estuaries_of_Southwestern_Spain_Applications_to_holocene_reconstructions","accessedAt":"2026-12-12","coverage":{"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","collection":"Ruiz et al. 2005, Quaternary International 140–141, Table 6, p. 35","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Core C and VR-3 row; reference column is not an acquisition certificate."]},
+    {"id":"morales","originFamily":"Tinto-Odiel-reused-core-series","originKeys":["Domingo-Rubio:VR-3","Domingo-Rubio:VR-17"],"kind":"publication","capability":"authoritative-record","locator":"https://www.academia.edu/51526917/Sedimentary_record_of_recent_tsunamis_in_the_Huelva_Estuary_southwestern_Spain_","accessedAt":"2026-12-12","coverage":{"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","collection":"Morales et al. 2008, Table 1 and fig. 7C","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Table cites Pendón. HEL-6 facies not tied to E.T. 311."]},
+    {"id":"geom","originFamily":"Tinto-Odiel-reused-core-series","originKeys":["Domingo-Rubio:VR-3","Domingo-Rubio:VR-17"],"kind":"publication","capability":"authoritative-record","locator":"https://ariasmontano.uhu.es/rest/api/core/bitstreams/ad745cb0-cc8c-45df-b353-a00523153a9e/content","accessedAt":"2026-12-12","coverage":{"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","collection":"Ruiz et al. 2013, Geomorphology 203, Table 1, PDF pp. 33–34","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Recalibration of Pendón rows; quoted uncertainties as printed."]},
+    {"id":"basal","originFamily":"Tinto-Odiel-reused-core-series","originKeys":["Domingo-Rubio:VR-3","Domingo-Rubio:VR-17","UBAR:404","UBAR:405"],"kind":"publication","capability":"authoritative-record","locator":"https://www.researchgate.net/publication/236961713_Geological_evidence_of_pre-historical_and_historical_tsunamis_in_a_tidal_channel_of_Southwestern_Spain","accessedAt":"2026-12-12","coverage":{"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","collection":"González-Regalado et al., §4.3 and Table 2, p. 108","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Table rows A/B mapped via prose, not certified aliases. Shared core codes cap independence without asserting sample identity."]},
+    {"id":"hera","originFamily":"Samos-DAI-E158","originKeys":["Samos:E158","Heraion:91-325"],"kind":"excavation catalogue","capability":"direct","locator":"https://publications.dainst.org/books/dai/catalog/view/2085/2748/4944","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"Brize in Samos 28, IV.7, pl. 68.4–5; PDF pp. 95–96","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Excavated comb, stylistic attribution, no identified Huelva workshop."]},
+    {"id":"bronze","originFamily":"Samos-DAI-B2518","originKeys":["Samos:B2518"],"kind":"excavation catalogue","capability":"direct","locator":"https://publications.dainst.org/books/dai/catalog/view/2085/2748/4944","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Archaic period, seventh–sixth centuries BCE","collection":"Samos 28, I.22, pl. 18.1, PDF p. 54","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["A mythical subject is not a named western locality."]},
+    {"id":"ig","originFamily":"Samos-IG577","originKeys":["IG:XII.6.2.577"],"kind":"epigraphic edition","capability":"direct","locator":"https://epigraphy.packhum.org/text/344351","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"c. 580–570 BCE per PHI","collection":"IG XII.6.2.577, lines 1–19","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Damaged text and restorations. Perinthians are not the crew of Kolaios."]},
+    {"id":"strabo","originFamily":"Strabo-quoted-poetry","originKeys":["Strabo:3.2"],"kind":"translation","capability":"context","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3B*.html","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Archaic verse quoted later","collection":"Strabo 3.2.11, 14","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["Late preservation of earlier passages; no claim about place of performance."]},
+    {"id":"hd1","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/1.163/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Fifth-century BCE narrative of earlier events","collection":"Herodotus 1.163; Greek verified in Perseus grc2","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["One literary family. Greek and translation are not independent testimony."]},
+    {"id":"hd4","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/4.152/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Fifth-century BCE narrative of earlier events","collection":"Herodotus 4.152; Greek verified in Perseus grc2","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["One literary family. Greek and translation are not independent testimony."]},
+    {"id":"hd2","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/2.178/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Fifth-century BCE narrative of earlier events","collection":"Herodotus 2.178; Greek verified in Perseus grc2","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["One literary family. Greek and translation are not independent testimony."]},
+    {"id":"hdg","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/2.182/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Fifth-century BCE narrative of earlier events","collection":"Herodotus 2.182; Greek verified in Perseus grc2","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["One literary family. Greek and translation are not independent testimony."]},
+    {"id":"oracle","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/2.55/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and Tartessos","temporal":"Fifth-century BCE narrative of earlier events","collection":"Herodotus 2.54–55; Greek verified in Perseus grc2","completeness":"Cited portion only; no inference to unpublished records."},"limitations":["One literary family. Greek and translation are not independent testimony."]}
+  ],
+  "claims": [
+    {
+      "id": "phase-sequence",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1998 team published separate descriptions of Phase I damage, Phase II inundation and storage, and later rebuilding.",
+      "scope": {"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","population":"One published excavation","source":["osuna","rey","arch"]},
+      "evidence": [
+        {
+          "sourceId": "osuna",
+          "locator": "pp. 177–181, figs. 1–7",
+          "note": "End-I damage and marine remains, then a different discussion of sorted shellfish in Phase II vessels.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "rey",
+          "locator": "M.N.E.A.U.H.98.I, E.T. 311",
+          "note": "Recollection dates a suggested event to a different century.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "arch",
+          "locator": "pp. 68, 78",
+          "note": "Reported displacement limited to a structural unit.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Phase divisions and synchronicity of the deposits are interpretations."
+      ],
+      "alternatives": [
+        "Local damage followed by inundation unrelated to collapse."
+      ],
+      "whatWouldChange": "Numbered sections revising the stated relative order.",
+      "unsearched": [
+        "The graphic appendix and field matrix."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Fig. 2 is a museum reconstruction; fig. 1 precedes removal."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "published-contact",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The chapter check did not locate an explicit E.T. 311 to marine bed to terminal pottery unit correlation.",
+      "scope": {"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","population":"Printed chapter only","source":["osuna","rey"]},
+      "evidence": [
+        {
+          "sourceId": "osuna",
+          "locator": "pp. 177–188, especially 179–181, 183–186",
+          "note": "The proposed mechanism is explicit but the numbered three-way join was not recovered.",
+          "relation": "fails-to-find"
+        },
+        {
+          "sourceId": "rey",
+          "locator": "wall name and figure captions",
+          "note": "An explicit label for the wall exists outside the chapter.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Marine remains and damage are discussed together on p. 179."
+      ],
+      "alternatives": [
+        "The underlying file could include the association."
+      ],
+      "whatWouldChange": "A printed label or keyed cross-reference connecting all three elements.",
+      "unsearched": [
+        "Underlying excavation archive."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Recovered Phase I and III figure labels; fig. 6 numbers denote functions, not ET units."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Explicit identifiers linking the three units.",
+        "expectationBasis": "An explicit published correlation would require text, figure or table keys.",
+        "preservation": "expected",
+        "detectability": "moderate",
+        "coverage": "complete",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Summary selection",
+          "Missing labels or aliases",
+          "Unpublished metadata"
+        ],
+        "contrast": {
+          "target": "The article prints the numbered link.",
+          "rival": "The article only summarizes the proposed sequence.",
+          "ifTarget": "Find matching labels or an explicit key.",
+          "ifRival": "Only narrative / phase labels.",
+          "opportunity": "All twelve pages and figures were visually reviewed.",
+          "basis": "Phase and function labels elsewhere are legible.",
+          "traceMoreLikelyUnder": "target"
+        },
+        "attempts": [
+          {
+            "sourceId": "osuna",
+            "date": "2026-12-12",
+            "operation": "Inspect each printed page, captions, notes and plans against Rey’s identifier.",
+            "coverage": "Printed pp. 177–188, scans 179–190",
+            "outcome": "no-match", "result": "No explicit three-part key located.",
+            "limitations": "No predeclared test. Not the unpublished file or a test of wave occurrence."
+          }
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "moderate"
+      }
+    },
+    {
+      "id": "fig12-duplicate",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The two CIG records cross-reference one illustrated object despite date and context differences.",
+      "scope": {"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","population":"Fig. 12 and its two catalogue descriptions","source":["osuna","cig218","cig12379"]},
+      "evidence": [
+        {
+          "sourceId": "osuna",
+          "locator": "p. 184, fig. 12",
+          "note": "Attic sherd caption.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "cig218",
+          "locator": "inventory and notes",
+          "note": "EAUH/98-5/501, A/DJ07127; 575–565 BCE.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "cig12379",
+          "locator": "title, image caption and bibliography",
+          "note": "EAUH/98-5/501, A/DJ 7127; 575–530 BCE; same figure.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Description and contextual headings diverge."
+      ],
+      "alternatives": [
+        "A copied accession error rather than another independent object."
+      ],
+      "whatWouldChange": "Museum register mapping separate physical objects to the same three references.",
+      "unsearched": [
+        "Direct inspection of original inventory and sherd."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require figure, campaign and museum crosswalk, not just a shared address."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "greek-cup-control",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The excavators report a cup attributed to Samos near the first entrance, while the quoted c. 560–540 BCE dates apply to parallels.",
+      "scope": {"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","population":"Entrance and adjacent finds","source":["osuna","site"]},
+      "evidence": [
+        {
+          "sourceId": "osuna",
+          "locator": "p. 183 n. 11, figs. 13–14 on pp. 185–186",
+          "note": "The figures assign the ingot to I. The note dates comparable cups.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "site",
+          "locator": "site 28 and contexts 57, 231 and 1215",
+          "note": "Thirteen catalogue entries, not a phase-specific denominator of all recovered pots.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The authors express confidence in dating the adjacent object."
+      ],
+      "alternatives": [
+        "Later deposition beside earlier architecture; uncertain comparator fit."
+      ],
+      "whatWouldChange": "Cup accession with unit sheet and revised fabric date.",
+      "unsearched": [
+        "Cup register, closed ceramic assemblage."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not transfer the figure 12 date to the entrance cup."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "silent-bowl",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The tentative catalogue reading of MN7/1998/34a does not supply a disaster account.",
+      "scope": {"spatial":"Huelva, Méndez Núñez 7–13","temporal":"Archaic period, seventh–sixth centuries BCE","population":"CIG 13516 transcription only","source":["cig13516"]},
+      "evidence": [
+        {
+          "sourceId": "cig13516",
+          "locator": "mark 1; image caption, nos. 34a/b",
+          "note": "Short tentative Greek reading on local fabric, no reported narrative.",
+          "relation": "fails-to-find"
+        }
+      ],
+      "counterEvidence": [
+        "A local writer could have known of a disaster."
+      ],
+      "alternatives": [
+        "An abbreviated name or mark tells us little about what its maker knew."
+      ],
+      "whatWouldChange": "A legible new reading with specific event content.",
+      "unsearched": [
+        "Rest of the vessel, alternative readings, oral knowledge."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Presence of Greek letters is not a prediction of narrative content."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Recognizable words about a destructive event.",
+        "expectationBasis": "This would matter if this were a narrative, but the object is a marked bowl.",
+        "preservation": "expected",
+        "detectability": "moderate",
+        "coverage": "complete",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Summary selection",
+          "Missing labels or aliases",
+          "Unpublished metadata"
+        ],
+        "contrast": {
+          "target": "A story circulated among port users.",
+          "rival": "No such story circulated.",
+          "ifTarget": "Short marks remain likely even if a story circulated.",
+          "ifRival": "Short marks remain likely without one.",
+          "opportunity": "One published tentative transcription of a fragment.",
+          "basis": "Neither hypothesis predicts a story on a bowl.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "attempts": [
+          {
+            "sourceId": "cig13516",
+            "date": "2026-12-12",
+            "operation": "Read description and tentative mark transcription.",
+            "coverage": "CIG 13516, published reading only",
+            "outcome": "no-match", "result": "No disaster statement identified.",
+            "limitations": "No inference about oral circulation, lost portions or other texts."
+          }
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "archive-route",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1998 submission is documented and a provincial collection covers the relevant period.",
+      "scope": {"spatial":"Huelva, Méndez Núñez 7–13","temporal":"1998 and present catalogue","population":"Two administrative facts","source":["ph","census"]},
+      "evidence": [
+        {
+          "sourceId": "ph",
+          "locator": "p. 137 n. 25",
+          "note": "Gives the filing year and recipient.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "census",
+          "locator": "fonds 8604",
+          "note": "1984–2001, 706 boxes.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "The fonds entry does not locate the file."
+      ],
+      "alternatives": [
+        "Separate custody or an untransferred dossier."
+      ],
+      "whatWouldChange": "Item-level reference and list of annexes.",
+      "unsearched": [
+        "Inventory below fonds level."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Match Méndez Núñez to 1998, not Palos to 1999."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "vr3-reuse",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The reported 3090 ± 60 BP repeats under VR-3 despite markedly different calendar summaries.",
+      "scope": {"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","population":"Four tabulations","source":["lario","qi","morales","geom"]},
+      "evidence": [
+        {
+          "sourceId": "lario",
+          "locator": "Table 1",
+          "note": "BAR-VR3, 2795 cal BP.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "qi",
+          "locator": "Table 6",
+          "note": "C, VR-3, 3400 cal BP highest-probability entry.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "morales",
+          "locator": "Table 1",
+          "note": "BAR-VR3, 2331 ± 76 cal BP.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "geom",
+          "locator": "Table 1",
+          "note": "VR-3, 2430–3070 cal BP.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "The 2005 reference column differs; repetition does not certify identity."
+      ],
+      "alternatives": [
+        "Coincident measurements or prior corrections not documented in summary rows."
+      ],
+      "whatWouldChange": "Raw Barcelona sheets separating material or showing the correction history.",
+      "unsearched": [
+        "Certificates and original model input."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not compare a point to bounds as equivalent uncertainty summaries."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "uniform-offset",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "All six corresponding Morales ages exceed the Geomorphology ages by 400 years with unchanged quoted errors.",
+      "scope": {"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","population":"Six corresponding core labels","source":["morales","geom"]},
+      "evidence": [
+        {
+          "sourceId": "morales",
+          "locator": "Table 1, all six entries attributed to Pendón",
+          "note": "VR-3, VR-17 and VH-5 are unchanged; VT-14 has a different error.",
+          "relation": "contradicts"
+        },
+        {
+          "sourceId": "geom",
+          "locator": "Table 1, rows 11–13, 15, 18–19",
+          "note": "Explicit comparator values; VT-14 440 ± 160.",
+          "relation": "contradicts"
+        }
+      ],
+      "counterEvidence": [
+        "VT-8 and VT-15 do differ by 400 with matching errors."
+      ],
+      "alternatives": [
+        "Mixed reporting conventions, sample changes or transcription errors."
+      ],
+      "whatWouldChange": "A verified erratum altering the printed comparison.",
+      "unsearched": [
+        "Original run files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Include all six core labels, not just 400-year offsets."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "vr3-assay",
+      "type": "identity",
+      "state": "unknown",
+      "proposition": "The 3490 ± 60 UBAR-404 determination and VR-3 at 3090 ± 60 represent the very same specimen.",
+      "scope": {"spatial":"Tinto–Odiel and Domingo Rubio","temporal":"Holocene","population":"Core label to laboratory identity","source":["geom","basal","pendon"]},
+      "evidence": [
+        {
+          "sourceId": "geom",
+          "locator": "Table 1, rows 12 and 19",
+          "note": "VR-3 3090 ± 60; VR-17 300 ± 80.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "basal",
+          "locator": "§4.3 / Table 2",
+          "note": "UBAR-404 3490 ± 60; UBAR-405 700 ± 80.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "pendon",
+          "locator": "Abstract",
+          "note": "Both lower figures appear as starts of environmental stages.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Matching differences and errors across two pairs suggest a shared convention, not a verified alias."
+      ],
+      "alternatives": [
+        "Different samples from the same cores."
+      ],
+      "whatWouldChange": "Lab and field sheets linking submission, depth, fractionation and corrections.",
+      "unsearched": [
+        "Original certificates and depth log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use VR-17 as a paired check without pooling dated horizons."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Core label to laboratory identity",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "same-core-code",
+          "state": "supported"
+        },
+        {
+          "id": "same-depth-and-material",
+          "state": "unknown"
+        },
+        {
+          "id": "lab-alias",
+          "state": "unknown"
+        },
+        {
+          "id": "correction-reconciled",
+          "state": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "vr3-wall",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The dated VR-3 bed and the E.T. 311 collapse represent a single documented event.",
+      "scope": {"spatial":"Huelva, Méndez Núñez 7–13 and Tinto–Odiel and Domingo Rubio","temporal":"700–500 BCE comparison window","population":"Urban and channel event tie","source":["osuna","rey","morales","geom","basal"]},
+      "evidence": [
+        {
+          "sourceId": "osuna",
+          "locator": "p. 179",
+          "note": "First-quarter sixth suggested for Phase I end.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "rey",
+          "locator": "E.T. 311",
+          "note": "Seventh-century estimate.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "morales",
+          "locator": "fig. 7C",
+          "note": "Shell sequence with pebbles in HEL-6.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "geom",
+          "locator": "Table 1",
+          "note": "Broad overlap on one calibration.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "basal",
+          "locator": "Table 2",
+          "note": "Another VR-3 result outside window.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "One published interval does overlap both estimates."
+      ],
+      "alternatives": [
+        "Unrelated tidal or high-energy deposits and local structural failure."
+      ],
+      "whatWouldChange": "Correlated sediment contacts with controls, dated independently on short-lived material.",
+      "unsearched": [
+        "Original samples and wall contact matrix."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Calendar compatibility cannot demonstrate synchrony."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Urban and channel event tie",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "same-dated-horizon",
+          "state": "unknown"
+        },
+        {
+          "id": "marine-emplacement-on-wall",
+          "state": "unknown"
+        },
+        {
+          "id": "independent-section-link",
+          "state": "not-supported"
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The passages distinguish an intended Egyptian destination, a western voyage, and separate Samian and Phocaean institutions in Egypt.",
+      "scope": {"spatial":"Eastern Mediterranean and Tartessos","temporal":"Pre-Platonic narrative","population":"Herodotus passages","source":["hd4","hd2","hdg","hd1"]},
+      "evidence": [
+        {
+          "sourceId": "hd4",
+          "locator": "4.152.1–4",
+          "note": "Egypt intended; diverted to Tartessos; profits and Hera dedication.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "hd2",
+          "locator": "2.178.1–3",
+          "note": "Phocaea in Hellenion, Samian Hera precinct separate.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "hdg",
+          "locator": "2.182.1–2",
+          "note": "Different dedicator and objects at Samos.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "hd1",
+          "locator": "1.163.2–4",
+          "note": "Different travellers, wall funded in Phocaea.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Several institutions and travellers belong to overlapping networks."
+      ],
+      "alternatives": [
+        "Storytelling about trade rather than specific event transmission."
+      ],
+      "whatWouldChange": "A textual variant changing the route or actors.",
+      "unsearched": [
+        "Other manuscripts and itineraries."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Corobios is heard before the westward diversion."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "content-carrier",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The eastern evidence identifies a carrier of the proposed Huelva disaster narrative to Egypt or Plato.",
+      "scope": {"spatial":"Eastern Mediterranean and Tartessos and Huelva, Méndez Núñez 7–13","temporal":"Archaic through Classical; later quotation as control","population":"Named carriers and diagnostic content","source":["hd4","hdg","oracle","ig","hera","bronze","strabo","cig13516"]},
+      "evidence": [
+        {
+          "sourceId": "hd4",
+          "locator": "4.152",
+          "note": "Tartessos voyage, not a narrated delivery to Egyptian priests.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "hdg",
+          "locator": "2.182",
+          "note": "Amasis and Polycrates linked by guest-friendship.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "oracle",
+          "locator": "2.54–55",
+          "note": "Positive control for reported chains of testimony.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "ig",
+          "locator": "IG XII.6.2.577, 1–19",
+          "note": "Other donors and a tithe.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "hera",
+          "locator": "IV.7",
+          "note": "Western Phoenician-style comb, workshop uncertain.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "bronze",
+          "locator": "I.22",
+          "note": "Geryon iconography.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "strabo",
+          "locator": "3.2.11, 14",
+          "note": "Different quoted works supply western place names.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "cig13516",
+          "locator": "mark 1",
+          "note": "Tentative Greek on a local bowl.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Independent objects and texts make exchange plausible."
+      ],
+      "alternatives": [
+        "Ordinary trade and widely distributed imagery; literary construction or another source."
+      ],
+      "whatWouldChange": "An independent pre-Platonic witness naming the western location, event and a traceable recipient.",
+      "unsearched": [
+        "Lost or unreviewed sources and independent specialist adjudication."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["A shared sanctuary does not identify a donor. Do not assign text to an uninscribed image."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Named carriers and diagnostic content",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Unpublished 1998 units and object contexts",
+    "Original radiocarbon records and correction history",
+    "Independent event-bearing transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "synchronous-damage",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "vr3-wall"
+        ]
+      },
+      {
+        "id": "same-story",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "content-carrier"
+        ]
+      }
+    ]
+  }
+}

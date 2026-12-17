@@ -1,0 +1,15 @@
+{
+  "id": "gadir-wells",
+  "stage": "exploratory",
+  "date": "2026-12-13",
+  "exposure": "Horozco and the Greek and Latin accounts read; sample rows of IHM 2026 tables visible before choices, no frequencies yet computed. Neither cadences nor targets are matched to actual ancient observations.",
+  "question": "Can a solar schedule look tied to the ebb on a short visit? Separate ebb (falling sea), low water, well level, and usable discharge.",
+  "input": "IHM 2026 UTC extrema: Sancti Petri primary, Cádiz regional timing check, all three four-month sheets each. IGN peninsula dates for all listed full and new moons. Not an ancient tide reconstruction.",
+  "protocol": [
+    "Assign each fixed-time visit the sign of the interval between consecutive extrema. No extrapolation across calendar ends. An exact extremum is neutral. Record separately proximity to low within 60 minutes and to high within 60 minutes.",
+    "Local mean solar midnight and noon (nearest minute from longitude, west positive delay) are the primary night and day proxies. Both as well as shifts of ±3 and ±6 hours are deterministic sensitivities, not actual habits. No modern daylight-saving shifts.",
+    "Count all rolling 3, 5, 15, 30 day blocks: all ebb, all flood, and maximum and minimum frequency of ebb. All windows overlap. No binomial inference. Also group by local dates ±2 days from full and new moon, and compare the two ends of the same night.",
+    "Head-only null: analytical one-dimensional homogeneous aquifer forced by one semidiurnal harmonic, compare in-phase and half-period responses. Separate discharge at an outlet from standing water. No parameter inference."
+  ],
+  "otherTest": "Independent, already viewed San Juan charcoal results: IntCal20 terrestrial calendar mass older than 347 BCE in each assay. No rounding of the earliest endpoint into a construction date. Check sensitivity to inherited wood and a source-order constraint only as a model."
+}

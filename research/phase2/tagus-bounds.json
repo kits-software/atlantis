@@ -1,0 +1,41 @@
+{
+  "inputSha256": "0c07b487716b6804b7bb8cd710d2d6a65427d2453ead1c0c0b8c2b89ab37d5f5",
+  "tested": [
+    "Tapada",
+    "NE-control"
+  ],
+  "runs": {
+    "trial-0": {
+      "shift": -20,
+      "eligible": [
+        "NE-control"
+      ]
+    },
+    "trial-1": {
+      "shift": -10,
+      "eligible": [
+        "NE-control"
+      ]
+    },
+    "trial-2": {
+      "shift": 0,
+      "eligible": [
+        "NE-control",
+        "Tapada"
+      ]
+    },
+    "trial-3": {
+      "shift": 10,
+      "eligible": [
+        "NE-control",
+        "Tapada"
+      ]
+    },
+    "trial-4": {
+      "shift": 20,
+      "eligible": [
+        "Tapada"
+      ]
+    }
+  }
+}

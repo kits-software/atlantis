@@ -1,0 +1,51 @@
+{
+  "question": "Does Canaria alone fit the most permissive radial setting when switching the coordinate reading at the Mandron midpoint?",
+  "artifact": "atlas-grid.json",
+  "sha256": "bf694e478c6182e68a259be9aad0c26f387c041a7f7089261003e274122a4b41",
+  "target": "L100",
+  "alternatives": [
+    "M68",
+    "M69",
+    "L95",
+    "L96",
+    "L97",
+    "L98",
+    "L99",
+    "L100",
+    "L101"
+  ],
+  "runs": [
+    {
+      "id": "one",
+      "basis": "Inland Mandron proxy, double recalculated Kerne radius and maximum reach, one longitude reading",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "inlandMaxCape",
+        "L26",
+        "moving2",
+        "radialFit"
+      ]
+    },
+    {
+      "id": "mixed",
+      "basis": "Inland Mandron proxy, double recalculated Kerne radius and maximum reach, mixed longitude reading",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "inlandMaxCape",
+        "L26",
+        "moving2",
+        "radialFit"
+      ]
+    }
+  ],
+  "declared": "compatible-not-unique",
+  "limitations": "Post-selection stress test of two coordinate traditions under an expansive inland interpretation that the ancient text does not specify. These are entries, not independently fixed islands. Other speeds or a fixed radius remove all fits."
+}

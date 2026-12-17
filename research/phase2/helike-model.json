@@ -1,0 +1,156 @@
+{
+  "inputSha256": "e35ab30c2a86d484f2a27faaf0c1c062d08f1f157cd2cd49f303567e63d481e6",
+  "testedYears": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+  "method": "Each 14C sample separately: terrestrial, uniform calendar prior, interpolated curve, Gaussian lab + curve variance. HPD whole cells; negative year labels BCE, no year 0.",
+  "hpdTarget": 0.9544997361036416,
+  "stepYears": 0.25,
+  "checkStepYears": 1.0,
+  "limits": "Existence of a fit within separate HPD sets, not confidence in a date, rate or event. Assumes no residual carbon or mixing. No implied equal rate between sites. Rate intervals in mm/yr, null upper = unbounded. Requires positive interval width. HEL 22 older control; HEL 11 no matched contact. No archaeological prior.",
+  "hydrology": [
+    {"case": "west", "effectiveMm": 10.3, "fillHoursAt100and50Percent": [1.65, 3.3]},
+    {"case": "east", "effectiveMm": 98.05, "fillHoursAt100and50Percent": [15.69, 31.37]},
+    {"case": "both", "effectiveMm": 123.83, "fillHoursAt100and50Percent": [19.81, 39.63]}
+  ],
+  "curves": {
+    "IntCal20": {
+      "file": "ic20.14c",
+      "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e",
+      "domainCalBP": [0, 55000],
+      "assays": {
+        "15374": {"calBPyoungToOld": [[733.75, 911.5]], "signedYears": [[1039, 1216]], "mass": 0.9552},
+        "15375": {"calBPyoungToOld": [[1526.5, 1633.75], [1657.25, 1698.75]], "signedYears": [[251, 293], [316, 423]], "mass": 0.9546626},
+        "15377": {"calBPyoungToOld": [[333.75, 351.0], [448.25, 541.5]], "signedYears": [[1409, 1502], [1599, 1616]], "mass": 0.9546571},
+        "15378": {"calBPyoungToOld": [[315.75, 399.25], [406.25, 407.5], [422.5, 512.5]], "signedYears": [[1438, 1527], [1543, 1544], [1551, 1634]], "mass": 0.9545903},
+        "15379": {"calBPyoungToOld": [[1838.5, 1852.75], [1868.25, 2154.75], [2260.75, 2297.25]], "signedYears": [[-348, -312], [-206, 82], [97, 111]], "mass": 0.9545166},
+        "15380": {"calBPyoungToOld": [[8.0, 151.75], [172.5, 177.0], [184.5, 200.75], [207.25, 277.25]], "signedYears": [[1673, 1743], [1749, 1765], [1773, 1777], [1798, 1942]], "mass": 0.9548366},
+        "15387": {"calBPyoungToOld": [[4525.25, 4865.25]], "signedYears": [[-2916, -2576]], "mass": 0.9545969},
+        "15388": {"calBPyoungToOld": [[4450.75, 4463.5], [4520.5, 4825.5]], "signedYears": [[-2876, -2572], [-2514, -2502]], "mass": 0.9546024}
+      },
+      "height15379mm": 200,
+      "lag15379yr": {"-373": [[24.75, 61.25], [167.25, 453.75], [469.25, 483.5]], "-372": [[23.75, 60.25], [166.25, 452.75], [468.25, 482.5]]},
+      "screen": [
+        {"year": -600, "calBP": 2549, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.322132, 1.423111]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -500, "calBP": 2449, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.399213, 1.612796]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -400, "calBP": 2349, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.485838, 1.773913]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -373, "calBP": 2322, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.511097, 1.80787]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -372, "calBP": 2321, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.512049, 1.809152]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -350, "calBP": 2299, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.533301, 1.837838]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -300, "calBP": 2249, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.605536, 1.906542]], "oneRateHEL8": [[1.785668, 1.82824], [1.899209, 1.900374]], "sameRateBoth": [[1.785668, 1.82824], [1.899209, 1.900374]]},
+        {"year": -250, "calBP": 2199, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.724907, 1.980583]], "oneRateHEL8": [[1.833534, 1.877706], [1.953449, 1.956715]], "sameRateBoth": [[1.833534, 1.877706], [1.953449, 1.956715]]},
+        {"year": -200, "calBP": 2149, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.863454, 2.060606]], "oneRateHEL8": [[1.884038, 1.929922], [2.010878, 2.016499]], "sameRateBoth": [[1.884038, 1.929922], [2.010878, 2.016499]]},
+        {"year": -150, "calBP": 2099, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[2.026201, 2.147368]], "oneRateHEL8": [[1.937403, 1.985126], [2.071786, 2.08005]], "sameRateBoth": [[2.071786, 2.08005]]},
+        {"year": -100, "calBP": 2049, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[2.220096, 2.241758]], "oneRateHEL8": [[1.993878, 2.043581], [2.136499, 2.147738]], "sameRateBoth": []},
+        {"year": -50, "calBP": 1999, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [[2.053746, 2.105583], [2.205384, 2.21998]], "sameRateBoth": []},
+        {"year": 1, "calBP": 1949, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": 50, "calBP": 1900, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": 100, "calBP": 1850, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [], "sameRateBoth": []}
+      ],
+      "at373": {"plant": [[0.41365, 0.426212], [0.440771, 1.195815], [3.265306, 8.080808]], "bothPeats": [[1.720106, 1.760528]], "filledGapsHEL8": [[1.720106, 1.823708]]},
+      "filledGapsFeasible": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100],
+        "oneRateHEL8": [-400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1],
+        "sameRateBoth": [-400, -373, -372, -350, -300, -250, -200, -150]
+      },
+      "sensitivity99": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+        "oneRateHEL8": [-400, -373, -372, -300, -250, -200, -150, -100, -50, 1],
+        "sameRateBoth": [-400, -373, -372, -300, -250, -200, -150, -100, -50, 1]
+      },
+      "feasible": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100],
+        "oneRateHEL8": [-300, -250, -200, -150, -100, -50],
+        "sameRateBoth": [-300, -250, -200, -150]
+      },
+      "coarserFeasible": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100],
+        "oneRateHEL8": [-300, -250, -200, -150, -100, -50],
+        "sameRateBoth": [-300, -250, -200, -150]
+      },
+      "coarser99": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50, 100],
+        "oneRateHEL8": [-400, -373, -372, -300, -250, -200, -150, -100, -50, 1],
+        "sameRateBoth": [-400, -373, -372, -300, -250, -200, -150, -100, -50, 1]
+      }
+    },
+    "IntCal13": {
+      "file": "ic13.14c",
+      "sha256": "0af281d2b559143ea9230c45e3c709137d868b8dbc09abf1ad16739fdb424cbd",
+      "domainCalBP": [0, 50000],
+      "assays": {
+        "15374": {"calBPyoungToOld": [[741.25, 918.5]], "signedYears": [[1032, 1209]], "mass": 0.9549006},
+        "15375": {"calBPyoungToOld": [[1536.25, 1638.5], [1645.5, 1697.5]], "signedYears": [[253, 304], [312, 414]], "mass": 0.9547476},
+        "15377": {"calBPyoungToOld": [[334.5, 348.75], [439.0, 443.75], [451.5, 540.5]], "signedYears": [[1410, 1498], [1506, 1511], [1601, 1615]], "mass": 0.9547321},
+        "15378": {"calBPyoungToOld": [[316.0, 399.5], [403.0, 405.75], [421.75, 513.5]], "signedYears": [[1437, 1528], [1544, 1547], [1551, 1634]], "mass": 0.9545738},
+        "15379": {"calBPyoungToOld": [[1886.75, 2157.75], [2260.75, 2298.25]], "signedYears": [[-349, -312], [-209, 63]], "mass": 0.9545867},
+        "15380": {"calBPyoungToOld": [[9.25, 49.0], [52.0, 150.5], [173.25, 179.0], [181.75, 274.0]], "signedYears": [[1676, 1768], [1771, 1777], [1800, 1898], [1901, 1941]], "mass": 0.9545491},
+        "15387": {"calBPyoungToOld": [[4528.0, 4864.75]], "signedYears": [[-2916, -2579]], "mass": 0.9545217},
+        "15388": {"calBPyoungToOld": [[4453.5, 4460.75], [4520.5, 4825.5]], "signedYears": [[-2876, -2572], [-2512, -2505]], "mass": 0.9546369}
+      },
+      "height15379mm": 200,
+      "lag15379yr": {"-373": [[23.75, 61.25], [164.25, 435.25]], "-372": [[22.75, 60.25], [163.25, 434.25]]},
+      "screen": [
+        {"year": -600, "calBP": 2549, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.327617, 1.421022]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -500, "calBP": 2449, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.405358, 1.610113]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -400, "calBP": 2349, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.492769, 1.782593]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -373, "calBP": 2322, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.518267, 1.816886]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -372, "calBP": 2321, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.519228, 1.818182]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -350, "calBP": 2299, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.540684, 1.847157]], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": -300, "calBP": 2249, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.627499, 1.916573]], "oneRateHEL8": [[1.786367, 1.826076], [1.889503, 1.901469]], "sameRateBoth": [[1.786367, 1.826076], [1.889503, 1.901469]]},
+        {"year": -250, "calBP": 2199, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.750283, 1.99141]], "oneRateHEL8": [[1.834272, 1.875422], [1.943182, 1.957876]], "sameRateBoth": [[1.834272, 1.875422], [1.943182, 1.957876]]},
+        {"year": -200, "calBP": 2149, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[1.893105, 2.072328]], "oneRateHEL8": [[1.884817, 1.92751], [2.0, 2.017732]], "sameRateBoth": [[1.893105, 1.92751], [2.0, 2.017732]]},
+        {"year": -150, "calBP": 2099, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [[2.061306, 2.160102]], "oneRateHEL8": [[1.938226, 1.982574], [2.060241, 2.081362]], "sameRateBoth": [[2.061306, 2.081362]]},
+        {"year": -100, "calBP": 2049, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [[1.994751, 2.040876], [2.124224, 2.149137]], "sameRateBoth": []},
+        {"year": -50, "calBP": 1999, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [[2.054671, 2.102712], [2.192308, 2.221474]], "sameRateBoth": []},
+        {"year": 1, "calBP": 1949, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": 50, "calBP": 1900, "ordered1And8": true, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [], "sameRateBoth": []},
+        {"year": 100, "calBP": 1850, "ordered1And8": false, "ordered22Control": false, "oneRateHEL1": [], "oneRateHEL8": [], "sameRateBoth": []}
+      ],
+      "at373": {"plant": [[0.459506, 1.217656], [3.265306, 8.421053]], "bothPeats": [[1.720755, 1.75852], [1.816251, 1.824717]], "filledGapsHEL8": [[1.720755, 1.824717]]},
+      "filledGapsFeasible": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150],
+        "oneRateHEL8": [-400, -373, -372, -350, -300, -250, -200, -150, -100, -50],
+        "sameRateBoth": [-400, -373, -372, -350, -300, -250, -200, -150]
+      },
+      "sensitivity99": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100],
+        "oneRateHEL8": [-400, -373, -372, -350, -300, -250, -200, -150, -100, -50],
+        "sameRateBoth": [-400, -373, -372, -350, -300, -250, -200, -150]
+      },
+      "feasible": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150],
+        "oneRateHEL8": [-300, -250, -200, -150, -100, -50],
+        "sameRateBoth": [-300, -250, -200, -150]
+      },
+      "coarserFeasible": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150],
+        "oneRateHEL8": [-300, -250, -200, -150, -100, -50],
+        "sameRateBoth": [-300, -250, -200, -150]
+      },
+      "coarser99": {
+        "ordered1And8": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100, -50, 1, 50],
+        "ordered22Control": [],
+        "oneRateHEL1": [-600, -500, -400, -373, -372, -350, -300, -250, -200, -150, -100],
+        "oneRateHEL8": [-400, -373, -372, -350, -300, -250, -200, -150, -100, -50],
+        "sameRateBoth": [-400, -373, -372, -350, -300, -250, -200, -150]
+      }
+    }
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlas-notice",
+  "question": "Can Pliny’s other island be localized or connected independently to Plato?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0059.tlg031.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"pl","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"Latin edition","capability":"direct","locator":"https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Mayhoff: NH 2.205, 5.10, 6.197–205","completeness":"Named entries and passages only."},"limitations":["No collation of ancient originals."]},
+    {"id":"scan","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"Page scan","capability":"direct","locator":"https://archive.org/download/cplinisecundina20plingoog/cplinisecundina20plingoog.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Mayhoff pp. 513–514","completeness":"Named entries and passages only."},"limitations":["Apparatus, not a second primary source."]},
+    {"id":"prisc","originFamily":"author:Priscian","originKeys":["author:Priscian"],"kind":"Grammatical control","capability":"direct","locator":"https://ancientlibrary.net/priscian-institutiones-grammaticae/4/","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Institutiones 7.176","completeness":"Named entries and passages only."},"limitations":["An inflection does not identify a location."]},
+    {"id":"mela","originFamily":"text:Mela","originKeys":["dependency:coastal-lore"],"kind":"Latin geography","capability":"direct","locator":"https://www.thelatinlibrary.com/pomponius3.html","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"III, local sections 82–87","completeness":"Named entries and passages only."},"limitations":["Similar geography; source sharing possible."]},
+    {"id":"sol","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"Latin epitome","capability":"direct","locator":"https://www.thelatinlibrary.com/solinus5.html","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Collectanea 56.9–14","completeness":"Named entries and passages only."},"limitations":["Neighboring tradition, abbreviated."]},
+    {"id":"hanno","originFamily":"text:Hanno","originKeys":["text:Hanno"],"kind":"Greek voyage","capability":"direct","locator":"https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0064/tlg001/tlg0064.tlg001.1st1K-grc1.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Hanno 14–17","completeness":"Named entries and passages only."},"limitations":["Leg before four-day run unmeasured."]},
+    {"id":"gvp","originFamily":"registry:Cameroon","originKeys":["text:Hanno"],"kind":"Volcano catalogue","capability":"direct","locator":"https://volcano.si.edu/volcano.cfm?vn=224010","accessedAt":"2026-12-12","coverage":{"spatial":"Mount Cameroon","temporal":"450 BCE plus or minus 50","collection":"Cameroon 224010 history and summary","completeness":"Named entries and passages only."},"limitations":["Reported ancient observation; not a new independent date."]},
+    {"id":"pt","originFamily":"grid:Ptolemy","originKeys":["grid:Ptolemy"],"kind":"Greek geography","capability":"direct","locator":"https://archive.org/download/claudiiptolemaei01ptol/claudiiptolemaei01ptol.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Nobbe I pp. 223–224, 266–267, 274","completeness":"Named entries and passages only."},"limitations":["Ancient grid. No Greenwich tie."]},
+    {"id":"tt","originFamily":"grid:Ptolemy","originKeys":["grid:Ptolemy"],"kind":"Ancient coordinate list","capability":"direct","locator":"https://topostext.org/work/209","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Kiesling, 2.4, 4.1, 4.6","completeness":"Named entries and passages only."},"limitations":["Derivative, possible duplicated names."]},
+    {"id":"marx","originFamily":"grid:Ptolemy","originKeys":["grid:Ptolemy"],"kind":"Quantitative comparison","capability":"direct","locator":"https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Tables 1–4, pp. 34, 39–41, 45","completeness":"Named entries and passages only."},"limitations":["Proposals use ancient travel data; not another survey."]},
+    {"id":"grid","originFamily":"grid:Ptolemy","originKeys":["grid:Ptolemy"],"kind":"Ancient spherical geometry","capability":"direct","locator":"research/phase2/atlas-grid.json","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Declared subsets, controls and thresholds","completeness":"Named entries and passages only."},"limitations":["Post-selection consistency only."]},
+    {"id":"inland","originFamily":"grid:Ptolemy","originKeys":["grid:Ptolemy"],"kind":"Sensitivity","capability":"direct","locator":"research/phase2/atlas-inland-robustness.json","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Mandron at expanded radius","completeness":"Named entries and passages only."},"limitations":["Only maximal cape case."]},
+    {"id":"north","originFamily":"analysis:Gozalbes","originKeys":["analysis:Gozalbes"],"kind":"Historical geography","capability":"direct","locator":"https://revistas.usal.es/uno/index.php/0213-2052/es/article/download/8807/9896/34815","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Theon Ochema, Atlas and Hesperu Ceras","completeness":"Named entries and passages only."},"limitations":["Rival northern interpretation."]},
+    {"id":"m1","originFamily":"publication:Santana","originKeys":["campaign:Lobos"],"kind":"Measurement register","capability":"direct","locator":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.sd01.xlsx","accessedAt":"2026-12-12","coverage":{"spatial":"Lobos","temporal":"Published date comparison","collection":"Dataset 1, Lobos rows 12,20,21,23,25,37","completeness":"Named entries and passages only."},"limitations":["A compilation with disputed row 12, not lab sheets."]},
+    {"id":"m2","originFamily":"publication:Santana","originKeys":["campaign:Lobos"],"kind":"Model specification","capability":"direct","locator":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.sapp.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lobos","temporal":"Published date comparison","collection":"Section 6.2.1, PDF p. 53","completeness":"Named entries and passages only."},"limitations":["Published code, not a fresh run."]},
+    {"id":"m3","originFamily":"publication:Santana","originKeys":["campaign:Lobos"],"kind":"Phase-model report","capability":"direct","locator":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lobos","temporal":"Published date comparison","collection":"Tables 2 and 3","completeness":"Named entries and passages only."},"limitations":["Model boundary not first landing."]},
+    {"id":"new","originFamily":"campaign:Lobos","originKeys":["campaign:Lobos"],"kind":"Offset recalibration","capability":"direct","locator":"https://revistas.uam.es/cupauam/article/download/23219/20305","accessedAt":"2026-12-12","coverage":{"spatial":"Lobos","temporal":"Published date comparison","collection":"Table 6, p.137","completeness":"Named entries and passages only."},"limitations":["Same shells; correction from different contexts."]},
+    {"id":"offset","originFamily":"campaign:Lobos","originKeys":["campaign:Lobos"],"kind":"Single-assay calibration","capability":"direct","locator":"research/phase2/atlas-offsets.json","accessedAt":"2026-12-12","coverage":{"spatial":"Lobos","temporal":"Published date comparison","collection":"Marine20 and IntCal20 runs","completeness":"Named entries and passages only."},"limitations":["Not a settlement or modelled phase age."]},
+    {"id":"xl","originFamily":"campaign:Lobos","originKeys":["campaign:Lobos"],"kind":"Reconciliation","capability":"direct","locator":"research/phase2/atlas-crosswalk.json","accessedAt":"2026-12-12","coverage":{"spatial":"Lobos","temporal":"Published date comparison","collection":"Lobos rows versus SI and Table 6","completeness":"Named entries and passages only."},"limitations":["Same sources; no independent correction."]},
+    {"id":"exp","originFamily":"campaign:Lobos","originKeys":["campaign:Lobos"],"kind":"Excavators' account","capability":"direct","locator":"https://www.researchgate.net/publication/403437631","accessedAt":"2026-12-12","coverage":{"spatial":"Lobos","temporal":"Published date comparison","collection":"Conference paper Tables I–II","completeness":"Named entries and passages only."},"limitations":["Lab codes can align even with differing context or taxon labels."]},
+    {"id":"bv","originFamily":"campaign:Buenavista","originKeys":["campaign:Buenavista"],"kind":"Excavation report","capability":"direct","locator":"https://revistas.uam.es/cupauam/article/download/18496/16758","accessedAt":"2026-12-12","coverage":{"spatial":"Lanzarote","temporal":"Published date comparison","collection":"Atoche et al. 2023 pp. 145–151","completeness":"Named entries and passages only."},"limitations":["Separate structures and contexts."]},
+    {"id":"lg","originFamily":"campaign:Graciosa","originKeys":["campaign:Graciosa"],"kind":"Object dating","capability":"direct","locator":"https://www.museosdetenerife.org/assets/downloads/publication-91c7e7adaf.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Graciosa","temporal":"Published date comparison","collection":"2009 pp. 11–14, 79","completeness":"Named entries and passages only."},"limitations":["Beachrock secondary context."]},
+    {"id":"critical","originFamily":"campaign:Graciosa","originKeys":["campaign:Graciosa"],"kind":"Review","capability":"direct","locator":"https://link.springer.com/article/10.1007/s10814-023-09186-y","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic island literature","temporal":"Classical and later accounts","collection":"Mitchell, early-contact critiques","completeness":"Named entries and passages only."},"limitations":["Not new dating."]}
+  ],
+  "claims": [
+    {
+      "id": "printed",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Mayhoff prints the island name Atlantis and records a variant numeral in the following clause.",
+      "scope": {"spatial":"Atlantic island literature","temporal":"Classical and later accounts","population":"Book 6.199","source":["pl","scan"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"199","note":"V and II.","relation":"supports"},
+        {"sourceId":"scan","locator":"513, 22–25","note":"Apparatus at appellata and the distance.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The name is not a dated ancient place label."
+      ],
+      "alternatives": [
+        "Literary borrowing or another namesake."
+      ],
+      "whatWouldChange": "Revised textual apparatus removing the name.",
+      "unsearched": [
+        "Complete manuscript stemma."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Source references concern following lines."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "case",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Atlantis spelling in 6.201 supplies another unambiguous island statement.",
+      "scope": {"spatial":"Atlantic island literature","temporal":"Classical and later accounts","population":"Two homographs","source":["pl","prisc","sol"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"199, 201","note":"Different syntax.","relation":"context"},
+        {"sourceId":"prisc","locator":"7.176","note":"Genitive of Atlas.","relation":"context"},
+        {"sourceId":"sol","locator":"56.13","note":"Retains duration, abbreviates route.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Nearby island name can prime the interpretation."
+      ],
+      "alternatives": [
+        "Sailing past the mountain."
+      ],
+      "whatWouldChange": "Source reading explicitly naming the island in that clause.",
+      "unsearched": [
+        "Sebosus original."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test morphology, not spelling alone."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two homographs",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "coast",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Mela places the coastal turn and the Fortunate Islands in a sequence including Atlas.",
+      "scope": {"spatial":"Atlantic island literature","temporal":"Classical and later accounts","population":"Geographic comparison","source":["mela"]},
+      "evidence": [
+        {"sourceId":"mela","locator":"III 82–87 in this edition","note":"Chariot, Gorgades, cape, Atlantic front and Atlas.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Sequence alone does not date a voyage."
+      ],
+      "alternatives": [
+        "Shared geography or copied report."
+      ],
+      "whatWouldChange": "Alternative secure text changing order.",
+      "unsearched": [
+        "Unknown intermediary."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Differentiate a coast and an island."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "four",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Hanno explicitly times the entire Western Horn bay to Chariot journey as four days.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"Hanno 14–16","source":["hanno","pl"]},
+      "evidence": [
+        {"sourceId":"hanno","locator":"14–16","note":"Intervening passage, then new departure before four days.","relation":"contradicts"},
+        {"sourceId":"pl","locator":"6.197","note":"Separate account with four-day notice.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The untimed portion might be short."
+      ],
+      "alternatives": [
+        "A loose later summary compressed the voyage."
+      ],
+      "whatWouldChange": "An earlier explicit timed endpoint.",
+      "unsearched": [
+        "Lost voyage recensions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish five days before arrival at the bay."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "volcano",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The Smithsonian entry provides an independently measured eruption age for Hanno.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"GVP 224010 ancient entry","source":["gvp","hanno"]},
+      "evidence": [
+        {"sourceId":"gvp","locator":"Summary; 0450 BCE episode","note":"Reported observation and Hannon attribution.","relation":"contradicts"},
+        {"sourceId":"hanno","locator":"16","note":"Mountain and luminous phenomena.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The volcano does erupt independently of the text."
+      ],
+      "alternatives": [
+        "Modern attribution based on voyage account."
+      ],
+      "whatWouldChange": "A securely provenanced, independently dated ancient eruptive unit.",
+      "unsearched": [
+        "Original stratigraphic correlation and matched deposit."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Report-type field, not just catalogue status."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "grid-loci",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The cape, southern gulf reference and Chariot mountain have different positions in the ancient list.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"Geography 4.6","source":["pt","tt"]},
+      "evidence": [
+        {"sourceId":"pt","locator":"pp. 266–267","note":"Separate entries and landform classes.","relation":"supports"},
+        {"sourceId":"tt","locator":"4.6.3,7,9","note":"Modern rendering.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "These may be inconsistent representations of older lore."
+      ],
+      "alternatives": [
+        "Bay converted into a headland."
+      ],
+      "whatWouldChange": "Critical revision of the three positions.",
+      "unsearched": [
+        "Full recension comparison."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep the island catalogue separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "distance",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 4032-stade comparison is reproducible with both intermediate waypoints.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"Four itinerary variants","source":["grid","marx"]},
+      "evidence": [
+        {"sourceId":"grid","locator":"reproduction.chariotVariants","note":"4032.345 versus 3336.533 direct.","relation":"supports"},
+        {"sourceId":"marx","locator":"Table 4","note":"Published rounded result.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Interior mountain endpoint is not a recorded landing."
+      ],
+      "alternatives": [
+        "Other waypoints or different time conversion."
+      ],
+      "whatWouldChange": "An alternate route explicitly specified by an independent itinerary.",
+      "unsearched": [
+        "Actual track and timing."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Reproduce other Table 4 legs separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "radii",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "For the Greater Atlas point, even the doubled comparison radius plus 6500 stadia does not span the cape separation.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"Fixed coordinate interpretation","source":["grid"]},
+      "evidence": [
+        {"sourceId":"grid","locator":"screen.one.trials, M24/L23 x2","note":"Triangle inequality deficit about 230 stadia.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A small change to tolerances can remove that geometric restriction."
+      ],
+      "alternatives": [
+        "A different Atlas, cape, scale or speed."
+      ],
+      "whatWouldChange": "Wider defensible radius or different fixed positions.",
+      "unsearched": [
+        "Actual meaning of opposite."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not count unreachable corner as nine discoveries."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "coastal",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "No other catalogue entry satisfies the two radial tests in the 160 declared coastal combinations.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"Nine other positions, two longitude readings","source":["grid","marx"]},
+      "evidence": [
+        {"sourceId":"grid","locator":"screen, trials","note":"Every combination accounted for; no joint fit.","relation":"supports"},
+        {"sourceId":"marx","locator":"Tables 1–3","note":"Positions and alternate longitudes.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The geometry itself makes many combinations impossible."
+      ],
+      "alternatives": [
+        "An unnamed point, inconsistent traditions or distorted scale."
+      ],
+      "whatWouldChange": "A new reading or a place passing the same code.",
+      "unsearched": [
+        "Unlisted islands and lost charts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Drop each constraint in turn."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "reversal",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Using the Mandron midpoint and a recomputed double radius admits Canaria under both longitude readings at the fastest five-day budget.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"Expanded inland proxy","source":["grid","inland","marx"]},
+      "evidence": [
+        {"sourceId":"grid","locator":"inlandMaxCape, L26","note":"Fixed radius fails. Recomputed radius admits alternatives.","relation":"supports"},
+        {"sourceId":"inland","locator":"runs","note":"Canaria never uniquely selected across both.","relation":"supports"},
+        {"sourceId":"marx","locator":"pp. 39–40","note":"Proposed relationship, not ancient identity.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Kaspeira and Centuria also pass one reading."
+      ],
+      "alternatives": [
+        "Widening the radius manufactured a fit."
+      ],
+      "whatWouldChange": "A named endpoint with independently known journey duration.",
+      "unsearched": [
+        "Evidence for the same geographical tradition."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Hold the original radius fixed before expansion."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "excluded",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Beta-510610 at 2980 BP was fitted in the published single-phase model for Lobos.",
+      "scope": {"spatial":"Lobos","temporal":"Published date comparison","population":"Dataset and SI","source":["m1","m2","xl"]},
+      "evidence": [
+        {"sourceId":"m1","locator":"Dataset 1!P12:Y12","note":"Class 3.","relation":"contradicts"},
+        {"sourceId":"m2","locator":"6.2.1","note":"Complete positive list of five other inputs.","relation":"contradicts"},
+        {"sourceId":"xl","locator":"lobosVsTable6","note":"Crosswalk of retained rows.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The value is in the published workbook."
+      ],
+      "alternatives": [
+        "Transcription error or different record."
+      ],
+      "whatWouldChange": "Published code changing the included IDs.",
+      "unsearched": [
+        "Lab worksheet and errata."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not substitute a corrected input in a claimed replay."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "age-conflict",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The same LabID reads 2980 ± 30 BP in the workbook and 1980 ± 30 BP in the later table.",
+      "scope": {"spatial":"Lobos","temporal":"Published date comparison","population":"Beta-510610","source":["m1","new","exp"]},
+      "evidence": [
+        {"sourceId":"m1","locator":"P12:R12","note":"2980.","relation":"supports"},
+        {"sourceId":"new","locator":"Table 6","note":"1980.","relation":"supports"},
+        {"sourceId":"exp","locator":"Table I, p. 42","note":"1980, tooth collagen and differing square.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Differences in square labels persist."
+      ],
+      "alternatives": [
+        "Transcription or object crosswalk error."
+      ],
+      "whatWouldChange": "Original sample form and radiocarbon certificate.",
+      "unsearched": [
+        "Laboratory primary data."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Retain both readings as conditional only."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "shells",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The retained shell assays have no individual 95.45 percent highest-density segment earlier than 347 BCE in the paired offset comparison.",
+      "scope": {"spatial":"Lobos","temporal":"Published date comparison","population":"Four shells, two scenarios","source":["offset","new","m2"]},
+      "evidence": [
+        {"sourceId":"offset","locator":"assays, calibrations","note":"Earlier tails remain.","relation":"supports"},
+        {"sourceId":"new","locator":"Tables 2,6","note":"Fuerteventura offset.","relation":"supports"},
+        {"sourceId":"m2","locator":"6.2.1","note":"Pooled correction.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "These are individual material ages and transferred corrections."
+      ],
+      "alternatives": [
+        "Nonlocal offset or older material."
+      ],
+      "whatWouldChange": "Locally paired early material changing the age distributions.",
+      "unsearched": [
+        "Contemporary Lobos offset."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep terrestrial control separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "start",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "315 BCE–15 CE is a modelled start interval for the Lobos Roman phase.",
+      "scope": {"spatial":"Lobos","temporal":"Published date comparison","population":"Phase, not object","source":["m3","m2"]},
+      "evidence": [
+        {"sourceId":"m3","locator":"Table 2","note":"Start at 95 percent HPD.","relation":"supports"},
+        {"sourceId":"m2","locator":"6.2.1","note":"Four marine, one terrestrial.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "An earlier visit could lack surviving material."
+      ],
+      "alternatives": [
+        "Later operation after unknown visits."
+      ],
+      "whatWouldChange": "Additional linked inputs and revised phase model.",
+      "unsearched": [
+        "Unrecovered early horizons."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not read a boundary as first arrival."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "buena",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The 960 BCE intercept at Buenavista directly measures an imported pot.",
+      "scope": {"spatial":"Canary Islands","temporal":"Published date comparison","population":"Structure 1","source":["bv"]},
+      "evidence": [
+        {"sourceId":"bv","locator":"Table 2, no. 7; p. 150","note":"Exterior charcoal microfibres.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "Early interior sediment ages also exist."
+      ],
+      "alternatives": [
+        "Earlier organic material in a different context."
+      ],
+      "whatWouldChange": "Revised sample assignment.",
+      "unsearched": [
+        "Complete depositional sequence."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check independent dates in Structure 2 are not reassigned."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "arrival",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The two early La Graciosa heat dates establish Mediterranean contact before Plato.",
+      "scope": {"spatial":"Canary Islands","temporal":"Published date comparison","population":"Two ceramic fragments","source":["lg","critical"]},
+      "evidence": [
+        {"sourceId":"lg","locator":"pp. 11–14 and Table 3","note":"Secondary deposit, TL ages.","relation":"context"},
+        {"sourceId":"critical","locator":"Early presence discussion","note":"Typological and formation concerns.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both published heating estimates are early."
+      ],
+      "alternatives": [
+        "Later delivery or reworking of older ceramics."
+      ],
+      "whatWouldChange": "Secure primary context, date of arrival and origin.",
+      "unsearched": [
+        "Original depositional event."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Contrast heating and deposition."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two ceramic fragments",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Pliny's island is a demonstrated independently transmitted source of Plato's city loss.",
+      "scope": {"spatial":"Ptolemaic western Africa and Western Ocean","temporal":"Classical and later accounts","population":"Geography, archaeology and transmission","source":["pl","tim","grid","north","m3"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"2.205 and 6.199","note":"Attributed loss and unattributed island.","relation":"context"},
+        {"sourceId":"tim","locator":"24e–25d","note":"Original target.","relation":"context"},
+        {"sourceId":"grid","locator":"screen","note":"No unique interpretation.","relation":"context"},
+        {"sourceId":"north","locator":"Atlas and western cape discussion","note":"Alternative northern geography.","relation":"context"},
+        {"sourceId":"m3","locator":"Table 2","note":"Lobos chronologically late.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Western knowledge and surviving island traditions exist."
+      ],
+      "alternatives": [
+        "Namesake, generic Atlantic geography, borrowing or lost source."
+      ],
+      "whatWouldChange": "Pre-dialogue named evidence coupled to a dated local polity and loss.",
+      "unsearched": [
+        "Lost sources and historical shorelines."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate ancient coordinates and later settlements."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Geography, archaeology and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "name",
+          "state": "not-supported"
+        },
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "same-local-loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "independence",
+          "state": "unknown"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Unassigned authority",
+    "Referent of Atlas",
+    "Navigated distance",
+    "Arrival context"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

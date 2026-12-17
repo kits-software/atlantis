@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "selection_rule_fixed_before_scoring": true,
+  "sample_type": "small_purposive_matched_sample",
+  "inference_limit": "Descriptive contrasts only; no p-value because features are correlated and positives were resemblance-selected.",
+  "features": [
+    "remote_island_or_maritime_society",
+    "poseidon_link",
+    "royal_wealth_or_metals",
+    "naval_power",
+    "ringed_royal_capital",
+    "imperial_invasion_of_greece",
+    "athens_defends_greek_freedom",
+    "earthquake_marine_inundation",
+    "inhabited_land_or_city_disappears",
+    "hubris_or_decline_before_fall"
+  ],
+  "controls": [
+    {"id":"aeolia","vector":["S","U","S","U","S","U","U","U","N","N"],"exact":0,"exact_or_similar":3},
+    {"id":"cyclopes","vector":["S","E","U","N","U","U","U","U","N","S"],"exact":1,"exact_or_similar":3},
+    {"id":"babylon","vector":["N","U","E","U","S","U","U","U","N","U"],"exact":1,"exact_or_similar":2},
+    {"id":"cambyses_ethiopia","vector":["N","U","S","U","U","N","U","U","N","E"],"exact":1,"exact_or_similar":2},
+    {"id":"darius_scythia","vector":["N","U","U","E","U","N","U","U","N","S"],"exact":1,"exact_or_similar":2},
+    {"id":"potidaea","vector":["N","E","U","U","U","E","N","S","N","E"],"exact":3,"exact_or_similar":4},
+    {"id":"athens_plague","vector":["N","U","U","U","U","N","N","N","N","S"],"exact":0,"exact_or_similar":1},
+    {"id":"sicilian_expedition","vector":["S","U","U","E","U","S","N","U","N","S"],"exact":1,"exact_or_similar":4},
+    {"id":"seven_against_thebes","vector":["N","U","U","N","U","S","N","U","N","E"],"exact":1,"exact_or_similar":2},
+    {"id":"deucalion_pindar_olympian_9","vector":["N","U","U","U","U","U","U","S","S","U"],"exact":0,"exact_or_similar":2},
+    {"id":"achaean_wall","vector":["N","E","U","U","U","U","U","S","N","E"],"exact":2,"exact_or_similar":3}
+  ],
+  "conservative_positives": [
+    {"id":"ecbatana","exact":2,"similar":1,"exact_or_similar":3},
+    {"id":"phaeacia","exact":4,"similar":1,"exact_or_similar":5},
+    {"id":"orobiae_atalante","exact":1,"similar":2,"exact_or_similar":3},
+    {"id":"persian_war_pattern","exact":5,"similar":1,"exact_or_similar":6},
+    {"id":"helike","exact":1,"similar":0,"uncertain":4,"exact_or_similar":1}
+  ],
+  "summary": {
+    "negative_n": 11,
+    "negative_mean_exact": 1.0,
+    "negative_mean_exact_or_similar": 2.55,
+    "negative_max_exact": 3,
+    "negative_max_exact_or_similar": 4,
+    "positive_n": 5,
+    "positive_mean_exact": 2.6,
+    "positive_mean_exact_or_similar": 3.6,
+    "positive_at_least_3_exact": 2,
+    "negative_at_least_3_exact": 1,
+    "positive_at_least_4_total": 2,
+    "negative_at_least_4_total": 2,
+    "positive_ensemble_exact_feature_coverage": 9,
+    "positive_ensemble_exact_or_similar_feature_coverage": 10
+  },
+  "result": {
+    "historical_atlantis_identified": false,
+    "individual_motif_specificity": "low",
+    "densest_independent_plot_analogue": "persian_war_pattern",
+    "strongest_exact_catastrophe_mechanism": "thucydides_orobiae_atalante",
+    "composite_model": "retained_but_narrowed_to_conjunction_and_sequence",
+    "goal_status": "active"
+  }
+}

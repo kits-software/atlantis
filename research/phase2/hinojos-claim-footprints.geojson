@@ -1,0 +1,356 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "locator-2004-WGS84",
+      "properties": {
+        "name": "2004 claim under WGS84",
+        "featureRole": "image-point",
+        "sensitivity": "public",
+        "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.382777778,
+          36.956944444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "locator-2011-WGS84",
+      "properties": {
+        "name": "2011 claim under WGS84",
+        "featureRole": "image-point",
+        "sensitivity": "public",
+        "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.385,
+          36.9575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "box-WGS84",
+      "properties": {
+        "name": "2004 position range under WGS84",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "precision": "Printed plus/minus notation as bounds. Neither footprint nor confidence interval.",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.385,
+              36.955277778
+            ],
+            [
+              -6.380555556,
+              36.955277778
+            ],
+            [
+              -6.380555556,
+              36.958611111
+            ],
+            [
+              -6.385,
+              36.958611111
+            ],
+            [
+              -6.385,
+              36.955277778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "locator-2004-ED50",
+      "properties": {
+        "name": "2004 claim under ED50",
+        "featureRole": "image-point",
+        "sensitivity": "public",
+        "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.384112379,
+          36.95577097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "locator-2011-ED50",
+      "properties": {
+        "name": "2011 claim under ED50",
+        "featureRole": "image-point",
+        "sensitivity": "public",
+        "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.386334638,
+          36.956326506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "box-ED50",
+      "properties": {
+        "name": "2004 position range under ED50",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "precision": "Printed plus/minus notation as bounds. Neither footprint nor confidence interval.",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.3863346,
+              36.954104263
+            ],
+            [
+              -6.381890101,
+              36.954104312
+            ],
+            [
+              -6.381890159,
+              36.957437677
+            ],
+            [
+              -6.386334657,
+              36.957437627
+            ],
+            [
+              -6.3863346,
+              36.954104263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aerial",
+      "properties": {
+        "name": "Four official orthophoto exports",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "precision": "1 m display, four grid corners",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.391436655,
+              36.950881537
+            ],
+            [
+              -6.377982088,
+              36.951265458
+            ],
+            [
+              -6.378459622,
+              36.962064004
+            ],
+            [
+              -6.391916082,
+              36.961679933
+            ],
+            [
+              -6.391436655,
+              36.950881537
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aerial-crop",
+      "properties": {
+        "name": "Plate crop at the two claim locators",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "precision": "550 m square in grid metres",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.387962321,
+              36.954810115
+            ],
+            [
+              -6.381795338,
+              36.954986103
+            ],
+            [
+              -6.382014452,
+              36.959935417
+            ],
+            [
+              -6.388181833,
+              36.959759397
+            ],
+            [
+              -6.387962321,
+              36.954810115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "second-approximation",
+      "properties": {
+        "name": "Second outline: inferred southwest reference only",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "precision": "Earlier spherical approximation from nominal 2004 point. Not a published coordinate or in the plate crop.",
+        "imageSourceId": "IGN-four-dates",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.386757,
+          36.953765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wcs",
+      "properties": {
+        "name": "IGN MDT05 WCS grid extent",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "precision": "Outer grid corners, includes any masked cells. Plate shows a subset only.",
+        "imageSourceId": "IGN-MDT05",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.400085906,
+              36.943425867
+            ],
+            [
+              -6.366452592,
+              36.944385103
+            ],
+            [
+              -6.367642536,
+              36.971381773
+            ],
+            [
+              -6.401287683,
+              36.970421601
+            ],
+            [
+              -6.400085906,
+              36.943425867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "api",
+      "properties": {
+        "name": "IGN MDT05 API grid extent",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "precision": "Outer grid corners, includes any masked cells. Plate shows a subset only.",
+        "imageSourceId": "IGN-MDT05",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.397367958,
+              36.94526134
+            ],
+            [
+              -6.369283498,
+              36.946062348
+            ],
+            [
+              -6.370277886,
+              36.968604506
+            ],
+            [
+              -6.398370597,
+              36.967802846
+            ],
+            [
+              -6.397367958,
+              36.94526134
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

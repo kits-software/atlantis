@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "source": {
+    "reference": "Reinder Neef, section IV in Marzoli and El Khayari, Vorbericht Mogador (Marokko) 2008, Madrider Mitteilungen 51 (2010), pp. 96–98",
+    "publisher_url": "https://doi.org/10.34780/1te1-211t",
+    "author_copy_url": "https://www.academia.edu/4098139/R%C3%A9sultats_des_fouilles_arch%C3%A9ologiques_r%C3%A9alis%C3%A9es_en_2008_dans_le_site_ph%C3%A9nicien_de_Mogador_Maroc_",
+    "access": "Public author-copy text, checked 2026-12-12. Neef reports results received from the Kiel laboratory in December 2008, not original lab sheets."
+  },
+  "assays": [
+    {
+      "lab_id": "KIA36976",
+      "layer": "III E – 7",
+      "locator": "pp. 96–98, Table 3 and discussion",
+      "material": "One wheat grain (Triticum sp.) and one grass seed (cf. Phalaris sp.) under one lab result.",
+      "age_c14_bp": 2520,
+      "lab_sigma_c14_years": 27,
+      "published_95_4_percent_components": [
+        {"signed_years_old_young": [-791, -727], "mass": 0.267},
+        {"signed_years_old_young": [-693, -658], "mass": 0.181},
+        {"signed_years_old_young": [-654, -542], "mass": 0.506}
+      ]
+    },
+    {
+      "lab_id": "KIA36977",
+      "layer": "III E – 11",
+      "locator": "pp. 97–98, Table 4 and discussion",
+      "material": "One wheat grain (Triticum sp.) and one grass seed (cf. Phalaris sp.) under one lab result.",
+      "age_c14_bp": 2383,
+      "lab_sigma_c14_years": 31,
+      "published_95_4_percent_components": [
+        {"signed_years_old_young": [-722, -694], "mass": 0.038},
+        {"signed_years_old_young": [-540, -393], "mass": 0.916}
+      ]
+    },
+    {
+      "lab_id": "KIA36978",
+      "layer": "III E – 13",
+      "locator": "p. 98, assay and lower sand discussion",
+      "material": "One unidentified legume seed (Papilionaceae in the report).",
+      "age_c14_bp": 6793,
+      "lab_sigma_c14_years": 54,
+      "published_95_4_percent_components": [
+        {"signed_years_old_young": [-5786, -5618], "mass": 0.954}
+      ]
+    }
+  ]
+}

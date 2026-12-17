@@ -1,0 +1,172 @@
+{
+  "inputSha256": "1860c02fe72de93232ed1a9675b9708fd5b7c1252f1aa7cdbc5d26466c8c9817",
+  "passageHashes": {
+    "thuc": {
+      "2.34.3": "33cdb9b7841c080614967ede51acba2d16a92cc821171430e621e95be6e17fb8",
+      "1.22.1": "93bab94f3b9a2a23d4287298876afd4c5920bb41748f3ede42d497654e613d71",
+      "6.2.2": "348a08eea9321a84af3e33592af1b20ca20c6048eb20c69a262fe56c25e4c191",
+      "6.3.2": "24b2a02cf7b6c264837d3cfcd7a71bd7d3ae6dca36c2ba9bf8e6207088824700",
+      "6.6.1": "8f9c569b23378a46355c6381cfc0a1bdacb82896eb2ddd425e7ed88144c8007a",
+      "6.32.3": "366d6f4bb64031a86ec87d7f598d99e3cc0ca52de618996067db2ffe72114b90",
+      "6.33.2": "c600735a411be0a385e4c427854a69e41eeef95ab6c3ae341b4bfb5688b2cf5f",
+      "6.33.6": "62376e12a44498932920460c645bfe25121e8be9463e36b25f6550bb5f4c28c7",
+      "6.34.2": "77554c1aa15d6d628c89fae898833b92e36723c3c0fef7335008ea457b71c3ed",
+      "6.75.4": "c8e0e3bdb0634c1ea464a9e6eb226dcb8f620db17945394ae2dd557a4de54ed4",
+      "6.78.2": "ef77ead7bd90e115cd389e2f316627cdde63ef256c00a0c8173eb5652b855c4d",
+      "6.87.3": "b77385cc41b912a5edeaebb9f2edce9db76e8809323cf92eb965e8860f3ed4d1",
+      "6.88.1": "d4bfa06b4997809e8b43062bd3a56bf3754b6c34b99062f8ea107eb86daf8f5b",
+      "6.88.6": "7a874702646b028f398983405028110352cf7a218eaf7b01937080d290b09ad6",
+      "6.90.2": "a98f7bd85d958015273012bdfdc54d5cb859d75c462f442d30761c22908dd423",
+      "6.90.3": "0db04c63f1ad9706eab1a433e2e2c6f361713bade0f0a1d4f0042a723465fd15",
+      "7.87.6": "0ab789398ed07ee1b271c41debfe7d75f2140de71d24c5e88ca358d699d612ab",
+      "8.101.2": "3ffbd20625e71a7d1305a3b62fec6e962d5d11b39e6d8d6f139d9aa65c2122d6"
+    },
+    "xen": {
+      "1.6.24": "ee8104e6eb34723c0b6ca32654817c1644508c439778f43ef79fa2922e90ff40",
+      "1.6.27": "c0ff7b93ce23ee9b3f8f4119029b95bdce709bf7535953b875d7ae163ff236c6",
+      "1.6.33": "1b6da4baf5875d8b28a5c831c117918b2c2c30e9698793996909151c8e80ab35",
+      "1.6.34": "efc1fd2f1cd301154ee218d3aaf280258ddc636073468b60d97de78695ae6d23",
+      "1.6.35": "04ee505a2da5974a017ac0905d550e8d00453028c4a791bc767e329202f9b405",
+      "1.6.38": "9c8e6bb9c0312321617766f621416ff9c1ec099c33e16394f94c10983704a88d",
+      "1.7.2": "04306de73c5fcc1c063fdf383b4590c4107c4d6beb5ea29a657d96ef773dc1ba",
+      "1.7.15": "9d816bf713f7ef5615a878bd13ad7e920f082fcdb9fdb1a2efbcc8eb6e6f631c",
+      "1.7.34": "a64a4e791562db889b768efffc03fcc6544ff39f0b58e5f5b915c1a97cc7be86",
+      "7.1.20": "6c3e8b221decd26a336c4c6933bec123311b37737503aa44b24bd7fa0a40ace1",
+      "7.1.22": "071dac007f8c7409fdf022e35045592c6366ecfc61089bbfc9df3e7031240fd8"
+    },
+    "002": {
+      "32b": "e42e3a7642bf02075c848dcbf8a4107d07081a0ad3182092b9249ab9fd7b8bdf"
+    },
+    "022": {
+      "324a": "caed35a899007b36d034b71cd0ad809ea1a9579cef8aedfa1326c47739174093",
+      "324b": "9129adf11de2ee9473e9903738e7c43533af7ea7c7343acafb13f7c7e6d434c9"
+    },
+    "023": {
+      "525b": "cbf7b55cdcdd0b4c800f78232b0885e9701601f903cc960eda17ec1fee4dc1c5"
+    },
+    "028": {
+      "236b": "6cf497b6a9aaf6937f066b0de0efdce88088e436c33129865ce5103665b4fd2f",
+      "242e": "342ffa00512ae143fde96698166c46935fdf418ae661704ffd30c6a1347e2680",
+      "243a": "63ce156cce47f3e3cb649d1f691e2f487fdb5bf4fc5d87fe77e8e56b34e14d72",
+      "243b": "f3e4c65167cba4f8ce8d477df06a512c84a8a7eb40d42d2fd9a7d1cda89ae737",
+      "243c": "9918c80f7efd1e947c76e096e9babb08f0bdd75727a4338603deb448542620c0",
+      "245d": "882bbc20f01506779b72d0f0feff0438d3bc42c7ac077ca765945e49ca7f925c"
+    },
+    "030": {
+      "471a": "5bee419a325242e556f44b9db52b3f72167a35f4ed1053ca4aaeb0d64a0e4ba4"
+    },
+    "031": {
+      "20d": "3bc58b5bcabdbb656f9150023c68886ec76d98f83dd6d1119ad0adf7601d1b29",
+      "25b": "632f041b77da44329188f08d03c2c38fcaacb5423442c35595ecc8ae404ddf43",
+      "25c": "e31ec38bfb727546e620cce9ffdd6db9d69beed3582ba70f571c5696f1af70ab",
+      "25d": "5e1789711dd28822338b0caa5217b7ecfe833181cb388517c38e2373b10e53e8"
+    },
+    "032": {
+      "108c": "58f1118a02b934e9ed7b630ead3e3c55de4692594b48f8a85d36e510568b2189",
+      "121b": "152cd15d9679288f5f8e4a3485315360864a601687ec218a2aa3781c3858871c",
+      "121c": "e72f187aad0174cbe3bc245a7d05eea013745782190fe555862d41d590eb4dd3"
+    },
+    "034": {
+      "854d": "838a66aa8c34b932da139c29421ffab8e5c279f4633e4637226871eec9a75db8",
+      "854e": "e5d338070cfcde1c8725e085f4cb7f2ac87f03285e727fedd16eb93a41857dcc",
+      "855a": "00f4d17bc67f7993b3d15229a5877ffa7a9e618e30a5bf643482134063c1c1bc"
+    },
+    "036": {
+      "315e": "9d8877b6f57050c01a48b30244a669622405da61444a72de169fd998c408d98d"
+    },
+    "Lysias 33.5": "0aa8f55ddb25a85e76098e2bf347982693bed30f7df66e73eaf06417d5f18d9b",
+    "Pythian 1": "9eb928fc4c124a4b40dc1a3ad463d27ae8fb6371810fb0a2a874936ad0aadd1b"
+  },
+  "hermocratesTurns": {
+    "031": 1,
+    "032": 1
+  },
+  "fragments": {
+    "textRows": 71,
+    "numbers": 64,
+    "matched": [
+      [
+        3,
+        1,
+        [
+          "ιβηριασ",
+          "νησον",
+          "ιβηριαν"
+        ]
+      ],
+      [
+        23,
+        1,
+        [
+          "νησοσ"
+        ]
+      ],
+      [
+        30,
+        1,
+        [
+          "ελβεστιοι",
+          "ελβεστιοι",
+          "μαστιηνοι"
+        ]
+      ],
+      [
+        34,
+        1,
+        [
+          "καρχηδονιουσ"
+        ]
+      ],
+      [
+        50,
+        1,
+        [
+          "καρχηδονα",
+          "καρχηδονοσ",
+          "τυριων"
+        ]
+      ],
+      [
+        50,
+        2,
+        [
+          "καρχηδονα",
+          "καρχηδονοσ",
+          "τυριων"
+        ]
+      ]
+    ],
+    "multiRows": [
+      24,
+      33,
+      42,
+      46,
+      48,
+      50,
+      58
+    ]
+  },
+  "witnessChecks": {
+    "Diodorus 13.97": "8cad285bfa5c9c1e2b4fb8a260da1f8bc9701a207438aee9612359fbce230377",
+    "Diodorus 13.100": "ee49339eb38da94cd3a7fedf77e5cfb15407d26340b3aab987f03e522a1c7132",
+    "Strabo 13.2.2": "2a8949c0c4fbf99dc3f0c6f2ce078b36963ebf16b2fb57314b81eedf4782dc88",
+    "IG I3 375 translation": "5a8bd7c9b44f05eed9abe8784c0fb1ed111181a55587f10adcc8730e1bfb744e",
+    "IG I3 375 note": "3364bf4c35862c2fe889c3c771f5a3b2c36dd73990ec190e6b6e1bf36bd269ca",
+    "Pericles 37": "1d27d6a990acd40d05c41a2d934b8ec1c4d34c1a4ebe10c8dd1e65b722f5f00f",
+    "index": "2d657a037e169cb88f47251c68928f33a6520afa3a7cf64940e93ae42f9283d0",
+    "4.58": "997e7279d9c6b3db3fad30491aed11b94fa3a1983edf317100b5d2e65b676d84",
+    "4.120": "d511ac08497a7bf2069f774dbd42dd7b21e0031d01bbc926c6c94ce03bb0ef75",
+    "2.205–206": "e5e5947053605fd643cb5b9c751e2091675625eb34f4e67890ff0c557bf1b201"
+  },
+  "core": {
+    "sampleCmBelowBoundary": [
+      10,
+      15,
+      21,
+      40,
+      88
+    ],
+    "datedFillContacts": 0,
+    "battleOrClosureYear": null
+  }
+}

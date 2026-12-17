@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "ij_326df769b208",
+  "question": "Can a published Atlantic harbour sequence support a surprising but falsifiable historical interpretation?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {
+      "id": "BC20",
+      "originFamily": "2018-cores",
+      "kind": "Bernal-Casasola et al. 2020",
+      "capability": "authoritative-record",
+      "locator": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2020.pdf",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Springer, link only",
+      "coverage": {
+        "spatial": "Valcárcel, Cádiz, VAL-18",
+        "temporal": "Iron Age through Roman",
+        "collection": "PDF pp. 9–10, 12, 14, figs. 6, 9",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "No lab code on photograph"
+      ]
+    },
+    {
+      "id": "S20",
+      "originFamily": "2018-cores",
+      "kind": "Salomon et al. 2020",
+      "capability": "authoritative-record",
+      "locator": "https://sd.copernicus.org/articles/27/35/2020/",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "CC BY 4.0",
+      "coverage": {
+        "spatial": "Valcárcel, Cádiz, VAL-18",
+        "temporal": "Iron Age through Roman",
+        "collection": "Table 1, §§4.1–4.2 and 7.3",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Core, depth and sea-level inconsistencies"
+      ]
+    },
+    {
+      "id": "BC21",
+      "originFamily": "2018-cores",
+      "kind": "Bernal-Casasola et al. 2021",
+      "capability": "authoritative-record",
+      "locator": "https://rodin.uca.es/bitstream/handle/10498/25695/2021_653.pdf?isAllowed=y&sequence=1",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "CC BY 4.0",
+      "coverage": {
+        "spatial": "Valcárcel, Cádiz, VAL-18",
+        "temporal": "Iron Age through Roman",
+        "collection": "Figures 4B and 8A",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Same cores. Figure crop via pdftoppm -f 13 -l 13 -scale-to 4080 -singlefile -png -x 1472 -y 705 -W 845 -H 1455."
+      ]
+    },
+    {
+      "id": "G26",
+      "originFamily": "Iberian-grapes",
+      "kind": "Pérez-Jordà et al. 2026",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.1016/j.cub.2026.08.039",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "manual-reference",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Iberia and Sardinia",
+        "temporal": "Three millennia",
+        "collection": "Indexed abstract",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "No link established to the Cádiz specimens."
+      ]
+    },
+    {
+      "id": "WM",
+      "originFamily": "building",
+      "kind": "Wikidata Q43094372",
+      "capability": "authoritative-record",
+      "locator": "https://www.wikidata.org/wiki/Q43094372",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "manual-reference",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Cádiz",
+        "temporal": "Present",
+        "collection": "Public building reference",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "No surveyed core location inferred."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "depth",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The photographed grape has conflicting printed depths. The table separately identifies directly dated grape material.",
+      "scope": "Valcárcel, Cádiz, VAL-18",
+      "evidence": [
+        {
+          "sourceId": "BC20",
+          "locator": "pp. 12, 14",
+          "note": "41–42 m versus 24.40 m for panel 9c.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "S20",
+          "locator": "Table 1",
+          "note": "Beta-509384, grape 755–410 BCE. Beta-509383 unclassified seed 55–215 CE.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "BC21",
+          "locator": "Fig. 8A",
+          "note": "Shallow generic pip and deep grape label, same 2018 work.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "The diagram and text favour a deep grape, but the caption specifically supplies M-2."
+      ],
+      "alternatives": [
+        "Mislabelled depth, photograph substitution or a second specimen."
+      ],
+      "whatWouldChange": "Original published correction or primary specimen log.",
+      "unsearched": [
+        "Lab submissions"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Ground surface versus sea level, shallow generic sample and Core 3.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      }
+    },
+    {
+      "id": "match",
+      "type": "identity",
+      "state": "unknown",
+      "proposition": "The pip in Figure 9c supplied Beta-509384.",
+      "scope": "Valcárcel, Cádiz, VAL-18",
+      "evidence": [
+        {
+          "sourceId": "BC20",
+          "locator": "Body and Fig. 9c",
+          "note": "Identification in text, counterevidence in caption.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "S20",
+          "locator": "Table 1",
+          "note": "No photo ID in lab table.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The reported 24.40 m is close to another dated seed at 24.28 m."
+      ],
+      "alternatives": [
+        "Another shallow pip or caption error."
+      ],
+      "whatWouldChange": "Photo key and original Beta lab submissions.",
+      "unsearched": [
+        "Core register, photo log"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "The 12 cm offset does not demonstrate identity.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      },
+      "referenceClass": "Valcárcel, Cádiz, VAL-18",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Exploratory selection, no representative sampling.",
+        "implication": "No frequency or probability inference."
+      },
+      "identityGates": [
+        {
+          "id": "material",
+          "state": "supported"
+        },
+        {
+          "id": "depth",
+          "state": "unknown"
+        },
+        {
+          "id": "submission",
+          "state": "unknown"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Photo-to-laboratory concordance",
+    "Preservation and custody",
+    "Correction history and unindexed publications"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "resolve-depth",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "depth"
+        ]
+      },
+      {
+        "id": "resolve-match",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "match"
+        ]
+      }
+    ]
+  }
+}

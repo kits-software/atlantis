@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Cádiz — surface checks, not surveyed drill positions</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="ref-601">
+      <name>CAD 601 vicinity · Plaza de la Candelaria</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.531177%2C-6.295290">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=2220, y=500.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29529002,36.53117682,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-604">
+      <name>CAD 604 vicinity · Virgen de la Palma / Cristo de la Misericordia</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.529723%2C-6.302553">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=908, y=778.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.30255262,36.52972322,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-605">
+      <name>CAD 605 vicinity · Cruz Verde, triangular meeting of streets</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.530227%2C-6.299492">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=1460, y=685.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29949247,36.53022701,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-606">
+      <name>CAD 606 vicinity · Mercado NE corner</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.530791%2C-6.297663">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=1792, y=571.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29766302,36.53079128,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-613">
+      <name>CAD 613 vicinity · Cathedral NE near Pelota</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.529492%2C-6.294805">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=2294, y=877.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29480535,36.52949170,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-614">
+      <name>CAD 614 vicinity · Plaza de las Flores, east / Topete</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.530974%2C-6.297247">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=1868, y=533.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29724651,36.53097401,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-615">
+      <name>CAD 615 vicinity · Mercado, middle of east side</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.530334%2C-6.297895">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=1747, y=671.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29789482,36.53033432,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-616">
+      <name>CAD 616 vicinity · Arbolí / San Juan</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.529376%2C-6.297670">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=1780, y=885.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29766988,36.52937640,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-617">
+      <name>CAD 617 vicinity · Virgen de la Palma / San Félix</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.529731%2C-6.303720">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=699, y=769.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.30371972,36.52973141,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref-619">
+      <name>CAD 619 vicinity · Plaza Mendizábal</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.531317%2C-6.293638">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: Modern surface neighbourhood; context image pixel edge x=2517, y=479.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29363793,36.53131712,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cadiz-frame">
+      <name>Cádiz · comparison window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.530165,-6.299267,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/gades/locators.png<br/>Image source: cadiz-pnoa<br/>Image caption: Modern terrain comparison only. Not a surveyed drill or ancient shoreline.<br/>Observation: PNOA and IGN Base rendered at 0.5 m per pixel; MDT05 at 5 m. No interpolation between drillings.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.30749628,36.52678374,0
+              -6.29076888,36.52724694,0
+              -6.29103607,36.53354710,0
+              -6.30776483,36.53308380,0
+              -6.30749628,36.52678374,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

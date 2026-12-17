@@ -1,0 +1,50 @@
+{
+  "inputSha256": "706fb4da5a6a0280a3296fceb7821dbfbb5821bc4d66e03891ebee82a0a77337",
+  "combKeys": {
+    "recordCount": 5,
+    "bookCrosswalk": {"26": "E 89", "27": "E 62", "28": "E 90"},
+    "inAubetButNotKeyedBook": ["E 128"],
+    "inWellG": ["E 89"],
+    "motifConflict": ["E 62", "E 90", "E 128"],
+    "claimLimit": "Only the keyed rows compared. Descriptions transcribed manually. Neither a census nor a count of voyages."
+  },
+  "ig": {
+    "edition": "BBAW IG XII 6,1 261. Edition text only; line 1 implied. Restored letters admitted; superscripts excluded.",
+    "inventory": {
+      "13\u201314": {"anchors": ["Διογένης"], "startTokens0": [5], "textSha256": "86e64c0418a0b162061cb9184827c0d4065390a0e6ff904464e94f25418f5157"},
+      "38\u201341": {
+        "anchors": ["βιβλίου τοῦ σεσημασμένου", "Πελύσιος", "σκάφης χαλκῆς", "θεσμοθέτας", "ἀνδριαντίσκοι", "ἱππίσκος χαλκοῦς"],
+        "startTokens0": [11, 19, 26, 30, 32, 37],
+        "textSha256": "f51af4bcf601935f8ad72abfb30a40da47635b183c6ac18aecaca3a5002929d5"
+      },
+      "48\u201350": {"anchors": ["κλιντηρίσκος ἐλέφαντι ποικίλος οὐκ ἦν", "Μαιάνδριος Χάροπος", "δίφρος", "Ἡρόδοτος Ζήνωνος Ἥρηι"], "startTokens0": [5, 11, 16, 17], "textSha256": "847f5c9dd13a326923961a8e55b63c5e33652a73b269fa888fabc7a12cb237c4"},
+      "54\u201355": {"anchors": ["πρόχοι χαλκαῖ", "βουλήν", "κύκλος χαλκοῦς"], "startTokens0": [6, 10, 15], "textSha256": "055c31cd8e54fe6162c1995ec5771917d8f4356d2a9225686d50f2112433248c"}
+    },
+    "stemHits": {"κωλαι": [], "κολαι": [], "ταρτησσ": [], "γρυπ": [], "αμασι": [], "ηροδοτ": ["ηροδοτοσ"], "μαιανδρ": ["μαιανδριοσ"], "ελεφαντ": ["ελεφαντινον", "ελεφαντι"]},
+    "otherHyblesiosPatronymics": {
+      "895": {"anchors": ["Ἀστυάνακτος", "Ὑβλησίο"], "startTokens0": [0, 2], "textSha256": "18630108935170cbe40742425fb10a15a3abf01d422a11c27a87d8129b4e232e"},
+      "659": {"anchors": ["Ἡγησαγόρηι", "Ὑβλησίο"], "startTokens0": [0, 2], "textSha256": "f36d3e04186cf9cd776ed667d32bffc2324e519a70627304385aa054a964d130"}
+    }
+  },
+  "latin": {"Pliny NH 3.7": "Carteia, Tartesos a Graecis dicta, mons Calpe", "Mela, Latin Library extraction 2.85": "Carteia, ut quidam putant aliquando Tartesos"},
+  "timing": {
+    "conditions": "BCE arithmetic only. Negative = after cutoff. No interpolation or probability.",
+    "fullYearsOnIslandsAndMainland": [2, 6],
+    "minimalOffsetMarker": [639, 638],
+    "minimumOffsetScenario": [
+      {"lastFillScenarioBCE": 640, "yearsBeforeFill": [-2, -1]},
+      {"lastFillScenarioBCE": 630, "yearsBeforeFill": [8, 9]},
+      {"lastFillScenarioBCE": 620, "yearsBeforeFill": [18, 19]}
+    ],
+    "tenYearLiteratureScenario": [
+      {"lastFillScenarioBCE": 640, "yearsBeforeFill": [0, 8]},
+      {"lastFillScenarioBCE": 630, "yearsBeforeFill": [10, 18]},
+      {"lastFillScenarioBCE": 620, "yearsBeforeFill": [20, 28]}
+    ],
+    "crossCheckB158": [
+      {"lastFillScenarioBCE": 630, "yearsBeforeFill": [40, 40]},
+      {"lastFillScenarioBCE": 620, "yearsBeforeFill": [50, 50]}
+    ],
+    "crossCheckB1127": {"years": [80, 100]}
+  }
+}

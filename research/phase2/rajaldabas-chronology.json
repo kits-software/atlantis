@@ -1,0 +1,169 @@
+{
+  "source": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Rodriguez2015.pdf",
+  "doi": "10.1016/j.yqres.2014.08.005",
+  "sha256": "1c7e48a021d0107582a93d26e2131905236ee38f1eac4e6dc9ffd7b48a8fc279",
+  "location": "Table 2, PDF page 7 (printed page 29); Event C discussion on printed page 37",
+  "selection": "Four shell determinations from the S7, S11, MT1 and MT3 Event C contexts.",
+  "mt2": {
+    "inTable2": false,
+    "limit": "No Table 2 dating row for MT2; M2 is a different core."
+  },
+  "units": "Signed depths in meters; conventional ages and errors in radiocarbon years BP and years. Published 2σ calendar endpoints are oldest first. 0 cal BP is 1950 CE; there is no year zero.",
+  "publishedCalibration": {
+    "table2Caption": {
+      "curve": "Marine04",
+      "program": "CALIB rev. 6.0"
+    },
+    "methodsPrintedPage27": {
+      "program": "CALIB 7.0",
+      "datasetCitationYear": 1998
+    },
+    "deltaRYears": [
+      100,
+      100
+    ],
+    "actualRunVerified": false
+  },
+  "rows": [
+    {
+      "core": "S7",
+      "depth": -2.5,
+      "lab": "B-285000",
+      "age": 3370,
+      "sigma": 40,
+      "youngCalBP": 2826,
+      "oldCalBP": 3359,
+      "published2Sigma": {
+        "calBP": [
+          3359,
+          2826
+        ],
+        "calendar": [
+          "1410 BCE",
+          "877 BCE"
+        ]
+      }
+    },
+    {
+      "core": "S11",
+      "depth": -7.0,
+      "lab": "D-AMS 002422",
+      "age": 3596,
+      "sigma": 60,
+      "youngCalBP": 3073,
+      "oldCalBP": 3669,
+      "published2Sigma": {
+        "calBP": [
+          3669,
+          3073
+        ],
+        "calendar": [
+          "1720 BCE",
+          "1124 BCE"
+        ]
+      }
+    },
+    {
+      "core": "MT1",
+      "depth": -1.0,
+      "lab": "D-AMS-1217-179",
+      "age": 3233,
+      "sigma": 26,
+      "youngCalBP": 2717,
+      "oldCalBP": 3203,
+      "published2Sigma": {
+        "calBP": [
+          3203,
+          2717
+        ],
+        "calendar": [
+          "1254 BCE",
+          "768 BCE"
+        ]
+      }
+    },
+    {
+      "core": "MT3",
+      "depth": -2.0,
+      "lab": "D-AMS-1217-180",
+      "age": 3398,
+      "sigma": 27,
+      "youngCalBP": 2858,
+      "oldCalBP": 3376,
+      "published2Sigma": {
+        "calBP": [
+          3376,
+          2858
+        ],
+        "calendar": [
+          "1427 BCE",
+          "909 BCE"
+        ]
+      }
+    }
+  ],
+  "s7DepthComparison": {
+    "source": "hinojos-certificate-comparison.json",
+    "certificate": "oct.pdf",
+    "lab": "B-285000",
+    "conventionalAgeMatches": true,
+    "submittedDepthCm": [
+      300,
+      325
+    ],
+    "table2DepthCm": 250.0,
+    "depthConflict": true,
+    "limit": "A lab ID and age match does not resolve the link between the submitted sample and the printed layer."
+  },
+  "allFour": {
+    "marginalOverlap": {
+      "calBP": [
+        3203,
+        3073
+      ],
+      "calendar": [
+        "1254 BCE",
+        "1124 BCE"
+      ]
+    },
+    "conventionalCommonAge": {
+      "labErrorsOnly": {
+        "T": 40.284827,
+        "df": 3,
+        "tail": 9.2720752e-09
+      },
+      "plus100IndependentScatter": {
+        "T": 5.468733,
+        "df": 3,
+        "tail": 0.14052076
+      }
+    }
+  },
+  "withoutS7": {
+    "marginalOverlap": {
+      "calBP": [
+        3203,
+        3073
+      ],
+      "calendar": [
+        "1254 BCE",
+        "1124 BCE"
+      ]
+    },
+    "conventionalCommonAge": {
+      "labErrorsOnly": {
+        "T": 39.736857,
+        "df": 2,
+        "tail": 2.3509919e-09
+      },
+      "plus100IndependentScatter": {
+        "T": 5.429674,
+        "df": 2,
+        "tail": 0.066215755
+      }
+    }
+  },
+  "overlapLimit": "Intersection of marginal published 2σ ranges only. Not a joint interval or a recalibration.",
+  "commonAgeNull": "One expected conventional shell age, a common reservoir offset, and independent Gaussian lab errors. The sensitivity adds 100 radiocarbon years of independent one-sigma scatter per shell in quadrature; a common offset cancels and is not scatter.",
+  "limit": "Conditional comparison of sampled shell ages. Reworked shells can differ in age even in one deposit. Neither test dates a site or deposit, proves synchrony, or identifies a cause."
+}

@@ -1,0 +1,89 @@
+{
+  "question": "Does Gran Canaria fit the inhabited island’s 1,000 stades across the three shoreline resolutions at 185 m?",
+  "artifact": "marcellus-sizes.json",
+  "sha256": "1043d58ecf4d642135d5caac44257d2f281791ef8f9cf45e1d0351e040400905",
+  "target": "Gran Canaria",
+  "alternatives": [
+    "Alegranza",
+    "Boa Vista",
+    "Branco",
+    "Brava",
+    "Bugio",
+    "Corvo",
+    "Deserta Grande",
+    "El Hierro",
+    "Faial",
+    "Flores",
+    "Fogo",
+    "Fuerteventura",
+    "Graciosa (Azores)",
+    "Gran Canaria",
+    "Islet 12836",
+    "Islet 14835",
+    "Islet 19424",
+    "Islet 20427",
+    "La Gomera",
+    "La Graciosa",
+    "La Palma",
+    "Lanzarote",
+    "Lobos",
+    "Madeira",
+    "Maio",
+    "Montaña Clara",
+    "Pico",
+    "Porto Santo",
+    "Raso",
+    "Sal",
+    "Santa Luzia",
+    "Santa Maria",
+    "Santiago",
+    "Santo Antão",
+    "Selvagem Grande",
+    "São Jorge",
+    "São Miguel",
+    "São Nicolau",
+    "São Vicente",
+    "Tenerife",
+    "Terceira"
+  ],
+  "runs": [
+    {
+      "id": "full@185",
+      "basis": "full@185 modern coastal length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "full@185",
+        "within10"
+      ]
+    },
+    {
+      "id": "high@185",
+      "basis": "high@185 modern coastal length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "high@185",
+        "within10"
+      ]
+    },
+    {
+      "id": "intermediate@185",
+      "basis": "intermediate@185 modern coastal length at the indicated metres per stade.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "runs",
+        "intermediate@185",
+        "within10"
+      ]
+    }
+  ],
+  "declared": "model-sensitive",
+  "limitations": "An illustrative 10% margin around the reported size, not calibrated error. Regional modern profiles only. The reported measure is not for Atlantis."
+}

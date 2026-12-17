@@ -1,0 +1,468 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "tahaddart",
+  "question": "Did a documented wave close the Tahaddart route and end a named settlement?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"room","originFamily":"project:AM102","originKeys":["project:AM102"],"kind":"research record","capability":"direct","locator":"https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36745%2F015-Annexe-1.pdf_0171819245877.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"Annex 1 pp. 403–418","completeness":"Named entries, dates or passages only."},"limitations":["Partly disturbed FC1."]},
+    {"id":"plants","originFamily":"project:AM102","originKeys":["project:AM102"],"kind":"research record","capability":"direct","locator":"https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36746%2F018-Annexe-4.pdf_0171819254272.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"Annex 4 pp. 434–437","completeness":"Named entries, dates or passages only."},"limitations":["Selected wood, not the laboratory register."]},
+    {"id":"phyto","originFamily":"project:AM102","originKeys":["project:AM102"],"kind":"research record","capability":"direct","locator":"https://wp-test.insap.ac.ma/wp-content/uploads/2021/07/019-Annexe-5.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"Annex 5 p. 445","completeness":"Named entries, dates or passages only."},"limitations":["Phytolith sample identifiers only."]},
+    {"id":"fauna","originFamily":"project:AM102","originKeys":["project:AM102"],"kind":"research record","capability":"direct","locator":"https://wp-test.insap.ac.ma/wp-content/uploads/2021/07/017-Annexe-3.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"Annex 3 pp. 425–430","completeness":"Named entries, dates or passages only."},"limitations":["Food remains may be carried."]},
+    {"id":"trench","originFamily":"project:AM102","originKeys":["project:AM102"],"kind":"research record","capability":"direct","locator":"https://wp-test.insap.ac.ma/wp-content/uploads/2021/07/012-CHAPITRE-6.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"Medieval itinerary","collection":"Chapter 6 pp. 113–114","completeness":"Named entries, dates or passages only."},"limitations":["Separate exposure."]},
+    {"id":"early","originFamily":"campaign:TAH17","originKeys":["campaign:TAH17"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1186/s40677-020-00169-5","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"2020 Fig. 3, radiocarbon table","completeness":"Named entries, dates or passages only."},"limitations":["Same core, different model."]},
+    {"id":"core","originFamily":"campaign:TAH17","originKeys":["campaign:TAH17"],"kind":"research record","capability":"direct","locator":"https://hal.science/hal-04016212v1/document","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"2023 pp. 30, 36–38, Figs. 4, 6, 10","completeness":"Named entries, dates or passages only."},"limitations":["Sparse nearshore cores."]},
+    {"id":"dates","originFamily":"campaign:TAH17","originKeys":["campaign:TAH17"],"kind":"research record","capability":"direct","locator":"https://ars.els-cdn.com/content/image/1-s2.0-S0278434323000353-mmc1.docx","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"2023 Appendix 1","completeness":"Named entries, dates or passages only."},"limitations":["Inclusions can predate burial."]},
+    {"id":"grain","originFamily":"campaign:TAH17","originKeys":["campaign:TAH17"],"kind":"research record","capability":"direct","locator":"https://ars.els-cdn.com/content/image/1-s2.0-S0278434323000353-mmc4.xlsx","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"Sheet1 A2:K501","completeness":"Named entries, dates or passages only."},"limitations":["Incomplete recovery."]},
+    {"id":"counts","originFamily":"campaign:TAH17","originKeys":["campaign:TAH17"],"kind":"research record","capability":"direct","locator":"https://ars.els-cdn.com/content/image/1-s2.0-S0278434323000353-mmc2.xlsx","accessedAt":"2026-12-13","coverage":{"spatial":"Tahaddart estuary","temporal":"First millennium BCE","collection":"Feuil1 rows 5–82","completeness":"Named entries, dates or passages only."},"limitations":["Column AQ unit problem."]},
+    {"id":"spain","originFamily":"study:Guadalquivir2015","originKeys":["study:Guadalquivir2015"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1016/j.yqres.2014.08.005","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalquivir","temporal":"Late second millennium BCE","collection":"Table 2","completeness":"Named entries, dates or passages only."},"limitations":["Contexts not direct dates of destruction."]},
+    {"id":"modern","originFamily":"study:Soulet","originKeys":["study:Soulet"],"kind":"research record","capability":"direct","locator":"https://gchron.copernicus.org/articles/5/345/2023/gchron-5-345-2023-supplement.zip","accessedAt":"2026-12-13","coverage":{"spatial":"Mohammedia","temporal":"1921 CE","collection":"Table S1 row 3","completeness":"Named entries, dates or passages only."},"limitations":["Different coast segment and era."]},
+    {"id":"guide","originFamily":"tradition:Periplus","originKeys":["tradition:Periplus"],"kind":"research record","capability":"direct","locator":"https://upload.wikimedia.org/wikipedia/commons/0/05/Geographi_graeci_minores.E_codicibus_recognovit_prolegomenis_annotatione_..._%28IA_geographigraeci00unkngoog%29.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Atlantic approaches","temporal":"Fourth century BCE","collection":"Müller I pp. 91–92 and §112","completeness":"Named entries, dates or passages only."},"limitations":["Textual difficulties."]},
+    {"id":"rival","originFamily":"author:Rebuffat","originKeys":["tradition:Periplus","author:Rebuffat"],"kind":"research record","capability":"direct","locator":"https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36082%2F009-R.REBUFFAT.pdf_0171743005898.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Atlantic approaches","temporal":"Fourth century BCE","collection":"pp. 269, 276","completeness":"Named entries, dates or passages only."},"limitations":["Reconstruction of the same Greek work."]},
+    {"id":"cross","originFamily":"author:Bakri","originKeys":["author:Bakri"],"kind":"research record","capability":"direct","locator":"https://mc.dlib.nyu.edu/files/books/nyu_aco001134/nyu_aco001134_lo.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Atlantic approaches","temporal":"Medieval itinerary","collection":"pp. 107 and 113","completeness":"Named entries, dates or passages only."},"limitations":["Compiled itinerary, not an eyewitness log."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Atlantic approaches","temporal":"Fourth century BCE","collection":"22–25","completeness":"Named entries, dates or passages only."},"limitations":["Target only."]}
+  ],
+  "claims": [
+    {
+      "id": "room-use",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The reported FC1 sequence contains domestic material below charcoal and subsequent building phases.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"FC1","source":["room","plants"]},
+      "evidence": [
+        {"sourceId":"room","locator":"pp. 405–409, 416–418","note":"Querns, vessels, wood and later surfaces.","relation":"supports"},
+        {"sourceId":"plants","locator":"pp. 434–435","note":"Wheat and wood in level 6.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Disturbed sections; upper floors uncertain."
+      ],
+      "alternatives": [
+        "Later rebuilding unrelated to cause of fire."
+      ],
+      "whatWouldChange": "Revised section contradicting order.",
+      "unsearched": [
+        "Unexposed area."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate redeposited refit."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "dated",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The fire is securely dated to 595–411 BCE.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"FC1 dating records","source":["room","plants","phyto","trench"]},
+      "evidence": [
+        {"sourceId":"room","locator":"p. 417","note":"Only 53.2 percent.","relation":"context"},
+        {"sourceId":"plants","locator":"Table A4.2","note":"No tie to dated fragment.","relation":"context"},
+        {"sourceId":"phyto","locator":"p. 445","note":"Not an AMS number.","relation":"context"},
+        {"sourceId":"trench","locator":"pp. 113–114","note":"Other units.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Wood age and missing calibration mass."
+      ],
+      "alternatives": [
+        "Older wood burned later."
+      ],
+      "whatWouldChange": "Certificate and short-lived dated crop in burnt debris.",
+      "unsearched": [
+        "FC1 lab register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate Sondage 1."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "FC1 dating records",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "wetwood",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The plant specialists report no characteristic riparian wood in the studied sample.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"Pre-Roman and medieval","population":"Studied charcoal","source":["plants"]},
+      "evidence": [
+        {"sourceId":"plants","locator":"p. 437","note":"Explicit caution.","relation":"fails-to-find"}
+      ],
+      "counterEvidence": [
+        "Selected timber is not a vegetation census."
+      ],
+      "alternatives": [
+        "Wet habitat not sampled as fuel."
+      ],
+      "whatWouldChange": "Reidentified riparian fragments.",
+      "unsearched": [
+        "Unsampled vegetation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Other woody taxa were identifiable."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Riparian species if available, selected, burnt, preserved and identified.",
+        "expectationBasis": "Comparable assemblages contain riverbank wood.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Selective collection",
+          "Small sample",
+          "Burning history"
+        ],
+        "attempts": [
+          {
+            "sourceId": "plants",
+            "date": "2026-12-13",
+            "operation": "Check the explicit assessment on p. 437",
+            "coverage": "Published samples",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Selection for use."
+          }
+        ],
+        "contrast": {
+          "target": "A wet margin",
+          "rival": "A dry margin",
+          "ifTarget": "Upland roof timber can still dominate.",
+          "ifRival": "Traded wood could occur.",
+          "opportunity": "Domestic charcoal only.",
+          "basis": "Source area is uncertain.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "marine",
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "A marine incursion ended use of the room and settlement.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"FC1 and coastal deposits","source":["fauna","room","core"]},
+      "evidence": [
+        {"sourceId":"fauna","locator":"pp. 425–430","note":"Shell wear.","relation":"context"},
+        {"sourceId":"room","locator":"pp. 416–418","note":"Later building.","relation":"context"},
+        {"sourceId":"core","locator":"p. 30","note":"Hiatus.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No matched contact and subsequent local use."
+      ],
+      "alternatives": [
+        "Culinary shell transport and separate fire."
+      ],
+      "whatWouldChange": "Dated continuous seal across occupied deposits.",
+      "unsearched": [
+        "Unexposed sites."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare later building."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "causal": {"cause":"Marine inundation of FC1 during SM2","effect":"Destruction and terminal abandonment of settlement","temporalOrderEvidence":{"state":"unknown","reason":"The shell predates deposition and the charcoal may predate burning."},"mechanismEvidence":{"state":"not-supported","reason":"Abraded shells do not show transport of water to the floor."},"sameEventEvidence":{"state":"unknown","reason":"No shared stratigraphic contact."},"testableConsequence":"An event seal over the last domestic surface with no subsequent local building.","consequenceEvidence":{"state":"contradicted","reason":"The excavator reports later structures above phase 2."},"alternatives":["Domestic fire","Shellfish collection","Other flood unrelated to settlement"]},
+      "referenceClass": "FC1 and coastal deposits",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "unit",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "All positive TAH17-1 AQ values omit dry mass relative to the stated per-gram unit.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"Whole core count blocks","source":["counts","core"]},
+      "evidence": [
+        {"sourceId":"counts","locator":"AP5:AQ28, D5:E28","note":"Recompute all rows.","relation":"supports"},
+        {"sourceId":"core","locator":"Fig. 6","note":"Graph agrees with normalized values.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Figure already includes normalization."
+      ],
+      "alternatives": [
+        "Column may represent total abundance despite heading."
+      ],
+      "whatWouldChange": "Different units in source calculation.",
+      "unsearched": [
+        "Author calculation notes."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Other cores and planktonic columns."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "gap",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Only 14 of 36 observed values in the described 160–220 cm window exceed 70 percent sand.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"TAH17-1","source":["grain","core"]},
+      "evidence": [
+        {"sourceId":"grain","locator":"Sheet1 E162:E222","note":"25 missing, no interpolation.","relation":"supports"},
+        {"sourceId":"core","locator":"p. 36","note":"Scope of claimed peak.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Descriptive window need not be exact bed limits."
+      ],
+      "alternatives": [
+        "Mixed return flow or ordinary tidal deposition."
+      ],
+      "whatWouldChange": "Corrected boundaries and recovery.",
+      "unsearched": [
+        "Original depth log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Adjacent 221–244 cm."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "lag",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Within the search grid, both middle traces align best at minus 25 cm.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"TAH17-1 profiles","source":["early","grain"]},
+      "evidence": [
+        {"sourceId":"early","locator":"Fig. 3","note":"Digitized Zr and Rb.","relation":"supports"},
+        {"sourceId":"grain","locator":"I2:K501","note":"Sequential profile comparison.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Zero shift below overlap rule in middle."
+      ],
+      "alternatives": [
+        "Recovery assigned differently."
+      ],
+      "whatWouldChange": "Replicated original depths and sampling logs.",
+      "unsearched": [
+        "Unpublished logs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Top and lower windows."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "deadline",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "An upper bound on depositional antiquity forces deposition before fifth-century BCE urbanism.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"Reworked shells","source":["dates","core"]},
+      "evidence": [
+        {"sourceId":"dates","locator":"TAH17-1 214 cm","note":"Shell age only.","relation":"context"},
+        {"sourceId":"core","locator":"p. 38","note":"Explicit maximum antiquity: a 2554 BP shell can be carried at 2400 BP. This counterexample violates the alleged deadline.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "Later transport fits older growth."
+      ],
+      "alternatives": [
+        "Later wave carries old shells."
+      ],
+      "whatWouldChange": "A dated upper stratigraphic seal would independently bound deposition.",
+      "unsearched": [
+        "Bounding dates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Reverse inequality against earlier Event C."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "span",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The oldest printed 214 cm endpoint is 213 years younger than the young edge of the four Spanish ranges' overlap.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Second and first millennia BCE","population":"Published outer ranges","source":["dates","spain","modern"]},
+      "evidence": [
+        {"sourceId":"dates","locator":"SacA 54435","note":"2860 cal BP.","relation":"supports"},
+        {"sourceId":"spain","locator":"Table 2","note":"Intersection ends at 3073.","relation":"supports"},
+        {"sourceId":"modern","locator":"Table S1","note":"Offset sensitivity only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Published calibration choices differ."
+      ],
+      "alternatives": [
+        "Different offsets or younger intrusion."
+      ],
+      "whatWouldChange": "Replacement chronology or revised context.",
+      "unsearched": [
+        "Local offset history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Common Marine20 recalculation."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "wave",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "SM2 is the Spanish Event C at its proposed age.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Second to first millennium BCE","population":"Two coastal records","source":["core","dates","spain"]},
+      "evidence": [
+        {"sourceId":"core","locator":"p. 37","note":"Conditional suggestion.","relation":"context"},
+        {"sourceId":"dates","locator":"214 cm","note":"Younger shell.","relation":"context"},
+        {"sourceId":"spain","locator":"Table 2","note":"No unique date.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Common modern model also destabilizes Spanish overlap."
+      ],
+      "alternatives": [
+        "Separate events or misassigned material."
+      ],
+      "whatWouldChange": "Paired independent short-lived dates.",
+      "unsearched": [
+        "Event contacts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Older shell transport cannot explain younger inclusion."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two coastal records",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "closure",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The gap records lasting inlet closure before Plato.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"Marine accumulation record","source":["core","cross"]},
+      "evidence": [
+        {"sourceId":"core","locator":"p. 30","note":"Four mechanisms.","relation":"context"},
+        {"sourceId":"cross","locator":"p. 113","note":"Later crossing.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An open inlet can scour."
+      ],
+      "alternatives": [
+        "Migrating channels."
+      ],
+      "whatWouldChange": "Dated continuous barrier across the inlet.",
+      "unsearched": [
+        "Depth and sill history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare inland core 4."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Marine accumulation record",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "sailing",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The account puts a city by a lake with islands before describing reefs and then Anides.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Fourth century BCE","population":"Section 112","source":["guide"]},
+      "evidence": [
+        {"sourceId":"guide","locator":"pp. 91–92","note":"Order checked against XML.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The name is textually difficult."
+      ],
+      "alternatives": [
+        "Compiled itinerary."
+      ],
+      "whatWouldChange": "A new reading or different recension.",
+      "unsearched": [
+        "Authorial original."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Explicit mud later at Kerne."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "name",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "AM102 was Pontion.",
+      "scope": {"spatial":"Tahaddart estuary","temporal":"First millennium BCE","population":"Western towns","source":["room","guide","rival"]},
+      "evidence": [
+        {"sourceId":"room","locator":"p. 418","note":"Conditional identification.","relation":"context"},
+        {"sourceId":"guide","locator":"112","note":"Wetland description.","relation":"context"},
+        {"sourceId":"rival","locator":"p. 276","note":"Town farther north.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No contemporary place label or dated island outline."
+      ],
+      "alternatives": [
+        "Town on another gulf."
+      ],
+      "whatWouldChange": "Contemporary local inscription and compatible shoreline.",
+      "unsearched": [
+        "Epigraphic bridge."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Vary Hermaia."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Western towns",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "crossing",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The itinerary distinguishes crossing in boats from entering from the sea.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"Medieval itinerary","population":"Two Arabic accounts","source":["cross"]},
+      "evidence": [
+        {"sourceId":"cross","locator":"pp. 107, 113","note":"Different movement and vessel language.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Compiler, uncertain river identification."
+      ],
+      "alternatives": [
+        "A river may permit both."
+      ],
+      "whatWouldChange": "Different text or resolved referent.",
+      "unsearched": [
+        "Original informant."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Tétouan passage."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "El Brayech or its estuary identifies Atlantis or the historical source of its destruction.",
+      "scope": {"spatial":"Atlantic approaches","temporal":"First millennium BCE","population":"Historical source candidates","source":["room","core","guide","tim"]},
+      "evidence": [
+        {"sourceId":"room","locator":"p. 418","note":"Real settlement.","relation":"context"},
+        {"sourceId":"core","locator":"pp. 30, 36–38","note":"Mobile inlet.","relation":"context"},
+        {"sourceId":"guide","locator":"112","note":"Sailing hazards.","relation":"context"},
+        {"sourceId":"tim","locator":"25","note":"Target.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No linked end, blocked passage or pre-Platonic transmission."
+      ],
+      "alternatives": [
+        "Separate Atlantic experiences or literary construction."
+      ],
+      "whatWouldChange": "Named pre-Platonic witness tied to dated settlement loss.",
+      "unsearched": [
+        "Transmission and in situ deposit."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish further hazards beyond Kerne."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Historical source candidates",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "FC1 certificate",
+    "Paired local dates",
+    "Island perimeter",
+    "Earlier transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "source": "Schirrmacher et al. 2026, Geosciences 16(11), 476, Table 3, 14 November 2026",
+  "doi": "https://doi.org/10.3390/geosciences16110476",
+  "url": "https://www.mdpi.com/2076-3263/16/11/476",
+  "accessed": "2026-12-12",
+  "rights": "CC BY, authors 2026; numeric fields selected, dates transcribed from the journal HTML. No recalibration.",
+  "scope": "All rows with lab identifiers; excludes two pottery estimates and a transgression assumption. Null means missing: MAMS-77430 insufficient carbon. Reported table depth only; no composite-depth transform, screening or monotonic fit imposed.",
+  "fields": [
+    "lab",
+    "depthM",
+    "conventionalBP",
+    "laboratorySigma",
+    "material",
+    "medianCalBP",
+    "younger95CalBP",
+    "older95CalBP"
+  ],
+  "coverage": "Table 2 published WGS84 positions (degrees as printed, survey accuracy unknown) and recovered lengths via alternate text rendering; coordinates are boreholes, not archaeological sites.",
+  "locationSource": "https://www.academia.edu/181175875/El_Pradillo_A_New_High_Resolution_Archive_Monitoring_Past_Socio_Environmental_Dynamics_and_Hazards_in_the_Paleo_Estuary_of_the_River_Guadalquivir_Andalusia_Southern_Iberia",
+  "locationFields": [
+    "latitude",
+    "longitude",
+    "recoveredM"
+  ],
+  "locations": {
+    "EP-I-1": [
+      37.438027,
+      -6.035707,
+      3.6
+    ],
+    "EP-I-2": [
+      37.437972,
+      -6.035663,
+      17
+    ],
+    "EP-I-3": [
+      37.437949,
+      -6.035675,
+      16
+    ],
+    "EP-I-4": [
+      37.437963,
+      -6.035681,
+      19
+    ],
+    "EP-II-1": [
+      37.437986,
+      -6.035306,
+      22.4
+    ],
+    "EP-II-2": [
+      37.437969,
+      -6.035304,
+      22.4
+    ]
+  },
+  "cores": {
+    "EP-I-2": [],
+    "EP-I-3": [
+      ["KIA-56852",13.53,1765,25,"charcoal",1651,1588,1716]
+    ],
+    "EP-I-4": [
+      ["KIA-56963",7.62,1940,140,"charcoal",1876,1542,2302],
+      ["KIA-56962",10.69,2380,35,"bulk sediment",2408,2339,2675],
+      ["KIA-56961",14,2130,100,"bulk sediment",2110,1874,2343],
+      ["KIA-56960",14.12,1772,29,"charcoal",1653,1588,1730],
+      ["KIA-57252",17.38,4345,45,"bulk sediment",4921,4838,5041],
+      ["KIA-57253",17.95,3825,40,"bulk sediment",4224,4093,4404],
+      ["KIA-57254",18.76,2585,40,"bulk sediment",2728,2500,2769],
+      ["KIA-56959",18.86,2865,35,"bulk sediment",2986,2871,3140]
+    ],
+    "EP-II-1": [
+      ["MAMS-73231",7.22,3553,17,"bulk sediment",3851,3727,3900],
+      ["MAMS-73232",7.35,2578,17,"bulk sediment",2734,2720,2750],
+      ["MAMS-73234",8.84,2219,16,"bulk sediment",2223,2150,2320],
+      ["MAMS-73236",9.49,3224,18,"bulk sediment",3425,3390,3465],
+      ["MAMS-77427",10.08,2194,17,"bulk sediment",2243,2124,2308],
+      ["MAMS-73237",10.83,2522,17,"bulk sediment",2591,2500,2727],
+      ["MAMS-73239",12.9,2867,17,"bulk sediment",2986,2888,3065],
+      ["KIA-58863",13.66,2418,28,"bulk sediment",2441,2351,2694],
+      ["KIA-58864",14.79,2653,33,"bulk sediment",2763,2730,2848],
+      ["MAMS-77429",16.44,3863,23,"bulk sediment",4289,4158,4407],
+      ["MAMS-73244",17.4,3926,18,"bulk sediment",4363,4291,4422],
+      ["MAMS-73246",18.01,6319,25,"bulk sediment",7213,7165,7309],
+      ["KIA-58868",18.25,4175,35,"bulk sediment",4714,4580,4835],
+      ["MAMS-77430",18.69,null,null,"bulk sediment",null,null,null],
+      ["MAMS-77432",19.8,2838,17,"bulk sediment",2939,2874,2999],
+      ["MAMS-73249",20.12,2698,17,"bulk sediment",2785,2757,2849],
+      ["MAMS-73251",20.6,3204,17,"bulk sediment",3419,3383,3454],
+      ["MAMS-73252",20.64,3535,18,"bulk sediment",3800,3722,3885],
+      ["MAMS-73253",20.7,3288,17,"bulk sediment",3498,3456,3562],
+      ["MAMS-73254",20.84,3912,18,"bulk sediment",4355,4255,4418],
+      ["KIA-58865",21.12,3275,35,"bulk sediment",3489,3401,3571]
+    ],
+    "EP-II-2": [
+      ["KIA-58866",7.12,3072,29,"bulk sediment",3287,3209,3367],
+      ["MAMS-73233",8.32,2650,17,"bulk sediment",2757,2742,2778],
+      ["MAMS-73235",9.12,2453,17,"bulk sediment",2566,2366,2700],
+      ["MAMS-73238",11.9,2791,17,"bulk sediment",2895,2847,2956],
+      ["MAMS-73240",14.11,2310,16,"bulk sediment",2341,2320,2354],
+      ["MAMS-73241",15.45,2680,17,"bulk sediment",2771,2751,2847],
+      ["MAMS-77428",15.8,1872,16,"bulk sediment",1778,1730,1827],
+      ["MAMS-73242",15.87,4315,19,"bulk sediment",4860,4837,4959],
+      ["KIA-58867",16.59,3630,30,"bulk sediment",3942,3845,4079],
+      ["MAMS-73243",16.86,4532,18,"bulk sediment",5153,5052,5312],
+      ["MAMS-73245",17.71,4005,18,"bulk sediment",4478,4419,4521],
+      ["MAMS-73247",18.83,3318,17,"bulk sediment",3525,3482,3571],
+      ["MAMS-73248",19.13,5608,19,"bulk sediment",6362,6310,6442],
+      ["MAMS-77431",19.9,3711,19,"bulk sediment",4035,3981,4145],
+      ["MAMS-73250",20.3,4242,19,"bulk sediment",4835,4726,4856],
+      ["MAMS-73255",21.02,4116,18,"bulk sediment",4636,4528,4808]
+    ]
+  }
+}

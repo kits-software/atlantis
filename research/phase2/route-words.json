@@ -1,0 +1,108 @@
+{
+  "exploratory": true,
+  "basePins": "passage-greek.json",
+  "otherPins": {
+    "kerne/scylax.xml": "c4ad2e89a4583397a7cf5c78c871cf4c29428866ed760af1a8c06e7f0c635efc",
+    "kerne/hanno.xml": "7f6d230b1fd8d12f249528c8c07804a26f347365723cd37c15e01d190835c92e",
+    "maeotis-meteorologica.xml": "0fdbe3bde804237e2621ba3918b75cab589ec41d11290da189dc180408b522f7"
+  },
+  "meteorologica": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml",
+  "panel": {
+    "comparison": [
+      62,
+      890907
+    ],
+    "platonic": [
+      36,
+      574550
+    ],
+    "additional": [
+      2,
+      66961
+    ],
+    "extension": [
+      155,
+      1096891
+    ]
+  },
+  "targeted": {
+    "kerne/scylax.xml": 8635,
+    "kerne/hanno.xml": 652,
+    "maeotis-meteorologica.xml": 33789
+  },
+  "fields": [
+    "file",
+    "negativeRef",
+    "plwtRef",
+    "token0",
+    "offset",
+    "form",
+    "brachWithin8"
+  ],
+  "panelHits": [
+    [
+      "tlg0016.tlg001.perseus-grc2.xml",
+      "2.102.2",
+      "2.102.2",
+      41987,
+      1,
+      "πλωτην",
+      true
+    ]
+  ],
+  "targetedHits": [
+    [
+      "kerne/scylax.xml",
+      "3.112",
+      "3.112",
+      8124,
+      2,
+      "πλωτα",
+      true
+    ]
+  ],
+  "sky": {
+    "επεκεινα": [
+      [
+        7371,
+        "3.110"
+      ],
+      [
+        8123,
+        "3.112"
+      ]
+    ],
+    "νυν": [
+      [
+        1837,
+        "1.34"
+      ],
+      [
+        5127,
+        "2.98"
+      ]
+    ],
+    "προτερον": [
+      [
+        5119,
+        "2.98"
+      ]
+    ],
+    "ουκετι": [
+      [
+        8124,
+        "3.112"
+      ]
+    ],
+    "πριν": [
+      [
+        1092,
+        "1.23"
+      ],
+      [
+        1813,
+        "1.34"
+      ]
+    ]
+  }
+}

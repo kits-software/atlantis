@@ -1,0 +1,501 @@
+{
+  "caseId": "epistle",
+  "asOf": "2026-12-13",
+  "catalogueSnapshots": [{"name":"hesperia.html","sha256":"e072cb8fad0e585bac065f206d8cb6c3c0798b7ae0edeba9cfb02b6ab8c9ce79","record":"BDHesp V.04.61 (3091), Generalidades"},{"name":"ilustraciones.html","sha256":"66f569e02c7d7fc42d43db0ec2c3dad137bfb7d7d40b89628cb539bf9f832981","record":"BDHesp V.04.61 (3091), Ilustraciones"},{"name":"contexto.html","sha256":"48b235c7eca425c4931e08414e64611bfb8c112db75cda6cb0bdcfa000789d33","record":"BDHesp V.04.61 (3091), Contexto"},{"name":"bibliografia.html","sha256":"a8dfaa820441304bfdc2bd55f9c91df156fa1db0f18f1970f1459635a8382ad8","record":"BDHesp V.04.61 (3091), Bibliografia"}],
+  "files": {
+    "accre.pdf": {
+      "bytes": 59444386,
+      "sha256": "11f1e6e6d112b8571c0e35bbc3e8405fb11b6a3c44d4d6bb0ef9153de3e0d412",
+      "url": "https://whc.unesco.org/uploads/nominations/1042.pdf"
+    },
+    "bonet.pdf": {
+      "bytes": 2057260,
+      "sha256": "44622e3d8080ac1f1eeeab8e2f15b47eeefba58806c87828a03110bad41ed122",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/33/39/23bonet.pdf"
+    },
+    "cabrera.pdf": {
+      "bytes": 4902310,
+      "sha256": "aa5c3693619d072e82963b7a682072b33705771bdce59449a8174e4e7a8c8f94",
+      "url": "https://tp.revistas.csic.es/index.php/tp/article/download/449/465/461"
+    },
+    "cad.pdf": {
+      "bytes": 2642861,
+      "sha256": "9df4acd1fb558997d13e40450e366cb521c722adf018edf536c3bee0731b0e49",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17439/1/AAA_2000_019_clavaingonzalez_residencialdavidfase2_cadiz.pdf"
+    },
+    "catalan.pdf": {
+      "bytes": 4697821,
+      "sha256": "481dc5decbe0d3ae7de724c9a614c3a3ceecadc55ac6b3f310cf5a98c21f7e80",
+      "url": "https://recercat.cat/bitstream/handle/2072/521640/2022-Landscape-footprints-peopling-colonisation-Emporion.pdf?isAllowed=y&sequence=1"
+    },
+    "coast.pdf": {
+      "bytes": 25643661,
+      "sha256": "69b55be3c5653d6481528deeba7680106df0706c116df78d022cb5532f149a01",
+      "url": "https://publications.dainst.org/journals/mm/article/download/4016/7749"
+    },
+    "coin.pdf": {
+      "bytes": 25120025,
+      "sha256": "c7d94501afd6ff48874bc4720ebe0b549c984009ab875bef41891d5a1d104b2c",
+      "url": "https://www.siaen.org/documents/10901/11639/1980_165a167.pdf/485a90bf-4149-4422-b5f8-f26bbe5f1356"
+    },
+    "corn.pdf": {
+      "bytes": 1220549,
+      "sha256": "5642ea7856e906e7d0850e0aa257531b3b82884e1aa56ad63b8c404134107371",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/39/22/08cornago.pdf"
+    },
+    "ejarque.pdf": {
+      "bytes": 4766958,
+      "sha256": "14bfb41c381d3f370a1247860bc29e7d63f740f2cd333bc00af6839dbcfd9af1",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Empuries-Ejarque2022.pdf"
+    },
+    "emer.pdf": {
+      "bytes": 8670228,
+      "sha256": "a07566c11e06a0e76cb98854ee916e993daa27e1deea8b0930780a9a0577ff05",
+      "url": "https://emerita.revistas.csic.es/index.php/emerita/article/download/343/351"
+    },
+    "faventia.pdf": {
+      "bytes": 2424147,
+      "sha256": "71d0b5051dbf06c2dd4047993afc7c0f29198cf89860345801e481507a822f15",
+      "url": "https://ddd.uab.cat/pub/faventia/faventia_a2013vEXTRAnSUPPLEMENTA2/faventia_a2013vextransupplementa2p187.pdf"
+    },
+    "ferrer.pdf": {
+      "bytes": 1129814,
+      "sha256": "1342d13ba824863e6c5cc640fca998eaada86175a753ee79f7c620b6fb495c73",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/38/10/04ferrer.pdf"
+    },
+    "first.pdf": {
+      "bytes": 1102539,
+      "sha256": "a125a05253f732f24f7c2b109863ed0100e7cf0f0192f0b92a811fba436abb69",
+      "url": "https://www.centroarqueologicosaguntino.es/uploads/descargas/424_01_Plomo_iberico_en_escritura_jonia_procedente_de_Sagunto_26.pdf"
+    },
+    "grau.pdf": {
+      "bytes": 1116051,
+      "sha256": "3697c313d28f25d64c4729ab31f59990d539ae857f34f29ceebf0464ff1ff94d",
+      "url": "https://www.centroarqueologicosaguntino.es/uploads/descargas/173_12_Excavaciones_del_Grau_Vell_14.pdf"
+    },
+    "igep.pdf": {
+      "bytes": 5138113,
+      "sha256": "8e3d2784c622a041fdba578b2718965b20d955d7934d228644fe9486a07a80d0",
+      "url": "https://publicaciones.rah.es/images/9788415069683_BAH_40_Inscripciones%20griegas_web.pdf"
+    },
+    "links.pdf": {
+      "bytes": 8986970,
+      "sha256": "509f3a2e4c983153568f385bf7ee418e9384c989f8e8c432d6251a698fa99866",
+      "url": "https://www.syslat.fr/archives_mpy/DocProtoMidi/bib/Garcia_2000.pdf"
+    },
+    "mission.pdf": {
+      "bytes": 14227780,
+      "sha256": "e56c125d812308ef24c931ae0363f133c543b0216a825372dad2f29d8029e1b7",
+      "url": "https://www.mission-ougarit.fr/wp-content/pdf/mission_ougarit_publication_rso_0510.pdf"
+    },
+    "mon.pdf": {
+      "bytes": 19743785,
+      "sha256": "d81e283ca0e9c028cd99e61b668d7055c2107326bf7660096fced60f647cf2b7",
+      "url": "https://www.man.es/man/dam/jcr%3A5689a201-787b-43eb-933b-25290fc88d7a/2020-aae-ciclo-i.pdf"
+    },
+    "nieto.pdf": {
+      "bytes": 6319629,
+      "sha256": "18c7b262f4b4ebaf7190bda0a7f3ed5715e2d591632092549cfabcab383064c8",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Empuries-Nieto2005.pdf"
+    },
+    "pech.pdf": {
+      "bytes": 6077810,
+      "sha256": "3f872fdfce8b4efa556e8ebc60328b627569b68edb80dd655c2df2e0870a98a6",
+      "url": "https://rap.udl.cat/export/sites/Arqueologia/ca/.galleries/Documents/24.22_Gailledrat_et_al.pdf"
+    },
+    "pena.pdf": {
+      "bytes": 1608262,
+      "sha256": "53fb665f524d7278c408cbf5b89002b0d11196d867d6cbbbad8b8d31fdc65031",
+      "url": "https://revue-etudes-anciennes.fr/wp-content/uploads/2020/03/article-REA_Pena.pdf"
+    },
+    "plom.pdf": {
+      "bytes": 4476010,
+      "sha256": "288edc57dc70c7b7890fd2ec1ef1678d049050ae5c3ec1e558791710e6a80a02",
+      "url": "https://www.centroarqueologicosaguntino.es/uploads/descargas/450_17_Plomo_iberico_en_escritura_jonica_procedente_de_Sagunt_%20II_parte%20II_26.pdf"
+    },
+    "ports.pdf": {
+      "bytes": 3918806,
+      "sha256": "04afe630f021a9b81e1b8ed2aff8de709024e8fc480e75ff6fea899d564f0417",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Morhange-PublGenerales/Morhange2014-Catastrophism.pdf"
+    },
+    "pot.pdf": {
+      "bytes": 3278947,
+      "sha256": "83b45167ebbb7369f61cf780e25d2cbc6320fd98fb34b2fa21d40b0b2db6a8b1",
+      "url": "https://revistas.usal.es/uno/index.php/0514-7336/es/article/download/zephyrus20208579108/22685/80801"
+    },
+    "recent.pdf": {
+      "bytes": 25865087,
+      "sha256": "6cbbc5b0e210e76721301d067c9d5c7f74b19dc5e99a714fd388a90ebfcf19ff",
+      "url": "https://recercat.cat/bitstream/handle/2072/527673/54.63_tarracobiennal5_br.pdf"
+    },
+    "saez.pdf": {
+      "bytes": 18214601,
+      "sha256": "90b364524326b29aee4219a39b189f8778f24b9da653f0974527490d234da9d0",
+      "url": "https://www.man.es/man/dam/jcr%3A060797d7-c633-4bf4-986f-8c065c42e097/abantos-hpc2.pdf"
+    },
+    "santi.pdf": {
+      "bytes": 2292954,
+      "sha256": "02d223fdd738bfa1475c786a4c93bcd022f6380c8a411feeace94b6f14ee60a9",
+      "url": "https://revistes.uab.cat/faventia/article/download/sup2-santiago6/12/36"
+    },
+    "second.pdf": {
+      "bytes": 4367289,
+      "sha256": "f34954e5b3106071c8fe0ada4bd9134719cfd372a16641283d8181a67e299fc6",
+      "url": "https://www.centroarqueologicosaguntino.es/uploads/descargas/449_17_Plomo_iberico_en_escritura_jonica_procedente_de_Sagunt_%20II_parte%20I_26.pdf"
+    },
+    "ship.pdf": {
+      "bytes": 5519099,
+      "sha256": "a2842fe6e67d78314a158aa266bcd86b7e61eb93eed2ea80c1f4032726f2f82a",
+      "url": "https://publicacions.iec.cat/repository/pdf/00000503/00000001.pdf"
+    },
+    "trade.pdf": {
+      "bytes": 1379096,
+      "sha256": "4121fa854efe01a44f801b5a28cbf781b6137358c47a61202d926f24806d643f",
+      "url": "https://idus.us.es/server/api/core/bitstreams/7e0572ed-5dde-434f-8d3c-8f118f8b51a0/content"
+    },
+    "traffic.pdf": {
+      "bytes": 1463834,
+      "sha256": "a676b4cc693128353901d9877714c1d01ccccc52886e4a3c7ceebd9c11d6aff0",
+      "url": "https://idus.us.es/server/api/core/bitstreams/f1d49597-aa74-4fc1-9eca-7ce3487e1ec4/content"
+    },
+    "tyche.pdf": {
+      "bytes": 2017141,
+      "sha256": "561fb5e582cb117e0ef89231d849f75448838193701f810b26435c660287edbc",
+      "url": "https://tyche.univie.ac.at/index.php/tyche/article/download/4581/4377/8847"
+    },
+    "velaza.pdf": {
+      "bytes": 3218234,
+      "sha256": "3f5b24f64249dbc533ef6ce0a7ad4d8dc940e132151b6571fc324deb83653ee6",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/28/40/19velaza.pdf"
+    },
+    "ae.pdf": {
+      "bytes": 749187,
+      "sha256": "0d3fc2c75334ef2ac70824bcc3a404f33aac1123f5e90651f70a7e1eb7b2843c",
+      "url": "https://centroarqueologicosaguntino.es/wp-content/uploads/2025/08/Arse_58-16-45.pdf"
+    },
+    "hoz.pdf": {
+      "bytes": 168605,
+      "sha256": "3cf32109fd5a9fc9f7a55f1af364d3f001d06554df6905c7adf8e6d0a5b20465",
+      "url": "https://publicaciones.unirioja.es/ojs/index.php/iberia/es/article/download/256/238/240"
+    },
+    "secah.pdf": {
+      "bytes": 700374,
+      "sha256": "c6fb13fc4bcfc4cfa082dec25bc20c34a36132c78c24ffdcafe6a0d71c230aaf",
+      "url": "https://www.exofficinahispana.org/wp-content/uploads/2023/08/2_secah_14.pdf"
+    },
+    "slings.pdf": {
+      "bytes": 74365,
+      "sha256": "1cb1bdbfa19b4eae63b477af0ee056d772c7aa0540fbabcd90851ec4ad40ebbd",
+      "url": "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/104pdf/104111.pdf"
+    },
+    "rev.pdf": {
+      "bytes": 112752,
+      "sha256": "5bfc5535adadef05bfc284bac2d9bc82d3011f5e2c819c2a9fc58527db9dbc22",
+      "url": "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1990/080pdf/080079.pdf"
+    },
+    "zpe.pdf": {
+      "bytes": 82362,
+      "sha256": "fbb99d0b2a4964e28023ebaaa8585b5eb837b2fabfd65f496051a1445ca4b682",
+      "url": "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1999/126pdf/126155.pdf"
+    },
+    "tammuz.pdf": {
+      "bytes": 722304,
+      "sha256": "d33eeae47d6fc9e1d3f4d4fe25d68583dd70f9c83a922328d443e86c83669a9a",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Navires/Documents/Tammuz2005-SailingSeasons.pdf"
+    },
+    "geo.pdf": {
+      "bytes": 772232,
+      "sha256": "2ba016412c0bf3d6b6f933fc28f450007febc40ab4afe454c79059bf4b8036b5",
+      "url": "https://www.imeko.org/publications/tc4-Archaeo-2019/IMEKO-TC4-METROARCHAEO-2019-48.pdf"
+    },
+    "giac.pdf": {
+      "bytes": 847262,
+      "sha256": "5697cb76fb558bca794b20854c36b284773f1a0b389560884af0ca512538d302",
+      "url": "https://www.ledonline.it/index.php/Erga-Logoi/article/download/2797/1717"
+    },
+    "vel2.pdf": {
+      "bytes": 396104,
+      "sha256": "9e77e037e1ca5ea24ee64b843be203195efc21f4e32956a10debc6bf6579ad34",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/25/25/13velaza.pdf"
+    },
+    "emvisit.html": {
+      "bytes": 85714,
+      "sha256": "d3fb063f77f61325c3f7d3fa2c5a80507bdcd1315fda37c2a80c56fd59203057",
+      "url": "https://visitmuseum.gencat.cat/es/museo/museu-d-arqueologia-de-catalunya-empuries/recorrido/els-colonitzadors-grecs/objeto/carta-grega-sobre-plom"
+    },
+    "ph1.html": {
+      "bytes": 95728,
+      "sha256": "40e7f3079d989d4522d3cdf545b1d79d8e375e9404a807c72eeb0a6bc0ead9a5",
+      "url": "https://www.persee.fr/doc/ran_0557-7705_1988_num_21_1_1322"
+    },
+    "carta.html": {
+      "bytes": 94371,
+      "sha256": "3191439692013181d75524d748f4458e93ebd4df856aae7dd5189f85a42e25b2",
+      "url": "https://www.persee.fr/doc/ran_0557-7705_1988_num_21_1_1322?pageId=T1_9"
+    },
+    "pech.html": {
+      "bytes": 137495,
+      "sha256": "5d52c0061e47bce63472b282d2859f01a937c85be6db48315c72bccf3da890ed",
+      "url": "https://www.persee.fr/doc/ran_0557-7705_1988_num_21_1_1323?pageId=T1_20"
+    },
+    "pechar.html": {
+      "bytes": 98057,
+      "sha256": "515ad0645597ffbb343e405d030784d7b9435f4ccd1db380f930e7c83a0fb177",
+      "url": "https://www.persee.fr/doc/reg_0035-2039_1991_num_104_497_2515"
+    },
+    "ugar.html": {
+      "bytes": 22593,
+      "sha256": "118bf423a15187b392305d1c342f69231f4ffc759e477c04551be8ac459d3626",
+      "url": "https://mnamon.sns.it/index.php?id=30&lang=en&page=Esempi"
+    },
+    "museum.html": {
+      "bytes": 29384,
+      "sha256": "7bfe30b23c5cb0b9bf8e8e9ddfd4b4bd6d9ce92e97cc3f25b28590b571cf6cf7",
+      "url": "https://www2.poblesdecatalunya.cat/mapa_element.php?e=4964"
+    },
+    "sig.html": {
+      "bytes": 242848,
+      "sha256": "66b4e8439fcc6a5bbaf372d861b57c4118152dc99b9737d5649a336bead1c5c7",
+      "url": "https://www.audetourisme.com/en/fiche/sigean/oppidum-de-pech-maho_TFOPCULAR011V508P8U/"
+    },
+    "musc.html": {
+      "bytes": 263045,
+      "sha256": "2e588631e94444d67bcdccfaa8c7805e03a0a405829b2336d89c025092a82502",
+      "url": "https://www.audetourisme.com/fr/fiche/sigean/musee-des-corbieres_TFOPCULAR0110000053/"
+    },
+    "tower.html": {
+      "bytes": 72835,
+      "sha256": "83e6566bb4f16c0076435108c22fe2d9d92bea14fbc301caaa9242f7c19b6745",
+      "url": "https://mapcarta.com/N4027628161"
+    },
+    "sagm.html": {
+      "bytes": 214132,
+      "sha256": "8f16c369d35389ab3a705cb8fc7b20c6e0439da5e65c014f26698ebb243dc194",
+      "url": "https://es.aroundus.com/p/10156386-museo-historico-de-sagunto"
+    },
+    "romualdo.html": {
+      "bytes": 69019,
+      "sha256": "78f4c9a7b7868b435065078a78a6215a5028953f2722f0d7a61f69ac187f6484",
+      "url": "https://mapcarta.com/es/W571956710"
+    },
+    "ugarplace.html": {
+      "bytes": 98827,
+      "sha256": "0197a451183e07521c75db8100cb894612f9b97fe79e83f38b6fc8216a20af7c",
+      "url": "https://mapcarta.com/W145167629"
+    },
+    "ceramics.pdf": {
+      "bytes": 346410,
+      "sha256": "9d8f29f77c6174b38c631065c46f83faa74db0afb2e7faa15980265e831a46d3",
+      "url": "https://revistas.usal.es/uno/index.php/0514-7336/es/article/download/zephyrus20208579108/22685/80801",
+      "extractOf": "pot.pdf",
+      "pdfPages": "8,9,12,15"
+    },
+    "letter.pdf": {
+      "bytes": 385432,
+      "sha256": "d8a06c04665ade84a859b1c9852461072a5ba4c1e4c035fc371c1b1051c7a84c",
+      "url": "https://revistes.uab.cat/faventia/article/download/sup2-santiago6/12/36",
+      "extractOf": "santi.pdf",
+      "pdfPages": "11,12,13,14,18,20,21"
+    },
+    "chart.pdf": {
+      "bytes": 498157,
+      "sha256": "4213d87a5f8db8829abe7e9e39d478212fbc3c8a5d4e190f663bd88d86e67a3b",
+      "url": "https://recercat.cat/bitstream/handle/2072/527673/54.63_tarracobiennal5_br.pdf",
+      "extractOf": "recent.pdf",
+      "pdfPages": "114,115,116,117"
+    },
+    "archive.pdf": {
+      "bytes": 102296,
+      "sha256": "5f026320360d3fbd8422cf00858583c504df26a6467ebc523d29f84cb37e22bb",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/38/10/04ferrer.pdf",
+      "extractOf": "ferrer.pdf",
+      "pdfPages": "15"
+    },
+    "num.pdf": {
+      "bytes": 97005,
+      "sha256": "3b51453d1178d1c62c06b7bd7f1aaf1d216aff1f1d2f10d54ef14ca44d866416",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/28/40/19velaza.pdf",
+      "extractOf": "velaza.pdf",
+      "pdfPages": "3,4"
+    },
+    "chance.pdf": {
+      "bytes": 553787,
+      "sha256": "4a848f6021a0c35c858df4eb07829d02a45273759a5b05225edccd855d1b27e4",
+      "url": "https://www.centroarqueologicosaguntino.es/uploads/descargas/424_01_Plomo_iberico_en_escritura_jonia_procedente_de_Sagunto_26.pdf",
+      "extractOf": "first.pdf",
+      "pdfPages": "1,5,6"
+    },
+    "hyp.pdf": {
+      "bytes": 172942,
+      "sha256": "e2e6921f113cc36cf7085837dc1e188fa35f999d819ed6469d1755c4c14d09d6",
+      "url": "https://revue-etudes-anciennes.fr/wp-content/uploads/2020/03/article-REA_Pena.pdf",
+      "extractOf": "pena.pdf",
+      "pdfPages": "5,6,7"
+    },
+    "figs.pdf": {
+      "bytes": 208322,
+      "sha256": "75977a8e8dfa3d4de20bd496e60289ff16b21aafa85879c8cc94b41d7396e770",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17439/1/AAA_2000_019_clavaingonzalez_residencialdavidfase2_cadiz.pdf",
+      "extractOf": "cad.pdf",
+      "pdfPages": "7,8,9,10,11"
+    },
+    "later.pdf": {
+      "bytes": 90938,
+      "sha256": "fd97b60bfb9735c72d9a03de4179c589b1bf2ab2dba3093726355fddbefb299c",
+      "url": "https://www.man.es/man/dam/jcr%3A060797d7-c633-4bf4-986f-8c065c42e097/abantos-hpc2.pdf",
+      "extractOf": "saez.pdf",
+      "pdfPages": "261,262"
+    },
+    "record.pdf": {
+      "bytes": 95518,
+      "sha256": "b294fd2f56c73ed45dc1db37226509a9ab35ae599355421411487fa415cb34f3",
+      "url": "https://www.mission-ougarit.fr/wp-content/pdf/mission_ougarit_publication_rso_0510.pdf",
+      "extractOf": "mission.pdf",
+      "pdfPages": "159"
+    },
+    "lead.pdf": {
+      "bytes": 149110,
+      "sha256": "cd68e78c1d9c5293e6ce6693bd8cac10b37007d5d5ea5db9efa1658b70c77ead",
+      "url": "https://publicaciones.rah.es/images/9788415069683_BAH_40_Inscripciones%20griegas_web.pdf",
+      "extractOf": "igep.pdf",
+      "pdfPages": "2"
+    },
+    "coast2.pdf": {
+      "bytes": 36536,
+      "sha256": "6fc75075af0fb7661b3485889f9f4922282a0d1c45cb4d015b0e52f79868094e",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/33/39/23bonet.pdf",
+      "extractOf": "bonet.pdf",
+      "pdfPages": "2"
+    },
+    "west.pdf": {
+      "bytes": 106788,
+      "sha256": "d309f6b21c8751ecd4679a3a8c6703c99f005e6aae95e4044bd3ae646bed959a",
+      "url": "https://idus.us.es/server/api/core/bitstreams/f1d49597-aa74-4fc1-9eca-7ce3487e1ec4/content",
+      "extractOf": "traffic.pdf",
+      "pdfPages": "13,14"
+    },
+    "pots-001.png": {
+      "bytes": 361397,
+      "sha256": "2552ff02471c5336690569d0dcde7569a610b3dc5b71bbab96b196d90ba3c9a2",
+      "url": "https://revistas.usal.es/uno/index.php/0514-7336/es/article/download/zephyrus20208579108/22685/80801",
+      "extractOf": "pot.pdf",
+      "pdfPages": "15"
+    }
+  },
+  "categories": [
+    "Iberian",
+    "Aegean Greek",
+    "Western Greek",
+    "Greek unassigned",
+    "Punic",
+    "Etruscan",
+    "Other"
+  ],
+  "chart": "Delgado et al. 2020, figs 5, 9b; totals tabulated, digits recovered separately from bars.",
+  "contexts": [
+    {
+      "id": "N-7019",
+      "domestic": 288,
+      "transport": 191,
+      "total": 479
+    },
+    {
+      "id": "N-7033",
+      "domestic": 128,
+      "transport": 94,
+      "total": 222
+    },
+    {
+      "id": "MN-5016",
+      "domestic": 257,
+      "transport": 57,
+      "total": 314
+    },
+    {
+      "id": "MN-5017/5018",
+      "domestic": 156,
+      "transport": 99,
+      "total": 255
+    },
+    {
+      "id": "MN-5023",
+      "domestic": 28,
+      "transport": 29,
+      "total": 57
+    },
+    {
+      "id": "MN-5024",
+      "domestic": 16,
+      "transport": 33,
+      "total": 49
+    },
+    {
+      "id": "MN-5025",
+      "domestic": 50,
+      "transport": 35,
+      "total": 85
+    },
+    {
+      "id": "N-1033/1090",
+      "domestic": 150,
+      "transport": 79,
+      "total": 229
+    },
+    {
+      "id": "N-1086",
+      "domestic": 67,
+      "transport": 44,
+      "total": 111
+    },
+    {
+      "id": "N-1095",
+      "domestic": 117,
+      "transport": 47,
+      "total": 164
+    }
+  ],
+  "proseP90": {
+    "N-1033/1090": 84,
+    "N-1095": 75,
+    "N-1086": 72
+  },
+  "berre": {
+    "source": "Faïsse et al., SC03, fig. 5 and pp. 802–805; metres NGF and reported calibrated BP ± published spread, not lab BP.",
+    "shell": [
+      [
+        -33.83,
+        2501,
+        151
+      ],
+      [
+        -33.62,
+        3301,
+        95
+      ]
+    ],
+    "sediment": [
+      [
+        -33.82,
+        5529,
+        64
+      ],
+      [
+        -33.77,
+        6542,
+        102
+      ]
+    ],
+    "unsampled": [
+      -33,
+      -17
+    ]
+  },
+  "empuries": {
+    "source": "Castanyer et al., pp. 114–115, PSME1 and 2, modern elevation and rock depths in metres.",
+    "elevation": 1.75,
+    "rock": [
+      9.3,
+      8.3
+    ]
+  }
+}

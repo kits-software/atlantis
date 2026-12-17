@@ -1,0 +1,156 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 8,
+  "features": [
+    {
+      "featureId": "myous",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          27.4291,
+          37.5967
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.596700%2C27.429100",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Myus / Myous \u00b7 ToposText 376274PMyo, town reference; not any core or a harbour entrance"
+    },
+    {
+      "featureId": "vici",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          27.428856,
+          37.596642
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.596642%2C27.428856",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Aphrodite\u2019s Harbour label \u00b7 Vici 64599, rejected textual association; not evidence of a separate basin"
+    },
+    {
+      "featureId": "hormos",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          34.2421,
+          26.1567
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=26.156700%2C34.242100",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Myos Hormos \u00b7 ToposText 262342UMyo, probable Red Sea site, medium confidence; not the Turkish place"
+    },
+    {
+      "featureId": "bafa",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          27.522716666666668,
+          37.49555
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.495550%2C27.522717",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Lake Bafa BAFA09P02 \u00b7 Ak\u00e7er-\u00d6n et al., section 2, sample core at 4.9 m water depth; not the Azap barrier"
+    },
+    {
+      "featureId": "well",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.726196,
+          37.972289
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.972289%2C23.726196",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "North Fountain \u00b7 ITIA 18, modern monument locator, not a spring vent or a findspot"
+    },
+    {
+      "featureId": "klepsydra",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.72512,
+          37.97207
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.972070%2C23.725120",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Klepsydra \u00b7 ToposText 380237WKle, spring area, not a surveyed water-level benchmark"
+    },
+    {
+      "featureId": "ask",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.7268,
+          37.9708
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.970800%2C23.726800",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Asklepieion \u00b7 ToposText 380237SAsk, sanctuary reference, not a spring vent"
+    },
+    {
+      "featureId": "toscanos",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.1145,
+          36.7355
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735500%2C-4.114500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Toscanos \u00b7 Getty TGN 8723802, settlement reference, not the position of trench 44"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.596700%2C27.429100",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=37.596700%2C27.429100",
+    "https://www.google.com/maps/search/?api=1&query=37.596642%2C27.428856",
+    "https://www.google.com/maps/search/?api=1&query=26.156700%2C34.242100",
+    "https://www.google.com/maps/search/?api=1&query=37.495550%2C27.522717",
+    "https://www.google.com/maps/search/?api=1&query=37.972289%2C23.726196",
+    "https://www.google.com/maps/search/?api=1&query=37.972070%2C23.725120",
+    "https://www.google.com/maps/search/?api=1&query=37.970800%2C23.726800",
+    "https://www.google.com/maps/search/?api=1&query=36.735500%2C-4.114500"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 8,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Water and access: Myus, Athens and harbour controls"
+}

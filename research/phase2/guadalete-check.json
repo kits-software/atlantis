@@ -1,0 +1,98 @@
+{
+  "inputSha256": "8db00b2482187d4518039d11dc91ce077fcebd059f0dd7b91d94d3d5075bb230",
+  "placesSha256": "0c7f3ff3f49e603ff6a9c5f18724f0d755445c2abf67d1e9aaff86987c02ae98",
+  "publishedRows": {
+    "bySample": {
+      "PSM104_C0": {"lab": "GX-20913", "material": "plant debris", "depthDabrioLario": [4.8, 4.8], "raw": [3505, 55], "printed": [3505, 55], "database": [3065, 140], "difference": [-440, 85], "calPoints": [3790, 3790, 3220]},
+      "PSM104_C5": {"lab": "GX-20925", "material": "shell", "depthDabrioLario": [11.55, 11.55], "raw": [6420, 45], "printed": [5980, 95], "database": [5540, 180], "difference": [-440, 85], "calPoints": [6870, 6850, 5858]},
+      "PSM104_C9": {"lab": "GX-20916", "material": "shell", "depthDabrioLario": [15.2, 15.2], "raw": [7620, 55], "printed": [7180, 100], "database": [6740, 185], "difference": [-440, 85], "calPoints": [8010, 8015, 7132]},
+      "PSM104_C11": {"lab": "GX-20917", "material": "shell", "depthDabrioLario": [20.0, 20.0], "raw": [7840, 45], "printed": [7400, 95], "database": [6960, 180], "difference": [-440, 85], "calPoints": [8280, 8280, 7349]},
+      "PSM104_C15": {"lab": "GX-20918", "material": "shell", "depthDabrioLario": [21.5, 21.5], "raw": [8040, 55], "printed": [7600, 100], "database": [7160, 185], "difference": [-440, 85], "calPoints": [8420, 8420, 7559]},
+      "PSM104_C20": {"lab": "GX-20919", "material": "peat", "depthDabrioLario": [24.77, 24.77], "raw": [8915, 100], "printed": [8915, 100], "database": [8475, 185], "difference": [-440, 85], "calPoints": [9920, 10040, 185]},
+      "PSM104_C21": {"lab": "GX-20920", "material": "peat", "depthDabrioLario": [24.95, 24.95], "raw": [9495, 340], "printed": [9495, 340], "database": [9055, 425], "difference": [-440, 85], "calPoints": [10520, 10710, 10175]},
+      "PSM102_18": {"lab": "GX-21802", "material": "shell", "depthDabrioLario": [3.0, 3.0], "raw": [6405, 95], "printed": [5965, 125], "database": [5525, 210], "difference": [-440, 85], "calPoints": [6680, 6815, 5818]},
+      "PSM102_3": {"lab": "GX-21803", "material": "shell", "depthDabrioLario": [8.5, 8.5], "raw": [6420, 65], "printed": [5980, 105], "database": [5540, 190], "difference": [-440, 85], "calPoints": [6870, 6850, 5856]},
+      "PSM106_5": {"lab": "GX-21841", "material": "plant debris", "depthDabrioLario": [2.0, 2.0], "raw": [5240, 690], "printed": [5240, 690], "database": [4800, 775], "difference": [-440, 85], "calPoints": [5970, 5970, 5371]},
+      "PSM107_1": {"lab": "GX-21842", "material": "plant debris", "depthDabrioLario": [28.8, 28.2], "raw": [9620, 170], "printed": [9620, 170], "database": [9180, 255], "difference": [-440, 85], "calPoints": [10740, 10925, 10384]},
+      "PSM108_6": {"lab": "GX-21805", "material": "shell", "depthDabrioLario": [6.8, 6.8], "raw": [2985, 50], "printed": [2545, 100], "database": [2105, 185], "difference": [-440, 85], "calPoints": [2740, 2730, 1675]},
+      "PSM109_4": {"lab": "GX-21843", "material": "plant debris", "depthDabrioLario": [27.8, 27.8], "raw": [9620, 260], "printed": [9620, 260], "database": [9620, 260], "difference": [0, 0], "calPoints": [10740, 10925, 10371]},
+      "PSM109_7": {"lab": "GX-21806", "material": "shell", "depthDabrioLario": [9.5, 9.5], "raw": [4210, 60], "printed": [3770, 105], "database": [3330, 190], "difference": [-440, 85], "calPoints": [4290, 4240, 3155]},
+      "PSM110_1": {"lab": "GX-21807", "material": "shell", "depthDabrioLario": [3.8, 3.8], "raw": [5750, 55], "printed": [5310, 100], "database": [4870, 185], "difference": [-440, 85], "calPoints": [6170, 6155, 5084]},
+      "PSM110_2": {"lab": "GX-21808", "material": "shell", "depthDabrioLario": [5.0, 5.0], "raw": [6180, 55], "printed": [5740, 100], "database": [5300, 185], "difference": [-440, 85], "calPoints": [6630, 6570, 5572]}
+    },
+    "unmatched": ["PSM104_C3", "PSM105_3", "PSM105_4", "PSM105_5"],
+    "shift": ["PSM104_C0", "PSM104_C5", "PSM104_C9", "PSM104_C11", "PSM104_C15", "PSM104_C20", "PSM104_C21", "PSM102_18", "PSM102_3", "PSM106_5", "PSM107_1", "PSM108_6", "PSM109_7", "PSM110_1", "PSM110_2"],
+    "unchanged": ["PSM109_4"],
+    "shellCount": 10,
+    "shiftedShells": 10,
+    "shiftedOther": 5,
+    "allMaterialCount": 20
+  },
+  "originals": {
+    "mapEntries": 604,
+    "mapSha256": "d99cfa58286673def1d25ce3949cd38409a20741c25ad1b0780cd1dde73ef5f5",
+    "publicationCheck": {
+      "3.1.9": {
+        "anchors": ["μενεσθεωσ καλουμενοσ λιμην", "ασταν", "εκβολαι του βαιτιοσ", "ενταυθα δε που και το μαντειον του μενεσθεωσ", "καιπιωνοσ"],
+        "startTokens0": [4, 10, 41, 62, 74],
+        "textSha256": "47fd92343ce03db592620b6e285464682071cf326751702bc1a08b8cfb55ae45"
+      }
+    },
+    "straboHash": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a"
+  },
+  "texts": {
+    "critias": {"114b": {"anchors": ["γαδειρικησ", "γαδειρον", "μνησεα"], "startTokens0": [21, 35, 58], "textSha256": "42c79f7a12bf03c5fd674952258551d89974b24e65a9caa41bb0a8ec843439cb"}},
+    "critiasEdition": "381a66b13e409af620225f86f57c04b919cdd5856c6d931243522dc30911291e",
+    "stephanus": {"anchors": ["ευπολισ εν μαρικα", "ταριχοσ φρυγιον η γαδειρικον"], "startTokens0": [57, 63], "textSha256": "55a0abd911949f6239e02abc35211e9a85a996dca6394c12c563a54a617ea787"},
+    "philostratus": {"anchors": ["μενεσθει τω αθηναιω θυειν"], "startTokens0": [17225], "textSha256": "8c3d294c32ee2563abdde16cd67c55a68c3a90eeeadfabb321edd33496364a35"}
+  },
+  "s1": {"deepYoungerBy14CYears": 280, "differenceOverIndependentLabError": 3.96, "publishedGapYears": [27, 34], "ageModelImposed": false},
+  "metres": {"PSM107-PSM109": 0, "PSM108-S1": 918, "PSM108-db": 8126, "S1-S4": 1851, "S4-db": 6238},
+  "calibration": {
+    "curves": {
+      "IntCal20": {"file": "ic20.14c", "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/intcal20.14c", "pin_register": "research/phase2/gades-inputs.json"},
+      "Marine20": {"file": "intcal-marine20.14c", "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/marine20.14c", "pin_register": "scripts/donana_calibration.py"}
+    },
+    "mapReplay": {
+      "PSM102_18": {
+        "mapCenterHalfWidth": [5818, 471],
+        "diagnostics": {"raw": {"input": [6405, 95], "step": 1, "intervalsCalBP": [[6503, 7071]], "signed": [[-5122, -4554]], "outerCenterAndHalfWidth": [6787.0, 284.0], "before347BCE": 1.0}, "printed": {"input": [5965, 125], "step": 1, "intervalsCalBP": [[5985, 6622]], "signed": [[-4673, -4036]], "outerCenterAndHalfWidth": [6303.5, 318.5], "before347BCE": 1.0}, "database": {"input": [5525, 210], "step": 1, "intervalsCalBP": [[5345, 6290]], "signed": [[-4341, -3396]], "outerCenterAndHalfWidth": [5817.5, 472.5], "before347BCE": 1.0}},
+        "differences": {"raw": [969.0, -187.0], "printed": [485.5, -152.5], "database": [-0.5, 1.5]}
+      },
+      "PSM108_6": {
+        "mapCenterHalfWidth": [1675, 445],
+        "diagnostics": {"raw": {"input": [2985, 50], "step": 0.25, "intervalsCalBP": [[2504.25, 2912.5]], "signed": [[-963, -555]], "outerCenterAndHalfWidth": [2708.375, 204.125], "before347BCE": 0.9999913}, "printed": {"input": [2545, 100], "step": 0.25, "intervalsCalBP": [[1868.5, 2477.75]], "signed": [[-529, 81]], "outerCenterAndHalfWidth": [2173.125, 304.625], "before347BCE": 0.1901125}, "database": {"input": [2105, 185], "step": 0.25, "intervalsCalBP": [[1229.0, 2121.5]], "signed": [[-172, 721]], "outerCenterAndHalfWidth": [1675.25, 446.25], "before347BCE": 0.003046147}},
+        "differences": {"raw": [1033.375, -240.875], "printed": [498.125, -140.375], "database": [0.25, 1.25]}
+      },
+      "PSM110_2": {
+        "mapCenterHalfWidth": [5572, 458],
+        "diagnostics": {"raw": {"input": [6180, 55], "step": 1, "intervalsCalBP": [[6325, 6730]], "signed": [[-4781, -4376]], "outerCenterAndHalfWidth": [6527.5, 202.5], "before347BCE": 1.0}, "printed": {"input": [5740, 100], "step": 1, "intervalsCalBP": [[5781, 6309]], "signed": [[-4360, -3832]], "outerCenterAndHalfWidth": [6045.0, 264.0], "before347BCE": 1.0}, "database": {"input": [5300, 185], "step": 1, "intervalsCalBP": [[5114, 6032]], "signed": [[-4083, -3165]], "outerCenterAndHalfWidth": [5573.0, 459.0], "before347BCE": 1.0}},
+        "differences": {"raw": [955.5, -255.5], "printed": [473.0, -194.0], "database": [1.0, 1.0]}
+      }
+    },
+    "appliedDeltaR": [-108, 31],
+    "conditional": "No correction selected. Flat calendar prior. Carbon formation, not event or deposition.",
+    "legacyAtmosphericCheck": {"input": [2545, 100], "step": 1, "intervalsCalBP": [[2352, 2787], [2822, 2845]], "signed": [[-896, -873], [-838, -403]], "outerCenterAndHalfWidth": [2598.5, 246.5], "before347BCE": 0.99738},
+    "rawSensitivity": {
+      "zero": {"dR": [0, 0], "basis": "Global reference", "result": {"input": [2985, 50], "step": 0.25, "intervalsCalBP": [[2387.0, 2749.0]], "signed": [[-800, -438]], "outerCenterAndHalfWidth": [2568.0, 181.0], "before347BCE": 0.9995251}},
+      "andalusian_all": {
+        "dR": [-216, 38],
+        "basis": "Soares & Valério 2025, Table 1, all paired-context offsets",
+        "result": {"input": [2985, 50], "step": 0.25, "intervalsCalBP": [[2676.25, 3060.5]], "signed": [[-1111, -727]], "outerCenterAndHalfWidth": [2868.375, 192.125], "before347BCE": 1.0}
+      },
+      "andalusian_low": {
+        "dR": [-270, 43],
+        "basis": "Soares & Valério 2025, Table 1, low-offset subset",
+        "result": {"input": [2985, 50], "step": 0.25, "intervalsCalBP": [[2722.75, 3127.25]], "signed": [[-1178, -774]], "outerCenterAndHalfWidth": [2925.0, 202.25], "before347BCE": 1.0}
+      },
+      "andalusian_high": {
+        "dR": [-23, 81],
+        "basis": "Soares & Valério 2025, Table 1, high-offset subset",
+        "result": {"input": [2985, 50], "step": 0.25, "intervalsCalBP": [[2336.0, 2854.25]], "signed": [[-905, -387]], "outerCenterAndHalfWidth": [2595.125, 259.125], "before347BCE": 0.9923609}
+      }
+    }
+  },
+  "exactPreprocessingKnown": false,
+  "passageLossDated": false,
+  "identityEstablished": false
+}

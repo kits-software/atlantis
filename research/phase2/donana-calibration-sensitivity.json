@@ -1,0 +1,694 @@
+{
+  "schema_version": 1,
+  "source_review_date_utc": "2026-12-12",
+  "case": {
+    "question": "How sensitive is the age of B-228881 and its overlap with 2300–2200 BCE to marine calibration?",
+    "scope": "One published shell measurement from Doñana, not event dating or a site survey",
+    "authorization": "Public read-only sources. No contact, authentication, or fieldwork.",
+    "sample": "B-228881 / PLN-7 (TSU-1) / PN at 10.8 m",
+    "material": "Marine mollusk shell; sampled taxon and habitat not identified in the dating table",
+    "age_c14_bp": 4060,
+    "lab_sigma_c14_yr": 40,
+    "measurement_origin_count": 1,
+    "comparison_window_bce": [
+      2300,
+      2200
+    ],
+    "comparison_window_cal_bp": [
+      4249,
+      4149
+    ],
+    "comparison_window_source": "https://publications.dainst.org/journals/efb/article/view/3984"
+  },
+  "method": {
+    "curve_index": "https://intcal.org/curves.html",
+    "regional_offset_source": "https://recyt.fecyt.es/index.php/CUGEO/article/view/117029",
+    "romero_reservoir_reference": "https://doi.org/10.1017/S0033822200048037",
+    "grid_cell_width_yr": 0.25,
+    "cal_bp_from_bce": "BCE + 1949 (no year zero)",
+    "interval_order": "Oldest first unless marked as printed or young_old",
+    "hpd_target_mass": 0.9544997361036416,
+    "density": "Gaussian in radiocarbon years; adjusted age = lab age − ΔR; lab, curve and ΔR variances summed",
+    "calendar_model": "Flat calendar prior over each curve's published domain; linear interpolation of curve mean and sigma; midpoint cells",
+    "range_rule": "Rank equal-width cells by density until target mass is covered; join contiguous cells only",
+    "window_rule": "Integrate all mass in the comparison window, including below-HPD density; no publication mass inferred",
+    "status": "Independent sensitivity analysis, not a CALIB replay or a probability of event synchronization"
+  },
+  "curves": [
+    {
+      "name": "Marine04",
+      "url": "https://intcal.org/curves/marine04.14c",
+      "citation": "https://doi.org/10.1017/S0033822200033002",
+      "sha256": "8da32e9908264f887eddbccac2ce093efe34ddc40f9692552b59e396774985f2",
+      "filename": "intcal-marine04.14c",
+      "rows": 3301,
+      "domain_cal_bp": [
+        26000,
+        0
+      ]
+    },
+    {
+      "name": "Marine13",
+      "url": "https://intcal.org/curves/marine13.14c",
+      "citation": "https://doi.org/10.2458/azu_js_rc.55.16947",
+      "sha256": "28f520cbc5d5ff882b4f27cf2d925cce534d7d6cb4434193c9a06cc25627fb17",
+      "filename": "intcal-marine13.14c",
+      "rows": 4801,
+      "domain_cal_bp": [
+        50000,
+        0
+      ]
+    },
+    {
+      "name": "Marine20",
+      "url": "https://intcal.org/curves/marine20.14c",
+      "citation": "https://doi.org/10.1017/RDC.2020.68",
+      "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168",
+      "filename": "intcal-marine20.14c",
+      "rows": 5501,
+      "domain_cal_bp": [
+        55000,
+        0
+      ]
+    }
+  ],
+  "publication_records": [
+    {
+      "id": "rodriguez_2015",
+      "url": "https://doi.org/10.1016/j.yqres.2014.08.005",
+      "locator": "Table 2",
+      "reported_range_label": "14C cal yr BP (2σ intervals)",
+      "reported_bounds_cal_bp_as_printed": [
+        3665,
+        4269
+      ],
+      "software": "CALIB rev. 6.0 (Table 2 caption)",
+      "curve_reported": "Marine04",
+      "delta_r_mean_sigma_c14_yr_reported": [
+        100,
+        100
+      ],
+      "setup_note": "General methods instead report CALIB 7.0 and cite Stuiver et al. (1998); this tests the caption, not an identified run.",
+      "origin_family": "PN/PLN B-228881 Beta Analytic AMS",
+      "reported_envelope_overlap_cal_bp": [
+        [
+          4249,
+          4149
+        ]
+      ],
+      "reported_envelope_overlap_years": 100.0
+    },
+    {
+      "id": "pozo_2020",
+      "url": "https://www.mdpi.com/2075-163X/10/11/956",
+      "locator": "§3.4 and Table 2",
+      "reported_range_label": "cal BP (2σ)",
+      "reported_bounds_cal_bp_as_printed": [
+        4400,
+        4090
+      ],
+      "software": "CALIB 7.1",
+      "curve_reported": "Marine13",
+      "delta_r_mean_sigma_c14_yr_reported": [
+        -108,
+        31
+      ],
+      "setup_note": "Methods state both the curve and the local offset; these are not original CALIB files.",
+      "origin_family": "PN/PLN B-228881 Beta Analytic AMS",
+      "reported_envelope_overlap_cal_bp": [
+        [
+          4249,
+          4149
+        ]
+      ],
+      "reported_envelope_overlap_years": 100.0
+    },
+    {
+      "id": "romero_2025",
+      "url": "https://www.mdpi.com/2075-163X/15/8/801",
+      "locator": "§2.4 and Table 1",
+      "reported_range_label": "Age Cal Yr BP (2σ)",
+      "reported_bounds_cal_bp_as_printed": [
+        3845,
+        4256
+      ],
+      "software": "CALIB 8.2",
+      "curve_reported": null,
+      "delta_r_mean_sigma_c14_yr_reported": null,
+      "setup_note": "Methods cite Martins & Soares 2013 but do not identify their selected curve or numerical offset.",
+      "origin_family": "PN/PLN B-228881 Beta Analytic AMS",
+      "reported_envelope_overlap_cal_bp": [
+        [
+          4249,
+          4149
+        ]
+      ],
+      "reported_envelope_overlap_years": 100.0
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "rodriguez_2015",
+      "curve": "Marine04",
+      "delta_r_mean_c14_yr": 100,
+      "delta_r_sigma_c14_yr": 100,
+      "basis": "Rodríguez-Ramírez et al. 2015, Table 2 caption and row; conflicting methods text",
+      "adjusted_age_c14_bp": 3960,
+      "adjusted_sigma_c14_yr": 107.7033,
+      "median_cal_bp": 3959.51,
+      "hpd_cal_bp": [
+        [
+          4270.5,
+          3664.0
+        ]
+      ],
+      "hpd_gaps_cal_bp": [],
+      "hpd_mass": 0.9545794,
+      "endpoint_window": {
+        "mass": 0.0752539,
+        "hpd_intersection_cal_bp": [
+          [
+            4249,
+            4149
+          ]
+        ],
+        "hpd_intersection_years": 100.0
+      },
+      "published_envelope_comparison": {
+        "rodriguez_2015": {
+          "scenario_mass_inside_reported_bounds": 0.9537136,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -1.0,
+            1.5
+          ]
+        },
+        "pozo_2020": {
+          "scenario_mass_inside_reported_bounds": 0.1921949,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -426.0,
+            -129.5
+          ]
+        },
+        "romero_2025": {
+          "scenario_mass_inside_reported_bounds": 0.7554912,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -181.0,
+            14.5
+          ]
+        }
+      },
+      "resolution_check": {
+        "coarser_step_yr": 1.0,
+        "absolute_window_mass_diff": 2.22e-07,
+        "hpd_symmetric_difference_yr": 0.5
+      }
+    },
+    {
+      "id": "pozo_2020",
+      "curve": "Marine13",
+      "delta_r_mean_c14_yr": -108,
+      "delta_r_sigma_c14_yr": 31,
+      "basis": "Published B-228881 input; Pozo et al. 2020, §3.4 and Table 2",
+      "adjusted_age_c14_bp": 4168,
+      "adjusted_sigma_c14_yr": 50.60632,
+      "median_cal_bp": 4247.49,
+      "hpd_cal_bp": [
+        [
+          4396.5,
+          4093.0
+        ]
+      ],
+      "hpd_gaps_cal_bp": [],
+      "hpd_mass": 0.9547393,
+      "endpoint_window": {
+        "mass": 0.3944645,
+        "hpd_intersection_cal_bp": [
+          [
+            4249,
+            4149
+          ]
+        ],
+        "hpd_intersection_years": 100.0
+      },
+      "published_envelope_comparison": {
+        "rodriguez_2015": {
+          "scenario_mass_inside_reported_bounds": 0.5993874,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            428.0,
+            127.5
+          ]
+        },
+        "pozo_2020": {
+          "scenario_mass_inside_reported_bounds": 0.9609347,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            3.0,
+            -3.5
+          ]
+        },
+        "romero_2025": {
+          "scenario_mass_inside_reported_bounds": 0.5397573,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            248.0,
+            140.5
+          ]
+        }
+      },
+      "resolution_check": {
+        "coarser_step_yr": 1.0,
+        "absolute_window_mass_diff": 2.969e-06,
+        "hpd_symmetric_difference_yr": 0.5
+      }
+    },
+    {
+      "id": "andalusian_all",
+      "curve": "Marine20",
+      "delta_r_mean_c14_yr": -216,
+      "delta_r_sigma_c14_yr": 38,
+      "basis": "Soares & Valério 2025, Table 1, all paired-context offsets",
+      "adjusted_age_c14_bp": 4276,
+      "adjusted_sigma_c14_yr": 55.17246,
+      "median_cal_bp": 4197.83,
+      "hpd_cal_bp": [
+        [
+          4404.5,
+          3983.0
+        ]
+      ],
+      "hpd_gaps_cal_bp": [],
+      "hpd_mass": 0.9545109,
+      "endpoint_window": {
+        "mass": 0.352819,
+        "hpd_intersection_cal_bp": [
+          [
+            4249,
+            4149
+          ]
+        ],
+        "hpd_intersection_years": 100.0
+      },
+      "published_envelope_comparison": {
+        "rodriguez_2015": {
+          "scenario_mass_inside_reported_bounds": 0.7387184,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            318.0,
+            135.5
+          ]
+        },
+        "pozo_2020": {
+          "scenario_mass_inside_reported_bounds": 0.8177686,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -107.0,
+            4.5
+          ]
+        },
+        "romero_2025": {
+          "scenario_mass_inside_reported_bounds": 0.6992546,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            138.0,
+            148.5
+          ]
+        }
+      },
+      "resolution_check": {
+        "coarser_step_yr": 1.0,
+        "absolute_window_mass_diff": 1.306e-06,
+        "hpd_symmetric_difference_yr": 0.5
+      }
+    },
+    {
+      "id": "andalusian_low",
+      "curve": "Marine20",
+      "delta_r_mean_c14_yr": -270,
+      "delta_r_sigma_c14_yr": 43,
+      "basis": "Soares & Valério 2025, Table 1, low-offset subset",
+      "adjusted_age_c14_bp": 4330,
+      "adjusted_sigma_c14_yr": 58.72819,
+      "median_cal_bp": 4268.3,
+      "hpd_cal_bp": [
+        [
+          4495.75,
+          4057.25
+        ]
+      ],
+      "hpd_gaps_cal_bp": [],
+      "hpd_mass": 0.95455,
+      "endpoint_window": {
+        "mass": 0.2905668,
+        "hpd_intersection_cal_bp": [
+          [
+            4249,
+            4149
+          ]
+        ],
+        "hpd_intersection_years": 100.0
+      },
+      "published_envelope_comparison": {
+        "rodriguez_2015": {
+          "scenario_mass_inside_reported_bounds": 0.5025149,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            392.25,
+            226.75
+          ]
+        },
+        "pozo_2020": {
+          "scenario_mass_inside_reported_bounds": 0.8452864,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -32.75,
+            95.75
+          ]
+        },
+        "romero_2025": {
+          "scenario_mass_inside_reported_bounds": 0.4560603,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            212.25,
+            239.75
+          ]
+        }
+      },
+      "resolution_check": {
+        "coarser_step_yr": 1.0,
+        "absolute_window_mass_diff": 8.39e-07,
+        "hpd_symmetric_difference_yr": 0.5
+      }
+    },
+    {
+      "id": "andalusian_high",
+      "curve": "Marine20",
+      "delta_r_mean_c14_yr": -23,
+      "delta_r_sigma_c14_yr": 81,
+      "basis": "Soares & Valério 2025, Table 1, high-offset subset",
+      "adjusted_age_c14_bp": 4083,
+      "adjusted_sigma_c14_yr": 90.33825,
+      "median_cal_bp": 3940.1,
+      "hpd_cal_bp": [
+        [
+          4230.0,
+          3655.25
+        ]
+      ],
+      "hpd_gaps_cal_bp": [],
+      "hpd_mass": 0.95454,
+      "endpoint_window": {
+        "mass": 0.0557299,
+        "hpd_intersection_cal_bp": [
+          [
+            4230.0,
+            4149
+          ]
+        ],
+        "hpd_intersection_years": 81.0
+      },
+      "published_envelope_comparison": {
+        "rodriguez_2015": {
+          "scenario_mass_inside_reported_bounds": 0.9614213,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -9.75,
+            -39.0
+          ]
+        },
+        "pozo_2020": {
+          "scenario_mass_inside_reported_bounds": 0.1462113,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -434.75,
+            -170.0
+          ]
+        },
+        "romero_2025": {
+          "scenario_mass_inside_reported_bounds": 0.7370292,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -189.75,
+            -26.0
+          ]
+        }
+      },
+      "resolution_check": {
+        "coarser_step_yr": 1.0,
+        "absolute_window_mass_diff": 2.48e-07,
+        "hpd_symmetric_difference_yr": 0.25
+      }
+    },
+    {
+      "id": "incorrect_carryover_control",
+      "curve": "Marine20",
+      "delta_r_mean_c14_yr": -108,
+      "delta_r_sigma_c14_yr": 31,
+      "basis": "Invalid as a local calibration: deliberate Marine13-offset carryover control, not a reconstruction",
+      "adjusted_age_c14_bp": 4168,
+      "adjusted_sigma_c14_yr": 50.60632,
+      "median_cal_bp": 4050.17,
+      "hpd_cal_bp": [
+        [
+          4257.0,
+          3844.5
+        ]
+      ],
+      "hpd_gaps_cal_bp": [],
+      "hpd_mass": 0.9545396,
+      "endpoint_window": {
+        "mass": 0.1417578,
+        "hpd_intersection_cal_bp": [
+          [
+            4249,
+            4149
+          ]
+        ],
+        "hpd_intersection_years": 100.0
+      },
+      "published_envelope_comparison": {
+        "rodriguez_2015": {
+          "scenario_mass_inside_reported_bounds": 0.9785599,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            179.5,
+            -12.0
+          ]
+        },
+        "pozo_2020": {
+          "scenario_mass_inside_reported_bounds": 0.3517756,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -245.5,
+            -143.0
+          ]
+        },
+        "romero_2025": {
+          "scenario_mass_inside_reported_bounds": 0.9537471,
+          "scenario_hpd_envelope_minus_published_young_old_years": [
+            -0.5,
+            1.0
+          ]
+        }
+      },
+      "resolution_check": {
+        "coarser_step_yr": 1.0,
+        "absolute_window_mass_diff": 5.54e-07,
+        "hpd_symmetric_difference_yr": 0.5
+      }
+    }
+  ],
+  "romero_table_1_cross_check": {
+    "source": "https://www.mdpi.com/2075-163X/15/8/801",
+    "locator": "Table 1",
+    "method": "Freeze all six scenarios from B-228881 and published offset values. Apply unchanged to all five other reported shells, without fitting. Not blind: printed intervals were visible during lookup.",
+    "exclusions": [],
+    "note": "B-228881 is the target and is already reported above. This is a settings fingerprint, not independent event dating; neither core's samples are pooled.",
+    "rows": [
+      {
+        "lab_id": "B-228880",
+        "core": "PN",
+        "depth_m": 0.3,
+        "age_c14_bp": 3550,
+        "lab_sigma_c14_yr": 40,
+        "reported_bounds_cal_bp_as_printed": [
+          3215,
+          3580
+        ],
+        "signed_envelope_errors_old_young_cal_yr": {
+          "rodriguez_2015": [
+            11.0,
+            -183.0
+          ],
+          "pozo_2020": [
+            122.25,
+            211.75
+          ],
+          "andalusian_all": [
+            146.0,
+            127.75
+          ],
+          "andalusian_low": [
+            232.5,
+            188.75
+          ],
+          "andalusian_high": [
+            -22.5,
+            -186.75
+          ],
+          "incorrect_carryover_control": [
+            0.25,
+            -0.75
+          ]
+        },
+        "model_hpd_gaps_cal_bp_if_any": {}
+      },
+      {
+        "lab_id": "B-228885",
+        "core": "PN",
+        "depth_m": 14.1,
+        "age_c14_bp": 4200,
+        "lab_sigma_c14_yr": 40,
+        "reported_bounds_cal_bp_as_printed": [
+          4026,
+          4433
+        ],
+        "signed_envelope_errors_old_young_cal_yr": {
+          "rodriguez_2015": [
+            -4.25,
+            -180.25
+          ],
+          "pozo_2020": [
+            146.5,
+            244.75
+          ],
+          "andalusian_all": [
+            156.75,
+            128.5
+          ],
+          "andalusian_low": [
+            259.0,
+            203.5
+          ],
+          "andalusian_high": [
+            -28.25,
+            -178.75
+          ],
+          "incorrect_carryover_control": [
+            0.75,
+            -1.0
+          ]
+        },
+        "model_hpd_gaps_cal_bp_if_any": {}
+      },
+      {
+        "lab_id": "B-228882",
+        "core": "PN",
+        "depth_m": 26.1,
+        "age_c14_bp": 6090,
+        "lab_sigma_c14_yr": 40,
+        "reported_bounds_cal_bp_as_printed": [
+          6270,
+          6619
+        ],
+        "signed_envelope_errors_old_young_cal_yr": {
+          "rodriguez_2015": [
+            34.75,
+            -75.25
+          ],
+          "pozo_2020": [
+            147.0,
+            225.25
+          ],
+          "andalusian_all": [
+            121.0,
+            84.75
+          ],
+          "andalusian_low": [
+            188.0,
+            132.25
+          ],
+          "andalusian_high": [
+            -18.0,
+            -157.25
+          ],
+          "incorrect_carryover_control": [
+            1.0,
+            -0.25
+          ]
+        },
+        "model_hpd_gaps_cal_bp_if_any": {}
+      },
+      {
+        "lab_id": "B-228873",
+        "core": "CM",
+        "depth_m": 11.7,
+        "age_c14_bp": 2030,
+        "lab_sigma_c14_yr": 40,
+        "reported_bounds_cal_bp_as_printed": [
+          1370,
+          1714
+        ],
+        "signed_envelope_errors_old_young_cal_yr": {
+          "rodriguez_2015": [
+            21.0,
+            -101.0
+          ],
+          "pozo_2020": [
+            143.0,
+            217.25
+          ],
+          "andalusian_all": [
+            154.0,
+            122.5
+          ],
+          "andalusian_low": [
+            215.0,
+            169.5
+          ],
+          "andalusian_high": [
+            -16.0,
+            -120.5
+          ],
+          "incorrect_carryover_control": [
+            0.5,
+            -0.75
+          ]
+        },
+        "model_hpd_gaps_cal_bp_if_any": {}
+      },
+      {
+        "lab_id": "B-228876",
+        "core": "CM",
+        "depth_m": 31.0,
+        "age_c14_bp": 2830,
+        "lab_sigma_c14_yr": 40,
+        "reported_bounds_cal_bp_as_printed": [
+          2349,
+          2704
+        ],
+        "signed_envelope_errors_old_young_cal_yr": {
+          "rodriguez_2015": [
+            13.25,
+            -168.5
+          ],
+          "pozo_2020": [
+            134.75,
+            213.0
+          ],
+          "andalusian_all": [
+            140.0,
+            104.75
+          ],
+          "andalusian_low": [
+            217.75,
+            165.25
+          ],
+          "andalusian_high": [
+            -3.5,
+            -179.5
+          ],
+          "incorrect_carryover_control": [
+            5.75,
+            -1.0
+          ]
+        },
+        "model_hpd_gaps_cal_bp_if_any": {}
+      }
+    ],
+    "maximum_absolute_endpoint_error_cal_yr": {
+      "rodriguez_2015": 183.0,
+      "pozo_2020": 244.75,
+      "andalusian_all": 156.75,
+      "andalusian_low": 259.0,
+      "andalusian_high": 186.75,
+      "incorrect_carryover_control": 5.75
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "inputSha256": "34c703e21c090f3d136b6c1e4d8fb876efdf7743bbc8faee0e9f573856e52f63",
+  "placesSha256": "1e22607778674d8230b5f68dd7fcb02443b2a1717028faede58e180c3d13f63c",
+  "anchors": 22,
+  "timing": {
+    "midnightAgreement": {"missing": 1, "match": 359, "differ": 5},
+    "stations": {
+      "petri": {
+        "events": 1411,
+        "heightRangeCm": [17, 333],
+        "maxSuccessiveCm": 303,
+        "delayMinutes": 25,
+        "first": [1, 270],
+        "last": [525395, 232],
+        "eventHash": "95980e4d0699849ab3e2085d1345dcd738904efb408faeda09f6df8a97ca27cc",
+        "clockHours": {"-6": {"phase": {"missing": 1, "ebb": 221, "flood": 139, "turn": 4}, "withinHour": {"missing": 1, "low": 67, "neither": 246, "high": 51}, "phases": {"llena": {"phase": {"missing": 1, "ebb": 57, "flood": 6, "turn": 1}, "withinHour": {"missing": 1, "low": 24, "neither": 40}}, "nueva": {"phase": {"flood": 9, "ebb": 51}, "withinHour": {"low": 24, "neither": 36}}}}, "-3": {"phase": {"missing": 1, "flood": 195, "ebb": 166, "turn": 3}, "withinHour": {"missing": 1, "neither": 244, "low": 84, "high": 36}, "phases": {"llena": {"phase": {"missing": 1, "flood": 64}, "withinHour": {"missing": 1, "neither": 45, "low": 19}}, "nueva": {"phase": {"flood": 60}, "withinHour": {"neither": 43, "low": 17}}}}, "0": {"phase": {"ebb": 132, "flood": 232, "turn": 1}, "withinHour": {"high": 66, "neither": 253, "low": 46}, "phases": {"llena": {"phase": {"ebb": 4, "flood": 61}, "withinHour": {"high": 21, "neither": 44}}, "nueva": {"phase": {"flood": 55, "ebb": 5}, "withinHour": {"high": 21, "neither": 39}}}}, "3": {"phase": {"ebb": 192, "flood": 171, "turn": 2}, "withinHour": {"neither": 253, "high": 77, "low": 35}, "phases": {"llena": {"phase": {"ebb": 62, "turn": 1, "flood": 2}, "withinHour": {"neither": 40, "high": 25}}, "nueva": {"phase": {"ebb": 57, "flood": 3}, "withinHour": {"neither": 39, "high": 21}}}}, "6": {"phase": {"flood": 145, "ebb": 220}, "withinHour": {"low": 68, "neither": 237, "high": 60}, "phases": {"llena": {"phase": {"flood": 4, "ebb": 61}, "withinHour": {"low": 22, "neither": 43}}, "nueva": {"phase": {"ebb": 55, "flood": 5}, "withinHour": {"low": 20, "neither": 40}}}}, "9": {"phase": {"flood": 200, "ebb": 164, "turn": 1}, "withinHour": {"neither": 247, "low": 81, "high": 37}, "phases": {"llena": {"phase": {"flood": 63, "ebb": 2}, "withinHour": {"neither": 42, "low": 23}}, "nueva": {"phase": {"flood": 56, "ebb": 3, "turn": 1}, "withinHour": {"neither": 37, "low": 23}}}}, "12": {"phase": {"flood": 231, "ebb": 134}, "withinHour": {"high": 67, "neither": 244, "low": 54}, "phases": {"llena": {"phase": {"flood": 64, "ebb": 1}, "withinHour": {"high": 14, "neither": 51}}, "nueva": {"phase": {"flood": 58, "ebb": 2}, "withinHour": {"high": 14, "neither": 46}}}}, "15": {"phase": {"ebb": 188, "flood": 177}, "withinHour": {"neither": 250, "high": 80, "low": 35}, "phases": {"llena": {"phase": {"ebb": 55, "flood": 10}, "withinHour": {"neither": 34, "high": 31}}, "nueva": {"phase": {"ebb": 51, "flood": 9}, "withinHour": {"neither": 33, "high": 27}}}}, "18": {"phase": {"ebb": 221, "flood": 140, "turn": 4}, "withinHour": {"low": 67, "neither": 247, "high": 51}, "phases": {"llena": {"phase": {"ebb": 64, "flood": 1}, "withinHour": {"low": 12, "neither": 53}}, "nueva": {"phase": {"ebb": 59, "flood": 1}, "withinHour": {"low": 12, "neither": 48}}}}},
+        "runs": [
+          {"n": 3, "windows": 363, "onlyEbb": 82, "onlyFlood": 182, "minEbb": 0, "maxEbb": 3},
+          {"n": 5, "windows": 361, "onlyEbb": 34, "onlyFlood": 132, "minEbb": 0, "maxEbb": 5},
+          {"n": 15, "windows": 351, "onlyEbb": 0, "onlyFlood": 0, "minEbb": 4, "maxEbb": 8},
+          {"n": 30, "windows": 336, "onlyEbb": 0, "onlyFlood": 0, "minEbb": 9, "maxEbb": 13}
+        ],
+        "midnight": "EFFFFFFFFEEEEEEFFFFFFFFFFEEEEEFFFFFFFFFEEEEEEFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFEEEEEFFFFFFFFFFEEEEEEFFFFFFFFEEEEEEFFFFFFFFFFEEEEEEFFFFFFFEEEEEEFFFFFFFFFFEEEEEEFFFFFFFFEEEEEEFFFFFFFFFFEEEEEFFFFFFFFFEEEEEFFFFFFFFFFTEEEEFFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFEEEEEFFFFFFFFFFEEEEEEFFFFFFFFEEEEEEFFFFFFFFFFEEEEEEFFFFFFFFE",
+        "lunarMidnights": {"llena": ["EFFFF", "EFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "EFFFF", "EFFFF"], "nueva": ["FFFFF", "FFFFF", "FFFFF", "FFFFF", "EFFFF", "EFFFF", "EFFFF", "EFFFF", "FFFFF", "EFFFF", "FFFFF", "FFFFF"]}
+      },
+      "cadiz": {
+        "events": 1410,
+        "heightRangeCm": [23, 370],
+        "maxSuccessiveCm": 340,
+        "delayMinutes": 25,
+        "first": [372, 70],
+        "last": [525402, 258],
+        "eventHash": "1bec83a86cf973e605c1078e05c163270774f80cbd17a8d3be54b3baa721ba52",
+        "clockHours": {"-6": {"phase": {"missing": 1, "ebb": 222, "flood": 140, "turn": 2}, "withinHour": {"missing": 1, "low": 68, "neither": 246, "high": 50}, "phases": {"llena": {"phase": {"missing": 1, "ebb": 58, "flood": 6}, "withinHour": {"missing": 1, "low": 23, "neither": 41}}, "nueva": {"phase": {"ebb": 52, "flood": 7, "turn": 1}, "withinHour": {"low": 24, "neither": 36}}}}, "-3": {"phase": {"missing": 1, "flood": 196, "ebb": 168}, "withinHour": {"missing": 1, "neither": 248, "low": 82, "high": 34}, "phases": {"llena": {"phase": {"missing": 1, "flood": 63, "ebb": 1}, "withinHour": {"missing": 1, "neither": 45, "low": 19}}, "nueva": {"phase": {"flood": 59, "ebb": 1}, "withinHour": {"neither": 43, "low": 17}}}}, "0": {"phase": {"missing": 1, "flood": 231, "ebb": 132, "turn": 1}, "withinHour": {"missing": 1, "high": 67, "neither": 252, "low": 45}, "phases": {"llena": {"phase": {"missing": 1, "flood": 61, "ebb": 3}, "withinHour": {"missing": 1, "high": 20, "neither": 44}}, "nueva": {"phase": {"flood": 56, "ebb": 4}, "withinHour": {"high": 21, "neither": 39}}}}, "3": {"phase": {"missing": 1, "ebb": 197, "flood": 166, "turn": 1}, "withinHour": {"missing": 1, "neither": 257, "high": 76, "low": 31}, "phases": {"llena": {"phase": {"missing": 1, "ebb": 62, "flood": 2}, "withinHour": {"missing": 1, "neither": 40, "high": 24}}, "nueva": {"phase": {"ebb": 57, "flood": 3}, "withinHour": {"neither": 39, "high": 21}}}}, "6": {"phase": {"flood": 144, "ebb": 219, "turn": 2}, "withinHour": {"low": 71, "neither": 235, "high": 59}, "phases": {"llena": {"phase": {"flood": 3, "ebb": 61, "turn": 1}, "withinHour": {"low": 20, "neither": 45}}, "nueva": {"phase": {"ebb": 56, "flood": 4}, "withinHour": {"low": 19, "neither": 41}}}}, "9": {"phase": {"flood": 199, "ebb": 165, "turn": 1}, "withinHour": {"neither": 251, "low": 79, "high": 35}, "phases": {"llena": {"phase": {"flood": 62, "ebb": 3}, "withinHour": {"neither": 42, "low": 23}}, "nueva": {"phase": {"flood": 55, "ebb": 4, "turn": 1}, "withinHour": {"neither": 37, "low": 23}}}}, "12": {"phase": {"flood": 229, "ebb": 134, "turn": 2}, "withinHour": {"high": 67, "neither": 242, "low": 56}, "phases": {"llena": {"phase": {"flood": 64, "ebb": 1}, "withinHour": {"high": 15, "neither": 50}}, "nueva": {"phase": {"flood": 58, "ebb": 2}, "withinHour": {"high": 14, "neither": 46}}}}, "15": {"phase": {"ebb": 189, "flood": 176}, "withinHour": {"neither": 253, "high": 80, "low": 32}, "phases": {"llena": {"phase": {"ebb": 55, "flood": 10}, "withinHour": {"neither": 34, "high": 31}}, "nueva": {"phase": {"ebb": 51, "flood": 9}, "withinHour": {"neither": 32, "high": 28}}}}, "18": {"phase": {"ebb": 222, "flood": 141, "turn": 2}, "withinHour": {"low": 68, "neither": 247, "high": 50}, "phases": {"llena": {"phase": {"ebb": 64, "flood": 1}, "withinHour": {"low": 11, "neither": 54}}, "nueva": {"phase": {"ebb": 59, "flood": 1}, "withinHour": {"low": 12, "neither": 48}}}}},
+        "runs": [
+          {"n": 3, "windows": 362, "onlyEbb": 82, "onlyFlood": 181, "minEbb": 0, "maxEbb": 3},
+          {"n": 5, "windows": 360, "onlyEbb": 34, "onlyFlood": 131, "minEbb": 0, "maxEbb": 5},
+          {"n": 15, "windows": 350, "onlyEbb": 0, "onlyFlood": 0, "minEbb": 4, "maxEbb": 8},
+          {"n": 30, "windows": 335, "onlyEbb": 0, "onlyFlood": 0, "minEbb": 9, "maxEbb": 14}
+        ],
+        "midnight": "MFFFFFFFFEEEEEEFFFFFFFFFFEEEEEFFFFFFFFFEEEEEEFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFFEEEETFFFFFFFFFFEEEEEFFFFFFFFFEEEEEFFFFFFFFFFEEEEEEFFFFFFFFEEEEEEFFFFFFFFFEEEEEEEFFFFFFFEEEEEEFFFFFFFFFFEEEEEEFFFFFFFFEEEEEEFFFFFFFFFFEEEEEFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFFEEEEEFFFFFFFFFFEEEEFFFFFFFFFFFEEEEEFFFFFFFFFEEEEEFFFFFFFFFFEEEEEEFFFFFFFFEEEEEEFFFFFFFFFFEEEEEEFFFFFFFEE",
+        "lunarMidnights": {"llena": ["MFFFF", "EFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF", "EFFFF", "EFFFF"], "nueva": ["FFFFF", "FFFFF", "FFFFF", "FFFFF", "EFFFF", "EFFFF", "EFFFF", "EFFFF", "FFFFF", "FFFFF", "FFFFF", "FFFFF"]}
+      }
+    },
+    "moonDates": {
+      "llena": ["2026-01-03", "2026-02-01", "2026-03-03", "2026-04-02", "2026-05-01", "2026-05-31", "2026-06-30", "2026-07-29", "2026-08-28", "2026-09-26", "2026-10-26", "2026-11-24", "2026-12-24"],
+      "nueva": ["2026-01-18", "2026-02-17", "2026-03-19", "2026-04-17", "2026-05-16", "2026-06-15", "2026-07-14", "2026-08-12", "2026-09-11", "2026-10-10", "2026-11-09", "2026-12-09"]
+    },
+    "phaseKey": "E ebb, F flood, T exact turn, M missing, sequence starts 1 January UTC plus solar offset",
+    "pureM2": {"amplitudeCm": 97, "periodH": 12.42, "halfPeriodH": 6.21, "amplitudeRatio": 0.0432139, "swingCm": 8.384}
+  },
+  "dates": {
+    "air": {
+      "IntCal13": {
+        "UE39": {"pre347": 0.0235445, "pre400": 0.0, "hpdBCE": [[356.0, 285.0, 0.29952], [251.25, 251.0, 0.0002], [234.25, 90.0, 0.64358], [72.25, 60.0, 0.01133]], "hpdTotal": 0.954632},
+        "UE36": {"pre347": 0.000484, "pre400": 0.0, "hpdBCE": [[196.75, 46.75, 0.95461]], "hpdTotal": 0.954608},
+        "Beta-591064": {"pre347": 0.6078657, "pre400": 0.0065386, "hpdBCE": [[402.25, 351.75, 0.60127], [296.25, 228.0, 0.3359], [220.75, 211.0, 0.01765]], "hpdTotal": 0.954827},
+        "CNA-5022.1.1": {"pre347": 0.9719379, "pre400": 0.3225888, "hpdBCE": [[483.25, 437.0, 0.05428], [435.25, 360.25, 0.89295], [270.0, 262.75, 0.00732]], "hpdTotal": 0.95455},
+        "Beta-591067": {"pre347": 0.9384687, "pre400": 0.1765427, "hpdBCE": [[427.0, 422.5, 0.0028], [419.25, 356.75, 0.9002], [284.75, 251.5, 0.04169], [249.25, 235.25, 0.00993]], "hpdTotal": 0.954614},
+        "Beta-540789": {"pre347": 0.6078657, "pre400": 0.0065386, "hpdBCE": [[402.25, 351.75, 0.60127], [296.25, 228.0, 0.3359], [220.75, 211.0, 0.01765]], "hpdTotal": 0.954827}
+      },
+      "IntCal20": {
+        "UE39": {"pre347": 0.014769, "pre400": 0.0, "hpdBCE": [[352.75, 284.5, 0.27703], [229.5, 215.75, 0.02003], [211.75, 92.0, 0.60965], [77.25, 54.0, 0.04789]], "hpdTotal": 0.954602},
+        "UE36": {"pre347": 0.0002529, "pre400": 0.0, "hpdBCE": [[336.0, 329.75, 0.00891], [197.5, 42.5, 0.93939], [7.25, 2.75, 0.0065]], "hpdTotal": 0.954795},
+        "Beta-591064": {"pre347": 0.5225167, "pre400": 0.0049728, "hpdBCE": [[400.75, 350.75, 0.51444], [299.75, 299.0, 0.0012], [295.0, 207.75, 0.43893]], "hpdTotal": 0.954574},
+        "CNA-5022.1.1": {"pre347": 0.9426201, "pre400": 0.3295904, "hpdBCE": [[509.5, 508.5, 0.00075], [478.75, 358.25, 0.91338], [277.25, 259.25, 0.02432], [244.75, 233.5, 0.01606]], "hpdTotal": 0.954505},
+        "Beta-591067": {"pre347": 0.8830634, "pre400": 0.1789843, "hpdBCE": [[457.0, 442.0, 0.01469], [417.5, 355.25, 0.83706], [281.5, 231.0, 0.10276]], "hpdTotal": 0.954517},
+        "Beta-540789": {"pre347": 0.5225167, "pre400": 0.0049728, "hpdBCE": [[400.75, 350.75, 0.51444], [299.75, 299.0, 0.0012], [295.0, 207.75, 0.43893]], "hpdTotal": 0.954574}
+      }
+    },
+    "orderOnly": {
+      "IntCal13": {"probabilityOfOrder": 0.856324, "pre347Conditional": 0.0274901, "pre347ByInheritedYears": {"0": 0.0235445, "25": 0.0001325, "50": 0.0, "100": 0.0}},
+      "IntCal20": {"probabilityOfOrder": 0.823114, "pre347Conditional": 0.0179412, "pre347ByInheritedYears": {"0": 0.014769, "25": 0.0002561, "50": 0.0, "100": 0.0}}
+    },
+    "marineStress": [
+      {"fraction": 0.1, "offset": -216, "sigma": 38, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.3457261, "2320": 0.7025941, "2330": 0.7967558}},
+      {"fraction": 0.1, "offset": -216, "sigma": 38, "curveCorrelation": 1, "pre347ByLabAge": {"2280": 0.3374026, "2320": 0.6667293, "2330": 0.7601188}},
+      {"fraction": 0.25, "offset": -216, "sigma": 38, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.1298734, "2320": 0.3526651, "2330": 0.4382683}},
+      {"fraction": 0.25, "offset": -216, "sigma": 38, "curveCorrelation": 1, "pre347ByLabAge": {"2280": 0.1385174, "2320": 0.3352906, "2330": 0.4073841}},
+      {"fraction": 0.5, "offset": -216, "sigma": 38, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.015533, "2320": 0.0644998, "2330": 0.0854128}},
+      {"fraction": 0.5, "offset": -216, "sigma": 38, "curveCorrelation": 1, "pre347ByLabAge": {"2280": 0.0204706, "2320": 0.0731989, "2330": 0.0945514}},
+      {"fraction": 0.1, "offset": -270, "sigma": 43, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.3845076, "2320": 0.7523893, "2330": 0.8408345}},
+      {"fraction": 0.25, "offset": -270, "sigma": 43, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.1842911, "2320": 0.464468, "2330": 0.5613347}},
+      {"fraction": 0.5, "offset": -270, "sigma": 43, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.0447831, "2320": 0.1336513, "2330": 0.1694551}},
+      {"fraction": 0.1, "offset": -23, "sigma": 81, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.2317394, "2320": 0.5142121, "2330": 0.6075192}},
+      {"fraction": 0.25, "offset": -23, "sigma": 81, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.0349202, "2320": 0.1175201, "2330": 0.1499367}},
+      {"fraction": 0.5, "offset": -23, "sigma": 81, "curveCorrelation": 0, "pre347ByLabAge": {"2280": 0.0004997, "2320": 0.0038815, "2330": 0.0060475}}
+    ]
+  },
+  "maxAnnualDifference": 7.95e-05,
+  "relief": {
+    "abreu": {
+      "depthBelowGround": 12.5,
+      "pixel": [1525, 974],
+      "comparisonOnly": {"10": {"n": 10, "surfaceMetres": [8, 8.0, 9], "medianMinusDepth": -4.5}, "20": {"n": 46, "surfaceMetres": [8, 8.0, 9], "medianMinusDepth": -4.5}, "40": {"n": 198, "surfaceMetres": [6, 8.0, 9], "medianMinusDepth": -4.5}}
+    },
+    "lubet": {
+      "depthBelowGround": 3.5,
+      "pixel": [792, 927],
+      "comparisonOnly": {"10": {"n": 13, "surfaceMetres": [4, 4.0, 4], "medianMinusDepth": 0.5}, "20": {"n": 51, "surfaceMetres": [4, 4.0, 5], "medianMinusDepth": 0.5}, "40": {"n": 202, "surfaceMetres": [4, 4.0, 6], "medianMinusDepth": 0.5}}
+    }
+  },
+  "harbourPassage": "unknown",
+  "wellAssociation": "unknown",
+  "identity": "not-supported"
+}

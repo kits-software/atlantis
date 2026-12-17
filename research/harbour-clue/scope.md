@@ -1,0 +1,3 @@
+# Search scope · 12 December 2026
+
+For the user's desk research. Look for an overlooked connection in published archaeology, starting with Cádiz because of the adjoining research on the Atlantic approaches. A wider search for alternative leads is exploratory. Read-only public research papers, catalogues, institutional archives and local project notes. No private accounts, field investigations, outreach or publication. Preserve ordinary public research locations and respect protected contexts and rights in figures. Stop at a checkable clue with a live rival and a test or a documented reason to discard it. No universal priority claim.

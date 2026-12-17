@@ -1,0 +1,474 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "kerne",
+  "question": "Which West African island and loss reports, if any, identify a pre-Platonic source?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0059.tlg031.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"hd","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0016.tlg001.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"per","originFamily":"text:Hanno","originKeys":["text:Hanno","dependence:kerne-geography"],"kind":"Greek TEI","capability":"direct","locator":"https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0064/tlg001/tlg0064.tlg001.1st1K-grc1.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Müller 1855, Hanno §§2–16","completeness":"Named entries and passages only."},"limitations":["Greek redaction not securely dated before Plato.","Shared itinerary material or derivative calculations; independence not assumed."]},
+    {"id":"note","originFamily":"text:Hanno","originKeys":["text:Hanno"],"kind":"Critical apparatus","capability":"direct","locator":"https://upload.wikimedia.org/wikipedia/commons/0/05/Geographi_graeci_minores.E_codicibus_recognovit_prolegomenis_annotatione_..._%28IA_geographigraeci00unkngoog%29.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"GGM I, Latin, pp. 6–7","completeness":"Named entries and passages only."},"limitations":["Conjectural emendations, not another expedition."]},
+    {"id":"sch","originFamily":"text:Hanno","originKeys":["text:Hanno"],"kind":"Translation","capability":"direct","locator":"https://upload.wikimedia.org/wikipedia/commons/3/30/The_Periplus_of_Hanno%3B_a_voyage_of_discovery_down_the_west_African_coast_%28IA_cu31924031441847%29.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Schoff 1912 printed pp. 4, 7","completeness":"Named entries and passages only."},"limitations":["Translation and interpretation, not a second witness."]},
+    {"id":"ps","originFamily":"text:Skylax","originKeys":["text:Skylax","dependence:kerne-geography"],"kind":"Greek TEI","capability":"direct","locator":"https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0065/tlg001/tlg0065.tlg001.1st1K-grc1.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Pseudo-Skylax §§69, 110–112","completeness":"Named entries and passages only."},"limitations":["Received late-fourth-century compilation. Shared lore possible.","Shared itinerary material or derivative calculations; independence not assumed."]},
+    {"id":"pal","originFamily":"text:Palaephatus","originKeys":["text:Palaephatus","dependence:kerne-geography"],"kind":"Greek edition","capability":"direct","locator":"https://dcc.dickinson.edu/palaephatus/daughters-phorcys","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Palaephatus 31","completeness":"Named entries and passages only."},"limitations":["River reading uncertain; potential shared narrative.","Shared itinerary material or derivative calculations; independence not assumed."]},
+    {"id":"diod","originFamily":"text:Diodorus3","originKeys":["text:Diodorus3"],"kind":"Greek edition","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/H/Roman/Texts/Diodorus_Siculus/3D%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Diodorus 3.52–60","completeness":"Named entries and passages only."},"limitations":["Retrospective account, Hellenistic source."]},
+    {"id":"schol","originFamily":"text:Dionysius","originKeys":["text:Diodorus3","text:Dionysius"],"kind":"Fragment edition","capability":"direct","locator":"https://www.academia.edu/868380/BNJ_32_Dionysios_Scytobrachion_edition_translation_and_commentary_on_FGrH_32_","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"BNJ 32 F4 and F7","completeness":"Named entries and passages only."},"limitations":["No second independent origin."]},
+    {"id":"pl","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"Critical Latin TEI","capability":"direct","locator":"https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Natural History 2.205; 5.8–10; 6.197–201","completeness":"Named entries and passages only."},"limitations":["Variant numerals; compilation."]},
+    {"id":"short","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"Online Latin","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/6%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Natural History 6.199","completeness":"Named entries and passages only."},"limitations":["Shorter digitized passage."]},
+    {"id":"en","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"English version","capability":"direct","locator":"https://www.attalus.org/pliny/hn6c.html","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Rackham adapted, 6.199","completeness":"Named entries and passages only."},"limitations":["Different day count."]},
+    {"id":"pb","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"Translation of excerpt","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/34%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Polybius 34.15.9 via Pliny","completeness":"Named entries and passages only."},"limitations":["Not independent Greek text."]},
+    {"id":"dp","originFamily":"edition:DePonti","originKeys":["edition:DePonti"],"kind":"Critical discussion","capability":"direct","locator":"https://eum.unimc.it/it/file/get?code=bd3fba28-444c-4366-be15-e78801487910","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"De Ponti 2025, pp. 37–48","completeness":"Named entries and passages only."},"limitations":["Interpretations not observations of the coast."]},
+    {"id":"st","originFamily":"text:Strabo","originKeys":["text:Strabo"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","collection":"Geography 1.3.2","completeness":"Named entries and passages only."},"limitations":["Literary evaluation, not survey."]},
+    {"id":"geo","originFamily":"analysis:itinerary","originKeys":["analysis:itinerary","dependence:kerne-geography"],"kind":"Distance calculation","capability":"direct","locator":"research/phase2/kerne-routes.json","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Modern controls","collection":"WGS84 points and generalized coast","completeness":"Named entries and passages only."},"limitations":["Sensitivity proxies, not sailing observations.","Shared itinerary material or derivative calculations; independence not assumed."]},
+    {"id":"compare","originFamily":"analysis:itinerary","originKeys":["analysis:itinerary"],"kind":"Sensitivity","capability":"direct","locator":"research/phase2/kerne-robustness.json","accessedAt":"2026-12-12","coverage":{"spatial":"Mediterranean and Atlantic Africa","temporal":"Modern controls","collection":"24 nearest-distance comparisons","completeness":"Named entries and passages only."},"limitations":["Derived from same runs."]},
+    {"id":"cnr","originFamily":"review:CNR2024","originKeys":["review:CNR2024"],"kind":"Regional review","capability":"direct","locator":"https://ancientmines.ispc.cnr.it/wp-content/uploads/2025/06/Mediterraneo-punico-2024_compressed.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic coast south of the Strait","temporal":"Modern comparison","collection":"Manfredi pp. 19–20 and Mogador p. 59","completeness":"Named entries and passages only."},"limitations":["Modern dimensions and selected alternatives."]},
+    {"id":"dig","originFamily":"campaign:Mogador","originKeys":["campaign:Mogador"],"kind":"Excavation report","capability":"direct","locator":"https://doi.org/10.34780/1te1-211t","accessedAt":"2026-12-12","coverage":{"spatial":"Mogador, Essaouira Bay","temporal":"Seventh to fifth centuries BCE","collection":"Marzoli and El Khayari et al. 2010","completeness":"Named entries and passages only."},"limitations":["Same campaign, multiple papers."]},
+    {"id":"art","originFamily":"campaign:Mogador","originKeys":["campaign:Mogador"],"kind":"Archaeological synthesis","capability":"direct","locator":"https://publications.dainst.org/journals/aa/article/view/121","accessedAt":"2026-12-12","coverage":{"spatial":"Mogador, Essaouira Bay","temporal":"Seventh to fifth centuries BCE","collection":"Marzoli 2012, pp. 48–50","completeness":"Named entries and passages only."},"limitations":["Not independent of site investigations."]},
+    {"id":"ages","originFamily":"campaign:Mogador","originKeys":["campaign:Mogador"],"kind":"Age model","capability":"direct","locator":"research/phase2/kerne-ages.json","accessedAt":"2026-12-12","coverage":{"spatial":"Mogador, Essaouira Bay","temporal":"Seventh to fifth centuries BCE","collection":"Two assays under two calibrations; third control","completeness":"Named entries and passages only."},"limitations":["Conditional independent primary samples."]},
+    {"id":"best","originFamily":"analysis:chickens","originKeys":["analysis:chickens"],"kind":"Direct dating","capability":"direct","locator":"https://doi.org/10.15184/aqy.2021.90","accessedAt":"2026-12-12","coverage":{"spatial":"Mogador, Essaouira Bay","temporal":"Medieval and modern","collection":"Best et al. Table 2","completeness":"Named entries and passages only."},"limitations":["Separate bone test; not dates on seeds or ceramics."]},
+    {"id":"stamp","originFamily":"object:KAI302","originKeys":["object:KAI302"],"kind":"Epigraphic discussion","capability":"direct","locator":"https://edizionicafoscari.unive.it/it/edizioni4/riviste/axon/2025/1/accordi-tra-atene-e-cartagine/","accessedAt":"2026-12-12","coverage":{"spatial":"Carthage","temporal":"Proposed late fifth century BCE","collection":"KAI 302, lines 7–11, pp. 21–22","completeness":"Named entries and passages only."},"limitations":["Military context and disputed reconstruction."]}
+  ],
+  "claims": [
+    {
+      "id": "another",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Pliny explicitly equates Cerne with the island named Atlantis.",
+      "scope": {"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","population":"Natural History 6.199","source":["pl","en"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"6.199 after Nepos","note":"Another island named Atlantis.","relation":"contradicts"},
+        {"sourceId":"en","locator":"199","note":"Translation also distinguishes it.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both are related to Atlas in one geographical tradition."
+      ],
+      "alternatives": [
+        "A compiler duplicated or transferred a place."
+      ],
+      "whatWouldChange": "Earlier independent reading identifying them.",
+      "unsearched": [
+        "Full stemma of Latin witnesses."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate adjacent entries."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "variants",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Mayhoff prints five days with a two-day variant, while the checked English text has two.",
+      "scope": {"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","population":"6.199 and apparatus","source":["pl","en"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"6.199 ab ea and attached note","note":"V with II alternative.","relation":"supports"},
+        {"sourceId":"en","locator":"199","note":"Two days.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both readings transmit one notice."
+      ],
+      "alternatives": [
+        "Uncertain numerals or editorial preference."
+      ],
+      "whatWouldChange": "Collation against another critical text.",
+      "unsearched": [
+        "All manuscript images."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the preceding four-day leg."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "unit",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The Latin measure attributed to Polybius in 6.199 is eight miles.",
+      "scope": {"spatial":"Atlantic coast south of the Strait","temporal":"Ancient evidence and later reception","population":"Cerne distance from land","source":["pl","pb"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"6.199","note":"Stadia VIII.","relation":"contradicts"},
+        {"sourceId":"pb","locator":"34.15.9","note":"Gives miles in English.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Another rendering has different units."
+      ],
+      "alternatives": [
+        "A translation unit change."
+      ],
+      "whatWouldChange": "A critical reading in miles instead.",
+      "unsearched": [
+        "Original Polybius text."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate Nepos and offshore distance from circumference."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "route",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Pliny gives different sailing durations between the Chariot and the western cape in Books 5 and 6.",
+      "scope": {"spatial":"Atlantic coast south of the Strait","temporal":"Ancient evidence and later reception","population":"Two legs in one author","source":["pl","short"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"5.10 and 6.197","note":"Ten days and nights versus four days.","relation":"supports"},
+        {"sourceId":"short","locator":"6.197","note":"Four, with a shorter version of 6.199 following.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Not necessarily the same voyage or passage direction."
+      ],
+      "alternatives": [
+        "Different conditions or source itineraries."
+      ],
+      "whatWouldChange": "Critical resolution of the reused names and durations.",
+      "unsearched": [
+        "Earlier periploi."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not average distinct passages."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "credit",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Pliny expressly invokes Plato in the passage about lost Atlantic land.",
+      "scope": {"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","population":"2.205","source":["pl"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"2.205","note":"Conditioned on crediting Plato.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No explicit Plato citation accompanies 6.199."
+      ],
+      "alternatives": [
+        "The island entry may have another source."
+      ],
+      "whatWouldChange": "Apparatus removing the attribution.",
+      "unsearched": [
+        "Pliny's intermediate sources."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep physical loss distinct from a list of islands."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "city",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Diodorus makes Kerne the subject of earthquake-driven disappearance at 3.55.3.",
+      "scope": {"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","population":"Diodorus 3.53–55","source":["diod","schol"]},
+      "evidence": [
+        {"sourceId":"diod","locator":"3.54.4–5; 3.55.3","note":"War razes the city. Tritonis is the lake that disappears.","relation":"contradicts"},
+        {"sourceId":"schol","locator":"32 F4","note":"Same source family for the Amazons and Atlantic people.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both losses feature in the same narrative."
+      ],
+      "alternatives": [
+        "A real place was adapted in myth."
+      ],
+      "whatWouldChange": "Another reading naming the city at 3.55.3.",
+      "unsearched": [
+        "Lost full Dionysius."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep Hespera distinct from the captured city."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "kyrauis",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 200-stade island report and the trade report outside the Pillars have distinct introductions in Herodotus.",
+      "scope": {"spatial":"Mediterranean and Atlantic Africa","temporal":"Fifth century BCE","population":"Herodotus 4.194–196","source":["hd","dp"]},
+      "evidence": [
+        {"sourceId":"hd","locator":"4.194–196","note":"Gyzantes, Kyrauis, then a further Carthaginian report.","relation":"supports"},
+        {"sourceId":"dp","locator":"p. 43","note":"Discusses proposed equation and ambiguity.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both stories involve gold."
+      ],
+      "alternatives": [
+        "Same trading circuit or unrelated locations."
+      ],
+      "whatWouldChange": "A connecting deictic or early gloss linking places.",
+      "unsearched": [
+        "Local indigenous names."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import the next paragraph's geography."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "scale",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "An island with endpoints 200 stades apart has at least 400 stades of circuit, unlike either Kerne reading.",
+      "scope": {"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","population":"Literal same-unit comparison","source":["hd","per","note","geo"]},
+      "evidence": [
+        {"sourceId":"hd","locator":"4.195","note":"Length, not circuit.","relation":"supports"},
+        {"sourceId":"per","locator":"8","note":"Five stades.","relation":"supports"},
+        {"sourceId":"note","locator":"GGM I pp. 6–7","note":"Conjectural fifteen.","relation":"supports"},
+        {"sourceId":"geo","locator":"kyrauisMinimumCircuitStades","note":"Two boundary arcs at least as long as the span.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Ancient measures can be rhetorical or corrupt."
+      ],
+      "alternatives": [
+        "A larger region versus an islet."
+      ],
+      "whatWouldChange": "A different unit, extent or critical numeral.",
+      "unsearched": [
+        "Recoverable palaeoshore geometry."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Conditional on length as end-to-end span."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "changes",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Schoff's 1912 main translation prints the longer trip and larger island proposed in Müller's discussion.",
+      "scope": {"spatial":"Atlantic coast south of the Strait","temporal":"Ancient evidence and later reception","population":"Hanno 8 in two presentations","source":["per","note","sch"]},
+      "evidence": [
+        {"sourceId":"per","locator":"8","note":"Two south, one east, five around.","relation":"supports"},
+        {"sourceId":"note","locator":"pp. 6–7","note":"Longer readings in notes and parenthetical Latin.","relation":"supports"},
+        {"sourceId":"sch","locator":"printed p. 4","note":"Twelve south, one east, fifteen around.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A different ancient reading could be genuine."
+      ],
+      "alternatives": [
+        "Conjectural correction, not another voyage."
+      ],
+      "whatWouldChange": "A manuscript independently preserving those values.",
+      "unsearched": [
+        "Codex collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep the twelve days after return in §11 distinct."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "ordering",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Two relative stop orders reverse if Lixos, Thymiaterion and Soloeis are matched across the two accounts.",
+      "scope": {"spatial":"Atlantic coast south of the Strait","temporal":"Ancient evidence and later reception","population":"Hanno versus Pseudo-Skylax","source":["per","ps","geo"]},
+      "evidence": [
+        {"sourceId":"per","locator":"2–8","note":"Lixos after Soloeis.","relation":"supports"},
+        {"sourceId":"ps","locator":"112","note":"Lixos before Thymiateria and Soloeis.","relation":"supports"},
+        {"sourceId":"geo","locator":"orderInversions","note":"Two reversals.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Lixos might refer to different rivers."
+      ],
+      "alternatives": [
+        "Name transfer, editing or non-monotone voyage."
+      ],
+      "whatWouldChange": "A different order or independently anchored place-name.",
+      "unsearched": [
+        "Other candidate river mouths."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare sequence before coordinates."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "distance",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Of the three references Herné is closest to parity in all four Hanno distance proxies, but switching rule changes the nearest island.",
+      "scope": {"spatial":"Atlantic coast south of the Strait","temporal":"Modern reference exercise","population":"20 finite comparisons","source":["geo","compare"]},
+      "evidence": [
+        {"sourceId":"geo","locator":"nearestDistanceOnly","note":"Carthage parity versus ancient conversion rules.","relation":"supports"},
+        {"sourceId":"compare","locator":"runs","note":"Nearest switches, not an absolute fit.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The same rule undershoots a known leg."
+      ],
+      "alternatives": [
+        "Time and cost need not match distance."
+      ],
+      "whatWouldChange": "A navigable period route with independently founded rates.",
+      "unsearched": [
+        "Ancient currents, shorelines and delays."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare direct and shore distance and both gates."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "station",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Mogador campaign documents Phoenician material, production and probable cult activity.",
+      "scope": {"spatial":"Mogador, Essaouira Bay","temporal":"Seventh to fifth centuries BCE","population":"Excavation evidence","source":["dig","art","cnr"]},
+      "evidence": [
+        {"sourceId":"dig","locator":"pp. 67–75","note":"Dated discard and sand.","relation":"supports"},
+        {"sourceId":"art","locator":"pp. 48–50","note":"Betyl, hearths and lamp; cult interpretation.","relation":"supports"},
+        {"sourceId":"cnr","locator":"pp. 19–20","note":"Multiple proposed locations.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Natural coastal change and reuse altered what is visible."
+      ],
+      "alternatives": [
+        "Periodic use rather than an urban capital."
+      ],
+      "whatWouldChange": "Revised context inventories or epigraphy.",
+      "unsearched": [
+        "Full recent inscription corpus."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate station from named polis."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "seeds",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The paired seed model puts under five percent of integrated mass in the expected relative age order for each of the two curves.",
+      "scope": {"spatial":"Mogador, Essaouira Bay","temporal":"Seventh to fifth centuries BCE","population":"KIA36976 and KIA36977 only","source":["dig","ages"]},
+      "evidence": [
+        {"sourceId":"dig","locator":"pp. 96–98","note":"Upper and lower assays.","relation":"supports"},
+        {"sourceId":"ages","locator":"curves, pairwise_mass","note":"Two calibration curves; same grains.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Mixture or reworking violates primary deposition assumptions."
+      ],
+      "alternatives": [
+        "Residual older material or intrusive younger seed."
+      ],
+      "whatWouldChange": "New context and individually dated short-lived constituents.",
+      "unsearched": [
+        "Kiel laboratory worksheets and curve covariance."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude the redeposited control from the pair."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "intrusive",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Direct dating of four Mogador chicken bones attributed to ancient contexts returned medieval or modern dates.",
+      "scope": {"spatial":"Mogador, Essaouira Bay","temporal":"Medieval and modern","population":"Best et al. specimens","source":["best"]},
+      "evidence": [
+        {"sourceId":"best","locator":"Table 2","note":"Four younger specimens.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Ceramics have independent dating evidence."
+      ],
+      "alternatives": [
+        "Intrusion, redeposition or context assignment error."
+      ],
+      "whatWouldChange": "Corrected identifiers changing the sample match.",
+      "unsearched": [
+        "Individual taphonomic histories."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not apply these ages to all excavation material."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "silence",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "Strabo's inability to point to a contemporary Kerne is evidence of its submergence.",
+      "scope": {"spatial":"Atlantic coast south of the Strait","temporal":"Ancient evidence and later reception","population":"Geography 1.3.2","source":["st","ps"]},
+      "evidence": [
+        {"sourceId":"st","locator":"1.3.2","note":"Criticism of named places, not a measured survey.","relation":"context"},
+        {"sourceId":"ps","locator":"112","note":"Named trading point.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An earlier place can become hard to find."
+      ],
+      "alternatives": [
+        "Toponym change, geographic uncertainty, narrative invention or relocation."
+      ],
+      "whatWouldChange": "Dated direct submergence evidence linked to a named site.",
+      "unsearched": [
+        "Ancient showings and reports."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate an ancient author's criticism from a systematic failed search."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Geography 1.3.2",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "authority",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The surviving Greek voyage of Hanno circulated before Plato.",
+      "scope": {"spatial":"Atlantic coast south of the Strait","temporal":"Before Plato","population":"Date of the literary carrier","source":["per","pal","stamp"]},
+      "evidence": [
+        {"sourceId":"per","locator":"heading and §§1–8","note":"Claims an earlier authority.","relation":"context"},
+        {"sourceId":"pal","locator":"31.7","note":"Related formula, direction of borrowing unknown.","relation":"context"},
+        {"sourceId":"stamp","locator":"lines 7–11","note":"Namesakes, not this itinerary.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An older Punic voyage is possible."
+      ],
+      "alternatives": [
+        "Later Greek redaction of earlier geography."
+      ],
+      "whatWouldChange": "Dated quotation or document tied to this sequence.",
+      "unsearched": [
+        "Lost Punic record, autograph and early quotations."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate date of sailing from date of Greek witness."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Date of the literary carrier",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The island called Kerne, Diodorus's city and Pliny's Atlantis identify a single historical source for Plato's loss.",
+      "scope": {"spatial":"Mediterranean and Atlantic Africa","temporal":"Ancient evidence and later reception","population":"Identity across accounts and physical evidence","source":["pl","tim","diod","dig"]},
+      "evidence": [
+        {"sourceId":"pl","locator":"6.199","note":"Calls Atlantis another island.","relation":"context"},
+        {"sourceId":"tim","locator":"24e–25d","note":"Target only.","relation":"context"},
+        {"sourceId":"diod","locator":"3.54–55","note":"Different subjects and causes.","relation":"context"},
+        {"sourceId":"dig","locator":"pp. 67–75, 96–104","note":"Site and local environmental record.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Geography, wealth and Atlantic island traditions are genuine parallels."
+      ],
+      "alternatives": [
+        "Shared geographic lore with later literary elaboration."
+      ],
+      "whatWouldChange": "Secure pre-dialogue record, local name, occupation and dated loss with the diagnostic consequence.",
+      "unsearched": [
+        "Independent pre-dialogue bridge and dated sections across candidate shores."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No compensatory scoring."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Identity across accounts and physical evidence",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "same-place",
+          "state": "not-supported"
+        },
+        {
+          "id": "pre-dialogue",
+          "state": "unknown"
+        },
+        {
+          "id": "occupation-and-loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "diagnostic-aftermath",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Voyage and redaction dates",
+    "Mogador ancient name",
+    "Provenance of Pliny's other island",
+    "Ancient coastal route"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "transmission",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "authority"
+        ]
+      },
+      {
+        "id": "identity",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

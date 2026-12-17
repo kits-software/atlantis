@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-17",
+  "question": "Do fresh readers given the same unlabeled RGB windows independently select the same parts of the scene? Is convergence stronger than in unrelated comparison landscapes?",
+  "publicAccess": "Public imagery only. No account, field or contact. Only existing study surfaces and ordinary regional comparison features. No inference of historical identity.",
+  "focal": "All five earlier May PNGs A–E; no redrawing or recentering. Previous readers excluded. Coordinator knows locations and earlier picks. Earlier reads not counted.",
+  "eligible": "One coastal/estuary landscape per named anchor, outside prior SW Iberian and Moroccan study region. Chosen before looking for visual features. Other temperate Atlantic, Mediterranean and North Sea settings. Not known negatives.",
+  "pool": [
+    [
+      "Aiguillon, France",
+      -1.164,
+      46.315,
+      30
+    ],
+    [
+      "Orbetello, Italy",
+      11.203,
+      42.454,
+      32
+    ],
+    [
+      "Morbihan, France",
+      -2.757,
+      47.586,
+      30
+    ],
+    [
+      "Po delta, Italy",
+      12.328,
+      44.974,
+      33
+    ],
+    [
+      "Exe estuary, England",
+      -3.445,
+      50.644,
+      30
+    ],
+    [
+      "Santander Bay, Spain",
+      -3.792,
+      43.424,
+      30
+    ],
+    [
+      "Authie, France",
+      1.615,
+      50.365,
+      31
+    ],
+    [
+      "Tagliamento, Italy",
+      13.098,
+      45.654,
+      33
+    ],
+    [
+      "Tamar, England",
+      -4.218,
+      50.407,
+      30
+    ],
+    [
+      "Musselburgh, Scotland",
+      -3.051,
+      55.953,
+      30
+    ],
+    [
+      "Scheldt, Netherlands",
+      4.159,
+      51.363,
+      31
+    ],
+    [
+      "Ebro delta, Spain",
+      0.828,
+      40.728,
+      31
+    ],
+    [
+      "Seudre, France",
+      -1.066,
+      45.793,
+      30
+    ],
+    [
+      "Tyne, England",
+      -1.453,
+      54.989,
+      30
+    ],
+    [
+      "Vilaine estuary, France",
+      -2.41,
+      47.493,
+      30
+    ],
+    [
+      "Rance, France",
+      -2.003,
+      48.585,
+      30
+    ]
+  ],
+  "rule": "Rank eligible zero-based indices by SHA256(seedHex + ':' + index), first five. One 128-bit seed after save. Same 520×420 grid, 10 m pixels, 2025, April–May then August–September. Lowest combined scene cloud for returned full-window same platform, orbit, tile and processing baseline; exclude over 10% scene nodata. If masked usable area under 85%, try next pair by same rule. Preserve failures, no replacement of areas. 2018 and contextual imagery excluded from nomination.",
+  "brief": "Inspect each anonymous image independently. What, if anything, catches your eye as worth a closer look? Zero, one or two choices, highest priority first. Give the centre and tight bounding box plus short description, ordinary alternative and what you expect on another date. Uniform headings and scale only. Five new isolated readers each see all ten in separately shuffled orders; identical image bytes. No feedback or prior names.",
+  "agreement": "Primary: largest group of different readers in which every pair of chosen rectangles in that frame has area intersection-over-union >= 0.20. No transitive bridges. Up to one mark per reader in any group, neither mark counts double. 3/5 is majority. Break ties by greatest sum of pair overlaps then label order. Also report 0.10, 0.35, first-choice-only at 0.20 and centres within 25 pixels (250 m). Descriptive, not p values. Compare number of majority frames out of five per group. Check subject match and other date for each majority; never equate salience with antiquity. Keep nonmatches.",
+  "scope": "Competing explanations: conspicuity common in all frames, repeatable boundaries, seasonal or modern contrasts. No site identification or estimates of base rate. Stop after reading all frames, scoring, and comparison dates."
+}

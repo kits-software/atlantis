@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "caseId": "river-hydro",
+  "inputs": {
+    "path": "research/phase2/river-hydro-inputs.json",
+    "sha256": "7f250807a3299ab0d727eb08e27e4fe6d2f67c416ab4768e7ad6c8b5f374c1b4"
+  },
+  "model": {
+    "label": "HydroBASINS Africa standard v1c, levels 06 and 08",
+    "sourceEpsg": 4326,
+    "distanceEpsg": 32632,
+    "lineage": "Both levels are nested views of the same HydroSHEDS model derived from 15 arc-second gridded data, not independent surveys.",
+    "scope": "Modern modelled surface catchments. Basin membership is not a channel survey. Projected straight-line distances to the basin polygons are not channel lengths or a reconstruction of past drainage, names, or outlets. The mountain envelope is a rectangle, not a mapped park boundary or edifice footprint.",
+    "verifiedWith": "GDAL 3.13.1 with SQLite spatial functions"
+  },
+  "attribution": {
+    "license": "https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf",
+    "handling": "HydroSHEDS v1 license, Appendix A and Exhibit B. Original archives stay in the ignored local cache; no source polygons, table extracts, or repackaged data are distributed here.",
+    "notice": "This product (Atlantis river-hydro control) incorporates data from the HydroSHEDS version 1 database which is © World Wildlife Fund, Inc. (2006-2022) and has been used herein under license. WWF has not evaluated the data as altered and incorporated within Atlantis river-hydro control, and therefore gives no warranty regarding its accuracy, completeness, currency or suitability for any particular purpose. Portions of the HydroSHEDS v1 database incorporate data which are the intellectual property rights of © USGS (2006-2008), NASA (2000-2005), ESRI (1992-1998), CIAT (2004-2006), UNEP-WCMC (1993), WWF (2004), Commonwealth of Australia (2007), and Her Royal Majesty and the British Crown and are used under license. The HydroSHEDS v1 database and more information are available at https://www.hydrosheds.org."
+  },
+  "levels": {
+    "06": {
+      "garoua": {
+        "inOpenNigerBasin": true
+      },
+      "lokoja": {
+        "inOpenNigerBasin": true
+      },
+      "fakoSummit": {
+        "inOpenNigerBasin": false,
+        "distanceToOpenNigerBasinKm": 201.3,
+        "openTerminal": true,
+        "lumpedCoastalUnit": true
+      },
+      "mountainEnvelope": {
+        "intersectsOpenNigerBasin": false,
+        "distanceToOpenNigerBasinKm": 165.2
+      },
+      "marxRepresentative": {
+        "inOpenNigerBasin": true,
+        "distanceToOpenNigerBasinKm": 0.0
+      },
+      "menchum": {
+        "inOpenNigerBasin": true,
+        "distanceToOpenNigerBasinKm": 0.0
+      }
+    },
+    "08": {
+      "garoua": {
+        "inOpenNigerBasin": true
+      },
+      "lokoja": {
+        "inOpenNigerBasin": true
+      },
+      "fakoSummit": {
+        "inOpenNigerBasin": false,
+        "distanceToOpenNigerBasinKm": 201.3,
+        "openTerminal": true,
+        "lumpedCoastalUnit": false
+      },
+      "mountainEnvelope": {
+        "intersectsOpenNigerBasin": false,
+        "distanceToOpenNigerBasinKm": 165.2
+      },
+      "marxRepresentative": {
+        "inOpenNigerBasin": true,
+        "distanceToOpenNigerBasinKm": 0.0
+      },
+      "menchum": {
+        "inOpenNigerBasin": true,
+        "distanceToOpenNigerBasinKm": 0.0
+      }
+    }
+  }
+}

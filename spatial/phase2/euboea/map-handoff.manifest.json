@@ -1,0 +1,105 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 5,
+  "features": [
+    {
+      "featureId": "387231PKyn",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.0622,
+          38.7234
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.723400%2C23.062200",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Kynos \u00b7 Pyrgos settlement reference; not the southern cliff or any assay location"
+    },
+    {
+      "featureId": "388233IAta",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.095,
+          38.674
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.674000%2C23.095000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Atalante \u00b7 Talandonisi island reference; not a fort, channel or wall"
+    },
+    {
+      "featureId": "388232POro",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.2243,
+          38.8169
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.816900%2C23.224300",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Orobiai \u00b7 Town reference, not the drowned ground"
+    },
+    {
+      "featureId": "391237PPep",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.7285,
+          39.1246
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.124600%2C23.728500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Peparethos \u00b7 Skopelos town reference, not the port or a flood line"
+    },
+    {
+      "featureId": "388229PAlo",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          22.9484,
+          38.7478
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.747800%2C22.948400",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Alope \u00b7 Settlement reference; not the 05/1 coin or sample position"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.723400%2C23.062200",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=38.723400%2C23.062200",
+    "https://www.google.com/maps/search/?api=1&query=38.674000%2C23.095000",
+    "https://www.google.com/maps/search/?api=1&query=38.816900%2C23.224300",
+    "https://www.google.com/maps/search/?api=1&query=39.124600%2C23.728500",
+    "https://www.google.com/maps/search/?api=1&query=38.747800%2C22.948400"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 5,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Euboean Gulf: separate historical references, not survey positions"
+}

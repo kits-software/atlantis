@@ -1,0 +1,252 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          10.32,
+          36.85
+        ],
+        "type": "Point"
+      },
+      "id": "carthage",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.850000%2C10.320000",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Carthage",
+        "observation": "Reference for distance test",
+        "precision": "ToposText 369103PCar. City reference, not a berth.",
+        "sensitivity": "public",
+        "sourceRecord": "https://topostext.org/place/369103PCar"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -5.34484,
+          36.10966
+        ],
+        "type": "Point"
+      },
+      "id": "europa",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.109660%2C-5.344840",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Europa Point",
+        "observation": "Reference for distance test",
+        "precision": "GeoNames 9855505. Modern lighthouse, eastern strait proxy.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.geonames.org/9855505/europa-point-lighthouse.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -5.92389,
+          35.791078
+        ],
+        "type": "Point"
+      },
+      "id": "spartel",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.791078%2C-5.923890",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Cap Spartel",
+        "observation": "Reference for distance test",
+        "precision": "Marine Regions 24723. Modern lighthouse, western gate sensitivity.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.marineregions.org/gazetteer.php?id=24723&p=details"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.111,
+          35.1997
+        ],
+        "type": "Point"
+      },
+      "id": "lixus",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.199700%2C-6.111000",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Lixus",
+        "observation": "Reference for distance test",
+        "precision": "ToposText 352001ULix. Settlement proxy for lower Loukkos; not the ancient mouth.",
+        "sensitivity": "public",
+        "sourceRecord": "https://topostext.org/place/352001ULix"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -11.117,
+          28.681
+        ],
+        "type": "Point"
+      },
+      "id": "draa",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=28.681000%2C-11.117000",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Lower Dr\u00e2a",
+        "observation": "Reference for distance test",
+        "precision": "Getty TGN 1111146. Modern watercourse point near the mouth, alternate Lixos.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=rodi&nation=&place=island&subjectid=1111146"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -9.78519,
+          31.49512
+        ],
+        "type": "Point"
+      },
+      "id": "mogador",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=31.495120%2C-9.785190",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Mogador",
+        "observation": "Published island hypothesis",
+        "precision": "Lehmann et al., Fig. 1. Island reference, not an ancient footprint. Marine Regions 14819 has 2 km precision.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.tandfonline.com/doi/full/10.1080/15564894.2025.2485939"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -15.7859,
+          23.87093
+        ],
+        "type": "Point"
+      },
+      "id": "herne",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=23.870930%2C-15.785900",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Hern\u00e9",
+        "observation": "Published island hypothesis",
+        "precision": "Mapcarta 17270898; Dakhla Bay islet. Modern feature reference.",
+        "sensitivity": "public",
+        "sourceRecord": "https://mapcarta.com/17270898"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -16.46267,
+          20.59744
+        ],
+        "type": "Point"
+      },
+      "id": "arguin",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=20.597440%2C-16.462670",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Arguin",
+        "observation": "Published island hypothesis",
+        "precision": "GeoNames 2381426. Island reference; not all islets in Arguin Bay.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.geonames.org/2381426/ile-d-arguin.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -22.0,
+              18.0
+            ],
+            [
+              13.0,
+              18.0
+            ],
+            [
+              13.0,
+              40.0
+            ],
+            [
+              -22.0,
+              40.0
+            ],
+            [
+              -22.0,
+              18.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "map",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@29.000000,-4.500000,16z",
+        "imageCaption": "Modern context; not a sailing track.",
+        "imagePath": "plates/kerne/comparison.png",
+        "imageSourceId": "kerne-comparison",
+        "locationClass": "ordinary",
+        "name": "Regional map context",
+        "observation": "Reference for distance test",
+        "precision": "Modern generalized land. Map extent, not island or site coverage.",
+        "sensitivity": "public",
+        "sourceRecord": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

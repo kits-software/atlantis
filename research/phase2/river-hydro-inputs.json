@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "caseId": "river-hydro",
+  "model": {
+    "label": "HydroBASINS Africa standard v1c, levels 06 and 08",
+    "sourceEpsg": 4326,
+    "distanceEpsg": 32632,
+    "lineage": "Both levels are nested views of the same HydroSHEDS model derived from 15 arc-second gridded data, not independent surveys.",
+    "scope": "Modern modelled surface catchments. Basin membership is not a channel survey. Projected straight-line distances to the basin polygons are not channel lengths or a reconstruction of past drainage, names, or outlets. The mountain envelope is a rectangle, not a mapped park boundary or edifice footprint.",
+    "verifiedWith": "GDAL 3.13.1 with SQLite spatial functions"
+  },
+  "files": {
+    "06": {
+      "path": "sources/cache/open-data/river/af06.zip",
+      "url": "https://data.hydrosheds.org/file/hydrobasins/standard/hybas_af_lev06_v1c.zip",
+      "sha256": "2c141c97db1b3fcd35a2914a6a39e575b6ee44a8df4b11f400b7f137648daacb"
+    },
+    "08": {
+      "path": "sources/cache/open-data/river/af08.zip",
+      "url": "https://data.hydrosheds.org/file/hydrobasins/standard/hybas_af_lev08_v1c.zip",
+      "sha256": "b066688c8720671c9c5131cec76616e94873f5db9ef3f26b52b2dd612ecf3cd6"
+    },
+    "technicalNotes": {
+      "path": "sources/cache/open-data/river/basins.pdf",
+      "url": "https://data.hydrosheds.org/file/technical-documentation/HydroBASINS_TechDoc_v1c.pdf",
+      "sha256": "5b042271b41cd855a3c72fc9156baae6bc73ad72297ccd0e8f9ae99a1241b570"
+    },
+    "license": {
+      "path": "sources/cache/open-data/river/license.pdf",
+      "url": "https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf",
+      "sha256": "66d20ae9365c9c4a410a5af4bd27954ae6a736dce8f45f2fd1475f0fdfa407e4"
+    },
+    "marx": {
+      "path": "sources/cache/open-data/atlas/horn.pdf",
+      "url": "https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf",
+      "sha256": "d6e73d8bab26e2ff937a60edcff812f87ef87c14c11b3ddcfd432489329af634"
+    }
+  },
+  "locators": {
+    "fakoSummit": {
+      "longitudeLatitude": [9.17, 4.203],
+      "title": "Smithsonian Global Volcanism Program, Cameroon volcano profile",
+      "url": "https://volcano.si.edu/volcano.cfm?vn=224010",
+      "locator": "General Information, volcano 224010"
+    },
+    "mountainEnvelope": {
+      "boundsWestSouthEastNorth": [8.966666666666667, 3.95, 9.4, 4.45],
+      "title": "Mount Cameroon National Park Management Plan, 2015–2019",
+      "url": "https://documents1.worldbank.org/curated/en/290571468007177234/pdf/E23260V30REPLA00Box391426B00PUBLICO.pdf",
+      "locator": "§3.2, PDF p. 15: broad Mount Cameroon limits 8°58′–9°24′ E, 3°57′–4°27′ N, not the narrower park limits in the same section"
+    },
+    "garoua": {
+      "longitudeLatitude": [13.4028, 9.2931],
+      "title": "Cameroon MINEPAT, North Region integral territorial diagnosis",
+      "url": "https://minepat.gov.cm/wp-content/uploads/2024/09/1.1.SRADDT-Nord-Diagnostic-Territorial-Integral.pdf",
+      "locator": "PDF p. 193, hydrometric stations table, Bénoué station at Garoua"
+    },
+    "lokoja": {
+      "longitudeLatitude": [6.7667, 7.8],
+      "title": "GRDC Report 36, Global Terrestrial Network for River Discharge, first interim report",
+      "url": "https://grdc.bafg.de/downloads/GRDC_Report_36.pdf",
+      "locator": "PDF p. 42, Niger River station 1834101 at Lokoja"
+    },
+    "marxRepresentative": {
+      "longitudeLatitude": [10.5, 6.5],
+      "title": "Marx (2016), The western coast of Africa in Ptolemy’s Geography and the location of his prime meridian",
+      "url": "https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf",
+      "locator": "Table 3, item 29, printed p. 32 (PDF p. 6): modern representative 10°30′ E, 6°30′ N, not the ancient coordinates or a surveyed source. See §4.7, printed pp. 40–41, for the broadened interpretation."
+    },
+    "menchum": {
+      "longitudeLatitude": [10.0277, 6.2914],
+      "title": "Kamtsap (2025), University of Tübingen dissertation",
+      "url": "https://ub01.uni-tuebingen.de/xmlui/bitstream/handle/10900/171529/Dissertation_Pierre_Kamtsap_25.07.2025.pdf?isAllowed=y&sequence=3",
+      "locator": "p. 23 and Fig. 8, published planned-dam vicinity near Menchum Falls. Inland positive control, not a headwater locator."
+    }
+  },
+  "attribution": {
+    "license": "https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf",
+    "handling": "HydroSHEDS v1 license, Appendix A and Exhibit B. Original archives stay in the ignored local cache; no source polygons, table extracts, or repackaged data are distributed here.",
+    "notice": "This product (Atlantis river-hydro control) incorporates data from the HydroSHEDS version 1 database which is © World Wildlife Fund, Inc. (2006-2022) and has been used herein under license. WWF has not evaluated the data as altered and incorporated within Atlantis river-hydro control, and therefore gives no warranty regarding its accuracy, completeness, currency or suitability for any particular purpose. Portions of the HydroSHEDS v1 database incorporate data which are the intellectual property rights of © USGS (2006-2008), NASA (2000-2005), ESRI (1992-1998), CIAT (2004-2006), UNEP-WCMC (1993), WWF (2004), Commonwealth of Australia (2007), and Her Royal Majesty and the British Crown and are used under license. The HydroSHEDS v1 database and more information are available at https://www.hydrosheds.org."
+  },
+  "references": {
+    "hydrobasins": {
+      "title": "Lehner and Grill (2013), Global river hydrography and network routing: baseline data and new approaches to study the world’s large river systems",
+      "url": "https://doi.org/10.1002/hyp.9740",
+      "locator": "Hydrological Processes 27(15), 2171–2186; HydroBASINS technical notes §§2.2, 3.2 for attributes and virtual links"
+    },
+    "hydrosheds": {
+      "title": "Lehner, Verdin and Jarvis (2008), New global hydrography derived from spaceborne elevation data",
+      "url": "https://doi.org/10.1029/2008EO100001",
+      "locator": "Eos 89(10), 93–94"
+    },
+    "menchumRouting": {
+      "title": "Cameroon national GIRE water plan, Eau et environnement",
+      "url": "https://www.gwp.org/globalassets/global/gwp-caf-files/rapports-finaux-gire/eau-et-environnement.pdf",
+      "locator": "§II.2.2.1 and Fig. 12, Menchum and Katsina-Ala routing"
+    },
+    "bamendaDrainage": {
+      "title": "Pastore et al. (2023), The Zircon Story of the Niger River",
+      "url": "https://doi.org/10.1029/2023JF007342",
+      "locator": "§2 and Fig. 1, Katsina-Ala drains part of the Bamenda Massif into the Benue"
+    }
+  }
+}

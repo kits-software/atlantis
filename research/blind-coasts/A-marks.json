@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Window A   /   Sado · Abul",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "Sentinel-A",
+    "provider": "Copernicus via Earth Search",
+    "product": "Sentinel-2 C1",
+    "sensor": "MSI",
+    "acquiredAt": "2025-05-25",
+    "resolution": "10 m",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+    "publicLocator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "Grid north",
+    "locationLabel": "Sado · Abul · EPSG:32629",
+    "processing": [
+      "L2A RGB fixed stretch; grey = excluded."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "rectangle",
+      "points": [
+        [
+          345,
+          58
+        ],
+        [
+          416,
+          105
+        ]
+      ],
+      "label": "Pale wedge",
+      "observation": "Reader window, not a site boundary.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#ffdb62"
+    },
+    {
+      "id": "2",
+      "kind": "rectangle",
+      "points": [
+        [
+          147,
+          226
+        ],
+        [
+          250,
+          294
+        ]
+      ],
+      "label": "Curved streak in water",
+      "observation": "Reader window, not a site boundary.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#6ee9fc"
+    }
+  ]
+}

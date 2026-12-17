@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-07-30",
+  "goal_status": "active",
+  "goal_complete": false,
+  "question": "Do the latest Valencina excavations establish one synchronous concentric water-ring capital or a multi-phase sequence of enclosures?",
+  "claim_boundary": "This is a known-site archaeological control and source-region test, not an Atlantis identification or fieldwork target.",
+  "spatial_handoff": {
+    "feature_id": "valencina-archaeological-control",
+    "feature_source": "spatial/phase2/frontier-aoi-controls.geojson",
+    "feature_role": "known-site archaeological control",
+    "latitude": 37.420994,
+    "longitude": -6.073565,
+    "precision": "official public museum and archaeological-site visitor locator, not excavation centroid or protected boundary",
+    "google_maps_link": "https://www.google.com/maps/@37.420994,-6.073565,15z",
+    "reproducible_image": null,
+    "image_gap": "Source figures were visually inspected locally; canonical PDFs are linked instead of republishing journal plates."
+  },
+  "origin_family": {
+    "id": "OF-IB-VALENCINA-NORTH",
+    "independent_for_atlantis_corroboration": false,
+    "reason": "Successive reports from substantially the same DAI/UAM/Wurzburg excavation and geomagnetic program are within-program extensions."
+  },
+  "sources": [
+    {
+      "id": "VAL-N-2019",
+      "title": "Valencina de la Concepcion (Sevilla): secuencia del poblado calcolitico y de los recintos de fosos. Campana de 2019",
+      "doi": "10.30827/cpag.v33i0.28338",
+      "url": "https://revistaseug.ugr.es/index.php/cpag/article/view/28338",
+      "pdf_url": "https://revistaseug.ugr.es/index.php/cpag/article/download/28338/26782",
+      "published": "2023-12-29",
+      "pages": 62,
+      "pdf_sha256": "1b613bf7c667f282c13f19723ad5273cc87de33a0d7267c1ce19fcdba4740290",
+      "workflow_role": "primary archaeological measurement and synthesis",
+      "access_class": "public",
+      "visual_pages_checked": [
+        44,
+        50,
+        57,
+        58
+      ]
+    },
+    {
+      "id": "VAL-N-TABULA",
+      "title": "Excavacion arqueologica en el sector norte del yacimiento de Valencina de la Concepcion (Sevilla)",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/34907",
+      "published": "2025",
+      "repository_activity_year": 2021,
+      "pdf_campaign_year": 2022,
+      "metadata_conflict": "TABULA labels the activity year 2021 while the PDF title and dated field records identify 2022.",
+      "rights": "CC BY-NC-ND 4.0",
+      "pages": 31,
+      "pdf_sha256": "00a3ee4c525b820a10ddcfa40dbb2bc61060b675844dbd40e98fdf7010fd31b5",
+      "workflow_role": "official repository excavation report",
+      "access_class": "public",
+      "visual_pages_checked": [
+        11,
+        12,
+        15,
+        16,
+        17,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "id": "VAL-N-2022",
+      "title": "Valencina de la Concepcion (Sevilla). Campana de 2022: gran poblado calcolitico con necropolis perimetral o centro de agregacion ritual?",
+      "doi": "10.30827/cpag.v35i0.34985",
+      "url": "https://revistaseug.ugr.es/index.php/cpag/article/view/34985",
+      "pdf_url": "https://revistaseug.ugr.es/index.php/cpag/article/download/34985/30492",
+      "published": "2025-12-22",
+      "pages": 108,
+      "pdf_sha256": "49c2615bdc2420e5771040a4e8dd6d2dee25642baec168f73f3ddfc7987b29af",
+      "workflow_role": "primary archaeological measurement and revised synthesis",
+      "access_class": "public",
+      "visual_pages_checked": [
+        12,
+        35,
+        90,
+        91,
+        92,
+        93
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "VAL-OBS-01",
+      "authority": "reported_and_visually_verified",
+      "claim": "The 2019 five-enclosure reconstruction is explicitly provisional and differs from a published six-enclosure reconstruction.",
+      "source_ids": [
+        "VAL-N-2019"
+      ],
+      "evidence_region": "PDF figures 30-31, pages 44 and 50"
+    },
+    {
+      "id": "VAL-OBS-02",
+      "authority": "reported_and_visually_verified",
+      "claim": "The 2022 geomagnetic extension revised enclosure 1 and added enclosures 7, 8, and 9; the resulting numbered enclosures are not nine synchronous concentric rings.",
+      "source_ids": [
+        "VAL-N-2022"
+      ],
+      "evidence_region": "PDF figure 6 and enclosure descriptions, pages 12-15"
+    },
+    {
+      "id": "VAL-OBS-03",
+      "authority": "observed_stratigraphy",
+      "claim": "Ditch 10 cuts older structures; the 2019 synthesis also reports that it cuts ditches 11 and 12.",
+      "source_ids": [
+        "VAL-N-2019",
+        "VAL-N-2022"
+      ],
+      "evidence_region": "2019 PDF page 57; 2025 PDF figure 26, page 35"
+    },
+    {
+      "id": "VAL-OBS-04",
+      "authority": "observed_stratigraphy",
+      "claim": "Ditch 1 contains an older narrow V-section and a later broad U-section.",
+      "source_ids": [
+        "VAL-N-TABULA",
+        "VAL-N-2022"
+      ],
+      "evidence_region": "TABULA PDF pages 11-12; 2025 article pages 34-36 and dating table"
+    },
+    {
+      "id": "VAL-OBS-05",
+      "authority": "reported",
+      "claim": "Enclosure 9 is cut by the double ditch of enclosure 5 and is interpreted as earlier.",
+      "source_ids": [
+        "VAL-N-2022"
+      ],
+      "evidence_region": "2025 article enclosure 9 description"
+    },
+    {
+      "id": "VAL-OBS-06",
+      "authority": "reported",
+      "claim": "The north-sector excavations contain overlapping domestic, workshop, pit, and ditch structures across multiple phases.",
+      "source_ids": [
+        "VAL-N-TABULA",
+        "VAL-N-2022"
+      ],
+      "evidence_region": "report abstracts, stratigraphic descriptions, and conclusions"
+    }
+  ],
+  "functional_interpretation": {
+    "water_filled_navigable_rings_demonstrated": false,
+    "authors_2025_proposal": [
+      "primarily defensive",
+      "livestock control",
+      "symbolic boundary"
+    ],
+    "status": "interpretive, not a direct functional measurement for every ditch"
+  },
+  "catastrophe_test": {
+    "tsunami_or_marine_inundation_horizon_at_site": "not_documented_in_reviewed_reports",
+    "site_wide_terminal_destruction_surface": "not_documented_in_reviewed_reports",
+    "rapid_terminal_disappearance": "contradicted_by_long_multi_phase_occupation_and_reuse",
+    "long_multi_phase_occupation_and_reuse": true
+  },
+  "atlantis_discriminator": {
+    "synchronous_ring_capital": "contradicted by recutting, intersections, revised plans, and phase changes",
+    "alternating_navigable_water_and_land_rings": "not demonstrated",
+    "western_large_scale_aggregation_metallurgy_and_long_distance_materials": "supported as archaeological substrate",
+    "coeval_marine_destruction_at_settlement": "not demonstrated",
+    "literal_9600_bce_date": "failed",
+    "independent_pre_platonic_transmission": "not found in reviewed evidence",
+    "atlantis_identity": "E0"
+  },
+  "evidence_grade": {
+    "large_multi_phase_copper_age_settlement_and_excavated_sequence": "E4",
+    "complete_enclosure_reconstruction": "E2",
+    "atlantis_identity": "E0"
+  },
+  "effect": "Valencina advances from a generic multiple-ditch control to a phase-resolved western archaeological source/control. The literal synchronous ring-capital interpretation is weakened.",
+  "next_test": "Build a phase-resolved GIS and Harris synthesis binding every excavated intersection, construction cut, basal sample, fill event, domestic phase, and abandonment episode to a common coordinate and uncertainty model.",
+  "atlantis_found": false,
+  "fieldwork_authorized": false
+}

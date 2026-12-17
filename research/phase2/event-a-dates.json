@@ -1,0 +1,178 @@
+{
+  "asOf": "2026-12-12",
+  "source": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Rodriguez2015.pdf",
+  "doi": "10.1016/j.yqres.2014.08.005",
+  "sha256": "1c7e48a021d0107582a93d26e2131905236ee38f1eac4e6dc9ffd7b48a8fc279",
+  "location": "Table 2 p. 29 and Event A discussion p. 36",
+  "units": "Signed depths in m as tabulated. Age and sigma in radiocarbon yr BP and yr. Reported calendar endpoints in cal BP.",
+  "selection": "Five shells in the authors' Event A discussion. CV1 dates a separate context.",
+  "rows": [
+    {
+      "core": "S7",
+      "depth": -8.0,
+      "lab": "B-285002",
+      "age": 4040,
+      "sigma": 40,
+      "youngCalBP": 3635,
+      "oldCalBP": 4231
+    },
+    {
+      "core": "S9",
+      "depth": -6.0,
+      "lab": "B-285004",
+      "age": 4180,
+      "sigma": 40,
+      "youngCalBP": 3832,
+      "oldCalBP": 4410
+    },
+    {
+      "core": "S11",
+      "depth": -11.5,
+      "lab": "D-AMS 001538",
+      "age": 4260,
+      "sigma": 30,
+      "youngCalBP": 3931,
+      "oldCalBP": 4510
+    },
+    {
+      "core": "PN",
+      "depth": -10.8,
+      "lab": "B-228881",
+      "age": 4060,
+      "sigma": 40,
+      "youngCalBP": 3665,
+      "oldCalBP": 4269
+    },
+    {
+      "core": "ML",
+      "depth": -7.3,
+      "lab": "CX-238339",
+      "age": 3915,
+      "sigma": 50,
+      "youngCalBP": 3473,
+      "oldCalBP": 4066
+    }
+  ],
+  "publishedIntersectionCalBP": [
+    4066,
+    3931
+  ],
+  "windowCalBP": [
+    4249,
+    4149
+  ],
+  "separationFromValencinaWindowYears": 83,
+  "null": "One expected conventional shell age, common reservoir offset, independent Gaussian lab errors",
+  "allFive": {
+    "T": 46.923913,
+    "df": 4,
+    "tail": 1.5815865e-09
+  },
+  "leaveOneOut": {
+    "S7": {
+      "T": 41.12827,
+      "df": 3,
+      "tail": 6.1421278e-09
+    },
+    "S9": {
+      "T": 44.767354,
+      "df": 3,
+      "tail": 1.0368323e-09
+    },
+    "S11": {
+      "T": 17.651099,
+      "df": 3,
+      "tail": 0.00051907279
+    },
+    "PN": {
+      "T": 43.487676,
+      "df": 3,
+      "tail": 1.9389081e-09
+    },
+    "ML": {
+      "T": 26.546512,
+      "df": 3,
+      "tail": 7.3276371e-06
+    }
+  },
+  "dropS11andML": {
+    "T": 7.166667,
+    "df": 2,
+    "tail": 0.027782934
+  },
+  "s1Extension": {
+    "source": "https://doi.org/10.1016/j.jasrep.2018.09.014",
+    "sha256": "463b8b3eaba8ab8a2e0d1818a0881b19425bace87c0b3e6d5bb3773309dc70af",
+    "row": {
+      "core": "S1-as-published-2018",
+      "depth": -8.5,
+      "lab": "D-AMS 006936",
+      "age": 4286,
+      "sigma": 30,
+      "youngCalBP": 3962,
+      "oldCalBP": 4544
+    },
+    "comparison": "2018 EWE-2, modeled 4200–4000 cal BP at 860–800 cm",
+    "sixReportedAges": {
+      "T": 68.085395,
+      "df": 5,
+      "tail": 2.5635148e-13
+    },
+    "withoutML": {
+      "T": 40.369454,
+      "df": 4,
+      "tail": 3.630006e-08
+    },
+    "withoutMLorS11": {
+      "T": 33.064651,
+      "df": 3,
+      "tail": 3.1211103e-07
+    },
+    "conditionalGeometry": {
+      "assumption": "WGS84 for both DMS pairs solely for comparison. No surveyed datum transformation.",
+      "annualReportS1LonLat": [
+        -6.38666667,
+        36.95861111
+      ],
+      "s1AsPrinted2018LonLat": [
+        -6.38577778,
+        36.96017222
+      ],
+      "separationM": 190.5,
+      "distancesToClaimedRectangleCenterM": [
+        392.6,
+        446.9
+      ],
+      "rectangleHalfDiagonalM": 134.6,
+      "status": "Reported points outside nominal rectangle. Borehole identity unresolved. Two dates predate the claimed 2016 drilling."
+    }
+  },
+  "addedIndependentScatter": {
+    "25": {
+      "T": 32.3719,
+      "df": 4,
+      "tail": 1.6058493e-06
+    },
+    "50": {
+      "T": 17.181784,
+      "df": 4,
+      "tail": 0.0017818944
+    },
+    "75": {
+      "T": 9.739722,
+      "df": 4,
+      "tail": 0.045047848
+    },
+    "100": {
+      "T": 6.078712,
+      "df": 4,
+      "tail": 0.19334661
+    },
+    "125": {
+      "T": 4.10108,
+      "df": 4,
+      "tail": 0.39249897
+    }
+  },
+  "limit": "Exploratory sensitivity. Tail areas apply only to the conditional common-age test. A single wave can transport shells of different ages. No pooled event date or conditional odds for Atlantis."
+}

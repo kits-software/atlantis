@@ -1,0 +1,306 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -6.29774254,
+          36.53200553
+        ],
+        "type": "Point"
+      },
+      "id": "comic",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.532006%2C-6.297743",
+        "locationClass": "known-public",
+        "name": "Cine C\u00f3mico \u00b7 San Miguel / Javier de Burgos",
+        "observation": "Autumn 2000 trial FER 240; public street reference, IGN Base pixel 1787,301.",
+        "precision": "Modern reference only.",
+        "sensitivity": "public",
+        "sourceCredit": "Arteaga et al. 2001, p. 355",
+        "sourceUrl": "https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.29529,
+          36.531177
+        ],
+        "type": "Point"
+      },
+      "id": "square",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.531177%2C-6.295290",
+        "locationClass": "known-public",
+        "name": "Candelaria \u00b7 plaza reference",
+        "observation": "Shared plaza name, not identical bore positions. Prior CAD 601 reference.",
+        "precision": "Modern reference only.",
+        "sensitivity": "public",
+        "sourceCredit": "Arteaga et al. 2001, p. 355",
+        "sourceUrl": "https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.20833333,
+          36.395
+        ],
+        "type": "Point"
+      },
+      "id": "petri",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.395000%2C-6.208333",
+        "locationClass": "known-public",
+        "name": "Sancti Petri \u00b7 tide reference",
+        "observation": "IHM chart reference, 0.1 arcminute. Not the 1997 gauge or an ancient quay.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "petri0.pdf",
+        "sourceUrl": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/Mareografos/SanctiPetri0.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.28666667,
+          36.54
+        ],
+        "type": "Point"
+      },
+      "id": "cadiz",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.540000%2C-6.286667",
+        "locationClass": "known-public",
+        "name": "C\u00e1diz \u00b7 tide reference",
+        "observation": "IHM reference, 0.1 arcminute. Separate vertical datum.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "cadiz0.pdf",
+        "sourceUrl": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/Mareografos/Cadiz0.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.20833333,
+          36.38666667
+        ],
+        "type": "Point"
+      },
+      "id": "baliza",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.386667%2C-6.208333",
+        "locationClass": "known-public",
+        "name": "Baliza \u00b7 1996 record",
+        "observation": "Vidal and Tejedor, Table 1 station A. Semidiurnal amplitude control only.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "channel.pdf",
+        "sourceUrl": "https://www.scielo.org.mx/pdf/ciemar/v31n4/v31n4a2.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.220068,
+          36.379746
+        ],
+        "type": "Point"
+      },
+      "id": "castle",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.379746%2C-6.220068",
+        "locationClass": "known-public",
+        "name": "Castillo de Sancti Petri",
+        "observation": "Modern island landmark. Not a pin for an ancient temple or shaft.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "fort.json",
+        "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q5050413.json"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.21227,
+          36.399022
+        ],
+        "type": "Point"
+      },
+      "id": "retamar",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.399022%2C-6.212270",
+        "locationClass": "known-public",
+        "name": "Retamar \u00b7 Urrutia reference",
+        "observation": "Shore locality, not the castle and not individual wells.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "urrutia.html",
+        "sourceUrl": "https://mapcarta.com/es/W270482085"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.308084,
+          36.532797
+        ],
+        "type": "Point"
+      },
+      "id": "catalina",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.532797%2C-6.308084",
+        "locationClass": "known-public",
+        "name": "Santa Catalina \u00b7 coastal reference",
+        "observation": "Western bay landmark only. Neither historical outlet located.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "cat.html",
+        "sourceUrl": "https://institucional.cadiz.es/area/contenido/castillo-de-santa-catalina"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.298963,
+          36.534826
+        ],
+        "type": "Point"
+      },
+      "id": "jara",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.534826%2C-6.298963",
+        "locationClass": "known-public",
+        "name": "Plaza San Antonio \u00b7 water history",
+        "observation": "Public square near rival Jara attributions. Not a well or a private residence.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "plaza.html",
+        "sourceUrl": "https://mapcarta.com/es/33035074"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.30317089,
+          36.52903478
+        ],
+        "type": "Point"
+      },
+      "id": "lubet",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529035%2C-6.303171",
+        "locationClass": "known-public",
+        "name": "Lubet / Peric\u00f3n",
+        "observation": "Public road by the plot. IGN Base pixel 792,927. Not a pit.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "lubet.pdf",
+        "sourceUrl": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/3386/1/AAA_2006_034_sanchez_callelubet_cadiz_borrador.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.29907473,
+          36.52893653
+        ],
+        "type": "Point"
+      },
+      "id": "abreu",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.528937%2C-6.299075",
+        "locationClass": "known-public",
+        "name": "Abreu / Regimiento",
+        "observation": "Public road by the plot. IGN Base pixel 1525,974. Not a surveyed bore collar.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "regim.pdf",
+        "sourceUrl": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/14961/1/AAA_1986_036_perdigonesmoreno_regimientodeinfateria_cadiz.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.296267,
+          36.529387
+        ],
+        "type": "Point"
+      },
+      "id": "quay",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529387%2C-6.296267",
+        "locationClass": "known-public",
+        "name": "San Juan \u00b7 public interpretation venue",
+        "observation": "Cueva del P\u00e1jaro Azul. The new sounding was at the adjacent address.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "locator.html",
+        "sourceUrl": "https://mapcarta.com/es/N9863760682"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.27808615,
+          36.51950485
+        ],
+        "type": "Point"
+      },
+      "id": "ward",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.519505%2C-6.278086",
+        "locationClass": "known-public",
+        "name": "San Severiano \u00b7 district reference",
+        "observation": "IGN Base road junction near Cerezo, pixel 460,942. Not a findspot.",
+        "precision": "Modern reference. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "IGN Base \u00b7 CC BY 4.0 scne.es",
+        "sourceUrl": "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:25830&BBOX=206150,4046200,207150,4047200&WIDTH=1500&HEIGHT=1500&FORMAT=image/png"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

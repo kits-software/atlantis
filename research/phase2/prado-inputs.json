@@ -1,0 +1,193 @@
+{
+  "caseId": "prado",
+  "asOf": "2026-12-12",
+  "files": {
+    "bremen.pdf": {
+      "url": "https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf",
+      "bytes": 12035431,
+      "sha256": "a83e0195e82379b38d1c3d777e9171c808eb89fa2c110e7cb62ecb0673c2935a"
+    },
+    "campaign.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/14487/1/AAA_1985_116_ortegaoswaldo_andaluciamediterranea_malaga.pdf",
+      "bytes": 2581601,
+      "sha256": "734d45f26441c497323f4ab44c5bfddf6e295b791ecddcb378441fa747373203"
+    },
+    "palmones.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/3989/1/AAA_2007_213_gilesguzman_gaseoductogibraltar_cadiz.pdf",
+      "bytes": 195848,
+      "sha256": "55905b5a6bf332bf1c46ca815b893b7b70b02d54bd669629ae3b901ee693b4b5"
+    },
+    "prelim.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/9922/1/AAA_2013_033_ismodesezcurra_bahiadealgecirasoleoductopetroleo_cadiz.pdf",
+      "bytes": 5448537,
+      "sha256": "e78b4e7723826f2a72279dc9437ef13bb9a00dffdd7b3a8e413b75d9c9d964a6"
+    },
+    "borings.pdf": {
+      "url": "https://rodin.uca.es/bitstream/handle/10498/11049/3476138x.pdf?isAllowed=y&sequence=1",
+      "bytes": 15421611,
+      "sha256": "1827c73025297277b18569656b164734ed5425b6a5ba2484b51ffc900effd11b"
+    },
+    "baysea.pdf": {
+      "url": "https://institutoecg.es/wp-content/uploads/2022/10/III.-Lopez-Gomez-2000-Itinerarios-naturalistas-campo-Gibraltar-CT.pdf",
+      "bytes": 24783907,
+      "sha256": "898fef4ec7e744d1c9e66e400f06075269794e014dd9a90b69441820b5855688"
+    },
+    "original.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/4684/3/AAA_2008_192_blanquezperez_carteiafaseii_cadiz.pdf",
+      "bytes": 3900188,
+      "sha256": "5c902bd29145c54b11bbd0ace3303ad17417b803391a17a80b5797468e3e4a02"
+    },
+    "follow.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8998/1/AAA_2011_505_roldangomez_pgicarteia_cadiz.pdf",
+      "bytes": 9114550,
+      "sha256": "4b1751c135c92b5593fa215fff59a8ceaf376c598fa4b1461c510bc863d5c128"
+    },
+    "estudio-carteia-2006.pdf": {
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/29474/1/Estudio%20hist%C3%B3rico-arqueol%C3%B3gico%20de%20la%20ciudad%20de%20Carteia.pdf",
+      "bytes": 19500508,
+      "sha256": "cc7c3e3dcbe6531f5cc2a3a425b86c92b030daa002d3f7da65ddda88ea0abeab"
+    },
+    "pellicer-menanteau-rouillard-1977.pdf": {
+      "url": "https://idus.us.es/server/api/core/bitstreams/b1be5714-6c37-4d86-8eda-2439837c97ab/content",
+      "bytes": 1275469,
+      "sha256": "2616907d5a81772ebe92abcc36e9e958088c5f4e7d4e42c6defc18fb0df08ed2"
+    }
+  },
+  "sources": {
+    "coords": "https://repositorio.uam.es/bitstream/handle/10486/660382/jimenez_vialas_helena.pdf?isAllowed=y&sequence=1",
+    "thesis": "https://www.academia.edu/3179517/El_paisaje_antiguo_de_Carteia_San_Roque_C%C3%A1diz_Estudio_diacr%C3%B3nico_de_%C3%A9poca_fenicia_p%C3%BAnica_y_romana_Tesis_Doctoral_Universidad_Aut%C3%B3noma_de_Madrid",
+    "city": "https://www.juntadeandalucia.es/aaiicc/enclaves/noticias/carteia-puerto-p%C3%BAnico-y-ciudad-romana",
+    "main": "https://www.academia.edu/145236135/Entre_Malaga_y_Tiro_una_travesia_mediterranea_en_memoria_de_la_profesora_Maria_Eugenia_Aubet_Semmler_Between_Malaga_and_Tyre_A_Mediterranean_voyage_in_memory_of_Professor_Maria_Eugenia_Aubet_Semmler_",
+    "article": "https://recyt.fecyt.es/index.php/CUGEO/article/download/31978/pdf_7",
+    "ships": "https://www.academia.edu/176069616/Fondeo_y_tr%C3%A1fico_mar%C3%ADtimo_Avances_del_estudio_de_contextos_subacu%C3%A1ticos_de_%C3%A9poca_antigua_en_el_litoral_de_Carteia",
+    "ship2": "https://www.academia.edu/176070610/Entre_las_columnas_de_H%C3%A9rcules_arqueolog%C3%ADa_subacu%C3%A1tica_de_un_espacio_privilegiado_La_Bah%C3%ADa_de_Algeciras_Primeros_resultados_del_Proyecto_Herakles",
+    "amphora": "https://www.academia.edu/125277925/%C3%81nforas_griegas_y_sus_imitaciones_en_el_estrecho_de_Gibraltar_entre_Gadir_y_Carteia_apuntes_para_la_reflexi%C3%B3n",
+    "montilla": "https://onlinelibrary.wiley.com/doi/full/10.1002/gea.21943",
+    "curve": "https://www.cambridge.org/core/journals/radiocarbon/article/marine20the-marine-radiocarbon-age-calibration-curve-055000-cal-bp/B3013899914A3198D4B884B7B6E5CE66",
+    "regional": "https://www.aequa.es/CyG/revista/volumen_39/CyG_39_3y4_conversion.pdf",
+    "quay": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/27194/1/AAA_2006_497_blanquezperezjuanjose_pgicarteiafaseii_cadiz.pdf",
+    "meeting": "https://www.realacademiasantelmo.org/wp-content/uploads/2022/11/WS_Carteia-PROGRAMA_-1.pdf",
+    "press": "https://revista-hecate.org/wp-content/uploads/2025/08/garcia-cobea2024.pdf",
+    "archive": "https://www.juntadeandalucia.es/cultura/archivos/web_es/DetalleFonCol?id=828"
+  },
+  "fields": [
+    "laboratory (KIG)",
+    "bore (DAR)",
+    "depth below surface m",
+    "elevation m NN",
+    "reported BP",
+    "printed half-width = 2 SD per p.20",
+    "P dispersed plant / H wood / M shell / Mo oyster"
+  ],
+  "assays": [
+    ["86/84",6,[4.1,4.2],[-1,-0.9],4810,380,"P"],
+    ["87/68",8,[2.5,2.5],[-0.8,-0.8],4850,450,"P"],
+    ["86/110",9,[4.1,4.1],[0.5,0.5],3690,260,"P"],
+    ["87/04",11,[8.4,8.4],[-2.2,-2.2],6880,360,"P"],
+    ["87/59",16,[5,6],[5.5,6.5],7030,600,"P"],
+    ["87/60",16,[12.1,12.1],[-0.9,-0.9],9130,800,"P"],
+    ["87/63",21,[5.6,5.6],[0.3,0.3],4210,420,"H"],
+    ["87/16",8,[2.5,2.5],[-0.8,-0.8],2190,200,"Mo"],
+    ["87/12",11,[7.5,7.5],[-1.3,-1.3],5200,280,"M"],
+    ["87/13",21,[6,6.1],[-0.3,-0.2],6660,350,"M"]
+  ],
+  "planPixels": {
+    "fig9": [
+      [
+        235,
+        685
+      ],
+      [
+        498,
+        717
+      ],
+      [
+        749,
+        780
+      ],
+      [
+        797,
+        725
+      ],
+      [
+        867,
+        545
+      ],
+      [
+        639,
+        457
+      ]
+    ],
+    "fig3": [
+      [
+        55,
+        374
+      ],
+      [
+        390,
+        413
+      ],
+      [
+        710,
+        494
+      ],
+      [
+        774,
+        422
+      ],
+      [
+        861,
+        196
+      ],
+      [
+        569,
+        83
+      ]
+    ]
+  },
+  "figure5": {
+    "collarsM": [
+      0.95,
+      2.71,
+      2.64,
+      4.35
+    ],
+    "thesisM": [
+      1.3,
+      2.95,
+      3.1,
+      4.65
+    ],
+    "ue203TopM": 0.31,
+    "ue203BottomM": 0.14,
+    "ue209bTextM": -1.71,
+    "ue210TopM": -1.99,
+    "baseM": -3.29
+  },
+  "grids": {
+    "sourceA": "AAA 2008 192 p. 335. Degrees 36 N and 5 W; 24 arcminutes west in each row. Unknown datum, compare both.",
+    "sourceB": "Jiménez Vialás fig. 36, ED50 zone 30, rows 1–8. Internal working copy only.",
+    "reportLabels": [
+      "Pinar 1",
+      "Pinar 2",
+      "Juncal",
+      "Cauce",
+      "Sector sur",
+      "Marismas desec.",
+      "Marismas desec.",
+      "Balsa"
+    ],
+    "thesisLabels": [
+      "Río Guadarranque",
+      "Ermita",
+      "Parking",
+      "Muralla romana",
+      "Arroyo",
+      "Muralla púnica",
+      "Cerro del Prado",
+      "Embarcadero"
+    ],
+    "controlSHA256": "58ccbf8a24fddfdc1f6249ef1429971b120b649f5c7816cca68c263b059081d6",
+    "limit": "No actionable locations: labels conflict and the physical samples are unverified. Coordinates retained for internal cross-check only."
+  }
+}

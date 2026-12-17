@@ -1,0 +1,411 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 23,
+  "features": [
+    {
+      "featureId": "g",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.721801,
+          37.975852
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.975852%2C23.721801",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "G 6:3 \u00b7 The published upper fill, not a rim elevation."
+    },
+    {
+      "featureId": "n",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.723583,
+          37.975671
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.975671%2C23.723583",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "N 7:3 \u00b7 P 21992 and the different P 21937 share the well."
+    },
+    {
+      "featureId": "h",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.722148,
+          37.976167
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.976167%2C23.722148",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "H 4:5 \u00b7 P 31689. Pit below later building."
+    },
+    {
+      "featureId": "piraeus",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.6448,
+          37.9394
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.939400%2C23.644800",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Piraeus \u00b7 Separate port and web-coverage control."
+    },
+    {
+      "featureId": "kommos",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          24.761,
+          35.013
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.013000%2C24.761000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Kommos \u00b7 Positive GREPURE publication control only."
+    },
+    {
+      "featureId": "naupaktos",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          21.8313,
+          38.3997
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.399700%2C21.831300",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Naupaktos \u00b7 City reference, not a measured patrol limit."
+    },
+    {
+      "featureId": "delos",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          25.267,
+          37.398
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.398000%2C25.267000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Delos \u00b7 City reference, not an ancient berth."
+    },
+    {
+      "featureId": "samos",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          26.81956,
+          37.724986
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.724986%2C26.819560",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Samos \u00b7 Island reference, not the Greek fleet's position."
+    },
+    {
+      "featureId": "gadir",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.266,
+          36.499
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.499000%2C-6.266000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gadeira \u00b7 City reference, not a workshop."
+    },
+    {
+      "featureId": "pab",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          22.879222,
+          37.904694
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.904694%2C22.879222",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Corinth \u00b7 Punic Amphora Building \u00b7 Published building point, not jar-level coordinates."
+    },
+    {
+      "featureId": "ref1",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.212306,
+          36.450028
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.450028%2C-6.212306",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Camposoto \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref2",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.216333,
+          36.454972
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.454972%2C-6.216333",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Villa Maruja - Janer \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref3",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.210194,
+          36.445611
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.445611%2C-6.210194",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Campo de Hockey \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref4",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.211333,
+          36.446056
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.446056%2C-6.211333",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Retamarillo \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref5",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.205861,
+          36.461167
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.461167%2C-6.205861",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Torre Alta \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref6",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.209972,
+          36.461056
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.461056%2C-6.209972",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Pery Junquera \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref7",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.206417,
+          36.457194
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.457194%2C-6.206417",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Calle Real \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref8",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.212028,
+          36.438417
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.438417%2C-6.212028",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gallineras \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref9",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.226139,
+          36.443944
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.443944%2C-6.226139",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Eucaliptos \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref10",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.210694,
+          36.441944
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.441944%2C-6.210694",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Res. La Ermita \u00b7 Bay of C\u00e1diz kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref11",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.418806,
+          36.720889
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.720889%2C-4.418806",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "C\u00edster-San Agust\u00edn \u00b7 M\u00e1laga kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref12",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.4275,
+          36.729056
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.729056%2C-4.427500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Martiricos \u00b7 M\u00e1laga kiln reference, not a known source of any Attic find."
+    },
+    {
+      "featureId": "ref13",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.445222,
+          36.711444
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.711444%2C-4.445222",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Juan XXIII \u00b7 M\u00e1laga kiln reference, not a known source of any Attic find."
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.975852%2C23.721801",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=37.975852%2C23.721801",
+    "https://www.google.com/maps/search/?api=1&query=37.975671%2C23.723583",
+    "https://www.google.com/maps/search/?api=1&query=37.976167%2C23.722148",
+    "https://www.google.com/maps/search/?api=1&query=37.939400%2C23.644800",
+    "https://www.google.com/maps/search/?api=1&query=35.013000%2C24.761000",
+    "https://www.google.com/maps/search/?api=1&query=38.399700%2C21.831300",
+    "https://www.google.com/maps/search/?api=1&query=37.398000%2C25.267000",
+    "https://www.google.com/maps/search/?api=1&query=37.724986%2C26.819560",
+    "https://www.google.com/maps/search/?api=1&query=36.499000%2C-6.266000",
+    "https://www.google.com/maps/search/?api=1&query=37.904694%2C22.879222",
+    "https://www.google.com/maps/search/?api=1&query=36.450028%2C-6.212306",
+    "https://www.google.com/maps/search/?api=1&query=36.454972%2C-6.216333",
+    "https://www.google.com/maps/search/?api=1&query=36.445611%2C-6.210194",
+    "https://www.google.com/maps/search/?api=1&query=36.446056%2C-6.211333",
+    "https://www.google.com/maps/search/?api=1&query=36.461167%2C-6.205861",
+    "https://www.google.com/maps/search/?api=1&query=36.461056%2C-6.209972",
+    "https://www.google.com/maps/search/?api=1&query=36.457194%2C-6.206417",
+    "https://www.google.com/maps/search/?api=1&query=36.438417%2C-6.212028",
+    "https://www.google.com/maps/search/?api=1&query=36.443944%2C-6.226139",
+    "https://www.google.com/maps/search/?api=1&query=36.441944%2C-6.210694",
+    "https://www.google.com/maps/search/?api=1&query=36.720889%2C-4.418806",
+    "https://www.google.com/maps/search/?api=1&query=36.729056%2C-4.427500",
+    "https://www.google.com/maps/search/?api=1&query=36.711444%2C-4.445222"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 23,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Athens: deposition and measured workshop comparisons"
+}

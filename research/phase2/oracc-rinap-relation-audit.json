@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-08-13",
+  "goalStatus": "active",
+  "title": "ORACC RINAP pre-Platonic relation-join audit",
+  "question": "Does any English-indexed RINAP royal inscription join outer or offshore geography, an engineered water-linked center or plain, imperial war, natural water loss, and durable record transmission around one polity and a compatible event chain?",
+  "decision": "The frozen machine scan retrieved 31 five-family document unions, but translation-level typed review found no strict same-polity, same-event dossier. The strongest hits are adversarial comparators: deliberate maritime erasure of Sidon, deliberate hydraulic demolition of Babylon and Ša-pī-Bēl, a later divine-flood narration of Babylon's ruin, and real river-flood damage at Nineveh outside the campaign sequence.",
+  "claimBoundary": "This supports a bounded non-observation under the frozen English-translation index and typed-join rules. It does not establish absence from RINAP under every wording, from the wider Near East, or from lost texts. It does not identify Atlantis, establish Plato's access, or prove borrowing. Qualified Akkadian review is absent.",
+  "inputs": {
+    "preregistration": {
+      "path": "research/phase2/oracc-rinap-relation-audit-preregistration.json",
+      "sha256": "512eb4883a4aa268ee5ce1c5e4b32da606677fda8d9ba4de15e35a2e76458652"
+    },
+    "preregistrationSeal": "research/phase2/oracc-rinap-relation-audit-preregistration-seal.json",
+    "corpusFreeze": {
+      "path": "research/phase2/oracc-rinap-corpus-freeze.json",
+      "sha256": "3befad8c59491d1f3221be371c7015d54004109e21abd77ea7138d051b6b0d13"
+    },
+    "machineScan": {
+      "path": "research/phase2/oracc-rinap-relation-scan.json",
+      "sha256": "e7ea5d0d114b6060b9c8b86880a4cd384123c5d5f49808ce01509bdf9f04e976"
+    },
+    "reviewPackets": {
+      "path": "research/phase2/oracc-rinap-review-packets.json",
+      "sha256": "8012a342a62dce71dd8786f0f9d7c33379a8504a51cd4c4c7cd1ae4adca8335b",
+      "retention": "Generated evidence-alignment artifact retaining page hashes, line locators, and line-text hashes but not copied translation text; not an independent source family."
+    }
+  },
+  "sourceRoute": {
+    "archiveIndex": "https://oracc.museum.upenn.edu/json/",
+    "openDataDocumentation": "https://oracc.museum.upenn.edu/doc/opendata/",
+    "jsonDocumentation": "https://oracc.museum.upenn.edu/doc/opendata/json/index.html",
+    "acquisitionGuide": "https://oracc.museum.upenn.edu/compass/downloads/2_3_Data_Acquisition_ORACC.html",
+    "access": "public unauthenticated official archive downloads and bounded official text/TEI pages",
+    "retrievedAt": "2026-08-13",
+    "rights": {
+      "archiveMetadata": "The five generated archives declare CC0.",
+      "annotatedEditionBoundary": "Individual RINAP pages state CC BY-SA 3.0. Attribute the project and editors and do not collapse the two declarations.",
+      "imagesAndPdfs": "Not included in the machine corpus; separate terms may apply."
+    }
+  },
+  "coverage": {
+    "projects": 5,
+    "catalogueTexts": 1037,
+    "englishIndexedTexts": 989,
+    "catalogueTextsWithoutEnglishIndexCoverage": 48,
+    "failedArchives": 0,
+    "reviewPacketsPrepared": 168,
+    "reviewPacketFailures": 0,
+    "chronology": "RINAP royal inscriptions, 744-612 BCE",
+    "distributionLineage": "One ORACC/RINAP digital distribution family",
+    "historicalLineageBoundary": "Repeated royal formulae, text variants, exemplars, and Q-composites are not independent cultural witnesses."
+  },
+  "machineResult": {
+    "schedulerOnly": true,
+    "candidateCountsByDocumentFamilyCount": {
+      "one": 5,
+      "two": 30,
+      "three": 59,
+      "four": 43,
+      "five": 31
+    },
+    "fiveFamilyDocumentUnion": {
+      "count": 31,
+      "denominator": 989,
+      "interpretation": "Descriptive of the frozen English-indexed royal-inscription corpus, not a population probability or independent-origin count.",
+      "textIds": [
+        "Q003230", "Q003231", "Q003286", "Q003448", "Q003450", "Q003475", "Q003478", "Q003489", "Q003490", "Q003491", "Q003496", "Q003497", "Q003702", "Q003703", "Q003705", "Q003706", "Q003711", "Q003973", "Q004028", "Q004035", "Q006483", "Q006489", "Q006490", "Q006524", "Q006546", "Q006555", "Q006563", "Q006584", "Q006596", "Q007615", "Q007628"
+      ]
+    },
+    "controlChecks": {
+      "sennacherib223Retrieved": true,
+      "sennacherib223FalseUnionRejected": true,
+      "sargonII103Retrieved": true,
+      "heldOutInspectedOnlyAfterSeal": true
+    }
+  },
+  "translationTypedJoinReview": {
+    "status": "complete_for_31_five_family_unions_and_named_comparators_translation_only",
+    "sourceLanguageReview": "absent",
+    "fiveFamilyDocumentUnionCount": 31,
+    "strictJoinedDossierCount": 0,
+    "clusters": [
+      {
+        "id": "esarhaddon-sidon-deliberate-maritime-erasure",
+        "textIds": ["Q003230", "Q003231"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003230",
+        "locator": "Esarhaddon 1 ii 65-82; parallel Esarhaddon 2 i 14-35",
+        "decision": "reject_strict_join",
+        "samePolity": "partial",
+        "sameEvent": "partial",
+        "mechanismCompatible": "no",
+        "temporalCompatible": "no",
+        "reason": "Sidon is an offshore stronghold destroyed after revolt and its fabric is thrown into the sea, but the agent is Esarhaddon's army, not a natural catastrophe; no engineered water-linked capital belongs to the Sidonian event."
+      },
+      {
+        "id": "esarhaddon-omen-temple-union",
+        "textIds": ["Q003286"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003286",
+        "decision": "reject_strict_join",
+        "reason": "Astronomical disappearance, temple rebuilding, campaigns, and inscription formulae are unrelated relations."
+      },
+      {
+        "id": "tiglath-inscription-washing-union",
+        "textIds": ["Q003448", "Q003450"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003448",
+        "decision": "reject_strict_join",
+        "reason": "Water washes a future-readable inscription; destructive language concerns warfare or curses, not a natural loss event."
+      },
+      {
+        "id": "sennacherib-annals-and-nineveh-flood",
+        "textIds": ["Q003475", "Q003478", "Q003489", "Q003490", "Q003491", "Q003496", "Q003497"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003478",
+        "locator": "Sennacherib 4 lines 71-80 and campaign sections; parallel annal versions",
+        "decision": "reject_strict_join",
+        "samePolity": "no",
+        "sameEvent": "no",
+        "mechanismCompatible": "partial",
+        "temporalCompatible": "no",
+        "reason": "A real Tebilti River flood damages Nineveh buildings and palace foundations before reconstruction, but the western Sidon episode and imperial wars are different places and events; other versions use flood-of-blood or Deluge similes."
+      },
+      {
+        "id": "sennacherib-babylon-hydraulic-demolition",
+        "textIds": ["Q003973", "Q004028"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q004028",
+        "locator": "Sennacherib 223 lines 50b-57b; Sennacherib 168 lines 36b-60b",
+        "decision": "reject_strict_join",
+        "samePolity": "no",
+        "sameEvent": "partial",
+        "mechanismCompatible": "no",
+        "temporalCompatible": "partial",
+        "reason": "Babylon's water erasure is deliberate post-conquest demolition. Nineveh's engineering and future-reader steles belong elsewhere in the same royal program."
+      },
+      {
+        "id": "sennacherib-halule-blood-flood",
+        "textIds": ["Q004035"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q004035",
+        "decision": "reject_strict_join",
+        "reason": "Flood language describes blood in battle; the later rebuilt moated city and victory stele do not turn it into natural land loss."
+      },
+      {
+        "id": "sargon-campaign-building-unions",
+        "textIds": ["Q006483", "Q006489", "Q006490", "Q006524", "Q006546", "Q006555", "Q006563"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q006555",
+        "locator": "Sargon II 74 vi 22-40 and related campaign/building recensions",
+        "decision": "reject_strict_join",
+        "samePolity": "partial",
+        "sameEvent": "partial",
+        "mechanismCompatible": "no",
+        "temporalCompatible": "no",
+        "reason": "Dūr-Yakīn's ruler deliberately floods fields and uses an engineered moat as a defense before defeat; other water terms are river crossings, productive inundation, or Deluge similes."
+      },
+      {
+        "id": "sargon-cyprus-and-stele-controls",
+        "textIds": ["Q006584", "Q006596"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q006584",
+        "decision": "reject_strict_join",
+        "reason": "Cyprus and future-reader commemoration are present, but Cyprus brings tribute rather than fighting and no engineered center or natural catastrophe is joined; the second text contributes generic stele curses."
+      },
+      {
+        "id": "ashurbanipal-gambulu-water-demolition",
+        "textIds": ["Q003702", "Q003703"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003702",
+        "locator": "Ashurbanipal 3 vi 10-42; parallel Ashurbanipal 4 vi 13-44",
+        "decision": "reject_strict_join",
+        "samePolity": "partial",
+        "sameEvent": "partial",
+        "mechanismCompatible": "no",
+        "temporalCompatible": "partial",
+        "reason": "After conquering river-bounded Ša-pī-Bēl, Ashurbanipal deliberately dissolves it with water. Outer geography, capital engineering, and record custody are not joined to that event."
+      },
+      {
+        "id": "ashurbanipal-campaign-compendium-unions",
+        "textIds": ["Q003705", "Q003706", "Q003711"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003705",
+        "decision": "reject_strict_join",
+        "reason": "Campaign, building, sea-horizon, curse, and flood-simile language spans unrelated episodes and formulae."
+      },
+      {
+        "id": "ashurbanipal-egypt-arwad-union",
+        "textIds": ["Q007615"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q007615",
+        "decision": "reject_strict_join",
+        "reason": "Thebes is flattened in a Deluge simile while Arwad is a different offshore polity that submits without the required joined catastrophe or engineered center."
+      },
+      {
+        "id": "ashurbanipal-scribal-antiquity-union",
+        "textIds": ["Q007628"],
+        "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q007628",
+        "decision": "reject_strict_join",
+        "reason": "Reading inscriptions described as ancient occurs in a scholarly self-presentation; the Deluge is a dating horizon, not the joined loss event."
+      }
+    ]
+  },
+  "highInformationComparators": [
+    {
+      "id": "sidon-conquest-erasure",
+      "sourceIds": ["Q003230", "Q003231"],
+      "status": "supported_story_world_relation",
+      "importance": "A pre-Platonic text tightly joins an offshore polity, revolt, conquest, physical erasure, deposition of urban fabric into the sea, resettlement, and royal record. It fails the natural-catastrophe and engineered-center gates, so it is a close adversarial analogue rather than Atlantis corroboration."
+    },
+    {
+      "id": "babylon-deliberate-to-divine-flood-reframing",
+      "sourceIds": ["Q004028", "Q003973", "Q003333", "Q003334", "Q003343", "Q003345"],
+      "officialUrls": ["https://oracc.museum.upenn.edu/rinap/Q004028", "https://oracc.museum.upenn.edu/rinap/Q003333"],
+      "status": "supported_contrast_with_inferred_same_event_lineage",
+      "importance": "Sennacherib's inscriptions describe deliberate conquest and hydraulic demolition of Babylon. Esarhaddon's restoration inscriptions describe Babylon's ruin through Marduk's anger, the Araḫtu becoming a destructive deluge, exile, and divinely shortened abandonment. The event-lineage link is historically compelling but should remain an inference until specialist adjudication; it demonstrates an explicit mechanism by which political destruction can be retold as divine flood catastrophe."
+    },
+    {
+      "id": "nineveh-real-flood-wrong-sequence",
+      "sourceIds": ["Q003478", "Q003489", "Q003490", "Q003491"],
+      "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003478",
+      "status": "supported_natural_process_unjoined",
+      "importance": "A real river flood damages sacred buildings and palace foundations at Nineveh and motivates engineering, but it precedes the relevant construction and is not the post-war loss of the western polity."
+    },
+    {
+      "id": "dur-yakin-defensive-flooding",
+      "sourceIds": ["Q006555"],
+      "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q006555",
+      "status": "supported_deliberate_defensive_hydraulics",
+      "importance": "A besieged ruler cuts a Euphrates channel, fills a moat, and floods the battlefield. This joins war and engineered water in one event but is defense, not catastrophic land loss."
+    },
+    {
+      "id": "gambulu-deliberate-water-erasure",
+      "sourceIds": ["Q003702", "Q003703"],
+      "officialUrl": "https://oracc.museum.upenn.edu/rinap/Q003702",
+      "status": "supported_deliberate_hydraulic_demolition",
+      "importance": "Ša-pī-Bēl is conquered, depopulated, and deliberately dissolved with water. Again, water erasure is an act of war rather than natural catastrophe."
+    }
+  ],
+  "teiVerification": [
+    {"textId": "Q003230", "url": "https://oracc.museum.upenn.edu/rinap/rinap4/tei/Q003230.xml", "sha256": "ec9461a4dbe43de92f31e4b7acd429963f9c36f104b46e6385f80c8f3458663e"},
+    {"textId": "Q003333", "url": "https://oracc.museum.upenn.edu/rinap/rinap4/tei/Q003333.xml", "sha256": "a85f2391cc58554bc0bb526683b2cd90cc568da2976e083bdc3339eb26d6619a"},
+    {"textId": "Q003478", "url": "https://oracc.museum.upenn.edu/rinap/rinap3/tei/Q003478.xml", "sha256": "881834e62917ae4a6ce430b727df5358798cb806d53945cd10ea1efeb7ba96e4"},
+    {"textId": "Q004028", "url": "https://oracc.museum.upenn.edu/rinap/rinap3/tei/Q004028.xml", "sha256": "98db8e52a74ee42b9b17a24b7f701d178142ddb14186edf88815685805296db8"},
+    {"textId": "Q003702", "url": "https://oracc.museum.upenn.edu/rinap/rinap5/tei/Q003702.xml", "sha256": "58709d397e68f3f57cb8883258783ac2d2eaefe1e210c371253144156d7fce37"},
+    {"textId": "Q006555", "url": "https://oracc.museum.upenn.edu/rinap/rinap2/tei/Q006555.xml", "sha256": "d972b5ec46df8b977eec6b58f39c151eb657795a64e38cc0117ab8459ea44961"}
+  ],
+  "epistemicAssessment": {
+    "claimType": "non-observation",
+    "state": "supported",
+    "silentDogStrength": "weak for the wider pre-Platonic Near East; useful and reproducible within the exact indexed RINAP method",
+    "expectation": "A substantially preserved explicit five-relation dossier should usually create several English index hits.",
+    "preservation": "Variable; 48 catalogue texts lack English index coverage and many texts are broken or formulaic.",
+    "detectability": "Partial because translation vocabulary, implicit relations, index stemming, and composite reconstruction can miss or distort relations.",
+    "coverage": "All five frozen RINAP archives; 989 English-indexed texts; all 168 scheduled source pages prepared; the 31 five-family document unions and named comparator clusters typed-reviewed in translation.",
+    "missingness": ["lost inscription", "broken exemplar", "untranslated or unindexed text", "translation synonymy", "implicit relation", "composite-line uncertainty", "unsearched non-RINAP corpus"],
+    "strongestAlternative": "Royal inscription rhetoric and post-event ideological rewriting independently generate Atlantis-like motif unions without preserving one historical dossier.",
+    "reversalObservation": "A source-language-verified pre-Platonic text with one polity, compatible places, engineered center, war followed by natural land loss, and an explicit custody chain."
+  },
+  "effectOnAtlantisModels": {
+    "unitaryNearEasternDossier": "not_supported_in_frozen_rinap_method",
+    "inheritedComposite": "not_distinguished_from_literary_construction",
+    "literaryConstructionNull": "modestly_strengthened_by_high_document_union_false_positive_rate_and_attested_ideological_reframing_but_not_proved",
+    "historicalAtlantisLocation": "unchanged_no_location_identified"
+  },
+  "nextTest": "Have a qualified Akkadian reviewer adjudicate the six TEI-verified comparator passages and their composition/exemplar lineage, then expand under a new seal to independently blocked RIBo, ETCSRI, AEMW, and literary corpora with ancient-language lemma dictionaries."
+}

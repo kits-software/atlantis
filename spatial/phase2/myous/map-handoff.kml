@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Water and access: Myus, Athens and harbour controls</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="myous">
+      <name>Myus / Myous · ToposText 376274PMyo, town reference; not any core or a harbour entrance</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.596700%2C27.429100">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: ToposText 376274PMyo, town reference; not any core or a harbour entrance]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>27.42910000,37.59670000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="vici">
+      <name>Aphrodite’s Harbour label · Vici 64599, rejected textual association; not evidence of a separate basin</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.596642%2C27.428856">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Vici 64599, rejected textual association; not evidence of a separate basin]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>27.42885600,37.59664200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="hormos">
+      <name>Myos Hormos · ToposText 262342UMyo, probable Red Sea site, medium confidence; not the Turkish place</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=26.156700%2C34.242100">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: ToposText 262342UMyo, probable Red Sea site, medium confidence; not the Turkish place]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>34.24210000,26.15670000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="bafa">
+      <name>Lake Bafa BAFA09P02 · Akçer-Ön et al., section 2, sample core at 4.9 m water depth; not the Azap barrier</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.495550%2C27.522717">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Akçer-Ön et al., section 2, sample core at 4.9 m water depth; not the Azap barrier]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>27.52271667,37.49555000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="well">
+      <name>North Fountain · ITIA 18, modern monument locator, not a spring vent or a findspot</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.972289%2C23.726196">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: ITIA 18, modern monument locator, not a spring vent or a findspot]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72619600,37.97228900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="klepsydra">
+      <name>Klepsydra · ToposText 380237WKle, spring area, not a surveyed water-level benchmark</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.972070%2C23.725120">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: ToposText 380237WKle, spring area, not a surveyed water-level benchmark]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72512000,37.97207000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ask">
+      <name>Asklepieion · ToposText 380237SAsk, sanctuary reference, not a spring vent</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.970800%2C23.726800">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: ToposText 380237SAsk, sanctuary reference, not a spring vent]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72680000,37.97080000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="toscanos">
+      <name>Toscanos · Getty TGN 8723802, settlement reference, not the position of trench 44</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.735500%2C-4.114500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Getty TGN 8723802, settlement reference, not the position of trench 44]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.11450000,36.73550000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

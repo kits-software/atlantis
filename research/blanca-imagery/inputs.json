@@ -1,0 +1,337 @@
+{
+  "accessed": "2026-12-17",
+  "files": {
+    "AMS_1956-1957.jpg": {
+      "sha256": "d5f6eb46d4d1edc7aa885a24532c2610a08f863e402e134b7da6021b4e735d03",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE"
+    },
+    "AMS_1956-1957.txt": {
+      "sha256": "a3d1db7a8a2d5a08bc73d5c5f138da03ebb18ad01e61401ad3aa907375df7567",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE&QUERY_LAYERS=AMS_1956-1957&I=750&J=600&INFO_FORMAT=text/plain"
+    },
+    "Interministerial_1973-1986.jpg": {
+      "sha256": "b28d77daf373f1a0d28e22608618f53b128e5558fa0aae8d8de77c8ac8a5bcb0",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Interministerial_1973-1986&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE"
+    },
+    "Interministerial_1973-1986.txt": {
+      "sha256": "5edd8daf0d1a5c29d30a098646b65853d2bcb1edaf32001b21822a4fb07a8227",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=Interministerial_1973-1986&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE&QUERY_LAYERS=Interministerial_1973-1986&I=750&J=600&INFO_FORMAT=text/plain"
+    },
+    "MTN50.jpg": {
+      "sha256": "eb333724aefedacb5bc773be9410e6147d9cafa1ea6c94e257841c426ff8e906",
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE"
+    },
+    "MTN50.txt": {
+      "sha256": "4c4cb35921a27ab022685d593a3c7232f88ce0f8a93659c36403bf6f34c68157",
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE&QUERY_LAYERS=MTN50&I=750&J=600&INFO_FORMAT=text/plain"
+    },
+    "PNOA2004.jpg": {
+      "sha256": "1d0ff20e4ba432abc94f882e51b659ddeba8777875af41377dd6bd5e5159de29",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE"
+    },
+    "PNOA2004.txt": {
+      "sha256": "aa110e44d174f5557a566e80dff1fb2a7779ab168d69fbda2638d7a9ff26d13f",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2004&I=750&J=600&INFO_FORMAT=text/plain"
+    },
+    "PNOA2022.jpg": {
+      "sha256": "06c26ceb759b0072b6da5d5e5837310bd785e0e01e5c1733997d731824b35c85",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE"
+    },
+    "PNOA2022.txt": {
+      "sha256": "b1b657f20ddb3851b44899d0a47ef2668e66bc6223b6805eb1dfe83e98ea52f6",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2022&I=750&J=600&INFO_FORMAT=text/plain"
+    },
+    "aug-blue.tif": {
+      "sha256": "e5942d408beafad8f8fcd41a5afb86ce3e8c152234111629ce3a8f0ade09e4d2",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/8/S2C_T30STF_20250808T111812_L2A/B02.tif"
+    },
+    "aug-green.tif": {
+      "sha256": "747efda49240d1353a1d0cabf279f0430d0be188465956127ef3cb494f233f42",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/8/S2C_T30STF_20250808T111812_L2A/B03.tif"
+    },
+    "aug-nir.tif": {
+      "sha256": "1596fa6c176e78a7e284451764a34c0902f12ad1ee8b31e8cb0dab00ec464fe1",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/8/S2C_T30STF_20250808T111812_L2A/B08.tif"
+    },
+    "aug-red.tif": {
+      "sha256": "b0eaa381e8965cc0f4c1f7df8e389d982b98bd2101073c1d74c7bb10641fc8c1",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/8/S2C_T30STF_20250808T111812_L2A/B04.tif"
+    },
+    "aug-scl.tif": {
+      "sha256": "01a525cb145a493ccb763b35d19b5fdd0983e9902b5e9cfe0d52e27c1d6203bd",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/8/S2C_T30STF_20250808T111812_L2A/SCL.tif"
+    },
+    "autumn.json": {
+      "sha256": "b59b3184ea894805d2c7e08a4868da5db8e7e0ebd88f2bf89b31397e05c30a88",
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.166,36.619,-6.156,36.625&datetime=2025-08-01T00:00:00Z%2F2025-09-30T23:59:59Z&limit=45"
+    },
+    "catastrones.jpg": {
+      "sha256": "eedc0f986b486579f73d5556862f2f67ee8e6395334bfeea785ec5d354d7cfe8",
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE"
+    },
+    "catastrones.txt": {
+      "sha256": "45b33085d28a3b5d6905d3f70804a67af7886dfad0efda3f083b18f71cd61899",
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE&QUERY_LAYERS=catastrones&I=750&J=600&INFO_FORMAT=text/plain"
+    },
+    "elev.xml": {
+      "sha256": "30c95575991611cd15924369d2a3ad5066aa9a81ff68f8e549c71bdc6c638d3f",
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCapabilities"
+    },
+    "ground.tif": {
+      "sha256": "e2655d9569b5c7df9e3e45a2c1fce89120276dbc120e2704186147e2cdbe9f26",
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(216000,219000)&SUBSET=y(4056600,4059000)&FORMAT=image/tiff"
+    },
+    "may-blue.tif": {
+      "sha256": "39fb8311211bc980c0de7a20d587df4668e1dd330ebaf8146373ab0b79a2e19b",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/5/S2C_T30STF_20250520T110940_L2A/B02.tif"
+    },
+    "may-green.tif": {
+      "sha256": "845e73bf4c08d0f0f5ade7f59d99cdfee5bce8b96d06c400f1ac3b12395d7ecb",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/5/S2C_T30STF_20250520T110940_L2A/B03.tif"
+    },
+    "may-nir.tif": {
+      "sha256": "19f1c7deaf32e5c923f1e3fae0b25defc075f709a48d8bac95c6152f336f8cae",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/5/S2C_T30STF_20250520T110940_L2A/B08.tif"
+    },
+    "may-red.tif": {
+      "sha256": "9be3a5fa00598d50f97f31634bc342e6f2df1791b89896103b10e943037c9a2e",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/5/S2C_T30STF_20250520T110940_L2A/B04.tif"
+    },
+    "may-scl.tif": {
+      "sha256": "a99980aae77882d22ac459b4ee51646264122a209d5ff482cb47f712a7009bd4",
+      "url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/30/S/TF/2025/5/S2C_T30STF_20250520T110940_L2A/SCL.tif"
+    },
+    "mtn-cap.xml": {
+      "sha256": "4cb9e31955726cf001e83cbeff756c15c2c83b6718a08e99d9cac40d6ad4f377",
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+    },
+    "spring.json": {
+      "sha256": "3ca7589301642a1342607027d590cbde02cca0092d29bd6e21954d4ba284ce9c",
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.166,36.619,-6.156,36.625&datetime=2025-03-01T00:00:00Z%2F2025-05-31T23:59:59Z&limit=45"
+    }
+  },
+  "crs": "EPSG:25830",
+  "extent": [
+    216000,
+    4056600,
+    219000,
+    4059000
+  ],
+  "sensor": "IGN WMS output 2 m/pixel, coverage metadata at central pixel. MDT05 Int16 5 m. Sentinel-2C 30STF EPSG:32630 aligned to the nominal metric window, 10 m reflectance and 20 m SCL.",
+  "s2": [
+    {
+      "item": "S2C_T30STF_20250520T110940_L2A",
+      "datetime": "2025-05-20T11:21:26.688000Z",
+      "link": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+      "processingVersion": "05.11",
+      "product": "S2C_MSIL2A_20250520T110641_N0511_R137_T30STF_20250520T135601.SAFE"
+    },
+    {
+      "item": "S2C_T30STF_20250808T111812_L2A",
+      "datetime": "2025-08-08T11:21:27.021000Z",
+      "link": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+      "processingVersion": "05.11",
+      "product": "S2C_MSIL2A_20250808T110641_N0511_R137_T30STF_20250808T144618.SAFE"
+    }
+  ],
+  "intent": "Independently digitized by eye at display scale after seeing all frames. Pixel edge units from upper left; compare broad correspondence, not georectification accuracy. No fitting or snapping. Every fourth sample and ±100 m north/south shifts as diagnostics. No assumption of the green symbol's class.",
+  "guides": {
+    "map": [
+      [
+        170,
+        593
+      ],
+      [
+        220,
+        569
+      ],
+      [
+        300,
+        535
+      ],
+      [
+        382,
+        504
+      ],
+      [
+        423,
+        498
+      ],
+      [
+        459,
+        503
+      ],
+      [
+        503,
+        518
+      ],
+      [
+        560,
+        540
+      ],
+      [
+        600,
+        565
+      ],
+      [
+        654,
+        588
+      ],
+      [
+        691,
+        617
+      ],
+      [
+        730,
+        650
+      ]
+    ],
+    "modern": [
+      [
+        170,
+        555
+      ],
+      [
+        220,
+        538
+      ],
+      [
+        270,
+        526
+      ],
+      [
+        320,
+        520
+      ],
+      [
+        360,
+        508
+      ],
+      [
+        402,
+        500
+      ],
+      [
+        446,
+        505
+      ],
+      [
+        487,
+        518
+      ],
+      [
+        545,
+        552
+      ],
+      [
+        606,
+        579
+      ],
+      [
+        653,
+        607
+      ],
+      [
+        697,
+        635
+      ],
+      [
+        723,
+        657
+      ],
+      [
+        749,
+        691
+      ],
+      [
+        780,
+        747
+      ],
+      [
+        807,
+        793
+      ]
+    ],
+    "earlier": [
+      [
+        170,
+        556
+      ],
+      [
+        230,
+        540
+      ],
+      [
+        310,
+        526
+      ],
+      [
+        353,
+        508
+      ],
+      [
+        394,
+        496
+      ],
+      [
+        439,
+        497
+      ],
+      [
+        500,
+        516
+      ],
+      [
+        570,
+        554
+      ],
+      [
+        645,
+        600
+      ],
+      [
+        695,
+        631
+      ],
+      [
+        726,
+        660
+      ],
+      [
+        750,
+        689
+      ],
+      [
+        778,
+        740
+      ],
+      [
+        813,
+        795
+      ]
+    ],
+    "rail": [
+      [
+        60,
+        869
+      ],
+      [
+        280,
+        849
+      ],
+      [
+        815,
+        805
+      ],
+      [
+        1198,
+        772
+      ],
+      [
+        1450,
+        746
+      ]
+    ]
+  },
+  "design": "Quantify lateral differences on common span x=220–720, 25-pixel steps; follow relief perpendicular to modern alignment, excluding railway approach. Inspect maps and contemporary stripes. Not a blind search."
+}

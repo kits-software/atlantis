@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-12",
+  "goal_status": "active",
+  "goal_complete": false,
+  "question": "Does the end of intensive activity at Valencina synchronize with a regional marine high-energy event?",
+  "occupation": {
+    "site": "Valencina de la Concepcion-Castilleja",
+    "continuous_activity_cal_bce": [
+      3300,
+      2200
+    ],
+    "near_end_cal_bce": [
+      2300,
+      2200
+    ],
+    "near_end_cal_bp": [4249, 4149],
+    "end_characterization": "settlement activity nearly ended; a 2025 central-place model describes a rather abrupt social end",
+    "sources": [
+      "https://doi.org/10.34780/52hm-323h",
+      "https://doi.org/10.1016/j.jaa.2025.101688"
+    ]
+  },
+  "event": {
+    "id": "donana-pln-tsu-1",
+    "core": "PN/PLN",
+    "sample": "PLN-7 / B-228881",
+    "context": "TSU-1 marine high-energy layer",
+    "conventional_age_bp": 4060,
+    "conventional_error_years": 40,
+    "calibration_versions": [
+      {
+        "publication_year": 2015,
+        "calibrated_2sigma_cal_bp": [4269, 3665],
+        "calibration": "Table 2: CALIB rev. 6.0; Marine04; delta-R +100 +/- 100 radiocarbon years. General methods name different calibration metadata.",
+        "source": "https://doi.org/10.1016/j.yqres.2014.08.005"
+      },
+      {
+        "publication_year": 2020,
+        "calibrated_2sigma_cal_bp": [
+          4400,
+          4090
+        ],
+        "approximate_2sigma_cal_bce": [
+          2450,
+          2140
+        ],
+        "mean_cal_bp": 4250,
+        "calibration": "Marine13 with local reservoir correction -108 +/- 31 years",
+        "source": "https://doi.org/10.3390/min10110956"
+      },
+      {
+        "publication_year": 2025,
+        "calibrated_2sigma_cal_bp": [
+          4256,
+          3845
+        ],
+        "approximate_2sigma_cal_bce": [
+          2306,
+          1895
+        ],
+        "calibration": "CALIB 8.2 with regional reservoir correction; curve and numerical correction not specified",
+        "source": "https://doi.org/10.3390/min15080801"
+      }
+    ],
+    "process_label_limit": "The 2005 study calls the shelly bed probably tsunami-induced; later work calls it a tsunamiite. Shell carbon may predate redeposition and habitat and local reservoir remain unresolved.",
+    "independence_limit": "The PN/PLN descriptions and calibrations reuse one core and one shell assay for this comparison.",
+    "calibration_sensitivity": {
+      "artifact": "research/phase2/donana-calibration-sensitivity.json",
+      "all_three_printed_envelopes_contain_comparison_window": true,
+      "marine20_regional_scenarios_shell_date_mass_in_window_pct_range": [5.57, 35.28],
+      "carryover_control": "Marine20 with the older Marine13 delta-R of -108 +/- 31 numerically approximates Romero's ranges for the target shell and five additional rows; it does not identify their actual settings and is not a valid preferred calibration.",
+      "limit": "Scenario masses concern the shell's conditional carbon age, not bed emplacement, site synchronicity or tsunami probability."
+    }
+  },
+  "same_program_multicore_correlation": {
+    "status": "pass",
+    "event": "Event A",
+    "contexts": [
+      "S7",
+      "S9",
+      "S11",
+      "PN",
+      "ML"
+    ],
+    "reported_extent": "approximately 10 km toward the inner estuary",
+    "synthesis_range_cal_bp": [
+      4200,
+      3800
+    ],
+    "approximate_average_cal_bp": 4000,
+    "research_family_independent": false,
+    "shell_age_comparison": {
+      "artifact": "research/phase2/event-a-dates.json",
+      "five_printed_envelope_intersection_cal_bp": [4066, 3931],
+      "separation_from_valencina_window_years": 83,
+      "without_ml_window_overlap_years": 82,
+      "common_offset_lab_error_only_fit": "poor",
+      "pooled_event_age_supported": false,
+      "events_count_resolved": false,
+      "limit": "The intersection is not a joint confidence interval. Dropping ML solely to obtain overlap is circular. S7 and S9 have the strongest bed-specific links; S11 picking and the ML crosswalk are unresolved."
+    },
+    "source": "https://doi.org/10.1016/j.yqres.2014.08.005"
+  },
+  "affected_landscape_archaeology": {
+    "status": "pass_displaced_context_only",
+    "location": "El Abalario-Carrizosa-Vetalarena",
+    "evidence": "Neolithic and Copper Age pottery at CV1 is explicitly highly reworked and transported.",
+    "provenience_limit": "B-287646 is reused under S6 and CV1 with a 500 cm laboratory label versus 50 cm in print. The group photograph has no individual recovery key or association with the shell.",
+    "authors_inference": "some settlements were destroyed and their remains redistributed",
+    "primary_occupation_surface_found": false,
+    "site_level_destruction_found": false,
+    "artifact": "research/phase2/el-abalario-occupied-context-audit.json"
+  },
+  "regional_replication": {
+    "site": "Barbate-Zahara",
+    "status": "partial",
+    "independent_of_donana_field_program": true,
+    "methods": [
+      "outcrops",
+      "shallow cores",
+      "ground-penetrating radar",
+      "optically stimulated luminescence"
+    ],
+    "selected_osl_ages_ka": [
+      {
+        "sample": "BAR 06-1",
+        "age_ka": 4.32,
+        "error_ka": 0.9
+      },
+      {
+        "sample": "BAR 06-2",
+        "age_ka": 3.88,
+        "error_ka": 0.56
+      }
+    ],
+    "same_event_as_donana": "unresolved",
+    "limits": [
+      "Reworked Pleistocene shells did not date the event.",
+      "One younger shell came from an interface rather than the event bed.",
+      "Incomplete OSL bleaching broadens age uncertainty."
+    ],
+    "source": "https://doi.org/10.1016/j.sedgeo.2014.09.006"
+  },
+  "spatial_boundary": {
+    "valencina_public_locator": {
+      "latitude": 37.420994,
+      "longitude": -6.073565,
+      "precision": "official public visitor locator"
+    },
+    "pln_context_landmark": {
+      "name": "Palacio de las Nuevas",
+      "latitude": 36.94365,
+      "longitude": -6.33445,
+      "precision": "public landmark described as near the core, not the core coordinate"
+    },
+    "approximate_locator_distance_km": 57.9,
+    "valencina_relief": "more than 100 m above the present Guadalquivir floodplain",
+    "site_submergence_physically_supported": false
+  },
+  "gate_results": {
+    "regional_temporal_overlap": "pass_calibration_sensitive",
+    "within_program_spatial_event_replication": "pass",
+    "regional_independent_event_evidence": "partial",
+    "archaeology_in_affected_landscape": "pass_displaced_context_only",
+    "direct_site_level_event": "fail",
+    "physical_submergence": "fail",
+    "event_source_independence": "partial",
+    "causal_social_disruption": "unresolved",
+    "preplatonic_transmission": "fail"
+  },
+  "model_control": {
+    "palaeobathymetry": "former Gulf of Tartessos at approximately 4000 BP",
+    "result": "severe open-coast effects but negligible modeled inner-shoreline impact",
+    "limit": "Scenario models do not reconstruct the unknown TSU-1 source.",
+    "sources": [
+      "https://doi.org/10.1016/j.jas.2013.06.030",
+      "https://doi.org/10.1016/j.jmarsys.2014.05.020"
+    ]
+  },
+  "decision": {
+    "status": "retain_calibration_sensitive_regional_source_complex_reject_direct_submergence",
+    "atlantis_found": false,
+    "reason": "B-228881 is temporally compatible with Valencina's decline under explicit calibration scenarios. Five Event A ranges share a younger interval and the shells do not support a pooled event age. Displaced ceramics motivate a provenance test, and independent Barbate OSL supports a regional process class. No synchronized destruction, same-event Barbate correlation, event horizon at Valencina, or pre-Platonic transmission is established."
+  },
+  "next_tests": [
+    "Obtain the exact 2025 CALIB inputs and full range output, shell-specific metadata, and independent terrestrial bracketing ages. The carryover control cannot recover the original settings.",
+    "Find an independently dated and geochemically correlated event bed eastward in the palaeoestuary.",
+    "Reconcile the recovered Hinojos field and laboratory records with the unresolved sample mappings and obtain the CV1 item catalogue before source-area or primary-context claims.",
+    "Test whether the Barbate-Zahara and Doñana deposits share one source and event age.",
+    "Test Valencina sectors for a phase-resolved 2350-2150 BCE destruction, repair, or abrupt abandonment horizon.",
+    "Compare tsunami causation against climate, demography, exchange-network, and internal social alternatives.",
+    "Search for a securely pre-Platonic western flood or destroyed-polity transmission."
+  ],
+  "fieldwork_authorized": false
+}

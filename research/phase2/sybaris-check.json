@@ -1,0 +1,34 @@
+{
+  "inputSha256": "69c1b6e1a341430e35c4074623966fbf3ffac1bb12dd032c8edb8e44548c8333",
+  "crosswalk": {"Ly-878": 24, "Ly-879": 29},
+  "identityLimit": "Matching published fields, not independent samples or a verified custody chain.",
+  "rateTest": [
+    {"n": 22, "calBPSummary": 2736, "ageForRate": 2736, "derivedMmPerYr": -0.5592, "printed": -0.56, "agreesAllowingRounding": true},
+    {"n": 23, "calBPSummary": 1475, "ageForRate": 1475, "derivedMmPerYr": -0.6644, "printed": -0.67, "agreesAllowingRounding": true},
+    {"n": 24, "calBPSummary": 620, "ageForRate": 1325, "derivedMmPerYr": -1.4038, "printed": -1.4, "agreesAllowingRounding": true},
+    {"n": 25, "calBPSummary": 952, "ageForRate": 952, "derivedMmPerYr": -0.7143, "printed": -0.72, "agreesAllowingRounding": true},
+    {"n": 26, "calBPSummary": 1323, "ageForRate": 1323, "derivedMmPerYr": -0.9902, "printed": -0.99, "agreesAllowingRounding": true},
+    {"n": 27, "calBPSummary": 1560, "ageForRate": 1560, "derivedMmPerYr": -0.9103, "printed": -0.91, "agreesAllowingRounding": true},
+    {"n": 28, "calBPSummary": 2358, "ageForRate": 2358, "derivedMmPerYr": -0.5259, "printed": -0.53, "agreesAllowingRounding": true},
+    {"n": 29, "calBPSummary": 2395, "ageForRate": 2670, "derivedMmPerYr": -1.4307, "printed": -1.8, "agreesAllowingRounding": false},
+    {"n": 30, "calBPSummary": 609, "ageForRate": 609, "derivedMmPerYr": 1.4614, "printed": 1.46, "agreesAllowingRounding": true}
+  ],
+  "ages": {
+    "IntCal20": {"file": "ic20.14c", "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/intcal20.14c", "pin_register": "research/phase2/gades-inputs.json"},
+    "condition": "Printed carbon age used as conventional ±1 SD; unknown normalization, wood age and context. Flat calendar grid 0.25 yr; BCE negative. Older means before the entire named year. Material-age sensitivity only.",
+    "D3_29_wood": {
+      "hpd95_45Signed": [[-775, -148], [-138, -110], [-110, -109]],
+      "calBPEdges": [[2058.0, 2058.75], [2059.0, 2087.25], [2096.75, 2724.25]],
+      "olderThanBCEMassAndGridDelta": {"720": [0.069011, 1.15e-07], "510": [0.333515, 2.88e-06], "444": [0.46274, 4.04e-06], "347": [0.671874, 3.05e-06]}
+    },
+    "D1_22_charcoal": {
+      "hpd95_45Signed": [[-921, -452], [-446, -416]],
+      "calBPEdges": [[2364.75, 2395.5], [2401.25, 2870.0]],
+      "olderThanBCEMassAndGridDelta": {"720": [0.489209, 3.58e-06], "510": [0.914638, 2.57e-06], "444": [0.969924, 4.12e-06], "347": [0.999676, 6.34e-08]}
+    }
+  },
+  "athenianHeading": {"edition": "IG I³ 67, 2–3", "outsideBrackets": ["εναίον", "ναι Ἀθε"], "mytileneSupplied": true, "partnerIdentifiedBySurvivingHeading": false},
+  "eventDated": false,
+  "diversionDemonstrated": false,
+  "transmissionProven": false
+}

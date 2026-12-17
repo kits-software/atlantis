@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "A-marks.json",
+    "sha256": "7cd59542ee836f13ad37eac9dcbaf244f882cc9d7bc19486b8081413fc6bc36c",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "A-marks.png",
+    "height": 744,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "dbe5a3fda50cc4f9a23660edab0673468838b9a83b533e921abf47ba98a75eda",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-05-25",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "A1.png",
+    "imageSha256": "b5f48ef282420cfae003622adb9eb59d8093ca1f94028596bf7c17ffd8fd5eae",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "A-first",
+    "sourceRole": "analysis"
+  },
+  "title": "A   /   Sado \u00b7 Abul"
+}

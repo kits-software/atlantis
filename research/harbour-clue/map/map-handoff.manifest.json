@@ -1,0 +1,39 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 1,
+  "features": [
+    {
+      "featureId": "feature-001",
+      "featureRole": "known-site",
+      "geometry": {
+        "coordinates": [
+          -6.3045,
+          36.53065
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.530650%2C-6.304500",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Valcárcel · public building reference only",
+      "sensitivity": "public",
+      "precisionNote": "Published reference only, no excavation coordinates or specimen custody implied",
+      "source": "https://www.wikidata.org/wiki/Q43094372"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.530650%2C-6.304500",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.530650%2C-6.304500"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 1,
+  "precisionClass": "exact-point",
+  "schemaVersion": "2.0",
+  "title": "Valcárcel · public building reference only"
+}

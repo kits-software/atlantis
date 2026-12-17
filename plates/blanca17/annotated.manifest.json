@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 3,
+    "fileName": "annotations.json",
+    "sha256": "cc2e0426b565bbbbc59b101e9022f7f53a9d58ce120895dfc9070b2efd114291",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "annotated.png",
+    "height": 1876,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "b27d45ee8c1b1eff7c9860e00cc9bc6d782809ca1dd8209600cd843033255502",
+    "width": 3144
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "1956\u20131957",
+    "attribution": "AMS / IGN Spain",
+    "imageFileName": "AMS_1956-1957.jpg",
+    "imageSha256": "d5f6eb46d4d1edc7aa885a24532c2610a08f863e402e134b7da6021b4e735d03",
+    "license": "CC BY 4.0 scne.es",
+    "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+    "product": "Americano Serie B",
+    "provider": "IGN Spain",
+    "resolution": "1 m ortho at centre; 2 m display",
+    "sensor": "Air photograph",
+    "sourceId": "AMS56",
+    "sourceRole": "analysis"
+  },
+  "title": "Do\u00f1a Blanca \u00b7 the curve before the current grid"
+}

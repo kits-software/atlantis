@@ -1,0 +1,336 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -6.385,
+          36.9575
+        ],
+        "type": "Point"
+      },
+      "id": "locator-2011-WGS84",
+      "properties": {
+        "featureRole": "image-point",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.957500%2C-6.385000",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates",
+        "name": "2011 claim under WGS84",
+        "observation": "Published position interpreted as WGS84. It is not a surveyed feature or site boundary.",
+        "precision": "Author DMS converted to WGS84 under a conditional datum. Not a surveyed monument.",
+        "sensitivity": "public",
+        "sourceCredit": "2011 published position, page 4",
+        "sourceUrl": "https://vixra.org/pdf/1104.0035v1.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.400085906,
+              36.943425867
+            ],
+            [
+              -6.366452592,
+              36.944385103
+            ],
+            [
+              -6.367642536,
+              36.971381773
+            ],
+            [
+              -6.401287683,
+              36.970421601
+            ],
+            [
+              -6.400085906,
+              36.943425867
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "wcs",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.957404,-6.383870,15z",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-MDT05",
+        "name": "IGN MDT05 WCS grid extent",
+        "observation": "IGN MDT05 first coverage, CC BY 4.0 scne.es. Original 3 km \u00d7 3 km terrain window, not a site extent.",
+        "precision": "Outer grid corners, includes any masked cells. Plate shows a subset only.",
+        "sensitivity": "public",
+        "sourceCredit": "IGN MDT05 first coverage, CC BY 4.0 scne.es",
+        "sourceUrl": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(197200,200200)&SUBSET=y(4094000,4097000)&FORMAT=image/tiff"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.387962321,
+              36.954810115
+            ],
+            [
+              -6.381795338,
+              36.954986103
+            ],
+            [
+              -6.382014452,
+              36.959935417
+            ],
+            [
+              -6.388181833,
+              36.959759397
+            ],
+            [
+              -6.387962321,
+              36.954810115
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aerial-crop",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.957373,-6.384989,15z",
+        "imageCaption": "Figure shows orthophoto window only. Map markers represent hypotheses, not structures.",
+        "imagePath": "plates/hinojos-locators.jpg",
+        "imageSourceId": "IGN-four-dates",
+        "name": "Plate crop at the two claim locators",
+        "observation": "Ortofotograf\u00edas IGN, scne.es, CC BY 4.0. WMS exports and comparisons by this project. 550 m figure crop, not a landform or survey boundary.",
+        "precision": "550 m square in grid metres",
+        "sensitivity": "public",
+        "sourceCredit": "Ortofotograf\u00edas IGN, scne.es, CC BY 4.0. WMS exports and comparisons by this project.",
+        "sourceUrl": "https://www.ign.es/wms/pnoa-historico?REQUEST=GetCapabilities&SERVICE=WMS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.433626265,
+              36.915429757
+            ],
+            [
+              -6.332761948,
+              36.918305609
+            ],
+            [
+              -6.33629746,
+              36.999298305
+            ],
+            [
+              -6.437268272,
+              36.996414032
+            ],
+            [
+              -6.433626265,
+              36.915429757
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "wcs-wide",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.957364,-6.385015,15z",
+        "locationClass": "ordinary",
+        "name": "IGN MDT05 wider terrain window (81 km\u00b2)",
+        "nativeBoundsM": [
+          194100.0,
+          4091000.0,
+          203100.0,
+          4100000.0
+        ],
+        "nativeEpsg": 25830,
+        "observation": "IGN MDT05 first coverage, CC BY 4.0 scne.es. Returned 9 km \u00d7 9 km terrain grid from the same first-coverage product as the original window. Anonymous landform controls are not mapped.",
+        "pixelSizeM": [
+          5.0,
+          5.0
+        ],
+        "precision": "Four outer pixel-edge corners transformed to WGS84; not a valid-cell mask.",
+        "sensitivity": "public",
+        "shapeRowsCols": [
+          1800,
+          1800
+        ],
+        "sourceCredit": "IGN MDT05 first coverage, CC BY 4.0 scne.es",
+        "sourceFile": "mdt05-wide.tif",
+        "sourceRecord": "research/phase2/cardales-inputs.json",
+        "sourceSha256": "79e23974d8fefa324df3d2771f63b41c29b2c39a6af5a15f66e0937830de2985",
+        "sourceUrl": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(194100,203100)&SUBSET=y(4091000,4100000)&FORMAT=image/tiff"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.392032186,
+              36.952190612
+            ],
+            [
+              -6.378235975,
+              36.951886622
+            ],
+            [
+              -6.377856109,
+              36.962959091
+            ],
+            [
+              -6.391654313,
+              36.963263202
+            ],
+            [
+              -6.392032186,
+              36.952190612
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "hydro-v1",
+      "properties": {
+        "cornerToleranceM": 0.0001,
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.957575,-6.384944,15z",
+        "locationClass": "ordinary",
+        "maxCornerDriftM": 4.1156e-05,
+        "name": "LAST Hidroperiodo v1 returned crop",
+        "nativeBoundsM": [
+          732214.3542642933,
+          4092747.0241632042,
+          733443.9411707165,
+          4093976.6110696276
+        ],
+        "nativeEpsg": 25829,
+        "observation": "LAST-EBD, Estaci\u00f3n Biol\u00f3gica de Do\u00f1ana (CSIC), CC BY 4.0. Returned WCS crop for 10 sampled seasons. Uses the 1984\u20131985 grid as reference. This outline shows raster coverage, not flooding, valid pixels, or the terrain sample classes. The two versions share Landsat inputs. All v1 corners agree within 0.1 mm in the native grid.",
+        "pixelSizeM": [
+          29.98992454690865,
+          29.989924546908654
+        ],
+        "precision": "Four outer pixel-edge corners transformed to WGS84; not a valid-cell mask.",
+        "referenceCycleStart": 1984,
+        "sampledCycleStarts": [
+          1984,
+          1989,
+          1994,
+          1999,
+          2004,
+          2009,
+          2014,
+          2016,
+          2017,
+          2019
+        ],
+        "sensitivity": "public",
+        "shapeRowsCols": [
+          41,
+          41
+        ],
+        "sourceCredit": "LAST-EBD, Estaci\u00f3n Biol\u00f3gica de Do\u00f1ana (CSIC), CC BY 4.0",
+        "sourceFile": "hydro-v1-1984.tif",
+        "sourceRecord": "research/phase2/cardales-inputs.json",
+        "sourceSha256": "f515b4020884e32bda947ebabfafbc3fef3173476ebe85eb46935962e1388389",
+        "sourceUrl": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_1984_1985&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.392080127,
+              36.952218482
+            ],
+            [
+              -6.378279277,
+              36.951914396
+            ],
+            [
+              -6.377899289,
+              36.962990585
+            ],
+            [
+              -6.391702134,
+              36.963294793
+            ],
+            [
+              -6.392080127,
+              36.952218482
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "hydro-v2",
+      "properties": {
+        "cornerToleranceM": 0.0,
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.957605,-6.384990,15z",
+        "locationClass": "ordinary",
+        "maxCornerDriftM": 0.0,
+        "name": "LAST Hidroperiodo v2 returned crop",
+        "nativeBoundsM": [
+          732210.0,
+          4092750.0,
+          733440.0,
+          4093980.0
+        ],
+        "nativeEpsg": 32629,
+        "observation": "LAST-EBD, Estaci\u00f3n Biol\u00f3gica de Do\u00f1ana (CSIC), CC BY 4.0. Returned WCS crop for 11 sampled seasons. Uses the 1984\u20131985 grid as reference. This outline shows raster coverage, not flooding, valid pixels, or the terrain sample classes. The two versions share Landsat inputs.",
+        "pixelSizeM": [
+          30.0,
+          30.0
+        ],
+        "precision": "Four outer pixel-edge corners transformed to WGS84; not a valid-cell mask.",
+        "referenceCycleStart": 1984,
+        "sampledCycleStarts": [
+          1984,
+          1989,
+          1994,
+          1999,
+          2004,
+          2009,
+          2014,
+          2016,
+          2017,
+          2019,
+          2024
+        ],
+        "sensitivity": "public",
+        "shapeRowsCols": [
+          41,
+          41
+        ],
+        "sourceCredit": "LAST-EBD, Estaci\u00f3n Biol\u00f3gica de Do\u00f1ana (CSIC), CC BY 4.0",
+        "sourceFile": "hydro-v2-1984.tif",
+        "sourceRecord": "research/phase2/cardales-inputs.json",
+        "sourceSha256": "3ed93300533dd2643a8b3325e54b8e77f5d01e6ab8bfddb83af55c90fc1c0bbe",
+        "sourceUrl": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_1984_1985&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

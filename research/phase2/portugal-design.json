@@ -1,0 +1,117 @@
+{
+  "id": "portugal",
+  "date": "2026-12-13 06:38:28 UTC",
+  "question": "Which Atlantic settlement lost usable water close to the occupation break? Which apparent islands remain connected to higher terrain?",
+  "scope": "Exploratory published-site test; no finding of an unknown site. Public points read before the analysis. Modern heights do not recover buried strata or ancient water levels.",
+  "history": "Three Portuguese leads from the earlier pool (no redraw). Castro Marim added from the shared coring survey. Read studies and scene catalogue, inspected national header, no terrain pixels or optical views examined before these settings.",
+  "anchors": {
+    "ola": [
+      -8.7212672,
+      40.1705675
+    ],
+    "abu": [
+      -8.681759,
+      38.428629
+    ],
+    "roc": [
+      -8.457616,
+      37.185899
+    ],
+    "cas": [
+      -7.44158,
+      37.218711
+    ],
+    "p2": [
+      -8.486388888888888,
+      37.170833333333334
+    ],
+    "p5": [
+      -8.531944444444445,
+      37.171388888888885
+    ],
+    "p6": [
+      -8.504166666666666,
+      37.16166666666666
+    ],
+    "sal": [
+      -8.3326599,
+      37.0944664
+    ],
+    "mol": [
+      -8.673802,
+      37.115999
+    ]
+  },
+  "terrain": {
+    "source": "https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip",
+    "epsg": 3763,
+    "step": 10,
+    "windows": {
+      "ola": [
+        -52600,
+        53940,
+        -47600,
+        57940
+      ],
+      "abu": [
+        -50410,
+        -139480,
+        -45410,
+        -135480
+      ],
+      "cas": [
+        58880,
+        -273690,
+        63880,
+        -269690
+      ],
+      "roc": [
+        -31310,
+        -277500,
+        -26310,
+        -273500
+      ],
+      "p5": [
+        -37920,
+        -279090,
+        -32920,
+        -275090
+      ],
+      "sal": [
+        -20240,
+        -287680,
+        -15240,
+        -283680
+      ],
+      "mol": [
+        -50560,
+        -285170,
+        -45560,
+        -281170
+      ]
+    },
+    "method": "Reproduce topographic isolation with a maximum bottleneck path from the highest DTM centre within 100 m of the reference to the crop rim 0.75, 1.25, 1.75 km away; repeat with 50 m and 150 m origin and 4/8 neighbours. Exclude unknown heights. Compare also east-only paths at Santa Olaia and inspect the road. Record sensitivity, not a reconstruction of past sea levels."
+  },
+  "optical": {
+    "purpose": "Independent modern visual context and broad open-water offsets only. Not a buried-feature detector.",
+    "day": "2025-08-21",
+    "craft": "S2C",
+    "orbit": 37,
+    "grid": 32629,
+    "extentM": [
+      5000,
+      4000
+    ],
+    "method": "Common August date low tile cloud fraction across all areas. Compare dry-date SCL6 on native centres, counts and exclusions (4/5/6 usable), nearest single cell and nearest 3x3 with at least 6 water cells and water centre. Record no coverage explicitly. Do not equate reflectance with depth. For the P5 window reuse Arade tile."
+  },
+  "roles": {
+    "ola": "Mondego lead",
+    "abu": "Sado lead",
+    "cas": "Guadiana lead",
+    "roc": "Arade lead",
+    "p5": "tributary timing control",
+    "sal": "historical marine event control",
+    "mol": "occupied estuary hill control"
+  },
+  "decision": "Require local bracketed hydrologic change, a distinct occupation marker, a material mechanism linking them, and a route to pre-Platonic testimony. Rival models: progradation, temporary restriction, river flood, modern earthwork, literary or composite narrative. An ordinary hill or isolated coarse deposit cannot pass."
+}

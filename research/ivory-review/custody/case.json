@@ -1,0 +1,289 @@
+{
+  "authorization": {
+    "authenticatedPlatforms": [],
+    "fieldActions": false,
+    "publicWeb": true,
+    "writeActions": false
+  },
+  "candidates": [],
+  "caseId": "ij_fb300cddb842",
+  "claims": [
+    {
+      "id": "consumption",
+      "state": "supported",
+      "proposition": "The author reports complete consumption of small loose IES material submitted for identification, citing J. M. Vargas Jiménez.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "series",
+      "state": "supported",
+      "proposition": "The species table contains five Elf entries. Its isotope table contains four. The thesis gives both counts.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "status",
+      "state": "unknown",
+      "proposition": "All five individually numbered samples are gone.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "stock",
+      "state": "supported",
+      "proposition": "IES holdings were documented at Museo de Valencina. Twelve inventory rows give 35.5 grams of definite proboscidean ivory.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "retest",
+      "state": "supported",
+      "proposition": "No new independent species assay tied to any of the five lab codes was located in the records reviewed.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "correction",
+      "state": "supported",
+      "proposition": "The two versions of the published La Beleña sample table give 15 genus calls and four failures.",
+      "ledger": "epistemic-ledger.json"
+    }
+  ],
+  "createdAt": "2026-12-12T09:21:44Z",
+  "decisionLog": [
+    {
+      "stage": "interpretation",
+      "choice": "Keep lab samples separate from the museum inventory.",
+      "rationale": "The excavator reports loose material was consumed. Numbering discrepancy blocks a complete disposal claim.",
+      "alternativesConsidered": [
+        "Version discrepancy or error in prose."
+      ],
+      "targetLabelsState": "visible"
+    }
+  ],
+  "derivedArtifacts": [
+    {
+      "path": "README.md",
+      "sha256": "7362b02aa1cc6339f69a248b5ac536a29e2cc4b2469f3a5336ac966ba1821c37"
+    },
+    {
+      "path": "enquiries.md",
+      "sha256": "c26f28a7e7ed8b9054bdc5672db989d0de1a05f5157d84653aed8d2d490c67d4"
+    },
+    {
+      "path": "ies-inventory.csv",
+      "sha256": "d4a2ccf6c8736862c96d28ba288ba0f7db46aa9b750cdb92a6e2f08f0ac59537"
+    },
+    {
+      "path": "check.py",
+      "sha256": "5318f2494acb423f1a72ae46562d5760a2451c628273937560c9196ad16f1555"
+    },
+    {
+      "path": "checks.json",
+      "sha256": "104eedd52f787cb98aeb7ee4907b99e4082b79fddca09bc439f072ce4946465f"
+    },
+    {
+      "path": "inspection.sha256",
+      "sha256": "6020b99d9cc827c12202ae84ed8e24e113ad68dfa9fc54692f887ce8380ddb51"
+    }
+  ],
+  "missingEvidence": [
+    "Current museum loan and custody records",
+    "Mainz analysis sheets and disposal or return register",
+    "Project archive and unindexed tests"
+  ],
+  "question": "Can any of Elf 766–770 be linked to a current custodian or to a later species test?",
+  "rejectedExplanations": [],
+  "researchFrame": {
+    "alternativeExplanations": [
+      "Study of other fragments, recycled analytical data or only temporary access"
+    ],
+    "decisionRule": "Accept a current holder only on item records or a dated collection statement with a reliable join. Distinguish later tests by purpose.",
+    "expectedProxy": "Accession numbers, lab concordances, object descriptions or uniquely matched published plates",
+    "falsifier": "An explicit source identifying different lots or samples",
+    "interpretivePrior": "No assumed link to the public visitor museum, Oxford samples or Mainz retention",
+    "targetScale": "Five individual Elf codes",
+    "visibilityConditions": [
+      "References distinguish original pieces, destructive samples, and later tests on the same deposit"
+    ]
+  },
+  "schemaVersion": "1.1",
+  "scope": {
+    "disclosure": "public",
+    "intent": "known-site reinterpretation",
+    "publicPrecision": "Public reference point only. Academic groups and published stratigraphic levels are the units under study.",
+    "studyArea": "Published IES assemblage, Valencina de la Concepción and related collections and laboratories"
+  },
+  "sources": [
+    {
+      "sourceId": "TH",
+      "kind": "Luciáñez Triviño, doctoral thesis, 2018",
+      "locator": "https://idus.us.es/server/api/core/bitstreams/f28f703d-673a-4f99-b7bf-4c6ac48db8f1/content",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "MLT",
+      "role": "analysis",
+      "notes": "Printed pp. 87, 159–160, 192, 195–196, 201, 208, 448, 494–495, 693–694, 717–737"
+    },
+    {
+      "sourceId": "LAB",
+      "kind": "Schuhmacher and Banerjee 2012",
+      "locator": "https://elearning.uniroma1.it/pluginfile.php/397232/mod_folder/content/0/Ivory%20and%20Amber/289-298_Schuhmacher_%282%29-libre.pdf?forcedownload=1",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Mainz",
+      "role": "analysis",
+      "notes": "pp. 289–292 and Fig. 1a"
+    },
+    {
+      "sourceId": "GS",
+      "kind": "García Sanjuán et al. 2013",
+      "locator": "https://doi.org/10.1179/1461957113Y.0000000037",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Mainz",
+      "role": "analysis",
+      "notes": "Tables 1 and 2, Fig. 12, typeset copy academia.edu/3406550"
+    },
+    {
+      "sourceId": "OX",
+      "kind": "García Sanjuán et al. 2018",
+      "locator": "https://doi.org/10.1007/s10963-018-9114-2",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "ToTL",
+      "role": "analysis",
+      "notes": "Table 3, 402/403 and 402/403.b"
+    },
+    {
+      "sourceId": "J",
+      "kind": "Junta de Andalucía, AAA_2017_378",
+      "locator": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/26950",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "MLT",
+      "role": "analysis",
+      "notes": "2017 study pp. 2–5, plate 1"
+    },
+    {
+      "sourceId": "M",
+      "kind": "Luciáñez-Triviño 2023",
+      "locator": "https://doi.org/10.3989/tp.2023.12323",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "MLT",
+      "role": "analysis",
+      "notes": "pp. 3, 6, 12"
+    },
+    {
+      "sourceId": "E",
+      "kind": "Luciáñez Triviño and Díaz-Zorita Bonilla, EAA 2020",
+      "locator": "https://pure.au.dk/ws/portalfiles/portal/201383493/EAA2020virtual_Abstract_Book_19_August.pdf",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "EAA",
+      "role": "analysis",
+      "notes": "Session 92 talk 1"
+    },
+    {
+      "sourceId": "MU",
+      "kind": "Municipal archaeology office",
+      "locator": "https://www.valencinadelaconcepcion.es/es/patrimonio-y-turismo/oficina-arquologica-y-museo/",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "town",
+      "role": "manual-reference",
+      "notes": "Officer, research remit and telephone"
+    },
+    {
+      "sourceId": "DAI",
+      "kind": "DAI Madrid biography",
+      "locator": "https://www.dainst.org/wer-wir-sind/mitarbeitende/thomas-schuhmacher/551",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "institution",
+      "role": "manual-reference",
+      "notes": "Professional contact, prior ivory research"
+    },
+    {
+      "sourceId": "LB",
+      "kind": "Navero Rosales et al. 2026",
+      "locator": "https://doi.org/10.1038/s41598-026-44569-3",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "LB",
+      "role": "negative-control",
+      "notes": "Paper, supplementary data, Zenodo 16885952, ENA PRJEB95946. Checksums and URLs in checks.json."
+    },
+    {
+      "sourceId": "T24",
+      "kind": "Museum restoration announcement",
+      "locator": "https://www.valencinadelaconcepcion.es/es/patrimonio-y-turismo/noticias/Valencina-de-la-Concepcion-restaura-su-tesoro-arqueologico-con-el-apoyo-de-la-Diputacion-de-Sevilla/",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "town",
+      "role": "analysis",
+      "notes": "25 objects, including ivory"
+    },
+    {
+      "sourceId": "DAIC",
+      "kind": "DAI volume III",
+      "locator": "https://publications.dainst.org/books/dai/catalog/book/1238",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Mainz",
+      "role": "manual-reference",
+      "notes": "Public catalogue and contents"
+    }
+  ],
+  "status": "bounded desk review",
+  "title": "The five Valencina ivory entries",
+  "queryRecord": {
+    "date": "2026-12-12",
+    "source": "Public web search and original publications, English and Spanish",
+    "terms": [
+      "\"Valencina\" \"marfil\" IES \"depositados\" Museo Arqueológico 402 \"colecciones\" Museo IES Valencina materiales",
+      "\"Valencina\" \"IES\" marfil \"Museo\" depositada colección fragmentos marfil inventario Museo Municipal Valencina IES 402 tesis Luciañez",
+      "site:juntadeandalucia.es \"Valencina\" \"marfil\" IES nuevo instituto museo marfil museo municipal estudio restos de talla marfil",
+      "\"El marfil en la Edad del Cobre\" Luciañez Triviño catálogo Volumen II Valencina el IES catálogo us idus descarga marfil anexos marfil museo Valencina",
+      "\"Valencina\" \"IES\" \"marfil\" \"Museo\" Luciañez inventario 402 pieces debris ivory manufacture archaeology site:us.es OR site:csic.es OR site:ugr.es",
+      "\"OxA-28285\" Valencina \"marfil\" \"402\" OxA-30382 IES sample ivory fragments archive 402/403 ORAU Spain collagen tusks",
+      "\"OxA-30382\" IES Valencina tusk ORAU data Oxford 402/403.b collagen date ivory museum excavation working sample 402/403.b",
+      "\"VALENCINA\" \"402/403\" muestras marfil ZooMs muestra IES 2005 402-403 inventario",
+      "\"IES/402/403\" marfiles \"14-10\" 14- serie marfil muestras \"IES\" marfil restos marcas análisis IES 402 403 14-1 material analizado",
+      "\"IES\" \"marfiles\" \"Mainz\" muestras \"Valencina\" restos estudiados \"402\" cortes analizados \"Nocete\" marfil \"Luciañez\" muestras tomadas",
+      "\"IES\"  \"Valencina\" \"marfil\" sector \"muestras\" tomaron análisis Munchen Maguncia fragmentos analizados \"403\" cortes \"Muestreo\" ",
+      "\"taller de marfil\" Valencina \"Casa de la Cultura\" residuos expuestos Museo \"IES\" sitio Museo \"Valencina\" sector marfil recortes piezas muestra chips 2026",
+      "\"Valencina\" \"taller de marfil\" \"museo de Valencina\" restos instituto museo industria trozos museo 2025 2026 en museo de Valencina pieza marfil desechos \"marfil\"",
+      "site:valencinadelaconcepcion.es \"museo\" \"@\" arqueologia museo correo arqueologo patrimonio museovalencina contacto turismo @",
+      "\"Valencina\" colección depósito \"museo de valencina\" fondos museográficos \"Museo Arqueológico de Sevilla\" 2026 2025 registro inventario casa museo",
+      "\"Museo de Valencina\" \"fondos\" arqueología inventario depósito materiales municipales \"Museo Arqueológico de Sevilla\" marfil mueble museo colecciones arqueológicas transferidas 2025 2026",
+      "\"Valencina\" museo \"marfil\" \"depósito\" marfiles IES Sevilla 2016 \"investigación\" Museo Municipal  2018 2019 aula museo piezas traslado museo IES 2005",
+      "\"Valencina\" \"cuatro esquirlas\" \"IES\" marfil asiático cuatro fragmentos cinco fragmentos marfil sueltos análisis \"402\" cuatro muestras",
+      "\"Valencina\" \"IES\" \"four\" ivory debris \"Elephas maximus\" five samples tusk \"402\" sample FTIR C N \"Banerjee\" ivory \"workshop\" fragments \"chips\" 2026 study",
+      "\"Elf 770\" \"Valencina\" \"Elephas maximus\" analyst isotope IVORY Elf 770 Raman carbon nitrogen Valencina tusk fragment retested \"766\" 2012 2013 2026",
+      "\"fragmentos\" \"completamente destruida en la analítica\" IES Valencina \"marfil\" analítica fragmentos esquirlas J.M. Vargas",
+      "\"Las muestras enviadas\" \"IES\" \"marfil\" Valencina \"cuatro esquirlas\" restos marfil \"analítica\" inventario muestras",
+      "\"ivory\" Valencina pit \"destroyed\" samples fragments material completely destroyed analysis ivory 402 \"chips\" assemblage analyses samples destroyed  ivory \"Valencina\" tusk MainZ 2018 2023",
+      "\"Valencina\" \"marfiles\" \"muestras\" taller de producción de marfil Valencina \"muestras\" cinco fragmentos asiático seis muestras 402 \"análisis\" Sevilla primer taller de marfil Elfenbein",
+      "\"Valencina\" \"five samples\" \"ivory workshop\" analysis 402 \"waste\" Elf muestras 766 2013 Nocete analyzed raw material \"four\" isotopic Nocete 2013  analysed five",
+      "\"Valencina\" marfil \"muestras\" IES \"taller\" \"cinco muestras\" análisis SchuHmacher 2012 IES 402 muestras 14-10 instituto María 2005 403",
+      "\"Elfenbeinstudien\" Elfenbein der Kupferzeit Spanien 2012 \"Katalog 2\" Ergebnisse der Analysen von Elfenbeinobjekten Elfenbeinobjekte Iberien 547 Schuhmacher Librería",
+      "\"Valencina\" \"Elf\" 766 \"Elfenbein\" \"Werkstatt\" Elfenbeinstudien \"Sevilla\" Nummer \"Nocete\" Analyse Werkstatt Elfenbein  Schweizer Spanien \"Proben\" Tafel",
+      "\"marfiles\" \"tecnológica\" \"Luciañez\" \"IES\" analisis muestras isótopos Valencina investigación elementos fraccionamiento isótopos marfiles 2024 2025 2026 marfil colágeno yacimiento instituto muestras desechos producción",
+      "\"Valencina\" \"isotopes and ivory\" \"collagen\" Luciañez-Triviño Díaz Zorita \"ivory\" carbon sulphur 402 biomolecular proteomics project ivory CN ratios preliminary results congress Museo de Valencina",
+      "\"Elfenbein\" \"Valencina\" \"Datenbank\" INCENTIVS deutches archäologisches Institut Madrid  Proben Elfenbeindatenbank \"Valencina\" Spanien Elf Proben nummer \"JGU\" Datenbank",
+      "site:dainst.org elfenbein datenbank Projekt SCHU 1539 Proben Archäologie Madrid Elfenbein Elfenbeinstudien Fundorte Valencina 3. Jahrtausend Mainz",
+      "site:uni-mainz.de \"INCENTIVS\" elfenbein datenbank materialproben Banerjee Archiv Elfenbein INCENTIVS Proben Sammlung"
+    ],
+    "limits": "Targeted review. No access to private catalogues or sample registers. Search retrieval failures do not establish absence."
+  }
+}

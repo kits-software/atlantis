@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Euboean Gulf: separate historical references, not survey positions</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="387231PKyn">
+      <name>Kynos · Pyrgos settlement reference; not the southern cliff or any assay location</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.723400%2C23.062200">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Pyrgos settlement reference; not the southern cliff or any assay location]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.06220000,38.72340000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="388233IAta">
+      <name>Atalante · Talandonisi island reference; not a fort, channel or wall</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.674000%2C23.095000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Talandonisi island reference; not a fort, channel or wall]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.09500000,38.67400000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="388232POro">
+      <name>Orobiai · Town reference, not the drowned ground</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.816900%2C23.224300">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Town reference, not the drowned ground]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.22430000,38.81690000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="391237PPep">
+      <name>Peparethos · Skopelos town reference, not the port or a flood line</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.124600%2C23.728500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Skopelos town reference, not the port or a flood line]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72850000,39.12460000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="388229PAlo">
+      <name>Alope · Settlement reference; not the 05/1 coin or sample position</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.747800%2C22.948400">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Settlement reference; not the 05/1 coin or sample position]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>22.94840000,38.74780000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

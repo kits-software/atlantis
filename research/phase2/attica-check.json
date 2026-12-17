@@ -1,0 +1,54 @@
+{
+  "inputSha256": "f7b635e1343c541eaeb4cd7c57441582bbaf9d2dd38919fce894bc014cccafdc",
+  "placesSha256": "f1c8f160345c81a12e1737195d9ee5e6cf055bb49e96f4f945dd71d086f1ee33",
+  "chemistrySha256": "4843617ba783d524f751879cc98f124f196795123c60187f2f2e988ff3c10687",
+  "sourceAnchors": {"tin": 2, "grace": 2, "falseJoin": 2, "pit": 1, "attribution": 3, "fish": 2},
+  "catalogue": {"depositg": 5, "p21992": 5, "p21937": 5, "depositn": 4, "p31689": 7, "deposith": 4, "photo": 3, "tin-pages": 9, "boulter-pages": 6, "typo-pages": 3, "pit-pages": 3, "will-pages": 6, "seec-pages": 2},
+  "negativeControl": {"placeholderOccurrences": {"Athens": 280, "Piraeus": 281, "Corinth": 280, "Kommos": 0}, "corinthPositiveLost": true, "archaeologicalAbsence": false},
+  "sourceCoordinatesNotHeights": {"G 6:3": [23.721801, 37.975852, -20.0], "N 7:3": [23.723583, 37.975671, -10.0], "H 4:5": [23.722148, 37.976167, 0.0], "P 31689": [23.722148, 37.976167, 0.0], "P 21992": [23.723583, 37.975671, -10.0]},
+  "texts": {
+    "edition": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "Herodotus": {
+      "hash": "03836a4c33ad93a72391bac4bb945137752fefd2a3ae2e954b631f1ee1f39ada",
+      "words": 184943,
+      "pillarWindow": [["2.33.3", 33560, "στηλεων"], ["4.8.2", 75674, "στηλεων"], ["4.42.2", 79254, "στηλεων"], ["4.42.4", 79311, "στηλασ"], ["4.43.3", 79453, "στηλασ"], ["4.152.2", 91571, "στηλασ"], ["4.181.1", 94628, "στηλασ"], ["4.185.1", 95175, "στηλεων"], ["4.196.1", 96247, "στηλεων"], ["8.132.3", 168288, "στηλασ"]],
+      "additionalAt30": [["2.44.2", 35290, "στηλαι"]],
+      "passages": {
+        "2.44.1": {"anchors": ["τυρον", "ιρον ηρακλεοσ"], "startTokens0": [16, 22], "textSha256": "50cd1678373851c8f5409f6f27471f05c8ba6cbe2e89fc1eb65c74607660d392"},
+        "2.44.2": {"anchors": ["στηλαι δυο"], "startTokens0": [12], "textSha256": "1b54a652bee5ee0d682e45a69e3df4869c221f53d0766b710c23ff614098aae8"},
+        "4.8.2": {"anchors": ["ερυθειαν νησον", "γαδειροισι", "εξω ηρακλεων στηλεων"], "startTokens0": [10, 14, 16], "textSha256": "8e9befdd6ad1f72b475b6d36c45b077e94ac00485fb4e3ad41f692504c21e191"},
+        "4.42.4": {"anchors": ["τριτω ετει", "καμψαντεσ ηρακλεασ στηλασ", "αιγυπτον"], "startTokens0": [10, 12, 17], "textSha256": "2375a233f1850aa088edb0490f330297f71410e364942a1c818ce1ab8272f3c6"},
+        "4.43.1": {"anchors": ["σατασπησ", "δεισασ", "το τε μηκοσ του πλοου", "την ερημιην"], "startTokens0": [13, 27, 28, 34], "textSha256": "d398868e81ec17d68229e24a4ec9e86f3b14b38e10a2ec33515b3fb5fcac5946"},
+        "4.43.4": {"anchors": ["διεκπλωσασ", "σολοεισ", "προσ μεσαμβριην", "πολλοισι μησι", "οπισω"], "startTokens0": [0, 10, 13, 20, 28], "textSha256": "1162b6bddc67ec23d92efc87082457692b1875d65926a90a9e74df7fec530bb6"},
+        "4.43.6": {"anchors": ["το πλοιον", "προβαινειν αλλ ενισχεσθαι", "ξερξησ δε ου οι συγγινωσκων"], "startTokens0": [9, 17, 20], "textSha256": "cc057184a08d85722270de256298d2000adc76e67dc195a5242c8e0a6734cb22"},
+        "4.43.7": {"anchors": ["απεδρη εσ σαμον", "χρηματα μεγαλα"], "startTokens0": [5, 15], "textSha256": "e4f1d3a2365fe81b2e1542f4c23d9af7a063ff0a5784620d466888f6dfa56b3e"},
+        "4.152.2": {"anchors": ["απηλιωτη ανεμω", "ηρακλεασ στηλασ", "ταρτησσον"], "startTokens0": [11, 19, 24], "textSha256": "d6a6c29ff9ac998c9dbd14cbb846e00dc9c0beea68a8b4424c090b99a783a798"},
+        "4.196.1": {"anchors": ["καρχηδονιοι", "εξω ηρακλεων στηλεων", "τα φορτια"], "startTokens0": [4, 12, 22], "textSha256": "8b5beb005dbaf987b26a5ae3bc01aec03e651353d1f30d9c9edaca0579896460"},
+        "8.132.2": {"anchors": ["μεχρι δηλου"], "startTokens0": [63], "textSha256": "d003c03c58ef40179a62616d3b982c481e33a87b8a7ecbb99e697df5f3a2411a"},
+        "8.132.3": {"anchors": ["σαμον", "ηρακλεασ στηλασ ισον", "δεοσ το μεσον εφυλασσε"], "startTokens0": [21, 25, 57], "textSha256": "646fd49fda9d1de2deb1422824a0b29cebdc4d747216d892336aaabda42bd14e"},
+        "9.96.1": {"anchors": ["εκ τησ δηλου προσ την σαμον", "καλαμισοισι"], "startTokens0": [8, 20], "textSha256": "59df89f16ab5cbab61da42e0130ec5f3158b2ca8279ec4b10eaf8397e4704c34"}
+      }
+    },
+    "Thucydides": {
+      "hash": "0565b20acd3fa78e5738ba33853a34abad616c93c8dc89804dd282ae25fec976",
+      "words": 150157,
+      "pillarWindow": [],
+      "additionalAt30": [],
+      "passages": {
+        "2.69.1": {"anchors": ["εικοσι", "φορμιωνα", "εκ ναυπακτου", "φυλακην", "εκπλειν", "εσπλειν"], "startTokens0": [7, 12, 16, 18, 21, 30], "textSha256": "b3a4e27f650ee66861d73eb00678b8378ae88a1629a5651f392ab91a7e3895e9"},
+        "2.83.2": {"anchors": ["εξω του κολπου", "ετηρει"], "startTokens0": [5, 8], "textSha256": "1e6f54da5d7890e61b4d84d95539af08d7a27303598aa168da485deea9f5d1d3"},
+        "2.103.1": {"anchors": ["εκ τησ ακαρνανιασ", "εσ τασ αθηνασ"], "startTokens0": [7, 18], "textSha256": "e184acc971f0f6e071fc2312bcd80a2bfb354ed42852a71b87e1fc5f5e443762"}
+      }
+    },
+    "Mirabilia": {
+      "anchors": ["τα γαδειρα", "ηρακλειων στηλων", "απηλιωτη ανεμω", "ημερασ τετταρασ", "αμπωτισ", "πλημμυρα", "θυννων", "εποκειλωσιν", "ταριχευοντεσ", "εισ καρχηδονα", "εξαγωγην"],
+      "startTokens0": [468, 473, 475, 477, 491, 497, 503, 513, 515, 521, 529],
+      "textSha256": "c5dd32ca6a8953f43650bb033f74615763616223546d10e961ebd1a14e8e5311"
+    }
+  },
+  "datedWesternContact": true,
+  "cadizMatchedToAtticID": false,
+  "directVoyage": false,
+  "passageLossDated": false,
+  "identityEstablished": false
+}

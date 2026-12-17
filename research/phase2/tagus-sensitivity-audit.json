@@ -1,0 +1,54 @@
+{
+  "question": "Does the 7 February unmarked Tapada patch stay enclosed and at least 1 km² as flood edges change?",
+  "target": "Tapada",
+  "testedCount": 2,
+  "classification": "model-sensitive",
+  "gate": "pass",
+  "declared": "model-sensitive",
+  "targetFitChanges": true,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "trial-0",
+      "targetFits": false,
+      "rivalFits": [
+        "NE-control"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "trial-1",
+      "targetFits": false,
+      "rivalFits": [
+        "NE-control"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "trial-2",
+      "targetFits": true,
+      "rivalFits": [
+        "NE-control"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "trial-3",
+      "targetFits": true,
+      "rivalFits": [
+        "NE-control"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "trial-4",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    }
+  ],
+  "limitations": "Exploratory; NE-control is the other bounded large component in the northeast. This tests delineation sensitivity only, not historical identity.",
+  "designSha256": "702e4456733b631e18c0327b2b93acfb6ba6d2aa32c59efe06238c9416563ccf",
+  "resultSha256": "36e8fea09ca26ee0056aec5796dab03055bd82bc905cce7ab9c59ff39acfdf65",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

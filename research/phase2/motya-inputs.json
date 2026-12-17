@@ -1,0 +1,440 @@
+{
+  "caseId": "motya",
+  "asOf": "2026-12-13",
+  "files": {
+    "west24.html": {"bytes":128007,"sha256":"a551c6cd658374290720c3fcab5093e418a54c4620655b1ca273149880a55e2c","url":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2024/"},
+    "east17.html": {"bytes":108745,"sha256":"e3ecb790caefd9abdcdb08729da25dce92ab50d33fa33e86e03d972e4201c0ec","url":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2017-1/"},
+    "east18.html": {"bytes":94896,"sha256":"64d47a55ff75d12673352932de132c488773b1636359b6cb915414e7d4173a4a","url":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2018-1/"},
+    "index.html": {"bytes":60824,"sha256":"ff5df74ff1facefe2e8963c0767a617dea538f3b23ea1b3c9651d4514ef395b3","url":"https://www.bgfu.de/projekte-im-ausland/sizilien/"},
+    "dive2019.html": {"bytes":84147,"sha256":"ec0d627c6a1771dfb75be2956727cd710bde4361e8172f82d2779f844afba53d","url":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2019/"},
+    "dive2022.html": {"bytes":43182,"sha256":"edc99ee6a967a8e8f271cb8344e0d726062b78e7ce86de9aaca8868854e37f82","url":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2022/"},
+    "dive2023.html": {"bytes":158998,"sha256":"ad05463aedfb5f4cc0ddd6f7deb403575eb61089886a0247fbe775af50bcf431","url":"https://www.bgfu.de/projekte-im-ausland/sizilien/insel-mozia-2023/"},
+    "channel.pdf": {"bytes":747202,"sha256":"e35fe8099b78fee5d6147ad70ccd057f21972c3540db5b3a69bf17e5b74a3c7e","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Sicily-Malta/Motye/Mozia-Peukert2022.pdf","extractOf":"port19.pdf","pdfPages":"4,5,6,10,11,12"},
+    "port19.pdf": {"bytes":5628217,"sha256":"3ecbc05a6d9a5d23014da4397e52c0ea710c980573c456a9a18d623fa7787878","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Sicily-Malta/Motye/Mozia-Peukert2022.pdf"},
+    "book.pdf": {
+      "bytes": 18381432,
+      "sha256": "9bc06d8b0709a39945766a63751dcd41623e4aa61fca0e475dfaeb4616278ce5",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Motya%2C_a_Phoenician_colony_in_Sicily_%28IA_motyaphoenicianc00whitrich%29.pdf"
+    },
+    "clear.tif": {
+      "bytes": 1991698,
+      "sha256": "b62cd789c20f4d031c9703a9bf13c65809fdc757448fd49e0c27912f92d067ed",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/1/S2B_32SQH_20240130_0_L2A/TCI.tif"
+    },
+    "cool.tif": {
+      "bytes": 1928446,
+      "sha256": "a41b9f8b8bb40f29b4f9ed2315fea57a60b444f0bb5b8b60876978d175effcec",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/1/S2A_32SQH_20240125_0_L2A/TCI.tif"
+    },
+    "fabric.pdf": {
+      "bytes": 1156873,
+      "sha256": "4104044d1d6c599b1a76a8756817164062ac8715eb041dbc37995bd22e6486e3",
+      "url": "https://facem.at/img/pdf/Fabrics_Lilybaion_Bechtold_Schmidt_20150530.pdf"
+    },
+    "frost.pdf": {
+      "bytes": 8917813,
+      "sha256": "148392f9dcc51eaa90e8df1ea977bd6b5f7f9a121249b7e2b68d2b938ee67e24",
+      "url": "https://www.trapaninostra.it/libri/Ente_Provinciale_Turismo_Trapani/Sicilia_Archeologica_1991_76-77_Dicembre/Sicilia_Archeologica_1991_76-77_Dicembre-04.pdf"
+    },
+    "herr.pdf": {
+      "bytes": 1840203,
+      "sha256": "b97f95f0f00198d707714b902238de8b5edcc571f49a9838373f4b1e9c2c8f5b",
+      "url": "https://open.rstfen.cnr.it/index.php/rsf/article/download/267/121/1212"
+    },
+    "kothon.pdf": {
+      "bytes": 4671635,
+      "sha256": "05cf9cf1ecc509ed39de7158dc3b65a3e4d5c680c507e6b7dc51c7609d5003a3",
+      "url": "https://saet.sns.it/wp-content/uploads/2018/12/Nigro.pdf"
+    },
+    "maptha.pdf": {
+      "bytes": 11530019,
+      "sha256": "e12a5a81b023c7f39e3df3da0f0e702bee072f97d88aaf3ef6720893572cbbc9",
+      "url": "https://shs.hal.science/halshs-02068624/document"
+    },
+    "melber.txt": {
+      "bytes": 2210327,
+      "sha256": "41404401a1b8743f8aa9f249e551d768f91c5df1d2a60b0bc1d0e970cd2ea598",
+      "url": "https://archive.org/download/bub_gb_mcANAAAAYAAJ_2/bub_gb_mcANAAAAYAAJ_djvu.txt"
+    },
+    "oliv.pdf": {
+      "bytes": 10381086,
+      "sha256": "88f7d48739eb6dc67201dc00111c681af4d9df0b573dd897ef8f195f1c2bb99d",
+      "url": "https://www2.regione.sicilia.it/beniculturali/archeologiasottomarina/prod_editoriali/mirabilia_maris/MIRABILIA%20MARIS.pdf"
+    },
+    "pool.pdf": {
+      "bytes": 11279210,
+      "sha256": "25bb8b0a255f42ab999fac01297d37d12ba82c3a68a4d797d8488f4d24c8d158",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/329646E6561765FD30A9D6EC5FD5B6CB/S0003598X22000084a.pdf/div-class-title-the-sacred-pool-of-ba-al-a-reinterpretation-of-the-kothon-at-motya-div.pdf"
+    },
+    "stations-000.png": {
+      "bytes": 1840287,
+      "sha256": "8cdb39fbf326bab7e2c551d98fd0a62c7ae54c9ddf1dc596e79b6310b1f331ec",
+      "url": "https://shs.hal.science/halshs-02068624/document",
+      "extractOf": "maptha.pdf",
+      "pdfPages": "11"
+    },
+    "summer.tif": {
+      "bytes": 2057223,
+      "sha256": "0a335df2129d0a06a94db1b1b7f2ce850857d0da94e3568c9c406b662ae92b94",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/8/S2A_32SQH_20240822_0_L2A/TCI.tif"
+    },
+    "thap.pdf": {
+      "bytes": 22646312,
+      "sha256": "3dad4754ce8cad6eb42b428aa157c6142ef3c56964b8db6201b7cf518ff9a49c",
+      "url": "https://shs.hal.science/halshs-02068650/document"
+    },
+    "abstract.pdf": {
+      "bytes": 33188,
+      "sha256": "65299ba7a133f935b3d6ebaba29e8fee606d8fbdd8b1ab27900019d3f3630499",
+      "url": "https://meetingorganizer.copernicus.org/EGU2019/EGU2019-10952.pdf"
+    },
+    "reb.pdf": {
+      "bytes": 622064,
+      "sha256": "79005f0848f9cb29e7ce733e0c76982f7a1064d8ddfa3b140d7888dda82def81",
+      "url": "https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36082%2F009-R.REBUFFAT.pdf_0171743005898.pdf"
+    },
+    "reservoir.pdf": {
+      "bytes": 133679,
+      "sha256": "5f160b9a96ebf0826224576505bacfa769fba4a2de1931780bea3085cf4e3ddb",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B5FE6F8B5438236B812351C6E6282269/S0033822200064766a.pdf/div-class-title-marine-radiocarbon-reservoir-corrections-for-the-mediterranean-and-aegean-seas-div.pdf"
+    },
+    "siani.pdf": {
+      "bytes": 233934,
+      "sha256": "1447a31e9b0e0da8e3be8497fa066d76303f7c2aad24764af03a520f4a23f311",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2709E9A687381A495ADA692FB2970522/S0033822200059075a.pdf/radiocarbon-reservoir-ages-in-the-mediterranean-sea-and-black-sea.pdf"
+    },
+    "sop.pdf": {
+      "bytes": 152706,
+      "sha256": "2780917c6dcbe8856b8a1157bb15f185e624d92de20700d68579022604b8611f",
+      "url": "https://www2.regione.sicilia.it/beniculturali/archeologiasottomarina/photo/Mozia.pdf"
+    },
+    "west.pdf": {
+      "bytes": 321022,
+      "sha256": "a3ca3031f58e347614e252f315fe24b0c5547d8fbfbfd1ab35fbbf6a4466c4ed",
+      "url": "https://open.rstfen.cnr.it/index.php/rsf/article/download/69/38/251"
+    },
+    "ake.html": {
+      "bytes": 105714,
+      "sha256": "9ebca0be62525584b58921554f19c353ae8c3830a7883707260109fd2d26f7c1",
+      "url": "https://www.persee.fr/doc/crai_0065-0536_2010_num_154_1_92841"
+    },
+    "asor.html": {
+      "bytes": 126582,
+      "sha256": "d987d2b420d8e5e027d8be186ca69b67e6d4eefc38dd08c4239b1f7d5202e621",
+      "url": "https://www.asor.org/news/2024/12/dana-grant-report-herrmann"
+    },
+    "ban.html": {
+      "bytes": 19746,
+      "sha256": "6068e0c615c1cf8a561b9785350ec150387e3fb843221f9339010b39d58924be",
+      "url": "https://topostext.org/place/346-61UBan"
+    },
+    "ban84.html": {
+      "bytes": 205874,
+      "sha256": "1d0a32aa2dfa9b0da58754b140b77ffadc7270cfcc1b0c60b79deaef9504f4a7",
+      "url": "https://www.persee.fr/doc/antaf_0066-4871_1984_num_20_1_1100?pageId=T1_14"
+    },
+    "coin.html": {
+      "bytes": 15713,
+      "sha256": "fcf13603b5759733095da064ec1d5dce76a6bed6b434f78f8f70127a8fe1e686",
+      "url": "https://hcr.ashmus.ox.ac.uk/coin/hcr42702"
+    },
+    "diodorus.html": {
+      "bytes": 28168,
+      "sha256": "105b6aaae7d8401b6aca300ca524682510a868686b6ed890b5f39c0ecbfa6fa6",
+      "url": "https://www.livius.org/sources/content/diodorus/the-fall-of-motya/"
+    },
+    "east.html": {
+      "bytes": 503876,
+      "sha256": "edc6a57e740597428773b3b248a43e1d28c5419e70ec78a1349972bd308b2593",
+      "url": "https://www.unipa.it/dipartimenti/cultureesocieta/Missioni-Archeologiche/Missioni-in-Sicilia/Mozia/"
+    },
+    "ig18.html": {
+      "bytes": 18887,
+      "sha256": "5a2b78e78c9134cf8c3cc6d563a3e5b667f4450519de25f8d1899332e0a29a25",
+      "url": "https://www.atticinscriptions.com/inscription/IGII2/18"
+    },
+    "motya.html": {
+      "bytes": 26049,
+      "sha256": "4a7df5847f1782056b16d14903782d38ec8be1662b36c77ae09ac865df1053b4",
+      "url": "https://topostext.org/place/379125PMot"
+    },
+    "pall.html": {
+      "bytes": 932771,
+      "sha256": "e6479819af2bb57f236e96235cde9ff5c6b0c13c1d39e84521c9a46b9a4ba1c3",
+      "url": "https://ancientlibrary.net/stephanus-of-byzantium-ethnica-epitome/6/"
+    },
+    "phil.html": {
+      "bytes": 282547,
+      "sha256": "b69dc285c12d3fe14d9dc4dd78366b95b5784b117ca17a84bc64bf99a310e1d1",
+      "url": "https://www.dfhg-project.org/DFHG/digger.php?onoffswitch=on&what%5B%5D=author%7CPHILISTUS"
+    },
+    "pliny.html": {
+      "bytes": 76907,
+      "sha256": "2a0569bbd178ac64ef5852858d72dba875de978d8348af52b3cc37affecd700e",
+      "url": "https://www.thelatinlibrary.com/pliny.nh5.html"
+    },
+    "pole.html": {
+      "bytes": 59117,
+      "sha256": "9a468a9e95755c029c0f3484e34300aecd8747af5be0d78c895d6a14507bfb53",
+      "url": "https://www.attalus.org/translate/polyaenus5A.html"
+    },
+    "polg.html": {
+      "bytes": 71539,
+      "sha256": "06d3b830a88f9ea08ea886f5930f4faedaaafea387f3534b3b50e89144951f61",
+      "url": "https://www.attalus.org/greek/polyaenus5A.html"
+    },
+    "road.html": {
+      "bytes": 9082,
+      "sha256": "c19e4f5d21c3a8dad07c4d4bb0ef4db45a4b3addee8e6196789e8e396c2f569b",
+      "url": "https://www.arkeomania.com/stradasommersamozia.html"
+    },
+    "savalli.html": {
+      "bytes": 66305,
+      "sha256": "aeefcaf99f2572391adc89195e42c863a2cc40c0fc30eff47925015f868b827a",
+      "url": "https://www.persee.fr/doc/btcgi_0000-0009_1993_num_12_1_3798"
+    },
+    "siege.html": {
+      "bytes": 128907,
+      "sha256": "eac9d3bd4de007394a04644dcf548b18d14b39622d59ce5884882959beb5d598",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/14D%2A.html"
+    },
+    "sop.html": {
+      "bytes": 6355,
+      "sha256": "d6a6b03abfcfe3bde16765775f2790c07188a4ceaf3afda3dbddd978a923b3e2",
+      "url": "https://www2.regione.sicilia.it/beniculturali/archeologiasottomarina/sez_eventi/mozia_2017.htm"
+    },
+    "thamu.html": {
+      "bytes": 68249,
+      "sha256": "cf4156bd0f9d60f9d02f9a72f6cd4378601a855f79adf0115bfd09ddad9bb534",
+      "url": "https://mapcarta.com/W284310280"
+    },
+    "title.html": {
+      "bytes": 23608,
+      "sha256": "8f0d157bdc712c8818bc77310d4eb23eb1007fa2fae72040d1f92d7c2e244448",
+      "url": "https://oaj.fupress.net/index.php/prometheus/issue/view/39"
+    },
+    "scene.json": {
+      "bytes": 385361,
+      "sha256": "249e01d5c268acb836f91dc64ff1a709998eb86c386196e372318401bc16aaea",
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=12.43,37.83,12.49,37.92&datetime=2024-07-01T00:00:00Z/2024-08-31T23:59:59Z&limit=18"
+    },
+    "winter.json": {
+      "bytes": 386081,
+      "sha256": "73d66a5caf9eeba4b23d0d5d1041489c9862f80e05522c0e07c73d40f5a8895a",
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=12.43,37.83,12.49,37.92&datetime=2024-01-01T00:00:00Z/2024-02-29T23:59:59Z&limit=18"
+    },
+    "clean.json": {
+      "bytes": 257492,
+      "sha256": "33c5528a56f6485a7ee0387b74cc961da9cfb8cb982280b199c37fe3e3d89aa9",
+      "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=12.43,37.83,12.49,37.92&datetime=2024-01-01T00:00:00Z/2024-02-29T23:59:59Z&limit=18&query=%7B%22grid%3Acode%22%3A%7B%22eq%22%3A%22MGRS-32SQH%22%7D%7D"
+    },
+    "jan.tif": {
+      "bytes": 20339,
+      "sha256": "f7e8e36dfbad7d1ba770d23ad99c8a076aa3c7245ae7168bc6721d75c9854cf9",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/1/S2A_32SQH_20240125_0_L2A/SCL.tif"
+    },
+    "jan30.tif": {
+      "bytes": 18272,
+      "sha256": "6121c1800a143ed59f14044b0decaf8208bbafec891501488364fea753b36508",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/1/S2B_32SQH_20240130_0_L2A/SCL.tif"
+    },
+    "aug.tif": {
+      "bytes": 11613,
+      "sha256": "730c93681eb3bcd213da7283583060fc2fdf2600ffb45e43aa0aff29fc851fd9",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/8/S2A_32SQH_20240822_0_L2A/SCL.tif"
+    },
+    "summer.png": {
+      "bytes": 691838,
+      "sha256": "076646c174125eee3647ccaad915c8c4e04cf6b7bbcb6bc2316260e7f8cbb1fa",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/8/S2A_32SQH_20240822_0_L2A/TCI.tif",
+      "previewOf": "summer.tif"
+    },
+    "cool.png": {
+      "bytes": 348923,
+      "sha256": "b650020f3e04c4d9df2a07f14d42a6f2c6b7ffe81dcb12bda597f4b9b9ca2824",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/1/S2A_32SQH_20240125_0_L2A/TCI.tif",
+      "previewOf": "cool.tif"
+    },
+    "clear.png": {
+      "bytes": 676915,
+      "sha256": "986b2c11c00e1e0feb6284f1b65310ae0cb0423a0b30ba3ef24cb13cb6d54e60",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/S/QH/2024/1/S2B_32SQH_20240130_0_L2A/TCI.tif",
+      "previewOf": "clear.tif"
+    },
+    "whit.pdf": {
+      "bytes": 256941,
+      "sha256": "3574aeaffe16c4eb5a959b4f41b4b253a1b935f4bdaa35a583b9e00c22d32b57",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Motya%2C_a_Phoenician_colony_in_Sicily_%28IA_motyaphoenicianc00whitrich%29.pdf",
+      "extractOf": "book.pdf",
+      "pdfPages": "157,158,159"
+    },
+    "road91.pdf": {
+      "bytes": 624123,
+      "sha256": "b90350ae4877e117267855c504b1b74468528090de888b3cb0df38206f2ea46c",
+      "url": "https://www.trapaninostra.it/libri/Ente_Provinciale_Turismo_Trapani/Sicilia_Archeologica_1991_76-77_Dicembre/Sicilia_Archeologica_1991_76-77_Dicembre-04.pdf",
+      "extractOf": "frost.pdf",
+      "pdfPages": "11,12,13,14"
+    },
+    "section.pdf": {
+      "bytes": 773336,
+      "sha256": "c78230d94c23d4a53ef18d56e478f55171beb485612e0d058c8f178e50e20c3f",
+      "url": "https://shs.hal.science/halshs-02068650/document",
+      "extractOf": "thap.pdf",
+      "pdfPages": "6,7,8,9,17,18"
+    },
+    "regional.pdf": {
+      "bytes": 316818,
+      "sha256": "44028b0d570d7e249a6d871c4cc1607d8eed84f6c778fb788c375b7c50e37a53",
+      "url": "https://shs.hal.science/halshs-02068624/document",
+      "extractOf": "maptha.pdf",
+      "pdfPages": "11"
+    },
+    "temple.pdf": {
+      "bytes": 258705,
+      "sha256": "b1a293842b0bcbe2b0e136e20be88c64bdb5f91f14de1abc7edadf82b3b6748a",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/329646E6561765FD30A9D6EC5FD5B6CB/S0003598X22000084a.pdf/div-class-title-the-sacred-pool-of-ba-al-a-reinterpretation-of-the-kothon-at-motya-div.pdf",
+      "extractOf": "pool.pdf",
+      "pdfPages": "3,7,8"
+    },
+    "after.pdf": {
+      "bytes": 39332,
+      "sha256": "8d10bed2cd5da16dbc38e2e4791785adb8b22b79e5ff5b0dd33a7b34422c72a1",
+      "url": "https://open.rstfen.cnr.it/index.php/rsf/article/download/267/121/1212",
+      "extractOf": "herr.pdf",
+      "pdfPages": "28,29,30"
+    },
+    "type.pdf": {
+      "bytes": 50871,
+      "sha256": "e2c56bfabc82a8abf64d809860db7002d229778761aa450bd8ff478a89e38ad8",
+      "url": "https://facem.at/img/pdf/Fabrics_Lilybaion_Bechtold_Schmidt_20150530.pdf",
+      "extractOf": "fabric.pdf",
+      "pdfPages": "7"
+    }
+  },
+  "channel": {
+    "source": "Peukert et al., BGfU 23, pp. 14–16 and 21. Visual transcription of figs. 2 and 3. Preserve duplicate SO_N_3m. Do not assume printed rates independently date a bed.",
+    "columnOrder": "North to south at one-metre steps, centre index 4. Water in centimetres, accumulation in mm/y. Captions govern orientation, not a geographical expansion of the letter codes.",
+    "west": {
+      "water": [90,70,59,65,62,60,76,63,50],
+      "mmPerYear": [0.08,0.22,0.684,0.504,0.576,0.58,0.332,0.38,0.776],
+      "code": ["SO_N_4m","SO_N_3m","SO_N_2m","SO_N_1m","SO_0","SO_S_1m","SO_S_2m","SO_N_3m","SO_S_4m"],
+      "printed": [191,50,141]
+    },
+    "east": {
+      "water": [98,87,56,75,75,87,92,73,76],
+      "mmPerYear": [0.16,0.26,0.38,0.372,0.368,0.232,0.276,0.34,0.38],
+      "code": ["SW_N_4m","SW_N_3m","SW_N_2m","SW_N_1m","SW_0","SW_S_1m","SW_S_2m","SW_S_3m","SW_S_4m"],
+      "printed": [128,50,118]
+    },
+    "grossDepthCm": 146,
+    "yearsAssumed": 2500,
+    "seaRiseCm": [50,65,75],
+    "roadCoverCm": [15,30,50,60],
+    "eastTower": {
+      "stepDepthCm": 24,
+      "baseDepthCm": 48,
+      "hypotheticalPavingCm": [20,25],
+      "reportedYears": 1500,
+      "source": "https://www.researchgate.net/publication/375916209_PRIME_EVIDENZE_DI_STRUTTURE_PORTUALI_FENICIE_SUL_VERSANTE_ORIENTALE_DI_MOZIA_IN_ROBERTO_LA_ROCCA_a_cura_di_ATTI_DEL_VI_CONVEGNO_NAZIONALE_DI_ARCHEOLOGIA_SUBACQUEA_10-12_OTTOBRE_2019_PALAZZO_CIAMPOLI_-"
+    }
+  },
+  "fossil": {
+    "source": "https://doi.org/10.2112/05-0619.1",
+    "tableURLs": ["https://www.researchgate.net/publication/236656870_Environmental_Evolution_of_the_Marsala_Sound_Sicily_during_the_Last_6000_Years","https://www.academia.edu/3406703/Environmental_Evolution_of_the_Marsala_Sound_Sicily_during_the_Last_6000_Years"],
+    "status": "Two public text renderings of Basso et al. 2008 tables 1 and 2, not two datasets. Rates from individual descriptions. Printed coordinates read as decimal minutes. Horizontal datum not specified; WGS84 is conditional.",
+    "columns": ["ST","N 37 degrees and minutes","hundredths","E 12 degrees and minutes","hundredths","water cm","recovered cm"],
+    "stations": [
+      [0,54,31,27,37,70,50],
+      [1,53,62,27,43,130,59],
+      [2,53,16,27,64,100,77],
+      [3,53,40,26,84,100,57],
+      [6,51,12,28,47,130,56],
+      [7,53,67,27,97,22,73],
+      [8,52,81,28,94,50,42],
+      [9,51,45,28,49,50,45],
+      [10,50,96,27,12,17,57],
+      [11,52,26,27,9,50,35],
+      [12,52,70,27,85,40,67],
+      [13,52,9,28,42,50,59]
+    ],
+    "assayColumns": ["ST","ANSTO","material","from cm","to cm","conventional 14C BP","1 sigma","printed mean cm/100y"],
+    "samples": [
+      [1,"OZE739","Plant fibres",17.5,23.5,350,35,5.7],
+      [2,"OZE614","Shell, Cerithium vulgatum",43,49,5910,40,1.25],
+      [3,"OZE613","Shell, Cerithium vulgatum",53,57,3070,40,1.8],
+      [7,"OZE612","Shell, Cerithium vulgatum",67,73,2820,40,2.5],
+      [8,"OZE611","Shell, Cerithium vulgatum",11,18,1240,50,1.17],
+      [10,"OZE610","Shell, Loripes lacteus",40,46,710,35,6.18],
+      [12,"OZE609","Shell, Cerithium vulgatum",14,21,1560,40,1.28],
+      [13,"OZE608","Shell, Cerithium vulgatum",53,59,1870,40,3]
+    ],
+    "st10ProseBP": 695,
+    "excludedFromClustering": [0,1,7,8,12],
+    "boundariesCm": {
+      "2": [
+        49
+      ],
+      "8": [18,21],
+      "12": [23,32]
+    },
+    "historical": {
+      "comparisonYearsBCE": [397,347],
+      "collectionYears": [1998,1999],
+      "relativeSeaCmAt1600BP": -65,
+      "reportedCoverCm": [15,30,50,60],
+      "roadLengthM": [1500,1700,1715],
+      "publication": "Whitaker 1921; Griffo 1991 figs. 1–2 and pp. 78–79; regional authority; Basso et al. p. 186. Depth is not tied to local mean sea level."
+    }
+  },
+  "calibration": {
+    "reference": "Siani et al. 2000, table 1 no. 24 Ly 6863 b; Sicily label, NOT a known lagoon sample. Check Marine20 baseline at 50 cal BP. Offset scenarios are conditional.",
+    "knownAge": [1900,525,50],
+    "scenarios": {
+      "regional": [-88,50],
+      "baseline": [0,0],
+      "lowerStress": [-300,100],
+      "upperStress": [150,100]
+    },
+    "priors": "Uniform in calendar years before 1950 truncated at 50,000 cal BP. Shell offsets are stress tests, not fitted. IntCal20 only for plant-fibre sensitivity.",
+    "scenarioUnit": "14C yr; mean Delta R and its sigma"
+  },
+  "satellite": {
+    "credit": "Contains modified Copernicus Sentinel data (2024). Sentinel-2 L2A, Element 84 Earth Search / AWS. Accessed 2026-12-13.",
+    "license": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+    "crs": 32632,
+    "bounds": [800500,4190880,808500,4202140],
+    "native": "SCL 20 m categorical, TCI 10 m RGB. Native GeoTIFF windows via gdal_translate -projwin 800500 4202140 808500 4190880. Zero is nodata. Display PNGs resized with nearest neighbour; statistics never use PNGs.",
+    "pairs": [
+      ["clean.json","S2A_32SQH_20240125_0_L2A","jan.tif","cool.tif"],
+      ["clean.json","S2B_32SQH_20240130_0_L2A","jan30.tif","clear.tif"],
+      ["scene.json","S2A_32SQH_20240822_0_L2A","aug.tif","summer.tif"]
+    ]
+  },
+  "sebou": {
+    "references": "Desruelles et al. p.112 fig.8 original 1772 × 1057 image. Printed labels, tick centres and point centres read manually. Castanet et al. pp.122–126,134–135. Metre grid; station PS3 and PB1b have same printed pair.",
+    "epsg": 26191,
+    "xTicks": [60,210,359,508,657,807,956,1106,1255],
+    "yTicks": [144,293,442,592,741,890],
+    "columns": ["site","pixel x","pixel y","published easting","published northing"],
+    "stations": [
+      ["BAN",874,366,434453,445003],
+      ["THAM",337,790,398529,416721],
+      ["PS3",423,828,404269,414154],
+      ["PB1",643,585,404269,414154],
+      ["PB2",664,690,420467,423408],
+      ["PS1a",929,539,438150,433579],
+      ["SJH",1136,587,452053,430258],
+      ["OM",1169,524,454270,434478]
+    ],
+    "BANQS": [434071,444679],
+    "townPixel": [352,810],
+    "thaBCE": {
+      "figure": [352,54],
+      "prose": [353,55]
+    },
+    "banBCE": [
+      [1016,845],
+      [386,204]
+    ]
+  }
+}

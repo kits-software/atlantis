@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "attica",
+  "question": "Do western jars and Athenian knowledge identify the source of the lost passage?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"rim","originFamily":"deposit:AgoraG63","originKeys":["deposit:AgoraG63"],"kind":"research record","capability":"direct","locator":"https://www.ascsa.edu.gr/uploads/media/hesperia/2668481.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"169–171","completeness":"Named entries, dates or passages only."},"limitations":["Storage tin, not accession."]},
+    {"id":"shaft","originFamily":"deposit:AgoraG63","originKeys":["deposit:AgoraG63"],"kind":"research record","capability":"direct","locator":"https://agora.ascsa-net.gr/id/agora/deposit/g%206%3a3","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"G 6:3","completeness":"Named entries, dates or passages only."},"limitations":["Multiple fills."]},
+    {"id":"later","originFamily":"deposit:AgoraG63","originKeys":["deposit:AgoraG63"],"kind":"research record","capability":"direct","locator":"https://e-book.fwf.ac.at/api/object/o%3A1422/download","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"112 n.99","completeness":"Named entries, dates or passages only."},"limitations":["Reported expert opinion."]},
+    {"id":"well","originFamily":"deposit:AgoraN73","originKeys":["deposit:AgoraN73"],"kind":"research record","capability":"direct","locator":"https://agora.ascsa-net.gr/id/agora/deposit/n%207%3a3","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"N 7:3","completeness":"Named entries, dates or passages only."},"limitations":["Incomplete, selected finds."]},
+    {"id":"item","originFamily":"deposit:AgoraN73","originKeys":["deposit:AgoraN73"],"kind":"research record","capability":"direct","locator":"https://agora.ascsa-net.gr/id/agora/object/p%2021992","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"Box 28","completeness":"Named entries, dates or passages only."},"limitations":["Early interpretation revised."]},
+    {"id":"other","originFamily":"deposit:AgoraN73","originKeys":["deposit:AgoraN73"],"kind":"research record","capability":"direct","locator":"https://agora.ascsa-net.gr/id/agora/object/p%2021937","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"Boxes 29–41","completeness":"Named entries, dates or passages only."},"limitations":["Different jar."]},
+    {"id":"old","originFamily":"deposit:AgoraN73","originKeys":["deposit:AgoraN73"],"kind":"research record","capability":"direct","locator":"https://www.ascsa.edu.gr/uploads/media/hesperia/146985.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"93,109–110 and pl. 40","completeness":"Named entries, dates or passages only."},"limitations":["Comparative morphology."]},
+    {"id":"pit","originFamily":"deposit:AgoraH45","originKeys":["deposit:AgoraH45"],"kind":"research record","capability":"direct","locator":"https://agora.ascsa-net.gr/id/agora/object/p%2031689","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"P 31689","completeness":"Named entries, dates or passages only."},"limitations":["Conflicting period label."]},
+    {"id":"exc","originFamily":"deposit:AgoraH45","originKeys":["deposit:AgoraH45"],"kind":"research record","capability":"direct","locator":"https://www.ascsa.edu.gr/uploads/media/hesperia/147463.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"383–384","completeness":"Named entries, dates or passages only."},"limitations":["Date for pit contents."]},
+    {"id":"new","originFamily":"project:GREPURE","originKeys":["project:GREPURE"],"kind":"research record","capability":"direct","locator":"https://www.researchgate.net/publication/397436996_Phoenician-Punic_people_and_items_in_the_Ancient_Aegean_First_results_of_the_GREPURE_Project","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"Agora discussion, pp. 884–885","completeness":"Named entries, dates or passages only."},"limitations":["No Athena sample codes in passage."]},
+    {"id":"web","originFamily":"project:GREPURE","originKeys":["project:GREPURE"],"kind":"research record","capability":"direct","locator":"https://grepure.us.es/map/athens/","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fifth century BCE","collection":"Athens","completeness":"Named entries, dates or passages only."},"limitations":["Placeholder section."]},
+    {"id":"positive","originFamily":"project:GREPURE","originKeys":["project:GREPURE"],"kind":"research record","capability":"direct","locator":"https://grepure.us.es/map/corinth/","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth","temporal":"Fifth century BCE","collection":"Corinth","completeness":"Named entries, dates or passages only."},"limitations":["Known-positive missing from template."]},
+    {"id":"otherweb","originFamily":"project:GREPURE","originKeys":["project:GREPURE"],"kind":"research record","capability":"direct","locator":"https://grepure.us.es/es/mapa/kommos/","accessedAt":"2026-12-13","coverage":{"spatial":"Kommos","temporal":"Fifth century BCE","collection":"AK1–8","completeness":"Named entries, dates or passages only."},"limitations":["Different collection."]},
+    {"id":"study","originFamily":"campaign:CorinthPAB","originKeys":["campaign:CorinthPAB","analysis:Fantuzzi"],"kind":"research record","capability":"direct","locator":"https://diposit.ub.edu/server/api/core/bitstreams/657838d1-b495-4e6d-992c-8df6731d9b1e/content","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth","temporal":"Fifth century BCE","collection":"13–17, 26","completeness":"Named entries, dates or passages only."},"limitations":["Selected material, limited reference set."]},
+    {"id":"tables","originFamily":"campaign:CorinthPAB","originKeys":["campaign:CorinthPAB","analysis:Fantuzzi"],"kind":"research record","capability":"direct","locator":"https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth","temporal":"Fifth century BCE","collection":"Hoja1 rows 14–58","completeness":"Named entries, dates or passages only."},"limitations":["Collection metadata."]},
+    {"id":"measure","originFamily":"campaign:CorinthPAB","originKeys":["campaign:CorinthPAB","analysis:Fantuzzi"],"kind":"research record","capability":"direct","locator":"https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM2_ESM.xls","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth","temporal":"Fifth century BCE","collection":"PAB WDXRF 14–220","completeness":"Named entries, dates or passages only."},"limitations":["No Athens measurements."]},
+    {"id":"fish","originFamily":"campaign:CorinthPAB","originKeys":["campaign:CorinthPAB"],"kind":"research record","capability":"direct","locator":"https://www.ascsa.edu.gr/uploads/media/hesperia/147769.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth","temporal":"Fifth century BCE","collection":"113,117–118","completeness":"Named entries, dates or passages only."},"limitations":["Debris and hypothesis."]},
+    {"id":"th","originFamily":"author:Thucydides","originKeys":["author:Thucydides"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/52","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth","temporal":"Fifth century BCE","collection":"2.69, 83, 103","completeness":"Named entries, dates or passages only."},"limitations":["No cargo manifest."]},
+    {"id":"hdt","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml","accessedAt":"2026-12-13","coverage":{"spatial":"Western Mediterranean and Atlantic","temporal":"Fifth century BCE","collection":"4.42–43, 152, 196; 8.132; 9.96","completeness":"Named entries, dates or passages only."},"limitations":["Later literary transmission."]},
+    {"id":"mir","originFamily":"compilation:Mirabilia","originKeys":["compilation:Mirabilia"],"kind":"research record","capability":"direct","locator":"https://users.ntua.gr/dimour/greats/aristoteles/peri_thaumasion_akousmaton.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Western Mediterranean and Atlantic","temporal":"After Plato","collection":"844a","completeness":"Named entries, dates or passages only."},"limitations":["Later undated report."]},
+    {"id":"timaeus","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Agora, Athens","temporal":"Fourth century BCE","collection":"25c–d","completeness":"Named entries, dates or passages only."},"limitations":["Literary benchmark."]}
+  ],
+  "claims": [
+    {
+      "id": "shaft",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Lawall reports an early Punic rim in shaft G 6:3 upper fill in tin A42025.",
+      "scope": {"spatial":"Agora, Athens","temporal":"Fifth century BCE","population":"One fragment","source":["rim","shaft"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"169 fig.3","note":"Description and tin.","relation":"supports"},
+        {"sourceId":"shaft","locator":"G 6:3","note":"Upper and lower fills.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Upper fill date debated."
+      ],
+      "alternatives": [
+        "Residual broken jar."
+      ],
+      "whatWouldChange": "Original bag and tin inventory.",
+      "unsearched": [
+        "Specific depth."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the Spanish parallel separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "source",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The shaft rim was made in the Bay of Cádiz.",
+      "scope": {"spatial":"Agora, Athens","temporal":"Fifth century BCE","population":"Manufacturing origin","source":["rim","later"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"170","note":"Ambiguous form.","relation":"context"},
+        {"sourceId":"later","locator":"n.99","note":"Morocco and probable Cádiz readings.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No matched analysis."
+      ],
+      "alternatives": [
+        "Other western workshops."
+      ],
+      "whatWouldChange": "Specimen-linked thin section and element panel.",
+      "unsearched": [
+        "Spanish and Moroccan controls."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish shape and provenance."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Manufacturing origin",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "number",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "Grace no. 107 is P 21992.",
+      "scope": {"spatial":"Agora, Athens","temporal":"Fifth century BCE","population":"Same well","source":["rim","other","old","item"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"169 n.23","note":"Miscitation.","relation":"context"},
+        {"sourceId":"other","locator":"P 21937","note":"107, pl. 34.","relation":"contradicts"},
+        {"sourceId":"old","locator":"93,109","note":"Different jars.","relation":"contradicts"},
+        {"sourceId":"item","locator":"P 21992","note":"170, pl. 40.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "Same excavation."
+      ],
+      "alternatives": [
+        "Transposition of digits."
+      ],
+      "whatWouldChange": "Revised accession record.",
+      "unsearched": [
+        "Original editorial correction."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare box, height and count."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "selection",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Only rims, handles and feet of coarse wares were kept according to the well record.",
+      "scope": {"spatial":"Agora, Athens","temporal":"Fifth century BCE","population":"N 7:3","source":["well"]},
+      "evidence": [
+        {"sourceId":"well","locator":"Notes","note":"Retention rule.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Other fabrics were treated differently."
+      ],
+      "alternatives": [
+        "Attached walls retained with handles."
+      ],
+      "whatWouldChange": "Complete retained lot register.",
+      "unsearched": [
+        "Selection details for other fills."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare black glaze retention."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "period",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "H 4:5 is a Classical deposit beneath a Roman structure, notwithstanding a Roman object field.",
+      "scope": {"spatial":"Agora, Athens","temporal":"Fifth century BCE","population":"Pit and handle","source":["pit","exc"]},
+      "evidence": [
+        {"sourceId":"pit","locator":"P 31689","note":"Handle and conflicting period.","relation":"supports"},
+        {"sourceId":"exc","locator":"383–384 n.52","note":"Dated contents beneath later stoa.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Joins in nearby mixed fill."
+      ],
+      "alternatives": [
+        "Individual intrusion or residuality."
+      ],
+      "whatWouldChange": "Field sheet excluding this fragment.",
+      "unsearched": [
+        "Direct lot and joining history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use pit chronology only."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Pit and handle",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "athens",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "Western Punic transport pottery was present in Classical Athens.",
+      "scope": {"spatial":"Agora, Athens","temporal":"Fifth century BCE","population":"Three deposition contexts","source":["rim","pit","new"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"169–170","note":"Diagnostic profile.","relation":"supports"},
+        {"sourceId":"pit","locator":"P 31689","note":"Punic attribution.","relation":"context"},
+        {"sourceId":"new","locator":"Agora","note":"Gadir and Malaka in site report.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Specific workshops disputed."
+      ],
+      "alternatives": [
+        "Other western sources or mixed consignments."
+      ],
+      "whatWouldChange": "Re-evaluated stratigraphy or petrography.",
+      "unsearched": [
+        "Exact accession-to-assay correspondence."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import Corinth data."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Three deposition contexts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The reviewed GREPURE Athens place entry did not supply an Agora sample-to-assay key.",
+      "scope": {"spatial":"Agora, Athens","temporal":"Fifth century BCE","population":"Frozen place page","source":["web","positive","otherweb"]},
+      "evidence": [
+        {"sourceId":"web","locator":"Athens","note":"Placeholder text.","relation":"fails-to-find"},
+        {"sourceId":"positive","locator":"Corinth","note":"Documented assemblage also lacks key here.","relation":"context"},
+        {"sourceId":"otherweb","locator":"Kommos","note":"Item numbers visible elsewhere.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The project reports the finds in print."
+      ],
+      "alternatives": [
+        "Partial publication or distinct interface."
+      ],
+      "whatWouldChange": "Named item links on a revised page.",
+      "unsearched": [
+        "Unpublished study records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use known-positive Corinth to test visibility."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A listed sample key if the place page exposed specimen-level results.",
+        "expectationBasis": "Kommos exposes numbered objects, but Corinth is a failed positive control.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Website placeholders",
+          "Publication lag",
+          "Different object scope"
+        ],
+        "attempts": [
+          {
+            "sourceId": "web",
+            "date": "2026-12-13",
+            "operation": "Inspect linked place data and compare positive controls",
+            "coverage": "One site page and contrast cases.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Public display only."
+          }
+        ],
+        "contrast": {
+          "target": "Athenian samples measured",
+          "rival": "Athenian samples unmeasured",
+          "ifTarget": "Portal may remain unpopulated.",
+          "ifRival": "Same outcome.",
+          "opportunity": "Known-positive Corinth missing too.",
+          "basis": "No reliable difference.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "panel",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The two supplements document 178 Corinth samples of which 158 have chemical rows.",
+      "scope": {"spatial":"Corinth","temporal":"Fifth century BCE","population":"Corinth jar samples","source":["tables","measure"]},
+      "evidence": [
+        {"sourceId":"tables","locator":"15–19","note":"24 older and 154 new.","relation":"supports"},
+        {"sourceId":"measure","locator":"16–173","note":"7 older, 151 new.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Larger estimated vessel population."
+      ],
+      "alternatives": [
+        "Different analytical coverage."
+      ],
+      "whatWouldChange": "Updated item list.",
+      "unsearched": [
+        "Unpublished measurements."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude kiln and clay controls."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "similar",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Corinth samples 18/43 and 18/44 are nearer Cádiz in the two-region comparison under all tested omissions.",
+      "scope": {"spatial":"Corinth","temporal":"Fifth century BCE","population":"Published first phase","source":["measure","tables","study"]},
+      "evidence": [
+        {"sourceId":"measure","locator":"56–57","note":"Element rows.","relation":"supports"},
+        {"sourceId":"tables","locator":"20–32","note":"Reference groups.","relation":"supports"},
+        {"sourceId":"study","locator":"16","note":"Published groups.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Not a world-wide reference panel."
+      ],
+      "alternatives": [
+        "Third origin absent from comparison."
+      ],
+      "whatWouldChange": "Expanded matched references.",
+      "unsearched": [
+        "Other production areas."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check omissions by site and element."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "false",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "A nearest Cádiz result rules out sources outside the Spanish reference panel.",
+      "scope": {"spatial":"Corinth","temporal":"Fifth century BCE","population":"Held-out provenance control","source":["study","measure"]},
+      "evidence": [
+        {"sourceId":"study","locator":"13–16","note":"Western Sicily for FG6.","relation":"contradicts"},
+        {"sourceId":"measure","locator":"166","note":"18/157 near tie.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "The published attribution is regional."
+      ],
+      "alternatives": [
+        "Forced binary choice."
+      ],
+      "whatWouldChange": "Validated expanded reference panel.",
+      "unsearched": [
+        "Matched Sicilian kiln precision."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check the near tie under omissions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "cargo",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The adhering fish can be assigned specifically to PAB 18/43 or 18/44.",
+      "scope": {"spatial":"Corinth","temporal":"Fifth century BCE","population":"Associated material","source":["fish","study"]},
+      "evidence": [
+        {"sourceId":"fish","locator":"117–118","note":"Mixed debris and adhesion.","relation":"context"},
+        {"sourceId":"study","locator":"16","note":"Early ceramic assignments.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Room 4 is later."
+      ],
+      "alternatives": [
+        "Different amphora and cargo."
+      ],
+      "whatWouldChange": "Linked fish and ceramic subsamples.",
+      "unsearched": [
+        "Primary bag index."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate mixed debris and wall adhesion."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Associated material",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "war",
+      "type": "causal",
+      "causal": {"cause":"Athenian interception of traffic through the Corinthian Gulf","effect":"Business ceases at the Punic Amphora Building","temporalOrderEvidence":{"state":"unknown","reason":"Occupation end is too broad to place it after patrol began."},"mechanismEvidence":{"state":"unknown","reason":"Thucydides names a patrol, not interception of this merchant or cargo."},"sameEventEvidence":{"state":"unknown","reason":"No paired merchant ship and destruction record."},"testableConsequence":"An abrupt cutoff in comparable western imports during patrol across independently dated merchant deposits, with contrasting eastbound or unaffected channels.","consequenceEvidence":{"state":"unknown","reason":"Continued traffic elsewhere would weaken total exclusion, not prove this individual business survived. Later contexts may also contain residual pottery."},"alternatives":["Loss of the building for unrelated reasons","Disruption elsewhere on the trade route","Rerouting or wartime market change"]},
+      "state": "unknown",
+      "proposition": "Athenian patrols ended the business.",
+      "scope": {"spatial":"Corinth","temporal":"Fifth century BCE","population":"Occupation end","source":["fish","th"]},
+      "evidence": [
+        {"sourceId":"fish","locator":"118","note":"Excavator proposal.","relation":"context"},
+        {"sourceId":"th","locator":"2.69 and 2.103","note":"Bounded episode.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A broad abandonment date and no individual ship record."
+      ],
+      "alternatives": [
+        "Commercial shift, unrelated abandonment or general warfare."
+      ],
+      "whatWouldChange": "Independent year and disrupted shipment record.",
+      "unsearched": [
+        "Other merchants."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate orders from effective denial."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Occupation end",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "route",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Herodotus reports both a failed onward voyage and successful western returns.",
+      "scope": {"spatial":"Western Mediterranean and Atlantic","temporal":"Fifth century BCE","population":"Voyage texts","source":["hdt"]},
+      "evidence": [
+        {"sourceId":"hdt","locator":"4.42–43, 4.152","note":"Different itineraries.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Xerxes disbelieves the excuse."
+      ],
+      "alternatives": [
+        "Fear or unknown impediment."
+      ],
+      "whatWouldChange": "Revised textual reading.",
+      "unsearched": [
+        "Independent voyage log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use 8.132 and 9.96 as a fear control."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "flats",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The stranded subjects in Mirabilia 136 are the cargo ships.",
+      "scope": {"spatial":"Western Mediterranean and Atlantic","temporal":"After Plato","population":"Tidal passage","source":["mir"]},
+      "evidence": [
+        {"sourceId":"mir","locator":"844a","note":"Fish are processed and carried away.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "A nautical verb invites misreading."
+      ],
+      "alternatives": [
+        "Fish run aground."
+      ],
+      "whatWouldChange": "Contrary text or syntax.",
+      "unsearched": [
+        "Source behind compilation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check antecedents and next action."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The western vessels independently identify the source of the obstruction described by Plato.",
+      "scope": {"spatial":"Western Mediterranean and Atlantic","temporal":"Fifth century BCE","population":"Historical transmission","source":["rim","study","hdt","timaeus"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"169","note":"Trade.","relation":"context"},
+        {"sourceId":"study","locator":"16","note":"Source groups.","relation":"context"},
+        {"sourceId":"hdt","locator":"4.43","note":"Turnback.","relation":"context"},
+        {"sourceId":"timaeus","locator":"25c–d","note":"Target.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No matched event, polity or personal report."
+      ],
+      "alternatives": [
+        "Indirect trade and ordinary navigational stories."
+      ],
+      "whatWouldChange": "Dated loss and independent early narrative tied to it.",
+      "unsearched": [
+        "Single correlated event."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare physically and politically limited routes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Historical transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Athens specimen-to-fabric key",
+    "Direct merchant route",
+    "Precise event and attribution"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Merchants, moorings and a missing message</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="emp">
+      <name>Empúries · museum area</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=42.134956%2C3.119886">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Northern Neapolis context; not the find room.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>3.11988600,42.13495600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="pech">
+      <name>Pech Maho</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=43.045639%2C2.956447">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Site reference only; not a river mooring.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>2.95644700,43.04563900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="sig">
+      <name>Sigean · museum</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=43.028854%2C2.979537">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern town associated with the northern name proposal.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>2.97953700,43.02885400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="grau">
+      <name>Grau Vell · tower</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.635332%2C-0.239671">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Coastal reference for the southern proposal; not the excavated sheet.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-0.23967100,39.63533200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="sag">
+      <name>Sagunt · museum</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.678484%2C-0.277884">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Collection reference only; custody unresolved.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-0.27788400,39.67848400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="san">
+      <name>San Fernando · Castillo de San Romualdo</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.468414%2C-6.191521">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Town landmark for the Cádiz Bay pottery comparison, not a workshop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.19152100,36.46841400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ugarit">
+      <name>Ugarit</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=35.602310%2C35.785126">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: General site of the earlier independent control.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>35.78512600,35.60231000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="tyre">
+      <name>Tyre</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=33.269167%2C35.195833">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public World Heritage reference, not the anchorage.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>35.19583300,33.26916700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="acre">
+      <name>Acre</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=32.916667%2C35.066667">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Minute-resolution town reference; ancient destination reading.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>35.06666700,32.91666700,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,222 @@
+{
+  "inputSha256": "d2af2d0d665aa9f4c1aad557e6427c9b078f1de828580db02ccf8308efd3c6ab",
+  "placesSha256": "332b479f52ebaba3cc27d71a3bf48104c9f63427f4cb2aff2c58b06a7aa73e21",
+  "waterways": {
+    "profiles": {
+      "west": {"waterPlusAccumulationCm": [110.0, 125.0, 230.0, 191.0, 206.0, 205.0, 159.0, 158.0, 244.0], "printedMinusArithmetic": 0, "matchingColumns0": [3], "printedInputPresent": true, "netDepthByRiseCm": [141.0, 126.0, 116.0]},
+      "east": {"waterPlusAccumulationCm": [138.0, 152.0, 151.0, 168.0, 167.0, 145.0, 161.0, 158.0, 171.0], "printedMinusArithmetic": 40, "matchingColumns0": [3], "printedInputPresent": false, "netDepthByRiseCm": [118.0, 103.0, 93.0]}
+    },
+    "printedRateMmYr": 0.32,
+    "alternativeRateMmYr": 0.192,
+    "capDepthCm": [28, 23],
+    "trenchDepthCm": [96, 81, 71],
+    "roadHeightRelativeToHypotheticalWaterCm": {"50": [35, 20, 0, -10], "65": [50, 35, 15, 5], "75": [60, 45, 25, 15]},
+    "surveyDatumMatched": false,
+    "navigableRouteIdentified": false
+  },
+  "draw": {
+    "id": "D003",
+    "seed": "eb30c3f5e8f73ee7",
+    "index": 7,
+    "selected": "Morocco: Thamusida and the Sebou",
+    "poolSha256": "30c68275079ecd6c96da08ef01d8fe452fa81205210574c54c130264888022d5",
+    "status": "drawn",
+    "method": "Save pool before a single openssl rand -hex 8 draw. Use the unsigned big-endian value modulo 8, zero based, record seed, SHA-256 and result; never redraw a miss."
+  },
+  "sources": {
+    "pdf": {
+      "sop": ["1715", "7-8 alla sommità", "150 m"],
+      "section": ["353-55 a.C", "386-204 a.C", "404 269"],
+      "channel": ["128 cm", "118 cm", "191 cm", "14C-Datierung"],
+      "temple": ["create a dry dock", "0.8m", "1.5m"],
+      "after": ["30% of collected sherds", "Period IVB-C"],
+      "siani": ["Ly 6863", "Sicily 1900 525 50"],
+      "whit": ["fifteen hundred metres"]
+    },
+    "greek": {
+      "phil": {"anchors": ["Μοτύη", "Φίλιστος δὲ φρούριον", "παραθαλάττιον", "Μοτύλαι", "περὶ τὴν Μοτύην"], "startTokens0": [8819, 8834, 8840, 8879, 8882], "textSha256": "d2f23b2e47fbf5c21fd19173ca60db2ae4cfdbb6054f928aca3d4ee0b6f63599"},
+      "polg": {"anchors": ["τὸ στόμα τοῦ λιμένος", "ὁμαλὸς καὶ πηλώδης", "εὖρος εἴκοσι στάδια"], "startTokens0": [911, 950, 953], "textSha256": "f9219d5fdd726cd61187fb654c875172560c424e7937a6ce8a80c73e0a5c0394"}
+    }
+  },
+  "rates": {
+    "1": {"lab": "OZE739", "nominalCm": 19.95, "withinSample": true, "midpointCmPerCentury": 5.8571, "midpointCm": 20.5, "retainedInClustering": false},
+    "2": {
+      "lab": "OZE614",
+      "nominalCm": 73.875,
+      "withinSample": false,
+      "midpointCmPerCentury": 0.7783,
+      "midpointCm": 46.0,
+      "retainedInClustering": true,
+      "boundaries": [
+        {"cm": 49, "fromRate": 3920.0, "fromMidpoint": 6295.4, "fromSampleLimits": [5910.0, 6734.7]}
+      ]
+    },
+    "3": {"lab": "OZE613", "nominalCm": 55.26, "withinSample": true, "midpointCmPerCentury": 1.7915, "midpointCm": 55.0, "retainedInClustering": true},
+    "7": {"lab": "OZE612", "nominalCm": 70.5, "withinSample": true, "midpointCmPerCentury": 2.4823, "midpointCm": 70.0, "retainedInClustering": false},
+    "8": {
+      "lab": "OZE611",
+      "nominalCm": 14.508,
+      "withinSample": true,
+      "midpointCmPerCentury": 1.1694,
+      "midpointCm": 14.5,
+      "retainedInClustering": false,
+      "boundaries": [
+        {"cm": 18, "fromRate": 1538.5, "fromMidpoint": 1539.3, "fromSampleLimits": [1240.0, 2029.1]},
+        {"cm": 21, "fromRate": 1794.9, "fromMidpoint": 1795.9, "fromSampleLimits": [1446.7, 2367.3]}
+      ]
+    },
+    "10": {"lab": "OZE610", "nominalCm": 43.878, "withinSample": true, "midpointCmPerCentury": 6.0563, "midpointCm": 43.0, "retainedInClustering": true, "proseImpliedCm": 42.951},
+    "12": {
+      "lab": "OZE609",
+      "nominalCm": 19.968,
+      "withinSample": true,
+      "midpointCmPerCentury": 1.1218,
+      "midpointCm": 17.5,
+      "retainedInClustering": false,
+      "boundaries": [
+        {"cm": 23, "fromRate": 1796.9, "fromMidpoint": 2050.3, "fromSampleLimits": [1708.6, 2562.9]},
+        {"cm": 32, "fromRate": 2500.0, "fromMidpoint": 2852.6, "fromSampleLimits": [2377.1, 3565.7]}
+      ]
+    },
+    "13": {"lab": "OZE608", "nominalCm": 56.1, "withinSample": true, "midpointCmPerCentury": 2.9947, "midpointCm": 56.0, "retainedInClustering": true}
+  },
+  "offsetCheck": {"baseline": 613.03, "curveSD": 64.0, "difference": -88.03, "quadratureIfIndependent": 81.22},
+  "conditionalAges": {
+    "OZE739": {"plantOnly": {"qCalBP": [316.5, 394.3, 488.3], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0}},
+    "OZE614": {
+      "regional": {"qCalBP": [6013.8, 6223.4, 6407.7], "older397": 1.0, "betweenCutoffs": 0.0, "older347": 1.0},
+      "baseline": {"qCalBP": [5957.2, 6130.8, 6277.4], "older397": 1.0, "betweenCutoffs": 0.0, "older347": 1.0},
+      "lowerStress": {"qCalBP": [6199.3, 6449.5, 6723.0], "older397": 1.0, "betweenCutoffs": 0.0, "older347": 1.0},
+      "upperStress": {"qCalBP": [5688.2, 5971.7, 6235.4], "older397": 1.0, "betweenCutoffs": 0.0, "older347": 1.0},
+      "regionalWide": {"qCalBP": [5976.9, 6221.4, 6453.3], "older397": 1.0, "betweenCutoffs": 0.0, "older347": 1.0}
+    },
+    "OZE613": {
+      "regional": {"qCalBP": [2600.9, 2798.5, 3002.8], "older397": 0.9999854, "betweenCutoffs": 1.41e-05, "older347": 0.9999995},
+      "baseline": {"qCalBP": [2509.7, 2697.4, 2841.9], "older397": 0.9999394, "betweenCutoffs": 5.93e-05, "older347": 0.9999987},
+      "lowerStress": {"qCalBP": [2772.5, 3049.5, 3337.4], "older397": 0.9999989, "betweenCutoffs": 1e-06, "older347": 0.9999999},
+      "upperStress": {"qCalBP": [2207.8, 2511.3, 2770.5], "older397": 0.8717769, "betweenCutoffs": 0.0599628, "older347": 0.9317397},
+      "regionalWide": {"qCalBP": [2530.4, 2800.6, 3060.4], "older397": 0.9996504, "betweenCutoffs": 0.0003051, "older347": 0.9999555}
+    },
+    "OZE612": {
+      "regional": {"qCalBP": [2306.0, 2501.6, 2697.9], "older397": 0.9324193, "betweenCutoffs": 0.0476119, "older347": 0.9800313},
+      "baseline": {"qCalBP": [2207.4, 2389.4, 2600.5], "older397": 0.7015053, "betweenCutoffs": 0.1784966, "older347": 0.8800019},
+      "lowerStress": {"qCalBP": [2436.5, 2752.8, 3049.6], "older397": 0.9963155, "betweenCutoffs": 0.0027392, "older347": 0.9990547},
+      "upperStress": {"qCalBP": [1895.7, 2193.4, 2516.4], "older397": 0.1465201, "betweenCutoffs": 0.0924483, "older347": 0.2389684},
+      "regionalWide": {"qCalBP": [2235.3, 2500.1, 2726.4], "older397": 0.8848152, "betweenCutoffs": 0.0617646, "older347": 0.9465798}
+    },
+    "OZE611": {
+      "regional": {"qCalBP": [556.8, 720.7, 899.3], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0, "to397cmPerCentury": [0.215, 0.4], "upperCmPerCentury": 1.885},
+      "baseline": {"qCalBP": [514.0, 636.5, 779.9], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "lowerStress": {"qCalBP": [686.6, 928.1, 1194.5], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "upperStress": {"qCalBP": [291.7, 518.8, 727.9], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "regionalWide": {"qCalBP": [534.7, 723.9, 934.7], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0}
+    },
+    "OZE610": {
+      "regional": {"qCalBP": [59.3, 256.8, 434.0], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "baseline": {"qCalBP": [16.1, 165.6, 307.5], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "lowerStress": {"qCalBP": [210.8, 447.3, 643.3], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "upperStress": {"qCalBP": [4.5, 96.9, 291.8], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "regionalWide": {"qCalBP": [34.9, 255.0, 457.4], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0}
+    },
+    "OZE609": {
+      "regional": {"qCalBP": [857.8, 1040.6, 1226.7], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0, "to397cmPerCentury": [0.421, 1.11], "upperCmPerCentury": 1.607},
+      "baseline": {"qCalBP": [791.3, 947.9, 1105.1], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "lowerStress": {"qCalBP": [996.2, 1253.2, 1508.6], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "upperStress": {"qCalBP": [579.0, 800.1, 1049.2], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "regionalWide": {"qCalBP": [811.4, 1040.8, 1253.4], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0}
+    },
+    "OZE608": {
+      "regional": {"qCalBP": [1184.6, 1355.5, 1533.2], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "baseline": {"qCalBP": [1117.9, 1264.7, 1396.5], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "lowerStress": {"qCalBP": [1330.4, 1586.1, 1870.6], "older397": 1e-07, "betweenCutoffs": 1.1e-06, "older347": 1.2e-06},
+      "upperStress": {"qCalBP": [858.7, 1111.5, 1342.3], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0},
+      "regionalWide": {"qCalBP": [1139.5, 1358.3, 1587.8], "older397": 0.0, "betweenCutoffs": 0.0, "older347": 0.0}
+    }
+  },
+  "maxAnnualGridDrift": 6.4e-06,
+  "satellite": {
+    "S2A_32SQH_20240125_0_L2A": {
+      "when": "2024-01-25T10:10:04.534000Z",
+      "cloudPercentTile": 1.483565,
+      "waterCentres": 6,
+      "islandControl": [237, 254, 8, 0],
+      "columns": "zero-based col,row,SCL,water cells in 5x5",
+      "cores": {
+        "ST0": [168, 60, 6, 21],
+        "ST1": [175, 124, 6, 25],
+        "ST2": [192, 166, 8, 13],
+        "ST3": [133, 146, 8, 2],
+        "ST6": [260, 352, 6, 24],
+        "ST7": [215, 118, 3, 10],
+        "ST8": [289, 195, 6, 25],
+        "ST9": [260, 322, 9, 0],
+        "ST10": [162, 371, 6, 24],
+        "ST11": [155, 251, 9, 3],
+        "ST12": [209, 208, 8, 0],
+        "ST13": [253, 263, 6, 16]
+      }
+    },
+    "S2B_32SQH_20240130_0_L2A": {
+      "when": "2024-01-30T10:10:08.069000Z",
+      "cloudPercentTile": 4.643365,
+      "waterCentres": 12,
+      "islandControl": [237, 254, 5, 0],
+      "columns": "zero-based col,row,SCL,water cells in 5x5",
+      "cores": {
+        "ST0": [168, 60, 6, 25],
+        "ST1": [175, 124, 6, 25],
+        "ST2": [192, 166, 6, 25],
+        "ST3": [133, 146, 6, 25],
+        "ST6": [260, 352, 6, 21],
+        "ST7": [215, 118, 6, 17],
+        "ST8": [289, 195, 6, 25],
+        "ST9": [260, 322, 6, 25],
+        "ST10": [162, 371, 6, 25],
+        "ST11": [155, 251, 6, 25],
+        "ST12": [209, 208, 6, 18],
+        "ST13": [253, 263, 6, 25]
+      }
+    },
+    "S2A_32SQH_20240822_0_L2A": {
+      "when": "2024-08-22T10:10:07.868000Z",
+      "cloudPercentTile": 0.104296,
+      "waterCentres": 12,
+      "islandControl": [237, 254, 5, 0],
+      "columns": "zero-based col,row,SCL,water cells in 5x5",
+      "cores": {
+        "ST0": [168, 60, 6, 25],
+        "ST1": [175, 124, 6, 25],
+        "ST2": [192, 166, 6, 25],
+        "ST3": [133, 146, 6, 25],
+        "ST6": [260, 352, 6, 17],
+        "ST7": [215, 118, 6, 16],
+        "ST8": [289, 195, 6, 25],
+        "ST9": [260, 322, 6, 25],
+        "ST10": [162, 371, 6, 25],
+        "ST11": [155, 251, 6, 25],
+        "ST12": [209, 208, 6, 21],
+        "ST13": [253, 263, 6, 25]
+      }
+    }
+  },
+  "mapCheck": {
+    "readings": {
+      "BAN": {"gridReadM": [434492, 445117], "publishedM": [434453, 445003], "differenceM": 120},
+      "THAM": {"gridReadM": [398537, 416709], "publishedM": [398529, 416721], "differenceM": 14},
+      "PS3": {"gridReadM": [404295, 414163], "publishedM": [404269, 414154], "differenceM": 28},
+      "PB1": {"gridReadM": [419025, 430444], "publishedM": [404269, 414154], "differenceM": 21980},
+      "PB2": {"gridReadM": [420431, 423409], "publishedM": [420467, 423408], "differenceM": 36},
+      "PS1a": {"gridReadM": [438175, 433526], "publishedM": [438150, 433579], "differenceM": 59},
+      "SJH": {"gridReadM": [452035, 430310], "publishedM": [452053, 430258], "differenceM": 55},
+      "OM": {"gridReadM": [454245, 434531], "publishedM": [454270, 434478], "differenceM": 59}
+    },
+    "metresPerPixel": [66.9568, -66.9984],
+    "PS3MinusTownMetres": [4754, -1206],
+    "BANtoSouthernCoreM": 501,
+    "fitScope": "Grid tick fit; map agreement is not a GPS survey."
+  },
+  "eventIdentified": false,
+  "datedHarbourLoss": "unknown",
+  "independentTransmission": "not-established",
+  "identity": "not-supported"
+}

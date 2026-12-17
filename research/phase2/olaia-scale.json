@@ -1,0 +1,50 @@
+{
+  "question": "Does the SO-03 to SO-02 spacing agree between plan and section within every graphical tolerance?",
+  "artifact": "olaia-profile.json",
+  "sha256": "b2b7d55093655aca8f0268b9e23c644b56203fbfe148a942d24fb6f3fcbe7af6",
+  "target": "03-02",
+  "alternatives": [
+    "06-04",
+    "06-edge",
+    "01-02",
+    "03-02",
+    "01-03"
+  ],
+  "runs": [
+    {
+      "id": "px-4",
+      "basis": "Allow 4 pixels radial displacement at each end of both baselines and scale bars.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "compatible",
+        "4"
+      ]
+    },
+    {
+      "id": "px-8",
+      "basis": "Allow 8 pixels radial displacement at each end of both baselines and scale bars.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "compatible",
+        "8"
+      ]
+    },
+    {
+      "id": "px-16",
+      "basis": "Allow 16 pixels radial displacement at each end of both baselines and scale bars.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "compatible",
+        "16"
+      ]
+    }
+  ],
+  "declared": "model-sensitive",
+  "limitations": "Exploratory drawing checks on one survey. Alternatives are comparison spans, not hypotheses about the site. No bound on drafting or station error."
+}

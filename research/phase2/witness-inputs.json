@@ -1,0 +1,112 @@
+{
+  "asOf": "2026-12-12",
+  "scope": {
+    "question": "Before Plato, is an actual western catastrophe in southern Iberia or Gades, with a specific destruction, named polity and aftermath, independently attested? Test the strongest potential inherited physical explanation for Plato’s impassable mud and distinguish western shoals from a remembered disaster.",
+    "scope": "Public published texts, existing western source-complex and named Huelva objects, no authenticated sources or contact. Exploratory, not a change to the frozen Greek corpus. Stop when attribution chains, topographic scope, dates and counterexamples are resolved or specific missing witnesses remain."
+  },
+  "sourceAccess": "Public research only. No collection contacted. Metadata, text anchors and figure labels only; no source plate redistribution assumed. See witness-ledger.json for URLs, scope and record lineage.",
+  "files": {
+    "aaa-sumario-2003.pdf": "fd5ab83f375939519f6221470615c8d8cf6c458cf4c2d528f1c37b929f66d9ef",
+    "cig13518.pdf": "ea5699f7bea93d1b999cea48049d192dc2be1e7fbbcbe45454b5b521b93953f2",
+    "gonz.pdf": "312d67412ffd0ecfeb77b5fd469d9cb6411965a9edba92f53d1124efc123b801",
+    "palacios-9-2005.pdf": "8cf186f186fd8835d8a6c4b07b716af6522b226c253dc879bad5c9a42cf641bd",
+    "toscano-2016-b.pdf": "6a4d5a829f12dc7d11885195e66e2935a64dae025b1da6780ccdee03954c164b",
+    "uhu.pdf": "4f09e6d91f0d21839408c9ea953b4f3cb9070edf0a21e25252926f6307dd3660"
+  },
+  "palacio": {
+    "field": "P/04/II/121/2003",
+    "inventory": "A/DJ 8108/1",
+    "publicLink": "CIG 13518 caption, 2025, citing González de Canales & Llompart 2023 p.509 pl.155 no.579",
+    "cigYearsBCE": [
+      600,
+      550
+    ],
+    "alternativeManufactureBCE": [
+      670,
+      610
+    ],
+    "readingLetters": "ΡΑΚΛΕΟΣΗΜΙ",
+    "proposedInitial": "Η",
+    "reportedPhase": "abandonment of large building",
+    "fieldMatrix": null,
+    "marineAssociation": null,
+    "negativeControl": {
+      "parcel": 9,
+      "year": 2005,
+      "unit": 121,
+      "associatedWall": 122
+    }
+  },
+  "plato": {
+    "commit": "790c84289edbdbe289dd7b752bfea29f0af4299d",
+    "source": "https://github.com/PerseusDL/canonical-greekLit",
+    "checks": {
+      "004": {
+        "109b": [
+          "Ἡρακλείων",
+          "Φάσιδος",
+          "βατράχους"
+        ],
+        "110a": [
+          "ἄμμος",
+          "πηλὸς"
+        ]
+      },
+      "008": {
+        "269a": [
+          "δύσεώς",
+          "ἀνατολῆς",
+          "ἡλίου"
+        ],
+        "270d": [
+          "γένος",
+          "περιλείπεται"
+        ]
+      },
+      "034": {
+        "677a": [
+          "κατακλυσμοῖς"
+        ],
+        "677b": [
+          "ὄρειοί",
+          "κορυφαῖς"
+        ],
+        "677c": [
+          "πεδίοις",
+          "πόλεις",
+          "θαλάττῃ",
+          "διαφθείρεσθαι"
+        ],
+        "680a": [
+          "γράμματα"
+        ]
+      }
+    }
+  },
+  "review": {
+    "allFour": [
+      "Herodotus 7.198.1–2: Malian Gulf, tides, untraversable mountains, Heracles and Dyras, not a western island."
+    ],
+    "western": [
+      "Pindar Nemean 3.21–24: frontier and investigation of shoal currents.",
+      "Herodotus 2.102.2–4: eastern shoals; victory inscriptions on pillars.",
+      "Herodotus 7.176.3: pass, marsh and altar at Thermopylae.",
+      "Herodotus 7.198.1–2: same lexical coincidence as all-four."
+    ],
+    "aftereffect": [
+      "Herodotus 2.11.2: daily tide in Arabian gulf.",
+      "Herodotus 7.198.1: tide and mountains in Malis.",
+      "Thucydides 2.83.5–84.3: naval manoeuvre then a command ship sunk.",
+      "Thucydides 3.53.3–54.5: Plataean speech, shortness and earthquake in earlier Spartan context."
+    ],
+    "seaVanishIsland": [
+      "Herodotus 4.8.2–3: Erytheia then mares in Scythia.",
+      "Herodotus 7.6.3: allegedly interpolated prophecy, islands off Lemnos."
+    ],
+    "additionalShortMatches": [
+      "Euripides Iphigenia among the Taurians 764: message at risk in the sea.",
+      "Thucydides 8.38.1–2: departure of Therimenes, not a lost island."
+    ],
+    "notScored": "Remaining lexical pairs and longer sea/vanish matches are retained, not scored. Outside material, variant and lost wording, full independent philological review and blind controls remain open."
+  }
+}

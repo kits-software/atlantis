@@ -1,0 +1,279 @@
+{
+  "question": "Does Herné minimize the absolute kilometre gap among three published alternatives across the selected distance readings?",
+  "artifact": "kerne-routes.json",
+  "sha256": "82444d0ee62e364b6e89339c24573d679f9ebb4838349d9b893f3b4bd2ee62ab",
+  "target": "herne",
+  "alternatives": [
+    "herne",
+    "mogador",
+    "arguin"
+  ],
+  "runs": [
+    {"id":"direct-europa-ratio","basis":"Pseudo-Skylax outside/inside time ratio applied to measured Carthage leg","tested":["tested"],"compatible":["nearestDistanceOnly","direct-europa","SkylaxRatio","nearest"]},
+    {"id":"direct-spartel-ratio","basis":"Pseudo-Skylax outside/inside time ratio applied to measured Carthage leg","tested":["tested"],"compatible":["nearestDistanceOnly","direct-spartel","SkylaxRatio","nearest"]},
+    {"id":"shore-europa-ratio","basis":"Pseudo-Skylax outside/inside time ratio applied to measured Carthage leg","tested":["tested"],"compatible":["nearestDistanceOnly","shore-europa","SkylaxRatio","nearest"]},
+    {"id":"shore-spartel-ratio","basis":"Pseudo-Skylax outside/inside time ratio applied to measured Carthage leg","tested":["tested"],"compatible":["nearestDistanceOnly","shore-spartel","SkylaxRatio","nearest"]},
+    {
+      "id": "direct-europa-equal",
+      "basis": "Hanno approximate equality treated as distance",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-europa",
+        "equal",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-europa-Skylax1",
+      "basis": "12 days, 500 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-europa",
+        "Skylax1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-europa-Skylax2",
+      "basis": "12 days, 500 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-europa",
+        "Skylax2",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-europa-Herodotus1",
+      "basis": "12 long days, 700 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-europa",
+        "Herodotus1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-europa-Herodotus2",
+      "basis": "12 long days, 700 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-europa",
+        "Herodotus2",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-spartel-equal",
+      "basis": "Hanno approximate equality treated as distance",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-spartel",
+        "equal",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-spartel-Skylax1",
+      "basis": "12 days, 500 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-spartel",
+        "Skylax1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-spartel-Skylax2",
+      "basis": "12 days, 500 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-spartel",
+        "Skylax2",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-spartel-Herodotus1",
+      "basis": "12 long days, 700 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-spartel",
+        "Herodotus1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "direct-spartel-Herodotus2",
+      "basis": "12 long days, 700 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "direct-spartel",
+        "Herodotus2",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-europa-equal",
+      "basis": "Hanno approximate equality treated as distance",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-europa",
+        "equal",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-europa-Skylax1",
+      "basis": "12 days, 500 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-europa",
+        "Skylax1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-europa-Skylax2",
+      "basis": "12 days, 500 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-europa",
+        "Skylax2",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-europa-Herodotus1",
+      "basis": "12 long days, 700 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-europa",
+        "Herodotus1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-europa-Herodotus2",
+      "basis": "12 long days, 700 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-europa",
+        "Herodotus2",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-spartel-equal",
+      "basis": "Hanno approximate equality treated as distance",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-spartel",
+        "equal",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-spartel-Skylax1",
+      "basis": "12 days, 500 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-spartel",
+        "Skylax1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-spartel-Skylax2",
+      "basis": "12 days, 500 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-spartel",
+        "Skylax2",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-spartel-Herodotus1",
+      "basis": "12 long days, 700 stades at 177.6 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-spartel",
+        "Herodotus1",
+        "nearest"
+      ]
+    },
+    {
+      "id": "shore-spartel-Herodotus2",
+      "basis": "12 long days, 700 stades at 185 m",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "nearestDistanceOnly",
+        "shore-spartel",
+        "Herodotus2",
+        "nearest"
+      ]
+    }
+  ],
+  "declared": "model-sensitive",
+  "limitations": "Compatible means closest, not acceptable. The measures test different readings, not independent samples. Modern coast vs geodesic; no fitted ancient leg or weather. The Herodotus conversion is a nonlocal control."
+}

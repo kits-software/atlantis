@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "PNOA2022.json",
+    "sha256": "fd2a5d4c67f4c76113208c7118b1d36410b87c05c757d06fa1196404e1d02353",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "PNOA2022.png",
+    "height": 1410,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "9f578fbcb478ae944940d77a972f40dd1b5d757c24d804689a022a279f727d13",
+    "width": 2095
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2022",
+    "attribution": "Obra derivada de Ortofotograf\u00edas IGN 2022 CC-BY 4.0 scne.es",
+    "imageFileName": "PNOA2022.png",
+    "imageSha256": "109bf7322bff8cb3abf2bea1dfa2aab5606e5deac1982c740dca77700ec16df7",
+    "license": "CC BY 4.0",
+    "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE",
+    "product": "PNOA2022",
+    "provider": "IGN Spain",
+    "resolution": "0.22 m nominal at query",
+    "sensor": "Orthophotography",
+    "sourceId": "bar-PNOA2022",
+    "sourceRole": "analysis"
+  },
+  "title": "Punta de Malandar \u00b7 2022"
+}

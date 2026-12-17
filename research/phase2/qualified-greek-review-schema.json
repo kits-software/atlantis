@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:atlantis:qualified-greek-review:1.0.0",
+  "title": "Qualified Ancient Greek packet-instrument review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "reviewerId", "qualification", "independence", "inputs", "packetReviews", "overallDecision", "attestation"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "reviewerId": {"type": "string", "pattern": "^[A-Za-z0-9_-]{3,64}$"},
+    "qualification": {"type": "string", "minLength": 20},
+    "independence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["hiddenCrosswalkSeen", "scoreKeySeen", "expectedAnswersSeen", "willLaterCode", "repositorySearched", "priorPassageFamiliarity"],
+      "properties": {
+        "hiddenCrosswalkSeen": {"const": false},
+        "scoreKeySeen": {"const": false},
+        "expectedAnswersSeen": {"const": false},
+        "willLaterCode": {"const": false},
+        "repositorySearched": {"type": "boolean"},
+        "priorPassageFamiliarity": {"type": "string", "minLength": 1}
+      }
+    },
+    "inputs": {
+      "type": "object", "additionalProperties": false,
+      "required": ["witnessFreezeSha256", "protocolSha256", "packetAssemblySha256", "responseContractSha256", "reviewOccurrenceFileSha256"],
+      "properties": {
+        "witnessFreezeSha256": {"const": "b8fabc668ebc64b351660f94e34eb8422e681bf061949391b4abd176059bbbeb"},
+        "protocolSha256": {"const": "648b587e1f5e7f002923fad3d3fb60ac8c55e5df8abf8f696b48ad88b765f94c"},
+        "packetAssemblySha256": {"const": "9db1305b50ab5e5110c13f8c0794e8aeb88e5d569403557f19d1ca71980be505"},
+        "responseContractSha256": {"const": "580b2355f4882be6da1f5152d2b413bca889ceeba5dfeea875383e7e2a46b72c"},
+        "reviewOccurrenceFileSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "packetReviews": {
+      "type": "array", "minItems": 49, "maxItems": 49,
+      "items": {"$ref": "#/$defs/packetReview"}
+    },
+    "overallDecision": {"enum": ["approve", "reject", "uncertain"]},
+    "attestation": {"type": "string", "minLength": 20}
+  },
+  "$defs": {
+    "span": {
+      "type": "object", "additionalProperties": false,
+      "required": ["start", "end", "quote"],
+      "properties": {"start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1}}
+    },
+    "identitySpan": {
+      "type": "object", "additionalProperties": false,
+      "required": ["start", "end", "quote", "class", "decision"],
+      "properties": {
+        "start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1},
+        "class": {"enum": ["proper_name", "ethnonym", "demonym", "patronymic", "divine_epithet", "speaker", "other_identity"]}, "decision": {"enum": ["mask", "retain", "uncertain"]}, "note": {"type": "string"}
+      }
+    },
+    "occurrence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["mentionId", "sourceSpan", "stableLexemeId", "lemma", "morphology", "decision"],
+      "properties": {
+        "mentionId": {"type": "string", "pattern": "^M[0-9]{4}$"},
+        "sourceSpan": {"$ref": "#/$defs/span"},
+        "stableLexemeId": {"type": "string", "pattern": "^LEX-[A-Za-z0-9_-]+$"},
+        "lemma": {"type": "string", "minLength": 1},
+        "morphology": {"type": "string", "minLength": 1},
+        "decision": {"enum": ["approve", "repair", "uncertain"]},
+        "note": {"type": "string"}
+      }
+    },
+    "residue": {
+      "type": "object", "additionalProperties": false,
+      "required": ["start", "end", "quote", "pattern", "classification"],
+      "properties": {
+        "start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1},
+        "pattern": {"type": "string", "minLength": 1}, "classification": {"enum": ["identity_leak", "ordinary_language", "false_positive", "uncertain", "source_recognition_cue"]}, "note": {"type": "string"}
+      }
+    },
+    "packetReview": {
+      "type": "object", "additionalProperties": false,
+      "required": ["packetId", "identitySpans", "occurrences", "residues", "morphologySufficient", "recognizability", "decision", "notes"],
+      "properties": {
+        "packetId": {"type": "string", "pattern": "^P-[0-9a-f]{24}$"},
+        "identitySpans": {"type": "array", "items": {"$ref": "#/$defs/identitySpan"}},
+        "occurrences": {"type": "array", "items": {"$ref": "#/$defs/occurrence"}},
+        "residues": {"type": "array", "items": {"$ref": "#/$defs/residue"}},
+        "morphologySufficient": {"enum": ["yes", "no", "uncertain"]},
+        "recognizability": {"enum": ["low", "moderate", "high", "certain"]},
+        "decision": {"enum": ["approve", "reject", "uncertain"]},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}

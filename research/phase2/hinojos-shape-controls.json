@@ -1,0 +1,177 @@
+{
+  "status": "Exploratory after viewing the data. Independent of neither the fixed locator test nor the imagery selection.",
+  "seed": "2011 locator under WGS84, containing cell",
+  "thresholds": "Display levels in the same MDT05 family, not field-verified heights. Include equality.",
+  "method": "Four-neighbor region, repeated with eight. Grid east/north envelope is not a building size. Intersection over union (IoU) of entire patch with fixed 230 x 140 m templates. Rotate only.",
+  "api": [
+    {
+      "level": 1.1,
+      "areaM2": 19000,
+      "sameCells8Connected": true,
+      "gridEastNorthSpanM": [
+        220,
+        135
+      ],
+      "bestIoUAndAngle": {
+        "rectangle": [
+          0.5709,
+          20
+        ],
+        "sameAxesEllipse": [
+          0.6098,
+          10
+        ],
+        "sameAreaEllipse": [
+          0.5598,
+          10
+        ]
+      }
+    },
+    {
+      "level": 1.3,
+      "areaM2": 18100,
+      "sameCells8Connected": true,
+      "gridEastNorthSpanM": [
+        220,
+        135
+      ],
+      "bestIoUAndAngle": {
+        "rectangle": [
+          0.5492,
+          20
+        ],
+        "sameAxesEllipse": [
+          0.5974,
+          10
+        ],
+        "sameAreaEllipse": [
+          0.5371,
+          10
+        ]
+      }
+    },
+    {
+      "level": 1.5,
+      "areaM2": 16850,
+      "sameCells8Connected": true,
+      "gridEastNorthSpanM": [
+        215,
+        125
+      ],
+      "bestIoUAndAngle": {
+        "rectangle": [
+          0.5131,
+          20
+        ],
+        "sameAxesEllipse": [
+          0.5659,
+          10
+        ],
+        "sameAreaEllipse": [
+          0.5034,
+          10
+        ]
+      }
+    },
+    {
+      "level": 1.7,
+      "areaM2": 15825,
+      "sameCells8Connected": true,
+      "gridEastNorthSpanM": [
+        210,
+        125
+      ],
+      "bestIoUAndAngle": {
+        "rectangle": [
+          0.4884,
+          20
+        ],
+        "sameAxesEllipse": [
+          0.5538,
+          10
+        ],
+        "sameAreaEllipse": [
+          0.4834,
+          10
+        ]
+      }
+    },
+    {
+      "level": 1.9,
+      "areaM2": 15100,
+      "sameCells8Connected": true,
+      "gridEastNorthSpanM": [
+        210,
+        120
+      ],
+      "bestIoUAndAngle": {
+        "rectangle": [
+          0.4671,
+          20
+        ],
+        "sameAxesEllipse": [
+          0.541,
+          10
+        ],
+        "sameAreaEllipse": [
+          0.4644,
+          10
+        ]
+      }
+    }
+  ],
+  "wcs": {
+    "level": 1.5,
+    "areaM2": 16850,
+    "sameCells8Connected": true,
+    "gridEastNorthSpanM": [
+      215,
+      125
+    ],
+    "bestIoUAndAngle": {
+      "rectangle": [
+        0.5127,
+        20
+      ],
+      "sameAxesEllipse": [
+        0.5616,
+        10
+      ],
+      "sameAreaEllipse": [
+        0.5038,
+        10
+      ]
+    }
+  },
+  "syntheticControls": {
+    "flat": [
+      0.0,
+      0
+    ],
+    "straightStep": [
+      -0.5,
+      0
+    ],
+    "openEndedRidge": [
+      1.0,
+      4
+    ],
+    "smoothGaussian": [
+      0.46204,
+      13
+    ],
+    "ellipse": [
+      1.0,
+      18
+    ],
+    "rectangle": [
+      1.0,
+      15
+    ]
+  },
+  "controlSchema": [
+    "largest weakest-side contrast in synthetic metres",
+    "passing angles out of 18"
+  ],
+  "limit": "Artificial noiseless fixtures check specificity only. A successful screen need not imply straight edges, closure or construction. These are not empirical false-positive rates."
+}

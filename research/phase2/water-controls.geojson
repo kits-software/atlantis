@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "T5",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.30683333,
+          36.8555
+        ]
+      },
+      "properties": {
+        "name": "T5 · model reference",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Published geographic numbers interpreted as WGS84. No findspot inferred.",
+        "fieldwork_authorized": false,
+        "sourceRecord": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Abril2013.pdf",
+        "observation": "Map-constrained correction, not a confirmed solver location.",
+        "imageSourceId": "cartare-transect",
+        "imagePath": "plates/cartare/landscape.png",
+        "imageCaption": "IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model."
+      }
+    },
+    {
+      "id": "BON",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33833333,
+          36.80166667
+        ]
+      },
+      "properties": {
+        "name": "Bonanza · modern reference",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "0.1 arcminute station reference; WGS84 assumed, not a benchmark position.",
+        "fieldwork_authorized": false,
+        "sourceRecord": "https://www.puertodesevilla.com/images/mareas/Bonanza_Predc_anuario2026.pdf",
+        "observation": "Modern datum comparison only. Not a source of the plotted curves.",
+        "imageSourceId": "station-sheet",
+        "imagePath": "https://www.puertodesevilla.com/images/mareas/Bonanza_Predc_anuario2026.pdf",
+        "imageCaption": "IHM 2026 p. 1 station reference, not an ancient water level."
+      }
+    },
+    {
+      "id": "MAL-CV-1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.465245,
+          36.67018083
+        ]
+      },
+      "properties": {
+        "name": "MAL-CV-1 · off-site geological core",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Table 8.1 GPS, WGS84 assumed; digits are not stated accuracy.",
+        "fieldwork_authorized": false,
+        "sourceRecord": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "observation": "E1 reported.",
+        "imageSourceId": "villar-core-logs",
+        "imagePath": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "imageCaption": "Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator."
+      }
+    },
+    {
+      "id": "MAL-CV-2",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.46512111,
+          36.67003556
+        ]
+      },
+      "properties": {
+        "name": "MAL-CV-2 · off-site geological core",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Table 8.1 GPS, WGS84 assumed; digits are not stated accuracy.",
+        "fieldwork_authorized": false,
+        "sourceRecord": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "observation": "Source of the two published core dates.",
+        "imageSourceId": "villar-core-logs",
+        "imagePath": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "imageCaption": "Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator."
+      }
+    }
+  ]
+}

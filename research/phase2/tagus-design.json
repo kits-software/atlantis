@@ -1,0 +1,39 @@
+{
+  "caseId": "tagus",
+  "date": "2026-12-15",
+  "question": "Do today's floodplain and a mapped flood isolate a roughly square area around Tapada as large as the island described opposite Moron? Could this supply a dated lost passage?",
+  "basis": "Exploratory: written proposals and place labels known. Fixed before reading raster heights, flood extent or candidate outputs. Test mechanism, not rediscovery.",
+  "sources": {
+    "terrain": "portugal/dgt10.zip",
+    "observed": "Seek public Copernicus EMS mapping of the February 2026 Tagus floods; restrict to observed AOI, dates, censor edges and gaps. If unavailable, retain scenario-only result."
+  },
+  "target": [
+    -8.65651,
+    39.23054
+  ],
+  "window": [
+    -52700,
+    -54500,
+    -37700,
+    -42500
+  ],
+  "epsg": 3763,
+  "levels": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "control": "All enclosed components at least one square kilometre in the same 15 x 12 km frame. Land connected to rim or touching no-data is not bounded. Compare flood-connected low cells to a plane threshold. Four and eight land neighbours. Repeat with a 50 m median grid to test sensitivity to narrow earthworks.",
+  "dimensions": "Use long and short sides of minimum area enclosing rectangle; compare 30 stades at 157.5, 185 and 192.27 m per stade, with ±15% length and a 0.8 minimum aspect ratio. Also try ±25% and 0.65. Keep area and fraction of rectangle filled. This is not a coastline reconstruction.",
+  "limits": "Analyst choices, not calibrated. Report every tested level. Modern drainage, embankments, agriculture, sediment aggradation, tidal backwater and topography can break the analogy. A connected high core need not be the same thing as an island bounded by river branches."
+}

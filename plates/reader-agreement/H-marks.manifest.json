@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "H-marks.json",
+    "sha256": "357413a88009ee8fbd2fa1873ce85dc9c8336932d978e8e3bad8bff70c07ba9e",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "H-marks.png",
+    "height": 766,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "a3ab1e27f9d97829af5c523729907212cba00c6bd48138f56617091407b420a4",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-04-29",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "H1.png",
+    "imageSha256": "d1e6c05997a06bd238a02fc52f9a78ebfd2c44d27ce6ba360b731be23864beec",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXR_20250429T110413_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "H-first",
+    "sourceRole": "analysis"
+  },
+  "title": "H   /   Seudre, France"
+}

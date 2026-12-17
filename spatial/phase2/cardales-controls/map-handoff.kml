@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Cardales B — published locator and study coverage</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="locator-2011-WGS84">
+      <name>2011 claim under WGS84</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.957500%2C-6.385000">Open in Google Maps</a><br/>Feature role: image-point<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.<br/>Observation: Published position interpreted as WGS84. It is not a surveyed feature or site boundary.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38500000,36.95750000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="wcs">
+      <name>IGN MDT05 WCS grid extent</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.957404,-6.383870,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-MDT05<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.<br/>Observation: IGN MDT05 first coverage, CC BY 4.0 scne.es. Original 3 km × 3 km terrain window, not a site extent.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.40008591,36.94342587,0
+              -6.36645259,36.94438510,0
+              -6.36764254,36.97138177,0
+              -6.40128768,36.97042160,0
+              -6.40008591,36.94342587,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aerial-crop">
+      <name>Plate crop at the two claim locators</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.957373,-6.384989,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Image: plates/hinojos-locators.jpg<br/>Image source: IGN-four-dates<br/>Image caption: Figure shows orthophoto window only. Map markers represent hypotheses, not structures.<br/>Observation: Ortofotografías IGN, scne.es, CC BY 4.0. WMS exports and comparisons by this project. 550 m figure crop, not a landform or survey boundary.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.38796232,36.95481012,0
+              -6.38179534,36.95498610,0
+              -6.38201445,36.95993542,0
+              -6.38818183,36.95975940,0
+              -6.38796232,36.95481012,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="wcs-wide">
+      <name>IGN MDT05 wider terrain window (81 km²)</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.957364,-6.385015,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: IGN MDT05 first coverage, CC BY 4.0 scne.es. Returned 9 km × 9 km terrain grid from the same first-coverage product as the original window. Anonymous landform controls are not mapped.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.43362627,36.91542976,0
+              -6.33276195,36.91830561,0
+              -6.33629746,36.99929831,0
+              -6.43726827,36.99641403,0
+              -6.43362627,36.91542976,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="hydro-v1">
+      <name>LAST Hidroperiodo v1 returned crop</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.957575,-6.384944,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: LAST-EBD, Estación Biológica de Doñana (CSIC), CC BY 4.0. Returned WCS crop for 10 sampled seasons. Uses the 1984–1985 grid as reference. This outline shows raster coverage, not flooding, valid pixels, or the terrain sample classes. The two versions share Landsat inputs. All v1 corners agree within 0.1 mm in the native grid.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.39203219,36.95219061,0
+              -6.37823597,36.95188662,0
+              -6.37785611,36.96295909,0
+              -6.39165431,36.96326320,0
+              -6.39203219,36.95219061,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="hydro-v2">
+      <name>LAST Hidroperiodo v2 returned crop</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.957605,-6.384990,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: LAST-EBD, Estación Biológica de Doñana (CSIC), CC BY 4.0. Returned WCS crop for 11 sampled seasons. Uses the 1984–1985 grid as reference. This outline shows raster coverage, not flooding, valid pixels, or the terrain sample classes. The two versions share Landsat inputs.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.39208013,36.95221848,0
+              -6.37827928,36.95191440,0
+              -6.37789929,36.96299059,0
+              -6.39170213,36.96329479,0
+              -6.39208013,36.95221848,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

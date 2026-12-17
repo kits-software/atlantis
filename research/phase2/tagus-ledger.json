@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "tagus",
+  "question": "Can a changing Atlantic river island explain a named loss before Plato?",
+  "asOf": "2026-12-15",
+  "sources": [
+    {"id":"str","originFamily":"Strabo:geo","originKeys":["Strabo:geo"],"kind":"research record","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-grc2%3A3.3/","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Geography 3.3.1","completeness":"Named entries, dates or passages only."},"limitations":["Post-Platonic. Width is qualitative."]},
+    {"id":"jones","originFamily":"Strabo:geo","originKeys":["Strabo:geo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3C%2A.html","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"3.3.1 Jones and note 66","completeness":"Named entries, dates or passages only."},"limitations":["Translation, place note not original text."]},
+    {"id":"sob","originFamily":"Sobota:Moron","originKeys":["Sobota:Moron","Strabo:geo"],"kind":"research record","capability":"direct","locator":"https://cbg.uvt.ro/wp-content/uploads/2022/04/Santarem-the-paradise-of-delights.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"pp.119–121,130–131","completeness":"Named entries, dates or passages only."},"limitations":["Modern hypothetical arms and water level; no dated edges."]},
+    {"id":"man","originFamily":"Mantas:CIRA","originKeys":["Mantas:CIRA","Strabo:geo"],"kind":"research record","capability":"direct","locator":"https://www.cm-vfxira.pt/uploads/document/file/895/Cira_Arqueologia_N_1.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"p.14","completeness":"Named entries, dates or passages only."},"limitations":["Road comparison starts at Lisbon."]},
+    {"id":"dgt","originFamily":"DGT:10m","originKeys":["DGT:10m"],"kind":"research record","capability":"direct","locator":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"2024–25 mainland elevation grid, PT-TM06","completeness":"Named entries, dates or passages only."},"limitations":["Earthworks and aggradation; not ancient ground."]},
+    {"id":"ems","originFamily":"CEMS:864","originKeys":["CEMS:864"],"kind":"research record","capability":"direct","locator":"https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR864","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"AOI03, three downloadable delineations","completeness":"Named entries, dates or passages only."},"limitations":["One flood episode. Modelled water excluded."]},
+    {"id":"jrc","originFamily":"JRC:GSW","originKeys":["JRC:GSW"],"kind":"research record","capability":"direct","locator":"https://global-surface-water.appspot.com/download","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Occurrence v1.5 to 2024","completeness":"Named entries, dates or passages only."},"limitations":["Long-term surface proxy, not the river on a particular date."]},
+    {"id":"road","originFamily":"news:Tapada","originKeys":["news:Tapada"],"kind":"research record","capability":"direct","locator":"https://omirante.pt/sociedade/2026-02-11-tapada-temporariamente-isolada-ate-cerca-das-22h00-0846a392","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"11 February Tapada closures","completeness":"Named entries, dates or passages only."},"limitations":["Later than radar; road access does not imply a continuous water boundary."]},
+    {"id":"vis","originFamily":"Vis:cross","originKeys":["Vis:cross"],"kind":"research record","capability":"direct","locator":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Vis pp.45,68,72,75,79–80,92","completeness":"Named entries, dates or passages only."},"limitations":["Multiple stations grouped conservatively. SEV is treated separately."]},
+    {"id":"sev","originFamily":"SEV:cores","originKeys":["SEV:cores"],"kind":"research record","capability":"direct","locator":"https://www.meetings.copernicus.org/www.cosis.net/abstracts/EGU2007/05790/EGU2007-J-05790.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Ramos et al. 2007, 05790","completeness":"Named entries, dates or passages only."},"limitations":["Abstract; no local tide gauge."]},
+    {"id":"sev2","originFamily":"SEV:cores","originKeys":["SEV:cores"],"kind":"research record","capability":"direct","locator":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"SEV only, pp.45,68,79","completeness":"Named entries, dates or passages only."},"limitations":["Uses earlier SEV observations."]},
+    {"id":"sev3","originFamily":"SEV:cores","originKeys":["SEV:cores"],"kind":"research record","capability":"direct","locator":"https://www.pure.ed.ac.uk/ws/portalfiles/portal/24474885/24467260._Figs_Vis_etal_small.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"SEV rows pp.15–16 PDF","completeness":"Named entries, dates or passages only."},"limitations":["Reuses reported ages."]},
+    {"id":"jt","originFamily":"Costa:JT1","originKeys":["Costa:JT1"],"kind":"research record","capability":"direct","locator":"https://museuarqueologicodocarmo.pt/publicacoes/outras_publicacoes/II_congresso_actas/Artigo59_ArqPort_2017.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Lisbon pp.768 and 772","completeness":"Named entries, dates or passages only."},"limitations":["One date per column, not one event."]},
+    {"id":"pha","originFamily":"Pherecydes:18","originKeys":["Pherecydes:18"],"kind":"research record","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0008.tlg001.perseus-grc3%3A11/","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Athenaeus 11.470c–d","completeness":"Named entries, dates or passages only."},"limitations":["Later excerpt; travel ordeal."]},
+    {"id":"place","originFamily":"Strabo:geo","originKeys":["Strabo:geo","Pherecydes:18"],"kind":"research record","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-grc2%3A3.5/","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"3.5.4","completeness":"Named entries, dates or passages only."},"limitations":["Tentative identification; dependent for author."]},
+    {"id":"rival","originFamily":"Hecataeus:26","originKeys":["Hecataeus:26"],"kind":"research record","capability":"direct","locator":"https://opengreek.org/read/ogc001344/2.16","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Arrian 2.16.5","completeness":"Named entries, dates or passages only."},"limitations":["Later report of alternative placement."]},
+    {"id":"sol","originFamily":"Solinus:23","originKeys":["Solinus:23"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/747","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Olisipo foundation notice","completeness":"Named entries, dates or passages only."},"limitations":["Late testimony only."]},
+    {"id":"dunn","originFamily":"field:2002","originKeys":["field:2002"],"kind":"research record","capability":"direct","locator":"https://www.uvm.edu/~vtgeosoc/GMG%20archive%20issues/GMGwinter04.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Dunn 2004 p.5","completeness":"Named entries, dates or passages only."},"limitations":["Abstract without station detail."]},
+    {"id":"plato","originFamily":"Plato:dialogues","originKeys":["Plato:dialogues"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-15","coverage":{"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","collection":"Timaeus 24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Narrative, not evidence for a particular site."]}
+  ],
+  "claims": [
+    {
+      "id": "shape",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 5.4 by 2.5 km proposal is much narrower relative to length than either operational reading of Strabo.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Published dimensions","source":["str","sob"]},
+      "evidence": [{"sourceId":"str","locator":"3.3.1","note":"Length thirty stades; breadth only slightly less.","relation":"supports"},{"sourceId":"sob","locator":"p.130","note":"Figures imply 0.463 ratio.","relation":"supports"}],
+      "counterEvidence": ["No numerical width tolerance in Greek."],
+      "alternatives": ["Rough ancient geography or different boundaries."],
+      "whatWouldChange": "A better text or independently mapped channel perimeter.",
+      "unsearched": ["Earlier source of measures."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Two width criteria and three stade lengths."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "routes",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "An approximately matching modern river distance does not fix a common starting line for the other measurements.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Two origins, three destinations","source":["str","man","sob","jrc"]},
+      "evidence": [{"sourceId":"str","locator":"3.3.1","note":"From the sea.","relation":"supports"},{"sourceId":"man","locator":"p.14","note":"Road comparison.","relation":"supports"},{"sourceId":"sob","locator":"pp.119–121","note":"Praia da Torre line.","relation":"supports"},{"sourceId":"jrc","locator":"tagus-routes.json","note":"Compare water routes to Póvoa and Santarém with width of the same mouth.","relation":"supports"}],
+      "counterEvidence": ["Grid distances depend on connection choices."],
+      "alternatives": ["Alternative river mouth and river alignment."],
+      "whatWouldChange": "Ancient mouth, route and metrology tied to one date.",
+      "unsearched": ["Channel soundings."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Repeat four and eight ways; do not score disconnected cells."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "flood",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Tapada is enclosed in two of eighteen grid runs, both 7 February with the 50 percent water supplement.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Three AOI03 observations","source":["ems","jrc"]},
+      "evidence": [{"sourceId":"ems","locator":"AOI03 observedEventA and footprint","note":"One event; includes no-data polygons.","relation":"supports"},{"sourceId":"jrc","locator":"occurrence; tagus-check.json","note":"The closure fails with the stricter river proxy.","relation":"supports"}],
+      "counterEvidence": ["Unclassified land may be wet."],
+      "alternatives": ["Water-index or polygon-edge artefact."],
+      "whatWouldChange": "Higher-resolution time-matched evidence of water on all sides.",
+      "unsearched": ["Water under trees and at small crossings."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Move only the observed boundary and retain the other patch."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "model",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The high-ground component is smaller than one square kilometre whenever bounded at the tested whole-metre levels.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"104 modern terrain settings","source":["dgt","jrc"]},
+      "evidence": [{"sourceId":"dgt","locator":"15 by 12 km, tagus-check.json","note":"Eight bounded runs.","relation":"supports"},{"sourceId":"jrc","locator":"Occurrence 80 or above","note":"Water seeds for connected variant.","relation":"supports"}],
+      "counterEvidence": ["No river gradient, channel physics or original terrain."],
+      "alternatives": ["A narrow level interval or old branch not represented."],
+      "whatWouldChange": "Period elevation and independently surveyed active channels.",
+      "unsearched": ["Between-level stages."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["50 m block median and all large components."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "closure",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 11 February closure report includes a non-inundation cause.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Road report","source":["road"]},
+      "evidence": [{"sourceId":"road","locator":"O Mirante 11 February","note":"Slope failure and tree removal on one approach.","relation":"supports"}],
+      "counterEvidence": ["Flooding elsewhere was real."],
+      "alternatives": ["Multiple mechanisms combine."],
+      "whatWouldChange": "Corrected closure bulletin.",
+      "unsearched": ["Continuous water perimeter."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate access and water."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "sevdatum",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "SEV reference elevations differ by 2.55 m between reports.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"SEV elevations","source":["sev","sev2","sev3"]},
+      "evidence": [{"sourceId":"sev","locator":"EGU 05790","note":"8.60 m.","relation":"supports"},{"sourceId":"sev2","locator":"Table 2.3","note":"11.15 m.","relation":"supports"},{"sourceId":"sev3","locator":"SEV rows","note":"Same figure and depth list.","relation":"supports"}],
+      "counterEvidence": ["Might not refer to an identical surface."],
+      "alternatives": ["Datum or transcription discrepancy."],
+      "whatWouldChange": "Original drill collar and benchmark.",
+      "unsearched": ["Levelling notes."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare both vertical placements without averaging."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "sample",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The same 0501.013 sample carries a marsh significance in the table and plots in the channel belt on the section.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"GrA-32586","source":["vis"]},
+      "evidence": [{"sourceId":"vis","locator":"Fig.3.4 no.7 and table 3.1","note":"Plant macrofossils from 8.20–8.30 m; check local unit contact.","relation":"supports"}],
+      "counterEvidence": ["Diagram placement not a sediment log."],
+      "alternatives": ["Marginal marsh, transport, or draft displacement."],
+      "whatWouldChange": "Interval description and depositional integrity.",
+      "unsearched": ["Original 8 m log."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep pottery in different stations separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "lisbon",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The JT1 basal date and the discussed high-energy events have different temporal assignments.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Four Lisbon columns","source":["jt"]},
+      "evidence": [{"sourceId":"jt","locator":"Table 1 and section 7","note":"JT1 Iron Age; proposed energetic events eighteenth century.","relation":"supports"}],
+      "counterEvidence": ["Sparse dates and incomplete cores."],
+      "alternatives": ["Different events or storm and human fill."],
+      "whatWouldChange": "More dates independently bounding disturbance.",
+      "unsearched": ["Missing core intervals."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No transfer between cores."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "wave",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "One early tradition has rough water on a voyage; another disputes the western location of the labour.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Geryon passages","source":["pha","place","rival"]},
+      "evidence": [{"sourceId":"pha","locator":"11.470c–d","note":"Ocean tests the traveller.","relation":"supports"},{"sourceId":"place","locator":"3.5.4","note":"Strabo hesitates over Gades.","relation":"supports"},{"sourceId":"rival","locator":"2.16.5","note":"Hecataeus favours mainland.","relation":"supports"}],
+      "counterEvidence": ["Later selective excerpts."],
+      "alternatives": ["A wandering myth rather than an eyewitness."],
+      "whatWouldChange": "Early coastal witness with before and after states.",
+      "unsearched": ["Lost works."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate localization from physical change."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "channel",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Two channels surrounded Tapada when the Moron account described it.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Historical water routes","source":["str","sob","vis"]},
+      "evidence": [{"sourceId":"str","locator":"3.3.1","note":"Tide around an island.","relation":"context"},{"sourceId":"sob","locator":"p.130","note":"Inferred arm.","relation":"context"},{"sourceId":"vis","locator":"Fig.3.4","note":"Reworked channels.","relation":"context"}],
+      "counterEvidence": ["Geometry is fragile, modern surface altered."],
+      "alternatives": ["Seasonal flooding, floodplain migration or a different location."],
+      "whatWouldChange": "In-place dated deposits and banks on both sides.",
+      "unsearched": ["Paired sections through the inferred arm."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Tides, salt and discharge are distinct."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Historical water routes",
+      "baseRate": {"status":"unknown","basis":"Purposive check of named records, no representative series.","implication":"No population rate or probability of historical identity."}
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "This island supplied the lost polity and navigational catastrophe in Plato.",
+      "scope": {"spatial":"Lower Tagus and Atlantic comparisons","temporal":"Holocene to 2026","population":"Source identification","source":["str","plato","vis"]},
+      "evidence": [{"sourceId":"str","locator":"3.3.1","note":"Accessible river.","relation":"context"},{"sourceId":"plato","locator":"24e–25d","note":"Obstructed outer sea.","relation":"context"},{"sourceId":"vis","locator":"Fig.3.4","note":"No named polity in the core.","relation":"context"}],
+      "counterEvidence": ["Later account and different direction of change."],
+      "alternatives": ["A real estuary without any transmission, or a literary composite."],
+      "whatWouldChange": "Independent pre-dialogue testimony naming a western loss and a matching dated obstruction.",
+      "unsearched": ["Pre-Platonic textual chain."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not compensate a failed historical link with length."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Source identification",
+      "baseRate": {"status":"unknown","basis":"Purposive check of named records, no representative series.","implication":"No population rate or probability of historical identity."},
+      "identityGates": [{"id":"chronology","state":"not-supported"},{"id":"settlement","state":"not-supported"},{"id":"cause","state":"not-supported"},{"id":"transmission","state":"not-supported"}]
+    }
+  ],
+  "knownUnknowns": ["Ancient paired arms, discharge and date of isolation.","SO-05 station log, SEV collar and 0501.013 facies.","Transmission before the dialogues."],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

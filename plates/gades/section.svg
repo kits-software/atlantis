@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+  <title id="title">What the Cádiz cores can date</title>
+  <desc id="desc">Independent 2018 core intervals on one elevation scale relative to present sea level. Core 2 has a seed at −20.48 m in unit B below the unit C sands. The seed dates material, not an event. Core 3 shows only its undated coarse interval. A sign change in the seed's lower date bound changes the published top-interval calculation from 65 to 45.4 millimetres per year, both conditional on an assumed figurine year.</desc>
+  <defs>
+    <pattern id="sand" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect x="0" y="0" width="12" height="12" fill="#e4c483" />
+      <circle cx="3" cy="3" r="1.15" fill="#a47738" />
+      <circle cx="9" cy="6" r="0.9" fill="#a47738" />
+      <circle cx="5" cy="10" r="0.8" fill="#a47738" />
+    </pattern>
+    <pattern id="coarse" patternUnits="userSpaceOnUse" width="27" height="19">
+      <rect x="0" y="0" width="27" height="19" fill="#efdfb5" />
+      <path d="M3 4l4-2 4 2-1 4-5 1z M16 12l4-3 4 2 1 4-5 2-4-2z" fill="#d5b875" stroke="#96764d" stroke-width="1.1" stroke-linejoin="round" />
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1040" fill="#f8f5ed" />
+  <text x="72" y="60" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2.2">GADES  /  VALCÁRCEL  /  2018</text>
+  <text x="67" y="130" fill="#173e3b" font-family="Georgia, serif" font-size="65" font-weight="400">What the Cádiz cores can date</text>
+  <text x="72" y="172" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="500">An elevation comparison and a test of the published rate calculation.</text>
+  <line x1="72" y1="193" x2="1528" y2="193" stroke="#b0b9ac" stroke-width="1.5" />
+  <g id="signed-elevation-axis">
+    <text x="72" y="231" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.8">01  /  THE CORE LOGS</text>
+    <text x="930" y="231" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="end">Elevation (m) relative to present sea level</text>
+    <line x1="146" y1="293.000" x2="146" y2="875.800" stroke="#48615a" stroke-width="1.5" />
+    <line x1="138" y1="293.000" x2="146" y2="293.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="300.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+5</text>
+    <line x1="138" y1="355.000" x2="146" y2="355.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="362.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="end">0</text>
+    <line x1="138" y1="417.000" x2="146" y2="417.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="424.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−5</text>
+    <line x1="138" y1="479.000" x2="146" y2="479.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="486.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−10</text>
+    <line x1="138" y1="541.000" x2="146" y2="541.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="548.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−15</text>
+    <line x1="138" y1="603.000" x2="146" y2="603.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="610.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−20</text>
+    <line x1="138" y1="665.000" x2="146" y2="665.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="672.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−25</text>
+    <line x1="138" y1="727.000" x2="146" y2="727.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="734.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−30</text>
+    <line x1="138" y1="789.000" x2="146" y2="789.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="796.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−35</text>
+    <line x1="138" y1="851.000" x2="146" y2="851.000" stroke="#48615a" stroke-width="1.5" />
+    <text x="130" y="858.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−40</text>
+    <line x1="146" y1="355.000" x2="930" y2="355.000" stroke="#91a99f" stroke-width="1.5" stroke-dasharray="4 6" />
+  </g>
+  <g id="core-2">
+    <text x="221" y="275" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="31" font-weight="700">Core 2</text>
+    <rect x="221" y="307.880" width="88" height="37.200" fill="#e3e7d8" id="core2-F" data-elevation-top-cm="380" data-elevation-base-cm="80" />
+    <text x="265.0" y="334.480" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">F</text>
+    <rect x="221" y="345.080" width="88" height="18.600" fill="#e9e3ce" id="core2-E" data-elevation-top-cm="80" data-elevation-base-cm="-70" />
+    <line x1="221" y1="345.080" x2="309" y2="345.080" stroke="#48615a" stroke-width="1.25" />
+    <text x="265.0" y="359.380" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">E</text>
+    <rect x="221" y="363.680" width="88" height="66.340" fill="#d8e1d6" id="core2-D" data-elevation-top-cm="-70" data-elevation-base-cm="-605" />
+    <line x1="221" y1="363.680" x2="309" y2="363.680" stroke="#48615a" stroke-width="1.25" />
+    <text x="265.0" y="404.850" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">D</text>
+    <rect x="221" y="430.020" width="88" height="175.460" fill="url(#sand)" id="core2-C" data-elevation-top-cm="-605" data-elevation-base-cm="-2020" />
+    <line x1="221" y1="430.020" x2="309" y2="430.020" stroke="#48615a" stroke-width="1.25" />
+    <text x="265.0" y="525.750" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">C</text>
+    <rect x="221" y="605.480" width="88" height="148.800" fill="#c2d5cb" id="core2-B" data-elevation-top-cm="-2020" data-elevation-base-cm="-3220" />
+    <line x1="221" y1="605.480" x2="309" y2="605.480" stroke="#48615a" stroke-width="1.25" />
+    <text x="265.0" y="687.880" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">B</text>
+    <rect x="221" y="754.280" width="88" height="111.600" fill="#e1e7db" id="core2-A" data-elevation-top-cm="-3220" data-elevation-base-cm="-4120" />
+    <line x1="221" y1="754.280" x2="309" y2="754.280" stroke="#48615a" stroke-width="1.25" />
+    <text x="265.0" y="818.080" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">A</text>
+    <rect x="221" y="307.880" width="88" height="558.000" fill="none" stroke="#173e3b" stroke-width="1.75" />
+    <line x1="309" y1="307.880" x2="323" y2="307.880" stroke="#48615a" stroke-width="1.5" />
+    <text x="333" y="314.880" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">+3.80 m surface</text>
+    <text x="340" y="522" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="28" font-weight="700">Unit C sands</text>
+    <path d="M309 605.480l28 -25h10" fill="none" stroke="#173e3b" stroke-width="1.8" />
+    <text x="356" y="588.480" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="600">Sand base  −20.20 m</text>
+    <path d="M309 608.952h10l23 32h6" fill="none" stroke="#825023" stroke-width="2" />
+    <circle id="core2-seed" cx="319" cy="608.952" r="4" fill="#825023" data-elevation-cm="-2048" />
+    <text x="356" y="648.952" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="700">B seed  −20.48 m</text>
+    <text x="354" y="682.952" fill="#825023" font-family="Georgia, serif" font-size="31" font-weight="500">76–231 CE</text>
+    <text x="356" y="710.952" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">0.28 m beneath sand base</text>
+    <text x="356" y="737.952" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">Not an event date</text>
+    <text x="221" y="899" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">Core 2 log ends at −41.20 m</text>
+  </g>
+  <g id="core-3">
+    <text x="645" y="275" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="31" font-weight="700">Core 3</text>
+    <line x1="645" y1="317.800" x2="733" y2="317.800" stroke="#173e3b" stroke-width="1.75" />
+    <line x1="645" y1="313.800" x2="645" y2="321.800" stroke="#173e3b" stroke-width="1.75" />
+    <text x="748" y="324.800" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">+3.00 m surface</text>
+    <rect x="645" y="541.000" width="88" height="37.200" fill="url(#coarse)" id="core3-F" data-elevation-top-cm="-1500" data-elevation-base-cm="-1800" stroke="#173e3b" stroke-width="1.75" />
+    <text x="748" y="546.000" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700">Coarse Unit F</text>
+    <text x="748" y="571.000" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">2020 label</text>
+    <text x="748" y="601.000" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="600">−15 to −18 m</text>
+    <text x="748" y="630.000" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">No direct date</text>
+    <text x="645" y="690" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">Only this interval is shown.</text>
+  </g>
+  <g id="rate-sensitivity">
+    <rect x="977" y="203" width="551" height="704" fill="#e9eee6" />
+    <text x="1013" y="247" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.65">02  /  RATE SENSITIVITY</text>
+    <text x="1011" y="309" fill="#173e3b" font-family="Georgia, serif" font-size="43" font-weight="400">One sign, two rates</text>
+    <text x="1013" y="350" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500">Top interval in the published calculation</text>
+    <text x="1013" y="381" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="600">−20.48 m to −32.00 m  ·  11.52 m thick</text>
+    <line x1="1013" y1="411" x2="1492" y2="411" stroke="#b0b9ac" stroke-width="1.5" />
+    <line x1="1241" y1="434" x2="1241" y2="642" stroke="#b0b9ac" stroke-width="1.5" />
+    <text x="1013" y="451" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.55">AS PRINTED</text>
+    <text x="1013" y="488" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500">−76 lower bound</text>
+    <text x="1010" y="571" fill="#173e3b" font-family="Georgia, serif" font-size="88" font-weight="400">65</text>
+    <text x="1013" y="614" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700">mm/yr</text>
+    <text x="1013" y="647" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">177.5 label years</text>
+    <text x="1269" y="451" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.55">WITH CE BOUND</text>
+    <text x="1269" y="488" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500">+76 lower bound</text>
+    <text x="1266" y="571" fill="#173e3b" font-family="Georgia, serif" font-size="88" font-weight="400">45.4</text>
+    <text x="1269" y="614" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="700">mm/yr</text>
+    <text x="1269" y="647" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">253.5 label years</text>
+    <line x1="1013" y1="676" x2="1492" y2="676" stroke="#b0b9ac" stroke-width="1.5" />
+    <text x="1013" y="719" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="700">Published signed-midpoint convention</text>
+    <text x="1013" y="751" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500">11,520 mm ÷ difference between midpoints</text>
+    <text x="1013" y="821" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="23" font-weight="700">Both assign an assumed year to a figurine.</text>
+    <text x="1013" y="854" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500">Neither is a measured sedimentation rate.</text>
+  </g>
+  <line x1="72" y1="931" x2="1528" y2="931" stroke="#b0b9ac" stroke-width="1.5" />
+  <text x="72" y="971" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">Sources: Salomon et al. (2020), table 1 and §§4.1–4.2; Bernal-Casasola et al. (2023), figs. 6–7.</text>
+  <text x="72" y="1002" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">Horizontal positions are schematic. No beds are correlated.</text>
+</svg>

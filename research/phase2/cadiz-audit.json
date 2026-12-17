@@ -1,0 +1,376 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-12T18:15:04.711646+00:00",
+  "caseId": "cadiz-inner-crossing",
+  "inputSha256": "9a8e05a18706882d599fb0ab8c393e617262e698a0f7db097352517bc8df2f2b",
+  "toolVersion": "1.0.0",
+  "toolSha256": "7634883adcda5d29e33b103c08a7eb03dbe9ee75bee5d7d024881e4a888f6851",
+  "toolFiles": {
+    "epistemic_audit.py": "1b43f41995e7602ebbf39d4ba37e557701c5471b6dd9b55efb2167770e38daae",
+    "epistemic_silence.py": "74de72350f1e478912765f9ae21f1a2a37cc5382470963617fb26feefc446715",
+    "epistemic_completion.py": "d5ef1fcc991a7cf3d4dae4cede16ef8dbfad6eb17422b1e833abc92fc3778b0d",
+    "epistemic_replay.py": "9a61050051e246c7d7678a92e6256ba36356b8a561eabcfba18ac77131ef082b",
+    "epistemic_lineage.py": "f137229dba4e55a524e30685de86ce26a16aec3945fd12ac106530fb8dfce913"
+  },
+  "gate": "pass",
+  "summary": {
+    "error": 0,
+    "warning": 0,
+    "note": 18
+  },
+  "claimResults": [
+    {
+      "claimId": "datum",
+      "type": "derivation",
+      "declaredState": "supported",
+      "evidenceCount": 2,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "campaign:cad01"
+      ],
+      "supportingFamilyCount": 1,
+      "directKeyedFamilyCount": 1,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "terrain",
+      "type": "derivation",
+      "declaredState": "supported",
+      "evidenceCount": 4,
+      "originFamilyCount": 3,
+      "originFamilies": [
+        "campaign:cad01",
+        "grid:MDT05",
+        "ign:locator"
+      ],
+      "supportingFamilyCount": 2,
+      "directKeyedFamilyCount": 2,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "zero",
+      "type": "inference",
+      "declaredState": "not-supported",
+      "evidenceCount": 2,
+      "originFamilyCount": 2,
+      "originFamilies": [
+        "campaign:cad01",
+        "station:NGZ442"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "rock",
+      "type": "derivation",
+      "declaredState": "supported",
+      "evidenceCount": 2,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "campaign:cad01"
+      ],
+      "supportingFamilyCount": 1,
+      "directKeyedFamilyCount": 1,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "contact",
+      "type": "observation",
+      "declaredState": "contradicted",
+      "evidenceCount": 1,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "campaign:cad01"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": true,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "shallow",
+      "type": "inference",
+      "declaredState": "unknown",
+      "evidenceCount": 3,
+      "originFamilyCount": 3,
+      "originFamilies": [
+        "campaign:cad01",
+        "survey:llave",
+        "works:simago"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "water",
+      "type": "derivation",
+      "declaredState": "supported",
+      "evidenceCount": 3,
+      "originFamilyCount": 2,
+      "originFamilies": [
+        "campaign:cad01",
+        "model:Lopez"
+      ],
+      "supportingFamilyCount": 2,
+      "directKeyedFamilyCount": 2,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "regional",
+      "type": "inference",
+      "declaredState": "not-supported",
+      "evidenceCount": 3,
+      "originFamilyCount": 3,
+      "originFamilies": [
+        "model:Lopez",
+        "review:saez",
+        "synthesis:rsl"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "shop",
+      "type": "inference",
+      "declaredState": "not-supported",
+      "evidenceCount": 2,
+      "originFamilyCount": 2,
+      "originFamilies": [
+        "works:1851",
+        "works:simago"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "addresses",
+      "type": "inference",
+      "declaredState": "not-supported",
+      "evidenceCount": 3,
+      "originFamilyCount": 2,
+      "originFamilies": [
+        "works:desamparados6",
+        "works:othernumbers"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "search",
+      "type": "non-observation",
+      "declaredState": "supported",
+      "evidenceCount": 1,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "catalogue:tabula"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": false,
+      "silenceStrength": "weak",
+      "silenceDiagnostics": {
+        "contrast": {
+          "discriminates": false
+        },
+        "denominator": {
+          "accounted": false,
+          "coverageFraction": null,
+          "failedCount": null,
+          "totalCount": null
+        },
+        "controls": {
+          "passed": false,
+          "positiveRecall": null,
+          "negativeRejection": null
+        }
+      }
+    },
+    {
+      "claimId": "roman",
+      "type": "inference",
+      "declaredState": "contradicted",
+      "evidenceCount": 2,
+      "originFamilyCount": 2,
+      "originFamilies": [
+        "works:libertad98",
+        "works:mercado08"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": true,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "identity",
+      "type": "identity",
+      "declaredState": "not-supported",
+      "evidenceCount": 4,
+      "originFamilyCount": 4,
+      "originFamilies": [
+        "Plato",
+        "campaign:cad01",
+        "works:desamparados6",
+        "works:mercado08"
+      ],
+      "supportingFamilyCount": 0,
+      "directKeyedFamilyCount": 0,
+      "independentDirectCounter": false,
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    }
+  ],
+  "findings": [
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[0].evidence",
+      "message": "2 evidence records collapse to 1 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[0].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[1].evidence",
+      "message": "4 evidence records collapse to 3 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[1].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[2].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[3].evidence",
+      "message": "2 evidence records collapse to 1 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[3].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[4].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[5].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[6].evidence",
+      "message": "3 evidence records collapse to 2 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[6].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[7].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[8].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[9].evidence",
+      "message": "3 evidence records collapse to 2 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[9].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[10].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[11].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[12].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    }
+  ],
+  "claimBoundary": "This deterministic audit detects unsupported epistemic promotions. It does not establish that a historical interpretation is true."
+}

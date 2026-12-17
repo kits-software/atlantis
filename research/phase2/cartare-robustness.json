@@ -1,0 +1,44 @@
+{
+  "question": "Does Marine13 uniquely approximate the printed shell envelopes given the stated pair of corrections?",
+  "target": "Marine13",
+  "testedCount": 3,
+  "classification": "compatible-not-unique",
+  "gate": "pass",
+  "declared": "compatible-not-unique",
+  "targetFitChanges": false,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "all3",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "all10",
+      "targetFits": true,
+      "rivalFits": [
+        "Marine04"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "new3",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "new10",
+      "targetFits": true,
+      "rivalFits": [
+        "Marine04"
+      ],
+      "noFit": false
+    }
+  ],
+  "limitations": "Exploratory tolerance change with two fitted corrections per row and up to two failures. No inference about an original CALIB file, local date accuracy or event probability.",
+  "designSha256": "094b05bd1cd2d5b223b3f29dda7c38c1fa8f8191e851f269b8a417b176f5a00d",
+  "resultSha256": "1c32f2e88a0184be36870fa7549c6758209b229429e0f93f1156f0a6783380f9",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

@@ -1,0 +1,326 @@
+{
+  "caseId": "gades-harbour-test",
+  "date": "2026-12-12",
+  "scope": "Exploratory source concordance, not a phase model. Snapshots in the ignored gades cache for verification only; source terms apply. Locality anchor is the Valcárcel building, not a borehole. No field access.",
+  "files": {
+    "bernal.pdf": {
+      "sha256": "570fb33bcf8165af82b0727214d9f67d1b94cba5b35ef4e2fe7d71aa7b90b2f8",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2020.pdf"
+    },
+    "salomon.pdf": {
+      "sha256": "cbb4ad3c1b68c5daa424d92c3d1f19633478b2a63cf109562e5b768ff6eedae2",
+      "url": "https://sd.copernicus.org/articles/27/35/2020/sd-27-35-2020.pdf"
+    },
+    "res2021.pdf": {
+      "sha256": "b23c84b6969a99b64e976036d7258f9aac0cbdcca3b6859ee377c7e3f118848f",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/25695/2021_653.pdf?isAllowed=y&sequence=1"
+    },
+    "cad2023.pdf": {
+      "sha256": "b4bb5cd8cf7ebd1cb41b662436690a32d9df89a9f65e99c6aff1aa5f49003f8c",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2023.pdf"
+    },
+    "paleo2.pdf": {
+      "sha256": "dfc7f9b602537b3aafe6c7349c2646153eaae3647164230e196ee0bdadab4f89",
+      "url": "https://cadizromana.es/wp-content/uploads/GADES_LR_AFWeb.pdf"
+    },
+    "ic13.14c": {
+      "sha256": "0af281d2b559143ea9230c45e3c709137d868b8dbc09abf1ad16739fdb424cbd",
+      "url": "https://intcal.org/curves/intcal13.14c"
+    },
+    "ic20.14c": {
+      "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e",
+      "url": "https://intcal.org/curves/intcal20.14c"
+    },
+    "saez-2025.pdf": {
+      "sha256": "3f865e55fc7d5a755385b6463cd9386460d596848d654eb741ab61e049f8e527",
+      "url": "https://repositorio.iaph.es/bitstream/11532/380592/3/Templo%20Melaqr.%20Lucentum_44_%20SaezRam.2025.pdf"
+    },
+    "teatro-andalucia-1995.pdf": {
+      "sha256": "ae7f9d145c2eccd52f3b0e216cfe825d883c73e33ba1f1dbbdc0e0130a3773c5",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7519/1/AAA_1995_088_cobosrodriguez_cadiz.pdf"
+    },
+    "casa-obispo-2023.pdf": {
+      "sha256": "19024cad177832f774b325b71827a82aa1bcdcd23ae91fd8dd47cda174144092",
+      "url": "https://dialnet.unirioja.es/descarga/libro/962860.pdf"
+    },
+    "arteaga-2001-rampas.pdf": {
+      "sha256": "1e17949a0e56a52feadd7dc88527422e80f43ee6412a0da674ce06273d28d9ea",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1"
+    },
+    "arteaga-2001-aaa.pdf": {
+      "sha256": "d0e51553517699985c7eb44a1c251a334569888136f11b947f8d8dd17e1d9a84",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/7731"
+    },
+    "alvarez-cataclismo.pdf": {
+      "sha256": "e370c87b967aeac91220606162b4775890c40b8689d112315a67477b423cf249",
+      "url": "https://riuma.uma.es/xmlui/bitstream/handle/10630/28332/A%CC%81lvarez-Marti%CC%81-Aguilar%20-%20El%20retorno%20del%20cataclismo.pdf?sequence=1"
+    }
+  },
+  "edition": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+  "sources": {
+    "sagasta": "https://www.mdpi.com/2673-9461/6/3/33",
+    "earlierPavement": "https://www.researchgate.net/publication/397942107_2024_Nuevos_datos_sobre_Gadir_en_epoca_fenicia_arcaica_Avance_al_estudio_del_sector_periurbano_de_c_Sagasta_e_Callejon_del_Tinte_En_B_COSTA_J_RAMON_M_BOFILL_A_MEZQUIDA_H_JIMENEZ_Eds_Actas_del_X_Congre",
+    "teatro": "https://www.academia.edu/108207921/Yacimiento_Arqueol%C3%B3gico_Teatro_C%C3%B3mico_Memoria_Final_de_la_intervenci%C3%B3n_arqueol%C3%B3gica_puntual_en_el_solar_del_antiguo_Teatro_C%C3%B3mico_C%C3%A1diz_2006_210_",
+    "mole": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-eng4%3A3.5/",
+    "colegio": "https://www.researchgate.net/publication/332268497_Indicios_de_la_ocupacion_fenicio-punica_en_la_isla_menor_gaditana"
+  },
+  "depthConvention": "core-specific centimetres DOWN from surface or current sea level; no conversion into ancient draft or tide; topographic elevations positive up",
+  "val18": {
+    "id": "VAL-18/Core 2",
+    "surfaceCm": 380,
+    "bottomCm": 4500,
+    "unitsCm": {
+      "A": [
+        3600,
+        4500
+      ],
+      "B": [
+        2400,
+        3600
+      ],
+      "C": [
+        985,
+        2400
+      ],
+      "D": [
+        450,
+        985
+      ],
+      "E": [
+        300,
+        450
+      ],
+      "F": [
+        0,
+        300
+      ]
+    },
+    "table": "Salomon 2020 Table 1: assay, depth below ground cm, below present sea cm, label depth cm, Bernal 2020 text depth cm, material; 57 TL is not a radiocarbon assay.",
+    "rows": [
+      [
+        "Beta-509383",
+        2428,
+        2048,
+        2428,
+        2428,
+        "seed"
+      ],
+      [
+        "Beta-509385",
+        4044,
+        3664,
+        4044,
+        4085,
+        "bone"
+      ],
+      [
+        "Beta-509384",
+        4187,
+        3807,
+        4157,
+        4157,
+        "grape"
+      ],
+      [
+        "MADN6650",
+        4500,
+        4120,
+        4500,
+        4500,
+        "ceramic 57"
+      ]
+    ],
+    "catalogueIsSampleBook": false,
+    "photoM2": 2440,
+    "fig7": "Bernal et al. 2023 p.763: [depth cm below sea, lower and upper signed year, mean, years to next row, thickness mm, published rate mm/yr]. Paper arithmetic with signed year labels; not elapsed astronomical years across BCE/CE.",
+    "rates": [
+      [
+        2048,
+        -76,
+        231,
+        77.5,
+        177.5,
+        11520,
+        65
+      ],
+      [
+        3200,
+        -400,
+        200,
+        -100,
+        465,
+        4640,
+        10
+      ],
+      [
+        3664,
+        -733,
+        -397,
+        -565,
+        18,
+        1430,
+        79
+      ],
+      [
+        3807,
+        -754,
+        -412,
+        -583,
+        267,
+        3130,
+        12
+      ],
+      [
+        4120,
+        -1041,
+        -659,
+        -850,
+        null,
+        null,
+        null
+      ]
+    ],
+    "proseSeedCE": [
+      76,
+      231
+    ],
+    "figure15Meaning": "Catalogue 15: terminus post quem by type; Roman Republican or early Imperial preferred, depositional year unknown."
+  },
+  "core3": {
+    "id": "VAL-18/Core 3",
+    "surfaceCm": 300,
+    "oldUnitFSeaCm": [
+      1500,
+      1800
+    ],
+    "modernLetterForSimilarBed": "G",
+    "assay": null,
+    "caution": "Compare textures, not letter equality. 2025 Fig.8 is redrawn, correlations uncertain."
+  },
+  "assayFields": [
+    "reference",
+    "mean14CBP",
+    "labSigma",
+    "printedLower",
+    "printedUpper",
+    "context"
+  ],
+  "assays": [
+    [
+      "Beta-509383",
+      1890,
+      30,
+      76,
+      231,
+      "VAL18-2 B seed"
+    ],
+    [
+      "Beta-509385",
+      2400,
+      30,
+      -733,
+      -397,
+      "VAL18-2 A unidentified bone, conditional terrestrial assumption"
+    ],
+    [
+      "Beta-509384",
+      2450,
+      30,
+      -754,
+      -412,
+      "VAL18-2 A grape"
+    ],
+    [
+      "V5-D",
+      2194,
+      40,
+      -384,
+      -121,
+      "VAL22-5 D, no lab code/material identified here"
+    ],
+    [
+      "V5-E",
+      2119,
+      45,
+      -354,
+      -41,
+      "VAL22-5 E, no lab code/material identified here"
+    ],
+    [
+      "V5-F",
+      1506,
+      45,
+      435,
+      646,
+      "VAL22-5 F, printed 1506 45 ± BP; conditional parsing"
+    ],
+    [
+      "Beta-591060",
+      2590,
+      30,
+      -814,
+      -754,
+      "Sagasta SU32 caprine"
+    ],
+    [
+      "Beta-630842",
+      2570,
+      30,
+      -808,
+      -794,
+      "Sagasta SU24 sheep"
+    ],
+    [
+      "Beta-630841",
+      2520,
+      30,
+      -789,
+      -554,
+      "Sagasta SU22 sheep"
+    ]
+  ],
+  "alternateSagasta": {
+    "SU24": [
+      -808,
+      -749
+    ],
+    "SU22preferredComponent": [
+      -789,
+      -725
+    ]
+  },
+  "calibration": "Conditional IntCal20 terrestrial test; parallel IntCal13. No marine correction defensible without species and diet; dates of material are not dates of deposition. Calendar curves as downloaded. No pooling; no formal event estimate.",
+  "otherCores": {
+    "V4": {
+      "bottomCm": 5600,
+      "confirmedBedrock": false
+    },
+    "V5": {
+      "B": "Possible jetty-related rock in loose sand; no direct date",
+      "D": "earliest artifacts reported in this column",
+      "F": "fine sediment"
+    },
+    "V6": {
+      "occupation": "D/E include cultural material; no city-loss date"
+    },
+    "recoveryCounts": [
+      27,
+      141,
+      131
+    ]
+  },
+  "heights": {
+    "CAD602": {
+      "groundACm": 560,
+      "groundBCm": 400,
+      "bottomCm": 400,
+      "barAgeMeasuredHere": false
+    },
+    "theatreAndalucia": {
+      "beachBelowZeroCm": 532,
+      "beachReportedAboveSeaCm": 38,
+      "comicoFoundationAboveSeaCm": 647
+    }
+  },
+  "limits": "No identical depth, letter, location or date range is sufficient to identify a shared bed or event. No calibrated probability of site identity."
+}

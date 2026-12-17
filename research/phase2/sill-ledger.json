@@ -1,0 +1,418 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "sill",
+  "question": "Which outlet evidence survives checking coordinates, disturbance, reported age conventions and river referents?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"paper","originFamily":"study:algaida23","originKeys":["study:algaida23"],"kind":"research record","capability":"direct","locator":"https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"lines 226–238, 321–322, 427, 638–648; Fig. 3","completeness":"Named entries, dates or passages only."},"limitations":["Manuscript graphic; no collar tie."]},
+    {"id":"calc","originFamily":"study:algaida23","originKeys":["study:algaida23"],"kind":"research record","capability":"direct","locator":"research/phase2/sill-check.json","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Later Holocene","collection":"section measurement","completeness":"Named entries, dates or passages only."},"limitations":["Derived, not new cores."]},
+    {"id":"table","originFamily":"register:IGMEAgua","originKeys":["register:IGMEAgua"],"kind":"research record","capability":"direct","locator":"https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle&returnGeometry=true&outSR=4326&f=json","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Current catalogue","collection":"All 61 records in query and counts","completeness":"Named entries, dates or passages only."},"limitations":["Water intakes, not all engineering logs."]},
+    {"id":"join","originFamily":"register:IGMEAgua","originKeys":["register:IGMEAgua"],"kind":"research record","capability":"direct","locator":"https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/1/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle%2CProcedencia&returnGeometry=true&outSR=4326&f=json","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Current catalogue","collection":"Display-scale variant","completeness":"Named entries, dates or passages only."},"limitations":["Same 61 entries."]},
+    {"id":"name","originFamily":"register:IGMEAgua","originKeys":["register:IGMEAgua"],"kind":"research record","capability":"direct","locator":"https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.337%2C36.815%2C-6.299%2C36.85&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CTOPONIMIA%2CNaturaleza%2CUsos_Agua%2CCOTA_msnm%2CPROF_m%2CCaudal_Referencia_L_s&returnGeometry=true&outSR=4326&f=json","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"Current catalogue","collection":"Intake metadata in smaller frame","completeness":"Named entries, dates or passages only."},"limitations":["Not every name filled."]},
+    {"id":"ms","originFamily":"register:Prakla","originKeys":["register:Prakla"],"kind":"research record","capability":"direct","locator":"https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/3/query?where=NAME_SEV%20LIKE%20%27MS%25%27%20AND%20CODE_DOCU%20%3D%20%2763755%27&outFields=NAME_SEV%2CVALU_DATE%2CID_KEY%2CCODE_DOCU&returnGeometry=false&f=json","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"1967 campaign","collection":"All MS entries in document 63755","completeness":"Named entries, dates or passages only."},"limitations":["Survey position index only."]},
+    {"id":"msreport","originFamily":"register:Prakla","originKeys":["register:Prakla"],"kind":"research record","capability":"direct","locator":"https://info.igme.es/SidPDF/137000/833/137833_0000001.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"1967 campaign","collection":"pp. 22–25, 73–74, 96–97","completeness":"Named entries, dates or passages only."},"limitations":["Recompiled from older survey."]},
+    {"id":"colonist","originFamily":"project:Torrejon","originKeys":["project:Torrejon"],"kind":"research record","capability":"direct","locator":"https://www.mapa.gob.es/ministerio/pags/Biblioteca/fondo/pdf/44044_all.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"1900s–1941","collection":"pp. 39–42","completeness":"Named entries, dates or passages only."},"limitations":["Designer’s account, not point heights."]},
+    {"id":"plan","originFamily":"map:IGN","originKeys":["map:IGN"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"1874","collection":"Symbol and sheet metadata","completeness":"Named entries, dates or passages only."},"limitations":["Nominal 1:25000; lower acquisition precision."]},
+    {"id":"print","originFamily":"map:IGN","originKeys":["map:IGN"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"1918/1942","collection":"Sheet 1033 symbol; 1047 adjoining","completeness":"Named entries, dates or passages only."},"limitations":["Mosaic of editions."]},
+    {"id":"draft","originFamily":"map:IGN","originKeys":["map:IGN"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"20th century","collection":"Working sheet symbol","completeness":"Named entries, dates or passages only."},"limitations":["Uncertain field date."]},
+    {"id":"route","originFamily":"record:BOE1954","originKeys":["record:BOE1954"],"kind":"research record","capability":"direct","locator":"https://www.boe.es/diario_gazeta/comun/pdf.php?do=1&p=1954%2F03%2F20%2Fpdfs%2FBOE-1954-79.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"1954","collection":"p. 19 of PDF","completeness":"Named entries, dates or passages only."},"limitations":["Place name only."]},
+    {"id":"aerial","originFamily":"flight:AMS","originKeys":["flight:AMS"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"1956–1957","collection":"3 km crop","completeness":"Named entries, dates or passages only."},"limitations":["After colonization."]},
+    {"id":"pnoa","originFamily":"flight:PNOA","originKeys":["flight:PNOA"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"La Algaida","temporal":"2022","collection":"Same footprint","completeness":"Named entries, dates or passages only."},"limitations":["Modern fields only."]},
+    {"id":"greek","originFamily":"tradition:Baetis","originKeys":["tradition:Baetis"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3A%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Early empire","collection":"Strabo 3.1.9 and 3.2.11","completeness":"Named entries, dates or passages only."},"limitations":["Later account."]},
+    {"id":"seq","originFamily":"tradition:Baetis","originKeys":["tradition:Baetis"],"kind":"research record","capability":"direct","locator":"research/phase2/sill-check.json","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Early empire","collection":"Strabo ordered anchors","completeness":"Named entries, dates or passages only."},"limitations":["Same Greek source."]},
+    {"id":"mela","originFamily":"author:Mela","originKeys":["author:Mela"],"kind":"research record","capability":"direct","locator":"https://www.tha.de/~harsch/Chronologia/Lspost01/Pomponius/pom_chr3.html","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"First century CE","collection":"3.5","completeness":"Named entries, dates or passages only."},"limitations":["Double issue, no draught."]},
+    {"id":"rival","originFamily":"reading:Castillo","originKeys":["tradition:Baetis","reading:Castillo"],"kind":"research record","capability":"direct","locator":"https://revistas.usal.es/uno/index.php/0213-2052/es/article/download/shha202139107134/26333/96661","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Roman geography","collection":"2021 p. 129","completeness":"Named entries, dates or passages only."},"limitations":["Alternative reading only."]},
+    {"id":"ruiz","originFamily":"series:RuizShells","originKeys":["series:RuizShells"],"kind":"research record","capability":"direct","locator":"https://idus.us.es/server/api/core/bitstreams/1ef5fa05-a558-477d-8066-e70f4c026aa9/content","accessedAt":"2026-12-12","coverage":{"spatial":"Vetalengua and Las Nuevas","temporal":"Later Holocene","collection":"2004 Table 1 and §§4.4, 5–6","completeness":"Named entries, dates or passages only."},"limitations":["Original inputs not archived here."]},
+    {"id":"later","originFamily":"series:RuizShells","originKeys":["series:RuizShells"],"kind":"research record","capability":"direct","locator":"https://diposit.ub.edu/server/api/core/bitstreams/41bf1c20-c4a9-4304-ba34-ac328555996b/content","accessedAt":"2026-12-12","coverage":{"spatial":"Vetalengua and Las Nuevas","temporal":"Later Holocene","collection":"2016 Table 1, same IDs","completeness":"Named entries, dates or passages only."},"limitations":["Shared dates."]},
+    {"id":"rollup","originFamily":"series:RuizShells","originKeys":["series:RuizShells"],"kind":"research record","capability":"direct","locator":"https://www.aranzadi.eus/fileadmin/docs/CKQ/ckq09-web.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Vetalengua and Las Nuevas","temporal":"Later Holocene","collection":"2019 Table 3 entries 24–49","completeness":"Named entries, dates or passages only."},"limitations":["Compilation, not new assays."]},
+    {"id":"models","originFamily":"series:RuizShells","originKeys":["series:RuizShells"],"kind":"research record","capability":"direct","locator":"research/phase2/breach-dates.json","accessedAt":"2026-12-12","coverage":{"spatial":"Vetalengua and Las Nuevas","temporal":"Later Holocene","collection":"Seven model conventions","completeness":"Named entries, dates or passages only."},"limitations":["No event assumption."]},
+    {"id":"old","originFamily":"series:RuizShells","originKeys":["series:RuizShells"],"kind":"research record","capability":"direct","locator":"research/phase2/curve98-check.json","accessedAt":"2026-12-12","coverage":{"spatial":"Vetalengua and Las Nuevas","temporal":"Later Holocene","collection":"24 retrospective settings","completeness":"Named entries, dates or passages only."},"limitations":["Not the original software run."]},
+    {"id":"pair","originFamily":"pair:Lario","originKeys":["pair:Lario"],"kind":"research record","capability":"direct","locator":"https://ocot.usal.es/wp-content/uploads/sites/30/2017/10/lario2002.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Later Holocene","collection":"2002 p. 172","completeness":"Named entries, dates or passages only."},"limitations":["Total offset from another context."]},
+    {"id":"regional","originFamily":"study:Soares25","originKeys":["study:Soares25"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.17735/cyg.v39i3-4.117029","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Later Holocene","collection":"Table 1","completeness":"Named entries, dates or passages only."},"limitations":["Regional offsets only."]}
+  ],
+  "claims": [
+    {
+      "id": "length",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The lower A4 drawing spans 14 metres from top to bottom.",
+      "scope": {"spatial":"La Algaida","temporal":"2023 manuscript","population":"Four plots","source":["calc","paper"]},
+      "evidence": [
+        {"sourceId":"calc","locator":"section.logs.A4","note":"About 19.8 m.","relation":"contradicts"},
+        {"sourceId":"paper","locator":"§4.2 and Fig. 3","note":"14 m in text, graphic extends beneath older contact.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "14 m reaches the older contact approximately."
+      ],
+      "alternatives": [
+        "Diagram shows schematic substrate."
+      ],
+      "whatWouldChange": "A corrected section or a different scale.",
+      "unsearched": [
+        "Original log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Upper detailed A1 and A2 match reported depths."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "match",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "Neither 10 nor 14 m appears as an exact non-null depth in this rectangular water-inventory query.",
+      "scope": {"spatial":"Lower Guadalquivir","temporal":"Current catalogue","population":"61 distinct water records","source":["table","join"]},
+      "evidence": [
+        {"sourceId":"table","locator":"PROF_m","note":"No exact recorded depth.","relation":"fails-to-find"},
+        {"sourceId":"join","locator":"Id","note":"Same objects.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Twelve depths not given."
+      ],
+      "alternatives": [
+        "Unregistered engineering cores."
+      ],
+      "whatWouldChange": "A matching non-null recorded depth.",
+      "unsearched": [
+        "Original engineering archive."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Recover deep recorded boreholes and check both scales."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A non-null PROF_m of 10 or 14",
+        "expectationBasis": "Exact supplied depths are detectable, but geotechnical logs need not be inventoried.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different collection purpose",
+          "Missing depth",
+          "Rounding"
+        ],
+        "attempts": [
+          {
+            "sourceId": "table",
+            "date": "2026-12-12",
+            "operation": "Join by Id, compare non-null numerical PROF_m with 10 and 14 in sill_check.catalogues.",
+            "coverage": "61 distinct records, 49 filled depths.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "No inference for the twelve blanks or unregistered works."
+          }
+        ],
+        "contrast": {
+          "target": "A4 drilled",
+          "rival": "A4 not drilled",
+          "ifTarget": "An engineering log could be omitted.",
+          "ifRival": "No matching log expected.",
+          "opportunity": "Public water records only.",
+          "basis": "Different collection purpose.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "ms",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 63755 series search returned MS1 through MS15.",
+      "scope": {"spatial":"Lower Guadalquivir","temporal":"1967 survey","population":"Public MS codes","source":["ms","msreport"]},
+      "evidence": [
+        {"sourceId":"ms","locator":"NAME_SEV","note":"Fifteen IDs.","relation":"supports"},
+        {"sourceId":"msreport","locator":"pp. 23 and 96","note":"15 and 16 counts.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "One later inventory table gives 16."
+      ],
+      "alternatives": [
+        "A worksheet or extra record may exist."
+      ],
+      "whatWouldChange": "Original campaign register.",
+      "unsearched": [
+        "Underlying workbook."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Cross-check spatial and series query."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "well",
+      "type": "identity",
+      "state": "unknown",
+      "proposition": "The well mapped in 1874 is the exact intake registered as 1143-7-0006.",
+      "scope": {"spatial":"La Algaida","temporal":"1874 to modern","population":"Named symbol and registered site","source":["plan","draft","print","name","route"]},
+      "evidence": [
+        {"sourceId":"plan","locator":"110099","note":"Named ring.","relation":"context"},
+        {"sourceId":"draft","locator":"1033","note":"Offset symbol.","relation":"context"},
+        {"sourceId":"print","locator":"1033","note":"Close to record.","relation":"context"},
+        {"sourceId":"name","locator":"1143-7-0006","note":"Livestock well, no name.","relation":"context"},
+        {"sourceId":"route","locator":"item 4","note":"Route to named well.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Three plotted positions differ; the register is unnamed."
+      ],
+      "alternatives": [
+        "Replacement nearby or cartographic inheritance."
+      ],
+      "whatWouldChange": "Original field sheet identifying the surveyed intake.",
+      "unsearched": [
+        "Survey method and first-use date."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare draft, print and next nearest point."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Named symbol and registered site",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "location",
+          "state": "unknown"
+        },
+        {
+          "id": "name",
+          "state": "unknown"
+        },
+        {
+          "id": "continuity",
+          "state": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "farm",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The designer reports large sand removals and the A4 neighbourhood shows a field grid by 1956–57.",
+      "scope": {"spatial":"La Algaida","temporal":"20th century","population":"Agricultural colony","source":["colonist","aerial","pnoa"]},
+      "evidence": [
+        {"sourceId":"colonist","locator":"41–42","note":"1.1 million cubic metres.","relation":"supports"},
+        {"sourceId":"aerial","locator":"A4 neighbourhood","note":"Grid present.","relation":"supports"},
+        {"sourceId":"pnoa","locator":"matched footprint","note":"Later change.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Individual lot depths are unknown."
+      ],
+      "alternatives": [
+        "Natural relief also survives locally."
+      ],
+      "whatWouldChange": "Surveyed parcel history.",
+      "unsearched": [
+        "Original 500 tests."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No uniform correction applied."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "ascent",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "In 3.1.9 the explicit passage from both belongs to the Baetis.",
+      "scope": {"spatial":"Lower Guadalquivir","temporal":"Early empire","population":"Strabo itinerary","source":["seq","greek"]},
+      "evidence": [
+        {"sourceId":"seq","locator":"3.1.9","note":"Anas intervenes.","relation":"contradicts"},
+        {"sourceId":"greek","locator":"3.1.9","note":"Baetis does have an ascent.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both rivers have a split in this account."
+      ],
+      "alternatives": [
+        "Transferring the second description to the first."
+      ],
+      "whatWouldChange": "Textual variant or syntactic case for the other reading.",
+      "unsearched": [
+        "Manuscript variants."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep itinerary order."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "transport",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A navigable eastern sea entrance beside A4 was open in the target centuries.",
+      "scope": {"spatial":"La Algaida","temporal":"800–350 BCE","population":"Channel history","source":["paper","greek","mela","rival"]},
+      "evidence": [
+        {"sourceId":"paper","locator":"§6.3","note":"Later closure posited.","relation":"context"},
+        {"sourceId":"greek","locator":"3.2.11","note":"Unspecified past.","relation":"context"},
+        {"sourceId":"mela","locator":"3.5","note":"Later split.","relation":"context"},
+        {"sourceId":"rival","locator":"p. 129","note":"Inland reading possible.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No same-period cross-section connects A4 to an independent ocean approach."
+      ],
+      "alternatives": [
+        "Two inner routes with one shared outer bar."
+      ],
+      "whatWouldChange": "Dated inlet transect, bathymetry and pilotage witness.",
+      "unsearched": [
+        "Original logs and earlier itinerary."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require branch-specific navigation."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Channel history",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "reuse",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "All five lab codes, conventional ages and errors recur in the later table.",
+      "scope": {"spatial":"Vetalengua and Las Nuevas","temporal":"Later Holocene","population":"Five mollusc assays","source":["ruiz","later","models"]},
+      "evidence": [
+        {"sourceId":"ruiz","locator":"Table 1","note":"Five entries.","relation":"supports"},
+        {"sourceId":"later","locator":"Table 1","note":"Same codes and ages.","relation":"supports"},
+        {"sourceId":"models","locator":"assays","note":"Depth and taxon differences.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Specimen labels disagree."
+      ],
+      "alternatives": [
+        "Reclassification or transcription."
+      ],
+      "whatWouldChange": "Changed certificates or sample linkage.",
+      "unsearched": [
+        "Original laboratory worksheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Match full IDs and uncertainties."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "catalogue",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Rows 24 to 49 contain 18 distinct lab codes, not 26.",
+      "scope": {"spatial":"Vetalengua and Las Nuevas","temporal":"2019 publication","population":"Table 3 slice","source":["rollup","old"]},
+      "evidence": [
+        {"sourceId":"rollup","locator":"p. 68","note":"Eight repeats.","relation":"supports"},
+        {"sourceId":"old","locator":"2019Table3","note":"Repeated ages agree.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Unique IDs may still relate to one context."
+      ],
+      "alternatives": [
+        "Intentional alternative dates included."
+      ],
+      "whatWouldChange": "Corrected identifiers.",
+      "unsearched": [
+        "Other regional rows."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Account each selected row exactly once."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "replay",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Marine98 with −440 ±85 as a curve shift and a two-sigma intersection fits nine of ten endpoints within two years.",
+      "scope": {"spatial":"Vetalengua and Las Nuevas","temporal":"Later Holocene","population":"24 forensic settings","source":["old","ruiz","pair"]},
+      "evidence": [
+        {"sourceId":"old","locator":"targetDetails","note":"B-145203 older edge off by 60.","relation":"supports"},
+        {"sourceId":"ruiz","locator":"Table 1","note":"Printed universe.","relation":"supports"},
+        {"sourceId":"pair","locator":"172","note":"Different offset definition.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No setting meets the strict all-ten rule."
+      ],
+      "alternatives": [
+        "Unknown historical settings, method or transcription."
+      ],
+      "whatWouldChange": "Original run and files.",
+      "unsearched": [
+        "Archived CALIB input."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare signs, curves and two interval rules."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "breach",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "These assays independently establish a seagoing Doñana breach by 350 BCE.",
+      "scope": {"spatial":"Vetalengua and Las Nuevas","temporal":"800–350 BCE","population":"Transported shells and depositional interpretation","source":["ruiz","models","regional"]},
+      "evidence": [
+        {"sourceId":"ruiz","locator":"§§5–6","note":"Breach scenario.","relation":"context"},
+        {"sourceId":"models","locator":"sample_models","note":"No direct opening age.","relation":"context"},
+        {"sourceId":"regional","locator":"Table 1","note":"Not a site calibration.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Association and reworking are unresolved."
+      ],
+      "alternatives": [
+        "Later marine pulse, storm washover or gradual change."
+      ],
+      "whatWouldChange": "Dated continuous cut with terrestrial bracketing ages.",
+      "unsearched": [
+        "Bed-specific original contexts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep sample ages separate from route age."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Transported shells and depositional interpretation",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The outlet and water evidence identify a specific lost capital and its transmission to Plato.",
+      "scope": {"spatial":"Lower Guadalquivir","temporal":"800–350 BCE","population":"Water, city, loss and source","source":["paper","greek","ruiz"]},
+      "evidence": [
+        {"sourceId":"paper","locator":"§6.3","note":"Changing barrier.","relation":"context"},
+        {"sourceId":"greek","locator":"3.2.11","note":"Later tradition.","relation":"context"},
+        {"sourceId":"ruiz","locator":"§6","note":"Different locality.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A mapped well and marine sediment are not a city or a transmission route."
+      ],
+      "alternatives": [
+        "Historical ingredients, literary design or another locality."
+      ],
+      "whatWouldChange": "Independently dated loss linked to a named settlement and early witness.",
+      "unsearched": [
+        "Unpublished settlement and outlet evidence."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not join different shores to manufacture a single event."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Water, city, loss and source",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Original log",
+    "Earliest well",
+    "Limiting depth",
+    "Marine correction",
+    "Earlier source chain"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

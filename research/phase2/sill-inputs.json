@@ -1,0 +1,269 @@
+{
+  "caseId": "sill",
+  "asOf": "2026-12-12",
+  "files": {
+    "MTN50-south.txt": {"url":"https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=MTN50&I=742&J=847&INFO_FORMAT=text/plain","sha256":"4f7cd161bba6acd785c5e7bb46003eeab5f899d320f266c2a462b2067485c447"},
+    "catastrones-south.txt": {"url":"https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=catastrones&I=742&J=847&INFO_FORMAT=text/plain","sha256":"9d4222d7a924c724cbc3b30c8c2b7c825300fbd131e66b206608d9f8e2c05103"},
+    "series.json": {"url":"https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/3/query?where=NAME_SEV%20LIKE%20%27MS%25%27%20AND%20CODE_DOCU%20%3D%20%2763755%27&outFields=NAME_SEV%2CVALU_DATE%2CID_KEY%2CCODE_DOCU&returnGeometry=false&f=json","sha256":"ada9a0dd31d5d12a960174ee4b0090e873bf3bc42a37bc84695014f24434e09f"},
+    "AMS_1956-1957.png": {
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+      "sha256": "4512389b47989c9538ef31bfcd9d574d3e1641bc9e053d78402ebb15e42f0f98"
+    },
+    "AMS_1956-1957.txt": {
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=AMS_1956-1957&I=742&J=847&INFO_FORMAT=text/plain",
+      "sha256": "9a976e9b4ebae09c092ca02b085491c9dd2bc06722d18867b74fb0e07c57cedb"
+    },
+    "MTN50.png": {
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+      "sha256": "397d79a018176136204a1da5dff745e96a876bca39fe912ba7f1853387b0842d"
+    },
+    "MTN50.txt": {
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=MTN50&I=625&J=586&INFO_FORMAT=text/plain",
+      "sha256": "c2b4406d912705dc9521e8248eaff8fafef72e2094ab8600a4adce82e6315f08"
+    },
+    "PNOA2022.png": {
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+      "sha256": "69a112c3ead6e7c88bdf125dfd294a7a3e6f2906d6de4f67933698e78b16d25a"
+    },
+    "PNOA2022.txt": {
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2022&I=742&J=847&INFO_FORMAT=text/plain",
+      "sha256": "b1b657f20ddb3851b44899d0a47ef2668e66bc6223b6805eb1dfe83e98ea52f6"
+    },
+    "catastrones.png": {
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+      "sha256": "23edebc5d8cdf75249d53e6816caaea6ac2d0e88796c14467d6b145f12111c00"
+    },
+    "catastrones.txt": {
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=catastrones&I=625&J=586&INFO_FORMAT=text/plain",
+      "sha256": "43b0caa415f5029eef3ac931bd2622c8be71280349893bc995ff6c346072ca73"
+    },
+    "cattle.pdf": {
+      "url": "https://www.boe.es/diario_gazeta/comun/pdf.php?do=1&p=1954%2F03%2F20%2Fpdfs%2FBOE-1954-79.pdf",
+      "sha256": "4b7311cc2de7276833216cdd3784ac07b4c6820b1fdd3a21de0506040800b779"
+    },
+    "count-iry.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SondeosIRYDA/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "618de7d9f46f3f697d827a1b6d84974760d5deda62e4e592adaa3c646602a94c"
+    },
+    "count-sig0.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "57413ce83ee1d989e384dfd3a82c6e2d9052a23c4204706bd2d7df11aa4c2d7c"
+    },
+    "count-sig11.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/11/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "618de7d9f46f3f697d827a1b6d84974760d5deda62e4e592adaa3c646602a94c"
+    },
+    "count-sig3.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/3/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "d3b8577e55040f9d0e1b8503df146d9d20cbe6ca96c6bcd7ebdb204458838640"
+    },
+    "count-sig4.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/4/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "618de7d9f46f3f697d827a1b6d84974760d5deda62e4e592adaa3c646602a94c"
+    },
+    "count-sig5.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/5/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "1fb6f6be8607ab15c04198cba240a52c2ae4524e5d0d79068813f1972f29054c"
+    },
+    "cultivos.pdf": {
+      "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/fondo/pdf/44044_all.pdf",
+      "sha256": "9636a9e9f4b6b17a6039e83169ecde158ddc0a0021c963b7c65f095dd833cbcb"
+    },
+    "detailed.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/1/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle%2CProcedencia&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "933bd7eda41059b290fd49e3d2cf989013abd6809ff4ae2dec1844f985f09538"
+    },
+    "iry.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SondeosIRYDA/MapServer/0?f=json",
+      "sha256": "cfa7b63fe0eef6baad4ab8545098175f7b289252547ba26341f4d334a1cb4c56"
+    },
+    "irymeta.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SondeosIRYDA/MapServer?f=json",
+      "sha256": "820726adc282888ab1ced54372dd67c6eba1caa3c1d7bf6614f628892bfebbfe"
+    },
+    "las-meta.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/0?f=json",
+      "sha256": "a999fda6f09016709f91982412598cb66a7891e4174f8b763225f0f53a5aff3c"
+    },
+    "las.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ID_KEY%2CCODE_POZO%2CNAME_POZO%2CCODE_H50%2CCODE_DOCU&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "cdd7225d06402dd1374bd584e2b81a8b8e58954604798d695a947161e1e747a2"
+    },
+    "law.pdf": {
+      "url": "https://www.boe.es/gazeta/dias/1910/12/02/pdfs/GMD-1910-336.pdf",
+      "sha256": "5d794e67a386b484333875adc3dd23562acfd47ce831222aeb25a544340ab16f"
+    },
+    "layer0.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0?f=pjson",
+      "sha256": "a01e8dc01bd1cda5b4ac47b12c95519361dee4fe52fd59da5c97727889da9c8a"
+    },
+    "layer1.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/1?f=pjson",
+      "sha256": "77d9c6211301cd11ef0c5ca89df463a7b9978f658abb8faa5a1b5914a0c16e66"
+    },
+    "lots.pdf": {
+      "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/fondo/pdf/17350_17.pdf",
+      "sha256": "94aefc911cdd8f4f813fc888183a2115f16f60a566444bbae2bf9f1b40d268fb"
+    },
+    "minutas.png": {
+      "url": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+      "sha256": "8772056d3e1d675935690895b2cce1ba9ad116cb390285a747f744ed0cb997bb"
+    },
+    "minutas.txt": {
+      "url": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=Minutas&I=742&J=847&INFO_FORMAT=text/plain",
+      "sha256": "9dbc42d758182cfbab8e00a8bae9b844e638b963b5e8d4cbf5fba2e204a960ea"
+    },
+    "minutas.xml": {
+      "url": "https://www.ign.es/wms/minutas-cartograficas?REQUEST=GetCapabilities&SERVICE=WMS",
+      "sha256": "77c6b3ba4a6615b0c174461da969449f70a32f3e20a815b0285f0b558b58a333"
+    },
+    "mtn.xml": {
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?REQUEST=GetCapabilities&SERVICE=WMS",
+      "sha256": "4cb9e31955726cf001e83cbeff756c15c2c83b6718a08e99d9cac40d6ad4f377"
+    },
+    "other-count.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/1/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "2667167e769751600abdf60f057c2d3c6538e88ebaf5b5fc9fe926841d2f05a8"
+    },
+    "place.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.337%2C36.815%2C-6.299%2C36.85&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CTOPONIMIA%2CNaturaleza%2CUsos_Agua%2CCOTA_msnm%2CPROF_m%2CCaudal_Referencia_L_s&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "d23bc4bab0a0818af136a8525653368b6c80762c3e402dec68dcfc1a78168ad7"
+    },
+    "pnoa.xml": {
+      "url": "https://www.ign.es/wms/pnoa-historico?REQUEST=GetCapabilities&SERVICE=WMS",
+      "sha256": "c24a89f8047fb35f7f093e8d0e2e302e7cbf6b686dee73235e9e80ba5a275be4"
+    },
+    "points-count.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+      "sha256": "2667167e769751600abdf60f057c2d3c6538e88ebaf5b5fc9fe926841d2f05a8"
+    },
+    "points.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "cc57674b01065c208acc7c6a86346d4b64eebe36095726e76ee6862004cc0a2d"
+    },
+    "profiles-meta.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/5?f=json",
+      "sha256": "3edd507cd004623bc57e8d2730c30399c2a4d41b897ced287de08738bc1d0686"
+    },
+    "profiles.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/5/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ID_KEY%2CNAME_PER%2CCODE_H50%2CCODE_DOCU%2CFILE_NAME&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "2a8fb97fe261275aa6a5752b5d0f519953e041a611490a4c93379ec36821c5ed"
+    },
+    "reserve.pdf": {
+      "url": "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/91360622/IHA612014_Marisma_Bonanza.pdf/5c8f03b4-caf9-9e98-1b08-d14d6c65c0d6?t=1675777152759",
+      "sha256": "9bc167dafebc62c42db16912f2d0762123226f0821edc8403bf21ce0df9cf868"
+    },
+    "ruiz04.pdf": {
+      "url": "https://idus.us.es/server/api/core/bitstreams/1ef5fa05-a558-477d-8066-e70f4c026aa9/content",
+      "sha256": "fe70da84646ad432a9f0664f4a4ceb69398a9fef0d7692aed65d07571a157870"
+    },
+    "sev.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/3/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ID_KEY%2CNAME_SEV%2CCODE_H50%2CCODE_DOCU%2CVALU_DATE%2CFILE_NAME&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "5ff0f08bc2ff2aa5741848b7c5c2b8539848765a26d7070efb317cfa89657667"
+    },
+    "sig3.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/3?f=json",
+      "sha256": "db3c5c5d18a0752730afb8bdad2f2a8f308d5eb97f7e53990d6373c2e579f187"
+    },
+    "sigmeta.json": {
+      "url": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer?f=json",
+      "sha256": "71e59e2520ceecda585220b863c0e9460429a7c4e7a6e4acf3bdcc0de3184fa9"
+    },
+    "v1.pdf": {
+      "url": "https://info.igme.es/SidPDF/137000/833/137833_0000001.pdf",
+      "sha256": "00520576ea76827cd1be078a43fdeec219a496b841c7c1ed9f59435a326ee293"
+    }
+  },
+  "external": {
+    "csic.pdf": {
+      "sha256": "e324eade2f7eb3000c350d496f33f9f1d731d53629110ae561cea58aebc8a52a",
+      "url": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf"
+    },
+    "legacy.pdf": {
+      "sha256": "083ddc3900fec019a070d1ab0e741f642a6ea609394c341e5194c72b7235d113",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/41bf1c20-c4a9-4304-ba34-ac328555996b/content"
+    },
+    "context.tif": {
+      "sha256": "cc9e396c688e7c8e42503393c37569be31d699e22d25c6754b829a2ca3aad990",
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(201500,209500)&SUBSET=y(4078500,4089500)&FORMAT=image/tiff"
+    }
+  },
+  "sensitivity": "public",
+  "queryWGS84": [
+    -6.38,
+    36.78,
+    -6.2,
+    36.93
+  ],
+  "frame25830": [
+    202400,
+    4079950,
+    205400,
+    4082950
+  ],
+  "shape": [
+    1500,
+    1500
+  ],
+  "pixelSizeMetres": 2,
+  "references": "cartare-map.json",
+  "pixelConvention": "Integer column and row from upper left; centre offset 0.5. Approximate hand picks on already rectified WMS, not a resurvey.",
+  "mapSymbols": {
+    "minutas": [
+      625,
+      586
+    ],
+    "catastrones": [
+      595,
+      560
+    ],
+    "MTN50": [
+      641,
+      560
+    ]
+  },
+  "plot": {
+    "page": 46,
+    "part": 1,
+    "axisStrip": [
+      223,
+      230
+    ],
+    "columns": {
+      "A4": [
+        274,
+        305
+      ],
+      "A1": [
+        538,
+        578
+      ],
+      "A2": [
+        803,
+        834
+      ],
+      "A3": [
+        1072,
+        1104
+      ]
+    },
+    "reportedLengths": {
+      "A1": 27,
+      "A2": 29,
+      "A3": 10,
+      "A4": 14
+    },
+    "reportedBasements": {
+      "A1": -15.5,
+      "A2": -18,
+      "A3": -6,
+      "A4": -8
+    }
+  },
+  "roles": {
+    "analysis": "IGN WMS and existing terrain for disturbed-surface context; IGME public index for coverage; published section for a dimension check.",
+    "controls": "Two comparison cores, structure of the chart ruler, three map versions and two datum hypotheses, independently reported agricultural disturbance.",
+    "limits": "Not historical water depths. No borehole correlation inferred by proximity. No terrestrial finds, ownership or access determined."
+  },
+  "credit": "© Instituto Geográfico Nacional de España · Historical planimetry, first-edition maps and aerial orthoimagery. CC BY 4.0 scne.es for orthophotos. Source: © NC Geological Survey of Spain (IGME) for index summaries."
+}

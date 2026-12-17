@@ -1,0 +1,241 @@
+{
+  "caseId": "villar",
+  "files": {
+    "anchor.pdf": {"bytes":137210,"sha256":"b5276c66c8300713559d9fd48cfe7ff6c20f747abd2062573971b139c1816129","url":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36785/1/AAA_2023_460_suarezpadilla_cerrovillar_malaga.pdf","extractOf":"water/campaign.pdf","pdfPages":"9,10","dpi":168},
+    "shells.pdf": {"bytes":140596,"sha256":"d62b1821c85ecde8a7324b03f34f2b80239c9e75cb9d06151726d17e1b32fdeb","url":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf","extractOf":"p2.pdf","pdfPages":"8,19","dpi":162},
+    "egu.pdf": {
+      "bytes": 23547444,
+      "sha256": "904feb0902affbcf84ce0ca2773be784dd51a65ca9e934ea2eacef2afa9955ce",
+      "url": "https://presentations.copernicus.org/EGU21/EGU21-12185_presentation.pdf"
+    },
+    "abstract.html": {
+      "bytes": 130327,
+      "sha256": "b009bf573e16fc9b30255b740194f12b1d544e6ae643cddd9f50852643d80935",
+      "url": "https://meetingorganizer.copernicus.org/EGU21/EGU21-12185.html"
+    },
+    "aubet.pdf": {
+      "bytes": 2549996,
+      "sha256": "ef023433df08afa2c23e676682098859d293f1145635bd3e864d454644057bea",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8246/1/AAA_1991_050_aubetsemmler_malaga.pdf"
+    },
+    "congress.pdf": {
+      "bytes": 22945190,
+      "sha256": "2c6523bb601f1531c60efc83b32ad56ffbdffaa3dc6721a42724f77bcf14e0cb",
+      "url": "https://www.um.edu.mt/media/um/docs/events/xippc2026/XIPPCCongressprogrammeandabstractsbook_FINAL_reduced.pdf"
+    },
+    "p2.pdf": {
+      "bytes": 9864413,
+      "sha256": "d81004e55d52c9bbcb3a2fcf2ffd1aa08d57f56f87daa216cbf077bfdacb1d7b",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf"
+    },
+    "nw.pdf": {
+      "bytes": 4766384,
+      "sha256": "7eae021a0a1fb0f894a974c71b5f2417c0d1af010396d6c3724037cea9653dc3",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/38461/1/AAA_2024_540_vilaoblitas_sectornoroestecerrovillar_malaga.pdf"
+    },
+    "ports.pdf": {
+      "bytes": 58318826,
+      "sha256": "e8a31ffdebe11071ab8b82af0451d317087427a4795dfc2c5fff119e48635612",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques.pdf"
+    },
+    "mm.html": {
+      "bytes": 22130,
+      "sha256": "b0b0df440287696f214b9bfb81342eddcaa436cc97da6b672d4064ab85c8edf7",
+      "url": "https://publications.dainst.org/journals/mm/article/view/3002"
+    },
+    "city.pdf": {
+      "bytes": 58077,
+      "sha256": "e77da7a40e785c364602b198a665ee0f87f6cb5d6da5affc0081e03cd6033cb2",
+      "url": "https://urbanismo.malaga.eu/pgouai/catalogos/arq/Ficha%20019%20Yacimiento%20Cerro%20del%20Villar.pdf"
+    },
+    "sos.pdf": {
+      "bytes": 697442,
+      "sha256": "b3050c672aacbd0a6a3512bebbe2fc7942aa1adc77d303e54822b4bdb069a4e7",
+      "url": "https://bd.iberiagraeca.net/pdf/211"
+    },
+    "site.pdf": {
+      "bytes": 926524,
+      "sha256": "87dfe1c226dc930624cd0786ee58eb90fcd3bf844747c3b0773e5684063f08ad",
+      "url": "https://bd.iberiagraeca.net/yacimientos/23/reportPDF"
+    },
+    "uma.pdf": {
+      "bytes": 631367,
+      "sha256": "ba46e89ae2d73c4f30b93c0215f2ce8cb42fe65a34654c3aec7ff72ab67acdfe",
+      "url": "https://www.uma.es/media/tinyimages/file/Memoria_Anual.2021.pdf"
+    },
+    "info.html": {
+      "bytes": 201845,
+      "sha256": "b6fffa0abd9f05fe2f87be66a26ce6c8063e67bdcf30f1bbc2fbcf2bd0543211",
+      "url": "https://www.illesbalears.travel/es/ibiza/yacimiento-arqueologico-poblat-fenici-de-sa-caleta"
+    },
+    "junta.pdf": {
+      "bytes": 1080767,
+      "sha256": "c49e87c132f102126aae5e7e64d1a8c9c61003f00ab69cf9e7c367434e531e02",
+      "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2023/12/Cerro%20del%20Villar%20naturaleza%20y%20temporalidad%20del.pdf"
+    },
+    "adjacent.pdf": {
+      "bytes": 1063369,
+      "sha256": "afc7671919dad8a3fde9550c4fc78cdca6a4636a7e1d478db70e225a91255254",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/34290/1/AAA_2021_395_vazquezrodriguezagustin_villarosa_malaga.pdf"
+    },
+    "cores.pdf": {
+      "bytes": 480038,
+      "sha256": "7aa1f04dd10911137e7a043636cd3617d252ff6d724f1b38dec9b956fef87205",
+      "url": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+      "extractOf": "water/villar.pdf",
+      "pdfPages": "12,14,15,16,17,20,21",
+      "dpi": 137
+    },
+    "house.pdf": {
+      "bytes": 383212,
+      "sha256": "ab6d05716d252b1846fc35f44620461460e36685c11ee5ee2bacbbf95614607f",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8246/1/AAA_1991_050_aubetsemmler_malaga.pdf",
+      "extractOf": "aubet.pdf",
+      "pdfPages": "3,4,5",
+      "dpi": 127
+    },
+    "sector.pdf": {
+      "bytes": 124236,
+      "sha256": "1b41b88100e1d0d4107117718be3e4fc48638f364c1d12cf2d7161461d218d27",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf",
+      "extractOf": "p2.pdf",
+      "pdfPages": "4,19",
+      "dpi": 139
+    },
+    "caleta.pdf": {
+      "bytes": 371643,
+      "sha256": "32ba4b4b7c6a3530fbd531d2be27a2db9bf3970dc76fd8dcabb1d2025d52f568",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques.pdf",
+      "extractOf": "ports.pdf",
+      "pdfPages": "516,517",
+      "dpi": 130
+    },
+    "witness.pdf": {
+      "bytes": 44423,
+      "sha256": "a1eb3501dfb5c78c6a32f92f89eb5ba8b6c9fd925bb34ecc298b32aa0ca47edd",
+      "url": "https://www.um.edu.mt/media/um/docs/events/xippc2026/XIPPCCongressprogrammeandabstractsbook_FINAL_reduced.pdf",
+      "extractOf": "congress.pdf",
+      "pdfPages": "94",
+      "dpi": 118
+    },
+    "poster.pdf": {
+      "bytes": 340335,
+      "sha256": "a4991b034bc42cdc7abd33ce2d28bcbad705b9e7d5795e994616d20459dacea9",
+      "url": "https://presentations.copernicus.org/EGU21/EGU21-12185_presentation.pdf",
+      "extractOf": "egu.pdf",
+      "pdfPages": "1",
+      "dpi": 35
+    },
+    "drills.pdf": {
+      "bytes": 83369,
+      "sha256": "d531be7105ea0fb590fc3dd1e64994f0839b169617b408feec18228988451360",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36785/1/AAA_2023_460_suarezpadilla_cerrovillar_malaga.pdf",
+      "extractOf": "water/campaign.pdf",
+      "pdfPages": "5",
+      "dpi": 129
+    },
+    "strata.pdf": {
+      "bytes": 891848,
+      "sha256": "ee079b2f7db2d042b7bf638bd52d0eb2bd00060d93ac7eaa732022d56c4f3e3f",
+      "url": "https://idus.us.es/server/api/core/bitstreams/eac32cb4-9328-4843-a998-a8432d33f6a9/content",
+      "extractOf": "water/spal.pdf",
+      "pdfPages": "20,21,30,39",
+      "dpi": 128
+    }
+  },
+  "readme": "Extracts are reading copies generated with Ghostscript pdfwrite. Page numbers refer to the parent PDF; full files above 1 MiB are in the private source archive. Water references reuse the existing archive keys. URL-only witnesses are separately scoped in the ledger.",
+  "assays": [
+    [
+      "231710",
+      162,
+      164,
+      3735,
+      15,
+      4075,
+      4150
+    ],
+    [
+      "231711",
+      426,
+      428,
+      5470,
+      15,
+      6274,
+      6301
+    ]
+  ],
+  "schema": "Code, top/bottom cm below local surface MAL-CV-2, terrestrial age BP, sigma, younger/older printed cal BP. GPR manual pixels in native Fig 8.9 (origin top left); cap coordinates approximate.",
+  "fig89": {
+    "width": 827,
+    "height": 896,
+    "bar": [
+      248,
+      380,
+      50
+    ],
+    "holes": [
+      [
+        206,
+        187
+      ],
+      [
+        244,
+        242
+      ]
+    ],
+    "aaa081": [
+      [
+        166,
+        239
+      ],
+      [
+        213,
+        174
+      ]
+    ],
+    "aaa085": [
+      [
+        238,
+        228
+      ],
+      [
+        257,
+        266
+      ]
+    ]
+  },
+  "vertexMetres": [
+    [
+      369096,
+      4059940
+    ],
+    [
+      369344,
+      4059780
+    ],
+    [
+      369546,
+      4059576
+    ],
+    [
+      369258,
+      4059480
+    ],
+    [
+      369100,
+      4059550
+    ],
+    [
+      369080,
+      4059640
+    ],
+    [
+      369000,
+      4059800
+    ]
+  ],
+  "cigLatLon": [
+    36.9096,
+    -4.0599
+  ]
+}

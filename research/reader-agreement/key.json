@@ -1,0 +1,77 @@
+{
+  "firstSha256": {
+    "A": "b5f48ef282420cfae003622adb9eb59d8093ca1f94028596bf7c17ffd8fd5eae",
+    "B": "33cf2c78d99d46cfeca83c012cbeb385283b247ed492f67b4357d53f8eb27a5a",
+    "C": "bdb6581309f3b69d848a7dfb6f13a5db9222420f258839a4fba00f81c74b81ad",
+    "D": "c8cf6783f4cf51657b8fe884b5df290b9f5b14559ac1c7b1460ffe6e50727d61",
+    "E": "f3bdf8b66324d73a35649a338674835fef1a6252ffe92cac0a98fdec9aac58a4",
+    "F": "a8cea11279877247219950ecb562b046c26b649728e80ea7aeb3b124fbbc753f",
+    "G": "0843a857eb5dbde844bb4a0affc025c2e59e4317f3f53674c9e8ce2056501f7f",
+    "H": "d1e6c05997a06bd238a02fc52f9a78ebfd2c44d27ce6ba360b731be23864beec",
+    "I": "22d807938ebc3b194bf64d6538d852cf6cf29cc7579789138e6a42a6176538d0",
+    "J": "26a5abf856ed8922cdef1a0af373db7ddb4b7ca337d062f9bef8be0b512b4189"
+  },
+  "orders": {
+    "1": [
+      "C",
+      "A",
+      "G",
+      "I",
+      "F",
+      "B",
+      "H",
+      "J",
+      "E",
+      "D"
+    ],
+    "2": [
+      "J",
+      "C",
+      "B",
+      "G",
+      "A",
+      "F",
+      "D",
+      "I",
+      "H",
+      "E"
+    ],
+    "3": [
+      "J",
+      "B",
+      "H",
+      "E",
+      "G",
+      "D",
+      "I",
+      "C",
+      "A",
+      "F"
+    ],
+    "4": [
+      "C",
+      "J",
+      "I",
+      "H",
+      "G",
+      "D",
+      "A",
+      "B",
+      "F",
+      "E"
+    ],
+    "5": [
+      "J",
+      "D",
+      "B",
+      "A",
+      "G",
+      "E",
+      "F",
+      "C",
+      "I",
+      "H"
+    ]
+  },
+  "design": "e27eabae38cc21e1235f01cec20ae58463d865ba39940fd7596b11104d036ab8"
+}

@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "landscape.svg": "59e5c66c08a2bde8333c539c159ff65e813563753f6ad61a2eb1388b127247f2",
+    "landscape.png": "a1c0755f1419453a49fa9d63e3001df9345cb63a7d4504524e2e7a0a1fb18f1e",
+    "cartare-controls.geojson": "7d6ebc33856cb7939d24fc1477c6df332a3a440dc653d9de676e45b3b4b9c7f1",
+    "cartare-inputs.json": "b41d1d5ce5d80b9a85bab6c3d5cca56b18080e4fcd5d7e45f2d785915603671d",
+    "cartare-map.json": "afef9fd9990f1164752b5f28b64930a68a63fc6b0c836b8ddc8147baaecf7bd4",
+    "cartare-dates.json": "1c32f2e88a0184be36870fa7549c6758209b229429e0f93f1156f0a6783380f9"
+  },
+  "method": "librsvg; modern grid, north up; see cartare_plate.py",
+  "terrain": "IGN MDT05 CC BY 4.0 scne.es"
+}

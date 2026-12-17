@@ -1,0 +1,30 @@
+{
+  "inputSha256": "b41d1d5ce5d80b9a85bab6c3d5cca56b18080e4fcd5d7e45f2d785915603671d",
+  "area": [[-6.3208, 36.8106], [-6.2929, 36.8106], [-6.2929, 36.9004], [-6.3208, 36.9004], [-6.3208, 36.8106]],
+  "figure2": {
+    "T3": {"printed": [-6.392166666666666, 37.89], "panelReadings": [[-6.385828, 36.887567], [-6.385421, 36.886694]], "subtractLatDegrees": 1, "adjustedForComparison": [-6.392166666666666, 36.89], "maxLatDiscrepancyDegrees": 0.003306},
+    "T4": {"printed": [-6.382833333333333, 37.957], "panelReadings": [[-6.376984, 36.953743], [-6.376538, 36.953226]], "subtractLatDegrees": 1, "adjustedForComparison": [-6.382833333333333, 36.957], "maxLatDiscrepancyDegrees": 0.003774},
+    "T5": {"printed": [-6.3068333333333335, 37.8555], "panelReadings": [[-6.301814, 36.853877], [-6.299544, 36.851613]], "subtractLatDegrees": 1, "adjustedForComparison": [-6.3068333333333335, 36.8555], "maxLatDiscrepancyDegrees": 0.003887},
+    "T6": {"printed": [-6.1725, 37.788], "panelReadings": [[-6.166213, 36.785294], [-6.166287, 36.785081]], "subtractLatDegrees": 1, "adjustedForComparison": [-6.1725, 36.788], "maxLatDiscrepancyDegrees": 0.002919},
+    "T8": {
+      "printed": [-6.049333333333333, 37.287333333333336],
+      "panelReadings": [[-6.043878, 37.283422], [-6.046355, 37.282258]],
+      "subtractLatDegrees": 0,
+      "adjustedForComparison": [-6.049333333333333, 37.287333333333336],
+      "maxLatDiscrepancyDegrees": 0.005075
+    }
+  },
+  "references": {
+    "A1": {"lonLat": [-6.310686111111111, 36.86190277777778], "utm30": [204849.88, 4084671.64], "inside": true, "outsideMetres": 0, "toT5Metres": 789, "referenceZ": 3, "medianZ105m": 4.0},
+    "A2": {"lonLat": [-6.291111111111111, 36.87416666666667], "utm30": [206642.51, 4085972.32], "inside": false, "outsideMetres": 159, "toT5Metres": 2501, "referenceZ": 3, "medianZ105m": 3.0},
+    "A3": {"lonLat": [-6.282441666666666, 36.88259444444444], "utm30": [207447.7, 4086881.01], "inside": false, "outsideMetres": 932, "toT5Metres": 3711, "referenceZ": 1, "medianZ105m": 1.0},
+    "A4": {"lonLat": [-6.320155555555555, 36.830847222222225], "utm30": [203885.5, 4081254.35], "inside": true, "outsideMetres": 0, "toT5Metres": 2983, "referenceZ": 5, "medianZ105m": 5.0},
+    "T5": {"lonLat": [-6.3068333333333335, 36.8555], "utm30": [205168.84, 4083949.13], "inside": true, "outsideMetres": 0, "toT5Metres": 0, "referenceZ": 4, "medianZ105m": 4.0}
+  },
+  "terrain": "Modern IGN MDT05 5 m grid, integer metres only; not a core datum or a palaeoshore.",
+  "latin": {
+    "anchors": ["Cartare post insula est", "dictoque ab amni", "Gadir hic est", "sed insulam", "Tartessus amnis", "Ligustino lacu", "tria ora", "ore bis gemino"],
+    "startTokens0": [326, 389, 399, 486, 488, 491, 510, 519],
+    "textSha256": "3ae6e0cbfeeb8b156f8a3edd1bd5217b85da754fdf312bcaf83f062427af3afb"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "asOf": "2026-12-12",
+  "protocolSha256": "edc8e147e42719722c809e1d1b2f5550832779b90fc8839f99063cf811146255",
+  "access": "Anonymous public research only. No account, field actions or messages. Sources retained in the local ignored cache; no source archive redistributed.",
+  "cache": "sources/cache/open-data/hinojos-csic/",
+  "terrain": {
+    "file": "mdt05-wide.tif",
+    "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(194100,203100)&SUBSET=y(4091000,4100000)&FORMAT=image/tiff",
+    "sha256": "79e23974d8fefa324df3d2771f63b41c29b2c39a6af5a15f66e0937830de2985",
+    "credit": "IGN MDT05 first coverage, CC BY 4.0 scne.es",
+    "date": "first coverage, local flight date unknown",
+    "independentOfPreviousMDT05": false,
+    "role": "analysis",
+    "crs": "EPSG:25830",
+    "resolution": "5 m x 5 m, whole metres vertical"
+  },
+  "marsh": {
+    "file": "topodonana.zip",
+    "url": "https://zenodo.org/api/records/18109683/files/Don%CC%83anaMap_RepositoryData.zip/content",
+    "sha256": "e96225c4edc0ee2415dff98b7c9a22093f1aa132e529cba2ec20bfa23773f4e7",
+    "md5": "c1880bc9635733e34d6b41e2c8570d3a",
+    "credit": "M. de Felipe (2026), Updated Map of Doñana National Park V1.0, Zenodo, CC BY-NC 4.0. Noncommercial research use only. No reproduction of the final map.",
+    "doi": "https://doi.org/10.5281/zenodo.18109683",
+    "role": "Analysis mask and name concordance only. No building catalogue as ground truth.",
+    "documentation": [
+      "https://migdetor.github.io/topodonana.github.io/en/content/hidroperiodos/",
+      "https://migdetor.github.io/topodonana.github.io/en/content/construcciones/",
+      "https://migdetor.github.io/topodonana.github.io/en/content/toponimos/",
+      "https://migdetor.github.io/topodonana.github.io/en/content/zacallones/"
+    ],
+    "marshLayer": "hidroperiodos2017marisma_25829.shp",
+    "resolution": "2017 marsh hydroperiod class polygons derived from 30 m Landsat. Not a cadastral or archaeological boundary.",
+    "crs": "EPSG:25829 per .prj for marsh; separate Toponimia_25829_v0.shp actually EPSG:4326.",
+    "note": "Guide describes six groups and a 365-day end. Seven records in data have ELEV_MIN/ELEV_MAX boundaries 0,60,...420. No durations inferred from those columns. Coverage uses union only."
+  },
+  "hydroFamily": {
+    "provider": "LAST-EBD, Estación Biológica de Doñana (CSIC), CC BY 4.0",
+    "portal": "https://geoportal.icts-donana.es/",
+    "method": "https://doi.org/10.3390/rs8090775",
+    "methodV2": "https://github.com/Digdgeo/ProtocoloV2/blob/1059aecb486187a3b6221baec96a12e45e6d4221/protocolo/productos.py#L329-L409",
+    "period": "September to August seasonal estimate; numbers are hydrological model outputs, not field observations or daily images.",
+    "role": "Comparison, two processing lines share Landsat inputs. Terrain and vegetation enter published v2 rules. Site-specific version and mask lineage not independently verified.",
+    "v1Coverage": "1984–85 to 2020–21",
+    "v2Coverage": "1984–85 to 2025–26",
+    "nativeCRS": [
+      "EPSG:25829",
+      "EPSG:32629"
+    ],
+    "resolutionM": [
+      29.98992454690865,
+      30
+    ],
+    "nominalUnits": "Inundation days per cycle per product documentation. WCS DescribeCoverage provides an inconsistent generic radiance unit. Duration estimates have observation and interpolation limits."
+  },
+  "hydro": [
+    {
+      "file": "hydro-v1-1984.tif",
+      "sha256": "f515b4020884e32bda947ebabfafbc3fef3173476ebe85eb46935962e1388389",
+      "version": 1,
+      "start": 1984,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_1984_1985&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-1989.tif",
+      "sha256": "b8eff41f3b60faa21d10301b867076f27722a462b9b7ecac863451592892e460",
+      "version": 1,
+      "start": 1989,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_1989_1990&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-1994.tif",
+      "sha256": "04bb185192aa2cb2d2cfb41e39f0f820dd8d3b5cb03fbfcec23ff293842e1d5b",
+      "version": 1,
+      "start": 1994,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_1994_1995&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-1999.tif",
+      "sha256": "352ae53e7296b84f7ae45a01e3059248c28a2ea8a320feb7aa01d84ccc324ade",
+      "version": 1,
+      "start": 1999,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_1999_2000&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-2004.tif",
+      "sha256": "f84974fba0de9636e8f49908496a2365aa1d3ebf5d000ca0d8ba758ec19095d9",
+      "version": 1,
+      "start": 2004,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_2004_2005&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-2009.tif",
+      "sha256": "397cca4faedd45b660e7befcd1b7983accf2f259df196170cc21c5347f3f08f8",
+      "version": 1,
+      "start": 2009,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_2009_2010&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-2014.tif",
+      "sha256": "cf6d9be7605fa188e203f183f8f0e572ce02bf81c83803d7f0a2e4156ab0950f",
+      "version": 1,
+      "start": 2014,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_2014_2015&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-2016.tif",
+      "sha256": "8c11a59aa271f1010cec47d2e01cce96b6b39cfeea424dbadddb2bdf855db1ed",
+      "version": 1,
+      "start": 2016,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_2016_2017&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-2017.tif",
+      "sha256": "36169fa730c30ea4ed7bd2649e19cd770797622857b90cf44a37cd171a46a382",
+      "version": 1,
+      "start": 2017,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_2017_2018&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v1-2019.tif",
+      "sha256": "3566d98df8c89e5f2a3c8fa9904ac0a59d098a8266a7f2be64aed4d0e97302c3",
+      "version": 1,
+      "start": 2019,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov1/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov1__hidroperiodo_2019_2020&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-1984.tif",
+      "sha256": "3ed93300533dd2643a8b3325e54b8e77f5d01e6ab8bfddb83af55c90fc1c0bbe",
+      "version": 2,
+      "start": 1984,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_1984_1985&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-1989.tif",
+      "sha256": "e9adc3311c62def6b741bbf399264b8e32e9d6245ec3bbd133b460bc9bc3f911",
+      "version": 2,
+      "start": 1989,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_1989_1990&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-1994.tif",
+      "sha256": "600df43b9f47e6792f0e21a3768d96a23958848ef38d567c89f205ce4299c775",
+      "version": 2,
+      "start": 1994,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_1994_1995&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-1999.tif",
+      "sha256": "904357b39835169d9f9ae6a547b680d8426bbb6030a7b20e345d10672354532f",
+      "version": 2,
+      "start": 1999,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_1999_2000&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-2004.tif",
+      "sha256": "600df43b9f47e6792f0e21a3768d96a23958848ef38d567c89f205ce4299c775",
+      "version": 2,
+      "start": 2004,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_2004_2005&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-2009.tif",
+      "sha256": "0742faeed5b9e12418ca070c248b85d4eaef9f93c1faf1d74da8a3fe6302b3e0",
+      "version": 2,
+      "start": 2009,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_2009_2010&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-2014.tif",
+      "sha256": "982ed8acc65c1f0ebda325d1cfae222497fd5f02e36b37a2f50935f9540fd58c",
+      "version": 2,
+      "start": 2014,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_2014_2015&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-2016.tif",
+      "sha256": "d6cc7fce5254e314c9d0c4fb3576f1bd087abc957c8e018f96f65ad4b76e0edd",
+      "version": 2,
+      "start": 2016,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_2016_2017&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-2017.tif",
+      "sha256": "b07511f37e426b66cd1436bd63909cf224ed3f3c825acb6fadd17728d520fe83",
+      "version": 2,
+      "start": 2017,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_2017_2018&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-2019.tif",
+      "sha256": "1871f6491c18c4b22cfd5437b99f8d5c34aa477dfa7e22478483ccbfe8b51eec",
+      "version": 2,
+      "start": 2019,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_2019_2020&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    },
+    {
+      "file": "hydro-v2-2024.tif",
+      "sha256": "282f4ed189e73a69737ce15839b336aec33f1ad1bf0d463c24f49f44da870f53",
+      "version": 2,
+      "start": 2024,
+      "url": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=hidroperiodov2__hidroperiodo_2024_2025&subset=E(732210,733440)&subset=N(4092750,4093980)&format=image/tiff"
+    }
+  ]
+}

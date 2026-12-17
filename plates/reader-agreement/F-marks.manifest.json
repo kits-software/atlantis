@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "F-marks.json",
+    "sha256": "cd3ff6c405062c567faa20e783d062de1ec42616a097aecf40a75e27d3133c1b",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "F-marks.png",
+    "height": 766,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "b77cf40935c325b31b8a98f742b7f35b04ba80f2efb5a5350b60afb5f1cf6b0b",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-04-29",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "F1.png",
+    "imageSha256": "a8cea11279877247219950ecb562b046c26b649728e80ea7aeb3b124fbbc753f",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250429T110413_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "F-first",
+    "sourceRole": "analysis"
+  },
+  "title": "F   /   Aiguillon, France"
+}

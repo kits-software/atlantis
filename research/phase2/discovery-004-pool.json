@@ -1,0 +1,19 @@
+{
+  "id": "D004",
+  "frozenUTC": "2026-12-15 18:15:37 UTC",
+  "stage": "exploratory",
+  "inclusion": "Eight known coastal or maritime settings without a dedicated individual study in this series as judged from report titles. Selected for a different ancient connection to Greek or Phoenician knowledge, not for circular shape; mixed coverage, no ranking implied. Pre-existing awareness of classical geography. This is not a representative sample.",
+  "prompt": "Is there both a pre-347 BCE disruption at an occupied port and evidence that the route ceased to work? One primary datum for each and a possible early witness, or stop on a missing link. Do not spend another round on morphology.",
+  "pool": [
+    "Etruria: Pyrgi",
+    "Sardinia: Tharros",
+    "Southern France: Lattara",
+    "Tunisia: Kerkouane",
+    "Balearic Islands: Ebusus town",
+    "Spain: Emporion",
+    "Morocco: Thamusida",
+    "Spain: lower Piedras, La Tiñosa"
+  ],
+  "seedRule": "One 8-byte openssl random seed after saving this file. Unsigned big endian mod 8. No redraw.",
+  "independence": "No favoured location in explorer instructions or prior notes; compare source directly before promotion. Reject cannot-know as evidence of absence."
+}

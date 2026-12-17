@@ -1,0 +1,97 @@
+{
+  "inputSha256": "32c88ca6571abbaa1253be23e16b654570067e3936a05dac4855a94f846202a5",
+  "reviewedPrintedPages": [
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188
+  ],
+  "site28RecordsNotObjects": 13,
+  "fig12": {
+    "catalogueEntries": 2,
+    "distinctObjects": 1,
+    "contextConflict": true,
+    "dateConflict": true,
+    "sealedContact": null
+  },
+  "deltaRelativeToGeomorphology14CBP": {
+    "morales": {
+      "VT-15": {
+        "ageDelta": 400,
+        "sameQuotedError": true
+      },
+      "VR-3": {
+        "ageDelta": 0,
+        "sameQuotedError": true
+      },
+      "VH-5": {
+        "ageDelta": 0,
+        "sameQuotedError": true
+      },
+      "VT-8": {
+        "ageDelta": 400,
+        "sameQuotedError": true
+      },
+      "VT-14": {
+        "ageDelta": 400,
+        "sameQuotedError": false
+      },
+      "VR-17": {
+        "ageDelta": 0,
+        "sameQuotedError": true
+      }
+    },
+    "basal": {
+      "VR-3": {
+        "ageDelta": 400,
+        "sameQuotedError": true
+      },
+      "VR-17": {
+        "ageDelta": 400,
+        "sameQuotedError": true
+      }
+    }
+  },
+  "vr3TwoSigmaOnly": {
+    "geom": {
+      "approxBCE": [
+        1120,
+        480
+      ],
+      "overlapsWindow": true
+    },
+    "basal": {
+      "approxBCE": [
+        1590,
+        990
+      ],
+      "overlapsWindow": false
+    }
+  },
+  "sameAssay": null,
+  "sameUrbanEvent": null,
+  "greekSectionSha256": {
+    "1.163.2": "d80848d6d69d8dc2cada0c40f07dae5c9686bc1701ff438eb1711eb18e8c3a15",
+    "1.163.3": "9388503e6eef78f7102184fd57ae54eb854f24b52852cf483f91e0fab26ab801",
+    "2.54.1": "35978b4a00d6b6f2df5f0a9513833188121879246b39dea4811f809145069a58",
+    "2.55.1": "6cd2c62ed56a6b12c7a178af49905d8f60dfdb1015da077a4e44962c6bba71a3",
+    "2.178.1": "fc49e85b5bba96e6267ca85a183d3cc166af27ffc039a295be4a2440325969a2",
+    "2.178.2": "ba8047650ea316a2b45b2d8150600fbb8f54caff83d39165643c55a3b1ff6941",
+    "2.178.3": "54e8d9da23e5ca62a94c40a679e396b344bbcf380203698f9fa098d3a47238a4",
+    "2.182.1": "109bb4ab531c9cc231d376bf57ec53aa7232ee89ddbfc85d895ee55cf0c7d90f",
+    "2.182.2": "5f33a2d9b347feb372ed073793f49e9719c8bf8071eac4f400b4fb64a6faaa7c",
+    "4.152.1": "5adfc8e3e6c5cd44c164f0677f065c2d787b8f865ccadf4e80211421ef0f74ad",
+    "4.152.2": "3f4ce99e73068ffa05347abce560f34e006995d97f4696fa33ebbc20ef942262",
+    "4.152.3": "b3474353b5d47f7235b60864f33b12b6efba382ce96b7be3b430ea4065f41ac6",
+    "4.152.4": "83131d46cad5066bf8034bfc01b6a8ff081d9247b7ab6e445bf12c3be206db52"
+  },
+  "limits": "Transcription checks and printed-range arithmetic, not recalibration, event matching or semantic proof."
+}

@@ -1,0 +1,605 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          12.4701,
+          37.8698
+        ],
+        "type": "Point"
+      },
+      "id": "motya",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.869800%2C12.470100",
+        "locationClass": "known-public",
+        "name": "Motya \u00b7 San Pantaleo",
+        "observation": "Public island reference, not a berth.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText",
+        "sourceUrl": "https://topostext.org/place/379125PMot"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.45616667,
+          37.90516667
+        ],
+        "type": "Point"
+      },
+      "id": "ST0",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.905167%2C12.456167",
+        "locationClass": "known-public",
+        "name": "Marsala ST0",
+        "observation": "70 cm water, 50 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.45716667,
+          37.89366667
+        ],
+        "type": "Point"
+      },
+      "id": "ST1",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.893667%2C12.457167",
+        "locationClass": "known-public",
+        "name": "Marsala ST1",
+        "observation": "130 cm water, 59 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.46066667,
+          37.886
+        ],
+        "type": "Point"
+      },
+      "id": "ST2",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.886000%2C12.460667",
+        "locationClass": "known-public",
+        "name": "Marsala ST2",
+        "observation": "100 cm water, 77 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.44733333,
+          37.89
+        ],
+        "type": "Point"
+      },
+      "id": "ST3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.890000%2C12.447333",
+        "locationClass": "known-public",
+        "name": "Marsala ST3",
+        "observation": "100 cm water, 57 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.4745,
+          37.852
+        ],
+        "type": "Point"
+      },
+      "id": "ST6",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.852000%2C12.474500",
+        "locationClass": "known-public",
+        "name": "Marsala ST6",
+        "observation": "130 cm water, 56 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.46616667,
+          37.8945
+        ],
+        "type": "Point"
+      },
+      "id": "ST7",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.894500%2C12.466167",
+        "locationClass": "known-public",
+        "name": "Marsala ST7",
+        "observation": "22 cm water, 73 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.48233333,
+          37.88016667
+        ],
+        "type": "Point"
+      },
+      "id": "ST8",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.880167%2C12.482333",
+        "locationClass": "known-public",
+        "name": "Marsala ST8",
+        "observation": "50 cm water, 42 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.47483333,
+          37.8575
+        ],
+        "type": "Point"
+      },
+      "id": "ST9",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.857500%2C12.474833",
+        "locationClass": "known-public",
+        "name": "Marsala ST9",
+        "observation": "50 cm water, 45 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.452,
+          37.84933333
+        ],
+        "type": "Point"
+      },
+      "id": "ST10",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.849333%2C12.452000",
+        "locationClass": "known-public",
+        "name": "Marsala ST10",
+        "observation": "17 cm water, 57 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.4515,
+          37.871
+        ],
+        "type": "Point"
+      },
+      "id": "ST11",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.871000%2C12.451500",
+        "locationClass": "known-public",
+        "name": "Marsala ST11",
+        "observation": "50 cm water, 35 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.46416667,
+          37.87833333
+        ],
+        "type": "Point"
+      },
+      "id": "ST12",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.878333%2C12.464167",
+        "locationClass": "known-public",
+        "name": "Marsala ST12",
+        "observation": "40 cm water, 67 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.47366667,
+          37.86816667
+        ],
+        "type": "Point"
+      },
+      "id": "ST13",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.868167%2C12.473667",
+        "locationClass": "known-public",
+        "name": "Marsala ST13",
+        "observation": "50 cm water, 59 cm recovery; decimal minutes, datum assumed.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Basso et al., table 1",
+        "sourceUrl": "https://doi.org/10.2112/05-0619.1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.490348,
+          34.335249
+        ],
+        "type": "Point"
+      },
+      "id": "thamusida",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.335249%2C-6.490348",
+        "locationClass": "known-public",
+        "name": "Thamusida",
+        "observation": "Public town reference; not the opposite-bank section.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "Mapcarta",
+        "sourceUrl": "https://mapcarta.com/W284310280"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.1154,
+          34.6019
+        ],
+        "type": "Point"
+      },
+      "id": "banasa",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.601900%2C-6.115400",
+        "locationClass": "known-public",
+        "name": "Banasa",
+        "observation": "Public town reference, not an individual workshop.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText",
+        "sourceUrl": "https://topostext.org/place/346-61UBan"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.501463,
+          34.345194
+        ],
+        "type": "Point"
+      },
+      "id": "THAM",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.345194%2C-6.501463",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 THAM",
+        "observation": "Opposite-bank section THA / THAM.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.438791,
+          34.32258
+        ],
+        "type": "Point"
+      },
+      "id": "PS3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.322580%2C-6.438791",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 PS3",
+        "observation": "Published pair; map fits PS3, direction in prose disagrees.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.113055,
+          34.602992
+        ],
+        "type": "Point"
+      },
+      "id": "BAN",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.602992%2C-6.113055",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 BAN",
+        "observation": "Riverside BAN-BS, not the southern quarter.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.279924,
+          34.470674
+        ],
+        "type": "Point"
+      },
+      "id": "PB1",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.470674%2C-6.279924",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 PB1",
+        "observation": "Approximate figure 8 PB1 symbol only, not a surveyed PB1b location.",
+        "precision": "Approximate symbol only, hundreds of metres.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068624"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.263593,
+          34.407347
+        ],
+        "type": "Point"
+      },
+      "id": "PB2",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.407347%2C-6.263593",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 PB2",
+        "observation": "PB2 comparison.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -5.920361,
+          34.470995
+        ],
+        "type": "Point"
+      },
+      "id": "SJH",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.470995%2C-5.920361",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 SJH",
+        "observation": "SJH comparison.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -5.896445,
+          34.509139
+        ],
+        "type": "Point"
+      },
+      "id": "OM",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.509139%2C-5.896445",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 OM",
+        "observation": "Oued el Mayit comparison.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.071945,
+          34.50022
+        ],
+        "type": "Point"
+      },
+      "id": "PS1a",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.500220%2C-6.071945",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 PS1a",
+        "observation": "PS1a coordinate versus grouped PS1A / PS1B symbol.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.117196,
+          34.600047
+        ],
+        "type": "Point"
+      },
+      "id": "BANQS",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.600047%2C-6.117196",
+        "locationClass": "known-public",
+        "name": "Gharb \u00b7 BANQS",
+        "observation": "Southern district core; not a find location.",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "sensitivity": "public",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              12.4136318,
+              37.81588824
+            ],
+            [
+              12.50435632,
+              37.81322095
+            ],
+            [
+              12.50916238,
+              37.91451804
+            ],
+            [
+              12.41831403,
+              37.91719502
+            ],
+            [
+              12.4136318,
+              37.81588824
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "scene",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@37.865208,12.461397,12z",
+        "imageCaption": "2024 modern classification check only.",
+        "imagePath": "plates/motya/lagoon.png",
+        "imageSourceId": "32SQH-20240125-20240130-20240822",
+        "locationClass": "ordinary",
+        "name": "Stagnone \u00b7 Sentinel-2 analysis window",
+        "observation": "Same raster bounds on all three dates. 20 m scene classes are not bathymetry.",
+        "precision": "Four UTM grid corners, reported in WGS84.",
+        "sensitivity": "public",
+        "sourceCredit": "Contains modified Copernicus Sentinel data (2024).",
+        "sourceUrl": "https://registry.opendata.aws/sentinel-2-l2a-cogs/"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

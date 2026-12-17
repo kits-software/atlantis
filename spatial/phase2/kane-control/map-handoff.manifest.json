@@ -1,0 +1,45 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 1,
+  "features": [
+    {
+      "featureId": "Bad-1",
+      "featureRole": "control",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "precision": "Decimal degrees as in Fig. 61, mapped as WGS84; datum and positional accuracy not specified there. Printed precision does not establish surveying accuracy.",
+      "sourceCredit": "Pirson et al., Pergamon 2015, AA 2016/2, figs. 59–61 and Table 1, pp. 187–189.",
+      "observation": "One published borehole at the former strait. Not the battle location, an Atlantis candidate or a shoreline reconstruction.",
+      "geometry": {
+        "coordinates": [
+          26.818592,
+          39.034944
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.034944%2C26.818592",
+      "image": {
+        "imageCaption": "Bad 1 core photograph and profile, figures 60 and 61, PDF page 55. Figure 59 locates the borehole on the published 23 May 2015 Pleiades image; reference only.",
+        "imageSourceId": "DAI-AA-2016-2-Fig61",
+        "imageUrl": "https://publications.dainst.org/journals/aa/article/download/1937/5968"
+      },
+      "locationClass": "ordinary",
+      "name": "Kane / Bademli \u00b7 Bad 1 former strait borehole"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.034944%2C26.818592",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=39.034944%2C26.818592"
+  ],
+  "imageLinkedFeatureCount": 1,
+  "kml": "map-handoff.kml",
+  "pointCount": 1,
+  "precisionClass": "exact-point",
+  "schemaVersion": "2.0",
+  "title": "Kane: one documented former-strait core"
+}

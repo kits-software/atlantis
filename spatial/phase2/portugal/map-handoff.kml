@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Atlantic Portugal: four estuaries and controls</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="ola">
+      <name>Santa Olaia · CNS 118</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.170567%2C-8.721267">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Mondego lead]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.72126720,40.17056750,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="abu">
+      <name>Abul complex · 73070</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.428629%2C-8.681759">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Sado lead]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.68175900,38.42862900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="roc">
+      <name>Cerro da Rocha Branca · 74018</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.185899%2C-8.457616">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Arade lead]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.45761600,37.18589900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cas">
+      <name>Castro Marim castle · 70377</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.218711%2C-7.441580">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Guadiana lead]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-7.44158000,37.21871100,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="p2">
+      <name>P2 · Tapada do Corte</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.170833%2C-8.486389">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Arade margin control]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.48638889,37.17083333,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="p5">
+      <name>P5 · Boina tributary</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.171389%2C-8.531944">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: tributary timing control]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.53194444,37.17138889,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="p6">
+      <name>P6 · Tapadinha</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.161667%2C-8.504167">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Arade margin control]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.50416667,37.16166667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="sal">
+      <name>Salgados · 1755 process control</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.094466%2C-8.332660">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: historical marine event control]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.33265990,37.09446640,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="mol">
+      <name>Monte Molião · 74224</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.115999%2C-8.673802">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: occupied estuary hill control]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.67380200,37.11599900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="olaneg">
+      <name>Santa Olaia · below-zero cell</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.172396%2C-8.721354">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.72135417,40.17239583,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="olasea">
+      <name>Santa Olaia · offshore reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.135937%2C-8.934896">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.93489583,40.13593750,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="abuneg">
+      <name>Abul complex · below-zero cell</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.426563%2C-8.678646">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.67864583,38.42656250,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="abusea">
+      <name>Abul complex · offshore reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.450521%2C-9.000521">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.00052083,38.45052083,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rocneg">
+      <name>Cerro da Rocha Branca · below-zero cell</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.184896%2C-8.454688">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.45468750,37.18489583,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rocsea">
+      <name>Cerro da Rocha Branca · offshore reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.086979%2C-8.535937">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.53593750,37.08697917,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="casneg">
+      <name>Castro Marim castle · below-zero cell</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.227604%2C-7.427604">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-7.42760417,37.22760417,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cassea">
+      <name>Castro Marim castle · offshore reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.148438%2C-7.409896">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Provenance test only. Not a surveyed depth at this exact point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-7.40989583,37.14843750,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="salsea">
+      <name>Salgados · sea reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.060000%2C-8.332660">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Reference for connected-cell test.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.33265990,37.06000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="molsea">
+      <name>Monte Molião · sea reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.060000%2C-8.673802">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Reference for connected-cell test.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.67380200,37.06000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="olaview">
+      <name>Santa Olaia · optical frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.170509,-8.721181,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/portugal/estuaries.png<br/>Image source: S2C_29TNE_20250821_0_L2A<br/>Image caption: 21 August 2025, reference in frame centre.<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.75061488,40.15256075,0
+              -8.69190913,40.15241943,0
+              -8.69174614,40.18845706,0
+              -8.75048295,40.18859855,0
+              -8.75061488,40.15256075,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="abuview">
+      <name>Abul complex · optical frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.428608,-8.681721,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/portugal/estuaries.png<br/>Image source: S2C_29SNC_20250821_0_L2A<br/>Image caption: 21 August 2025, reference in frame centre.<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.71044226,38.41066103,0
+              -8.65317303,38.41050556,0
+              -8.65300057,38.44655386,0
+              -8.71029828,38.44670953,0
+              -8.71044226,38.41066103,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="rocview">
+      <name>Cerro da Rocha Branca · optical frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.185961,-8.457627,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/portugal/estuaries.png<br/>Image source: S2C_29SNB_20250821_0_L2A<br/>Image caption: 21 August 2025, reference in frame centre.<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.48592130,37.16806199,0
+              -8.42960485,37.16780429,0
+              -8.42933363,37.20385909,0
+              -8.48567686,37.20411712,0
+              -8.48592130,37.16806199,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="casview">
+      <name>Castro Marim castle · optical frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.218775,-7.441668,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/portugal/estuaries.png<br/>Image source: S2C_29SPB_20250821_0_L2A<br/>Image caption: 21 August 2025, reference in frame centre.<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -7.47020696,37.20112367,0
+              -7.41388448,37.20038280,0
+              -7.41312949,37.23642532,0
+              -7.46947875,37.23716717,0
+              -7.47020696,37.20112367,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="molview">
+      <name>Monte Molião · optical frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.116082,-8.673792,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/portugal/estuaries.png<br/>Image source: S2C_29SNB_20250821_0_L2A<br/>Image caption: 21 August 2025, reference in frame centre.<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.70200886,37.09813112,0
+              -8.64574256,37.09797638,0
+              -8.64557453,37.13403270,0
+              -8.70186753,37.13418764,0
+              -8.70200886,37.09813112,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="salview">
+      <name>Salgados · optical frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.094461,-8.332700,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/portugal/estuaries.png<br/>Image source: S2C_29SNB_20250821_0_L2A<br/>Image caption: 21 August 2025, reference in frame centre.<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.36098822,37.07659212,0
+              -8.30474080,37.07627573,0
+              -8.30441130,37.11233021,0
+              -8.36068537,37.11264701,0
+              -8.36098822,37.07659212,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="p5view">
+      <name>P5 · optical frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.171314,-8.531850,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/portugal/estuaries.png<br/>Image source: S2C_29SNB_20250821_0_L2A<br/>Image caption: 21 August 2025, reference in frame centre.<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.56012150,37.15339722,0
+              -8.50381526,37.15317487,0
+              -8.50357945,37.18923019,0
+              -8.55991244,37.18945283,0
+              -8.56012150,37.15339722,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="oladtm">
+      <name>Santa Olaia · terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.170575,-8.721274,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.75045041,40.15241452,0
+              -8.69177048,40.15271250,0
+              -8.69206591,40.18873451,0
+              -8.75077687,40.18843615,0
+              -8.75045041,40.15241452,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="abudtm">
+      <name>Abul complex · terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.428595,-8.681792,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.71027134,38.41044464,0
+              -8.65302677,38.41071256,0
+              -8.65328519,38.44674562,0
+              -8.71055822,38.44647735,0
+              -8.71027134,38.41044464,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="casdtm">
+      <name>Castro Marim castle · terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.218688,-7.441548,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -7.46987766,37.20083210,0
+              -7.41356101,37.20050341,0
+              -7.41321860,37.23654252,0
+              -7.46956204,37.23687164,0
+              -7.46987766,37.20083210,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="rocdtm">
+      <name>Cerro da Rocha Branca · terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.185932,-8.457572,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.48563569,37.16783417,0
+              -8.42934015,37.16798827,0
+              -8.42948096,37.20402995,0
+              -8.48580325,37.20387565,0
+              -8.48563569,37.16783417,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="p5dtm">
+      <name>P5 · terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.171378,-8.531936,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.55997710,37.15326299,0
+              -8.50369281,37.15345234,0
+              -8.50386886,37.18949384,0
+              -8.56017989,37.18930424,0
+              -8.55997710,37.15326299,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="saldtm">
+      <name>Salgados · terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.094480,-8.332662,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.36072205,37.07641184,0
+              -8.30449363,37.07650642,0
+              -8.30457482,37.11254897,0
+              -8.36082988,37.11245428,0
+              -8.36072205,37.07641184,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="moldtm">
+      <name>Monte Molião · terrain frame</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.116032,-8.673865,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.70185104,37.09788317,0
+              -8.64560887,37.09813958,0
+              -8.64585185,37.13418073,0
+              -8.70212068,37.13392398,0
+              -8.70185104,37.09788317,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="olabay">
+      <name>Santa Olaia · long-term water grid</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.155000,-8.825000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -9.00000000,40.06000000,0
+              -8.65000000,40.06000000,0
+              -8.65000000,40.25000000,0
+              -9.00000000,40.25000000,0
+              -9.00000000,40.06000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="abubay">
+      <name>Abul complex · long-term water grid</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.460000,-8.845000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -9.07500000,38.35000000,0
+              -8.61500000,38.35000000,0
+              -8.61500000,38.57000000,0
+              -9.07500000,38.57000000,0
+              -9.07500000,38.35000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="rocbay">
+      <name>Cerro da Rocha Branca · long-term water grid</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.150000,-8.525000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.80000000,37.05000000,0
+              -8.25000000,37.05000000,0
+              -8.25000000,37.25000000,0
+              -8.80000000,37.25000000,0
+              -8.80000000,37.05000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="casbay">
+      <name>Castro Marim castle · long-term water grid</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.200000,-7.425000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -7.55000000,37.10000000,0
+              -7.30000000,37.10000000,0
+              -7.30000000,37.30000000,0
+              -7.55000000,37.30000000,0
+              -7.55000000,37.10000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="olasound">
+      <name>Santa Olaia · sounding check</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@40.150000,-8.825000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -9.00000000,40.05000000,0
+              -8.65000000,40.05000000,0
+              -8.65000000,40.25000000,0
+              -9.00000000,40.25000000,0
+              -9.00000000,40.05000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="abusound">
+      <name>Abul complex · sounding check</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.475000,-8.850000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -9.10000000,38.35000000,0
+              -8.60000000,38.35000000,0
+              -8.60000000,38.60000000,0
+              -9.10000000,38.60000000,0
+              -9.10000000,38.35000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="rocsound">
+      <name>Cerro da Rocha Branca · sounding check</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.150000,-8.525000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.80000000,37.05000000,0
+              -8.25000000,37.05000000,0
+              -8.25000000,37.25000000,0
+              -8.80000000,37.25000000,0
+              -8.80000000,37.05000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="cassound">
+      <name>Castro Marim castle · sounding check</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.200000,-7.425000,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Study footprint, modern data only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -7.55000000,37.10000000,0
+              -7.30000000,37.10000000,0
+              -7.30000000,37.30000000,0
+              -7.55000000,37.30000000,0
+              -7.55000000,37.10000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="neck">
+      <name>Modern limiting cell</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.171355%2C-8.718983">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern model cell, not a historic channel or an archaeological feature.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71898342,40.17135524,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="exclude">
+      <name>First 4-neighbour alternative after road buffer</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=40.170817%2C-8.718509">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern model cell, not a historic channel or an archaeological feature.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.71850920,40.17081729,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

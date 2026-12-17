@@ -1,0 +1,104 @@
+{
+  "inputSha256": "1576fe8a089f3fb594051ee66bdb265d5c1ddad5341d2195f75df4d60182fd66",
+  "placesSha256": "29518efc93057e36cd352c77a148586d80eb64795505d4981f60375d8bae37a3",
+  "priorSha256": "601e4840735266c1a4da83f4ae9984d1d8137ce7f3ed5fcee3f6d279300ac154",
+  "anchors": {
+    "krater.pdf": ["7331", "Indeterminado", "Sond.III-3"],
+    "bone.pdf": ["522537", "608209", "2520"],
+    "sone.pdf": ["dente solto", "A1 S0 29", "Beta-522537"],
+    "study.pdf": ["break in the bedrock", "film records"],
+    "monitor.pdf": ["Quinta de Foja", "11 e 27 de abril"],
+    "geo.pdf": ["7,775", "5,5 e 8,5 metros"],
+    "season1992.html": ["14/12/1992", "20/06/1993", "corredor"],
+    "season1997.html": ["seis sondagens"],
+    "survey.html": ["levantamento topográfico", "geofísica"],
+    "ina.html": ["Relatórios (-)", "3263664"],
+    "project.html": ["3263677", "3263678", "3263679"],
+    "site.html": ["98/1(456)", "6A/028", "00118"]
+  },
+  "links": {
+    "chapel": [-50031.0, 55959.0],
+    "bend": [-50106.0, 55995.25],
+    "riversideGroup": [-50076.169, 56019.169],
+    "checks": {
+      "site": {"stairDistance": 65.92, "footErrorM": 1.88, "westBendErrorM": 12.17, "junctionPlanDeltaM": 1.78, "roadForkPlanDeltaM": 4.07, "upperPlanDeltaM": 14.83, "lowerPlanDeltaM": 11.6},
+      "other": {"stairDistance": 66.47, "footErrorM": 1.86, "westBendErrorM": 13.35}
+    },
+    "scalesMperPx": {"site": 0.26538, "other": 0.26759, "arc": 0.26698, "roof": 0.26698, "bend": 0.23176},
+    "rotationsDeg": {"site": 12.68, "other": 14.01, "arc": 12.68, "roof": 9.07, "bend": 11.74},
+    "curveCheck": {"tangent": 60.7, "external": 1.84},
+    "crossings": {
+      "axis": {"tm06": [-49893.779, 56022.511], "toUnmaskedM": 11.5, "toMasked4M": 64.3, "maxChangeAcrossFitsM": 19.3},
+      "upper": {"tm06": [-49892.252, 56000.006], "toUnmaskedM": 28.1, "toMasked4M": 44.4, "maxChangeAcrossFitsM": 18.5},
+      "lower": {"tm06": [-49873.353, 55971.616], "toUnmaskedM": 62.1, "toMasked4M": 10.7, "maxChangeAcrossFitsM": 20.2}
+    },
+    "modelBox": [-49920, 55943, -49867, 56042],
+    "stressPositions": 405,
+    "spacingM": [22.6, 34.1],
+    "oldHillM": {"nominal": 246.8, "stairTransfer": 175.8, "prose": 160},
+    "orthoCheckM": [6.0, 8.1, 10.8]
+  },
+  "inventory": {
+    "older": [11, "F?", 0, 29, 3, "L", "g", 35, 14],
+    "labJoin": "inferred, not on plate",
+    "youngerCandidates": [151, 152, 153, 155, 156, 157, 166],
+    "squares": [12, 16, 17, 21, 22],
+    "separationM": {"151": 25.3, "152": 25.3, "153": 20.4, "155": 25.3, "156": 21.5, "157": 30.5, "166": 16.5},
+    "youngerLabJoin": null
+  },
+  "boreholes": {
+    "near": {},
+    "lower": {
+      "20": ["Verride 1", 4372, [-8.709583049912464, 40.132279169312405]],
+      "21": ["Verride 2", 2978, [-8.730213839853612, 40.14500417899396]],
+      "3031": ["Montemor-o-Velho 1 (MoV-1)", 3971, [-8.67770799942892, 40.18502999926935]],
+      "3044": ["Brenha 1 (Bre-1)", 10063, [-8.833123000234856, 40.198063999018636]],
+      "3048": ["Brenha 2 (Bre-2)", 10054, [-8.833028000374496, 40.1980279991985]]
+    }
+  },
+  "fine": {
+    "IntCal13": {
+      "samples": {
+        "Beta-174231": {"pre347": 0.5758403, "pre400": 0.0416376, "hpdBCE": [[407.5, 349.0, 0.55644], [314.0, 208.5, 0.39825]], "hpdTotal": 0.954686},
+        "Beta-522537": {"pre347": 0.1985235, "pre400": 2.37e-05, "hpdBCE": [[383.75, 338.25, 0.20976], [328.25, 203.75, 0.74516]], "hpdTotal": 0.954928},
+        "Beta-608209": {"pre347": 1.0, "pre400": 1.0, "hpdBCE": [[793.75, 728.0, 0.29316], [716.25, 708.5, 0.00851], [693.5, 657.25, 0.15049], [654.0, 541.5, 0.50252]], "hpdTotal": 0.954682}
+      },
+      "lateToothAfterWoodDeposit": {"0": 0.71848, "25": 0.59227, "50": 0.48437, "100": 0.3051, "150": 0.1011},
+      "withinYearsNoLag": {"10": 0.08882, "25": 0.21452, "50": 0.38059}
+    },
+    "IntCal20": {
+      "samples": {
+        "Beta-174231": {"pre347": 0.513733, "pre400": 0.0381983, "hpdBCE": [[406.75, 348.5, 0.49287], [312.75, 205.5, 0.46165]], "hpdTotal": 0.954514},
+        "Beta-522537": {"pre347": 0.213543, "pre400": 1.58e-05, "hpdBCE": [[387.25, 340.0, 0.22846], [323.5, 199.75, 0.72605]], "hpdTotal": 0.954512},
+        "Beta-608209": {"pre347": 1.0, "pre400": 1.0, "hpdBCE": [[788.5, 723.25, 0.25769], [706.5, 662.25, 0.18404], [651.25, 544.25, 0.51279]], "hpdTotal": 0.954515}
+      },
+      "lateToothAfterWoodDeposit": {"0": 0.67243, "25": 0.54419, "50": 0.44121, "100": 0.27645, "150": 0.10485},
+      "withinYearsNoLag": {"10": 0.09363, "25": 0.22406, "50": 0.39277}
+    }
+  },
+  "coarse": {
+    "IntCal13": {
+      "samples": {
+        "Beta-174231": {"pre347": 0.5758339, "pre400": 0.0417465, "hpdBCE": [[408.0, 349.0, 0.55705], [314.0, 209.0, 0.39759]], "hpdTotal": 0.954641},
+        "Beta-522537": {"pre347": 0.1984831, "pre400": 2.46e-05, "hpdBCE": [[384.0, 338.0, 0.21082], [328.0, 204.0, 0.74412]], "hpdTotal": 0.954935},
+        "Beta-608209": {"pre347": 1.0, "pre400": 1.0, "hpdBCE": [[794.0, 728.0, 0.29342], [716.0, 708.0, 0.00877], [694.0, 657.0, 0.15127], [654.0, 542.0, 0.50198]], "hpdTotal": 0.955437}
+      },
+      "lateToothAfterWoodDeposit": {"0": 0.71848, "25": 0.59228, "50": 0.48438, "100": 0.3051, "150": 0.1011},
+      "withinYearsNoLag": {"10": 0.08881, "25": 0.21451, "50": 0.38058}
+    },
+    "IntCal20": {
+      "samples": {
+        "Beta-174231": {"pre347": 0.5137469, "pre400": 0.0382981, "hpdBCE": [[407.0, 348.0, 0.49398], [313.0, 206.0, 0.46125]], "hpdTotal": 0.955221},
+        "Beta-522537": {"pre347": 0.2134955, "pre400": 1.63e-05, "hpdBCE": [[388.0, 340.0, 0.22961], [324.0, 200.0, 0.72645]], "hpdTotal": 0.956061},
+        "Beta-608209": {"pre347": 1.0, "pre400": 1.0, "hpdBCE": [[789.0, 723.0, 0.2587], [706.0, 662.0, 0.18366], [651.0, 544.0, 0.51278]], "hpdTotal": 0.955141}
+      },
+      "lateToothAfterWoodDeposit": {"0": 0.67246, "25": 0.54422, "50": 0.44123, "100": 0.27647, "150": 0.10486},
+      "withinYearsNoLag": {"10": 0.09362, "25": 0.22405, "50": 0.39276}
+    }
+  },
+  "historicWater": "reported",
+  "ironAgePassage": "unknown",
+  "occupationLoss": "unknown",
+  "independentTransmission": "not-established",
+  "identity": "not-supported"
+}

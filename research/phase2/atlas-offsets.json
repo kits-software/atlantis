@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "site": "Lobos 1, Canary Islands",
+  "sources": {
+    "santana_2024_si": {
+      "publication": "Santana et al. (2024), SI Appendix",
+      "doi": "https://doi.org/10.1073/pnas.2302924121",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.sapp.pdf",
+      "sha256": "e101d1a0b3d465ab50aaaeea8fefc757b3c4c7e83d7791fcff1c6b292bb8c7bc",
+      "locator": "§3.3 and Table S4 (pooled offset); §6.2.1, PDF p. 53 (five model inputs)"
+    },
+    "soares_2025": {
+      "publication": "Monge Soares, Mederos Martín and Valério (2025)",
+      "doi": "https://doi.org/10.15366/cupauam2025.51.2.005",
+      "url": "https://revistas.uam.es/cupauam/article/download/23219/20305",
+      "sha256": "91126c6f5a58cf4c910b20d74e2f8cdbaff9be57791f06a06855faa9ec277231",
+      "locator": "Table 2 (island offset); Table 4 (shell identification); Table 6, p. 137 (Lobos contexts, assays and calibration footnote)"
+    },
+    "santana_2024_dataset": {
+      "publication": "Santana et al. (2024), Dataset S1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11252820.1/pnas.2302924121.sd01.xlsx",
+      "sha256": "be8e8363fc9a894d9a1a9c6f735c9bdab7edf697f5e9639c957e728b2470c574",
+      "locator": "Dataset 1!P12:R12 (lab ID, age, error) and X12:Y12 (class, outlier rationale)"
+    }
+  },
+  "curves": {
+    "IntCal20": {
+      "file": "ic20.14c",
+      "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e",
+      "domainCalBP": [
+        0,
+        55000
+      ],
+      "url": "https://intcal.org/curves/intcal20.14c",
+      "pin_register": "research/phase2/gades-inputs.json"
+    },
+    "Marine20": {
+      "file": "intcal-marine20.14c",
+      "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168",
+      "domainCalBP": [
+        0,
+        55000
+      ],
+      "url": "https://intcal.org/curves/marine20.14c",
+      "pin_register": "scripts/donana_calibration.py"
+    }
+  },
+  "marine_offset_scenarios": {
+    "santana_2024_si": {
+      "curve": "Marine20",
+      "delta_r_mean_c14_years": -201.9,
+      "delta_r_sigma_c14_years": 32.4,
+      "basis": "Pooled estimate from Gran Canaria, La Palma and El Hierro; applied to Lobos in SI §6.2.1."
+    },
+    "soares_2025": {
+      "curve": "Marine20",
+      "delta_r_mean_c14_years": 0,
+      "delta_r_sigma_c14_years": 29,
+      "basis": "Fuerteventura estimate from three paired contexts at Rosita del Vicario, applied to Lobos in Table 6. The pairs' terrestrial calibrations in Table 2 are much later than the Lobos context."
+    }
+  },
+  "method": {
+    "likelihood": "One assay at a time, with a uniform calendar prior over the curve domain. Interpolate curve mean and sigma linearly. Use measured age minus Delta R as the curve-equivalent age; add lab, offset and curve variances in the Gaussian likelihood, treating each quoted plus/minus uncertainty as one standard deviation. Apply no offset to the terrestrial calibration.",
+    "offset_sign": "Delta R is local minus baseline marine radiocarbon age. A negative Delta R increases the curve-equivalent BP age; the negative-offset scenario calibrates these shells older. A zero mean still uses Marine20's global marine baseline and the stated local uncertainty.",
+    "calendar": "Cal BP = 1950 minus astronomical year (1 BCE = astronomical 0). Signed labels are negative for BCE and positive for CE, with no year zero. Each label represents a year bin centered at its astronomical year. HPD labels cover every bin overlapping the component for positive time. Exact cal BP edges preserve gaps. Each interval and the component list run old to young.",
+    "older_than_bce_year_bins": {
+      "347_bce": {
+        "cal_bp_strictly_greater_than": 2296.5,
+        "excluded_signed_year": -347,
+        "youngest_included_signed_year": -348
+      },
+      "400_bce": {
+        "cal_bp_strictly_greater_than": 2349.5,
+        "excluded_signed_year": -400,
+        "youngest_included_signed_year": -401
+      }
+    },
+    "mass": "Use midpoint densities in equally spaced cells. HPD components retain whole contiguous cells selected by density, so their mass can slightly exceed the target. Older-than masses integrate the full marginal, including the tails outside the HPD, with partial cells weighted by overlap. Values are fractions, not percentages; tiny values are model-dependent and values rounded to one are not claims of certainty.",
+    "step_years": 0.25,
+    "coarser_step_years": 1.0,
+    "hpd_target_mass": 0.9544997361036416,
+    "limits": "The offset scenarios reuse the same four shells. These are sample-level marginal calibrations, not independent site dates, nor pooled or summed distributions. No stratigraphic, outlier, phase, or settlement model; no replay of the published OxCal runs. Offset transfer to Lobos is conditional. A terrestrial model for the bone assumes no dietary reservoir contribution."
+  },
+  "assays": [
+    {
+      "lab_id": "Beta-331838",
+      "material": "marine shell",
+      "context": "M12-V",
+      "age_c14_bp": 2380,
+      "lab_sigma_c14_years": 30,
+      "calibrations": {
+        "santana_2024_si": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2581.9,
+          "adjusted_sigma_c14_years": 44.15609,
+          "median_cal_bp": 2086.21549,
+          "hpd_signed_years_old_young": [
+            [
+              -338,
+              33
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2287.25,
+              1916.5
+            ]
+          ],
+          "hpd_mass": 0.954637148,
+          "calendar_mass_older_than": {
+            "347_bce": 0.00977183059,
+            "400_bce": 0.000507138346
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.75,
+            "absolute_hpd_mass_delta": 0.000181411147,
+            "absolute_median_delta_years": 6.20096853e-06,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 2.30769311e-06,
+              "400_bce": 1.99735637e-07
+            }
+          }
+        },
+        "soares_2025": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2380,
+          "adjusted_sigma_c14_years": 41.72529,
+          "median_cal_bp": 1832.24452,
+          "hpd_signed_years_old_young": [
+            [
+              -58,
+              285
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2006.75,
+              1665.0
+            ]
+          ],
+          "hpd_mass": 0.954547827,
+          "calendar_mass_older_than": {
+            "347_bce": 2.26167438e-07,
+            "400_bce": 1.58871633e-10
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.25,
+            "absolute_hpd_mass_delta": 0.000118726383,
+            "absolute_median_delta_years": 5.40530093e-05,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 3.63164433e-10,
+              "400_bce": 3.51159903e-13
+            }
+          }
+        }
+      }
+    },
+    {
+      "lab_id": "Beta-331835",
+      "material": "marine shell",
+      "context": "P11-V",
+      "age_c14_bp": 2370,
+      "lab_sigma_c14_years": 30,
+      "calibrations": {
+        "santana_2024_si": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2571.9,
+          "adjusted_sigma_c14_years": 44.15609,
+          "median_cal_bp": 2073.10316,
+          "hpd_signed_years_old_young": [
+            [
+              -332,
+              46
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2281.0,
+              1903.5
+            ]
+          ],
+          "hpd_mass": 0.954551577,
+          "calendar_mass_older_than": {
+            "347_bce": 0.00695044558,
+            "400_bce": 0.000302832292
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.5,
+            "absolute_hpd_mass_delta": 0.000365526319,
+            "absolute_median_delta_years": 6.96487405e-06,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 1.86261302e-06,
+              "400_bce": 1.31409756e-07
+            }
+          }
+        },
+        "soares_2025": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2370,
+          "adjusted_sigma_c14_years": 41.72529,
+          "median_cal_bp": 1820.17366,
+          "hpd_signed_years_old_young": [
+            [
+              -42,
+              301
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              1991.0,
+              1649.0
+            ]
+          ],
+          "hpd_mass": 0.954600011,
+          "calendar_mass_older_than": {
+            "347_bce": 1.10659429e-07,
+            "400_bce": 6.21482808e-11
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.0,
+            "absolute_hpd_mass_delta": 1.13392697e-06,
+            "absolute_median_delta_years": 6.6180969e-06,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 1.89890764e-10,
+              "400_bce": 1.46741897e-13
+            }
+          }
+        }
+      }
+    },
+    {
+      "lab_id": "Beta-331834",
+      "material": "marine shell",
+      "context": "P11-IV",
+      "age_c14_bp": 2340,
+      "lab_sigma_c14_years": 30,
+      "calibrations": {
+        "santana_2024_si": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2541.9,
+          "adjusted_sigma_c14_years": 44.15609,
+          "median_cal_bp": 2034.59201,
+          "hpd_signed_years_old_young": [
+            [
+              -293,
+              98
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2242.0,
+              1852.0
+            ]
+          ],
+          "hpd_mass": 0.954633287,
+          "calendar_mass_older_than": {
+            "347_bce": 0.00226802,
+            "400_bce": 5.75432118e-05
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.0,
+            "absolute_hpd_mass_delta": 1.29490832e-06,
+            "absolute_median_delta_years": 2.55681507e-05,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 8.58624858e-07,
+              "400_bce": 3.29120376e-08
+            }
+          }
+        },
+        "soares_2025": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2340,
+          "adjusted_sigma_c14_years": 41.72529,
+          "median_cal_bp": 1784.38605,
+          "hpd_signed_years_old_young": [
+            [
+              -7,
+              338
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              1956.25,
+              1611.75
+            ]
+          ],
+          "hpd_mass": 0.954625274,
+          "calendar_mass_older_than": {
+            "347_bce": 1.16404905e-08,
+            "400_bce": 3.31140592e-12
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 1.0,
+            "absolute_hpd_mass_delta": 0.000316480874,
+            "absolute_median_delta_years": 6.08363068e-05,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 2.41789571e-11,
+              "400_bce": 9.47207842e-15
+            }
+          }
+        }
+      }
+    },
+    {
+      "lab_id": "Beta-331837",
+      "material": "marine shell",
+      "context": "M12-III",
+      "age_c14_bp": 2320,
+      "lab_sigma_c14_years": 30,
+      "calibrations": {
+        "santana_2024_si": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2521.9,
+          "adjusted_sigma_c14_years": 44.15609,
+          "median_cal_bp": 2009.35656,
+          "hpd_signed_years_old_young": [
+            [
+              -249,
+              131
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2198.25,
+              1819.25
+            ]
+          ],
+          "hpd_mass": 0.954510353,
+          "calendar_mass_older_than": {
+            "347_bce": 0.000988231225,
+            "400_bce": 1.7278292e-05
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.5,
+            "absolute_hpd_mass_delta": 9.13735034e-07,
+            "absolute_median_delta_years": 3.63350516e-05,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 4.60234369e-07,
+              "400_bce": 1.17544827e-08
+            }
+          }
+        },
+        "soares_2025": {
+          "curve": "Marine20",
+          "adjusted_age_c14_bp": 2320,
+          "adjusted_sigma_c14_years": 41.72529,
+          "median_cal_bp": 1760.99282,
+          "hpd_signed_years_old_young": [
+            [
+              19,
+              361
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              1930.75,
+              1588.5
+            ]
+          ],
+          "hpd_mass": 0.954514494,
+          "calendar_mass_older_than": {
+            "347_bce": 2.36743874e-09,
+            "400_bce": 4.248385e-13
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.75,
+            "absolute_hpd_mass_delta": 0.000470240676,
+            "absolute_median_delta_years": 5.25399851e-05,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 5.55046989e-12,
+              "400_bce": 1.37422281e-15
+            }
+          }
+        }
+      }
+    },
+    {
+      "lab_id": "Beta-510608",
+      "material": "ovicaprid bone",
+      "context": "O12.73",
+      "age_c14_bp": 2030,
+      "lab_sigma_c14_years": 30,
+      "calibrations": {
+        "terrestrial_intcal20": {
+          "curve": "IntCal20",
+          "adjusted_age_c14_bp": 2030,
+          "adjusted_sigma_c14_years": 30.0,
+          "median_cal_bp": 1965.98206,
+          "hpd_signed_years_old_young": [
+            [
+              -147,
+              -139
+            ],
+            [
+              -107,
+              68
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2096.25,
+              2087.75
+            ],
+            [
+              2056.25,
+              1881.75
+            ]
+          ],
+          "hpd_mass": 0.95454885,
+          "calendar_mass_older_than": {
+            "347_bce": 3.84620956e-08,
+            "400_bce": 1.44415621e-23
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 2,
+            "hpd_symmetric_difference_years": 1.5,
+            "absolute_hpd_mass_delta": 6.32807681e-06,
+            "absolute_median_delta_years": 0.00106349572,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 1.85552493e-09,
+              "400_bce": 3.64860887e-24
+            }
+          }
+        }
+      }
+    }
+  ],
+  "excluded_assay_sensitivity": {
+    "reason": "Beta-510610 is class 3 in Dataset S1 (potential paleontological outlier) and absent from SI §6.2.1. The two reported ages conflict. They are alternatives for the same lab ID, not two samples. Pure terrestrial calibrations show the numerical effect of the conflicting inputs only; neither is used as evidence for settlement or combined with the five retained assays.",
+    "alternatives": {
+      "soares_2025": {
+        "lab_id": "Beta-510610",
+        "material": "ovicaprid",
+        "context": "P13.81",
+        "age_c14_bp": 1980,
+        "lab_sigma_c14_years": 30,
+        "calibration": {
+          "curve": "IntCal20",
+          "adjusted_age_c14_bp": 1980,
+          "adjusted_sigma_c14_years": 30.0,
+          "median_cal_bp": 1910.56031,
+          "hpd_signed_years_old_young": [
+            [
+              -42,
+              -8
+            ],
+            [
+              -2,
+              87
+            ],
+            [
+              92,
+              120
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              1991.5,
+              1956.5
+            ],
+            [
+              1951.5,
+              1862.5
+            ],
+            [
+              1858.0,
+              1830.0
+            ]
+          ],
+          "hpd_mass": 0.954534427,
+          "calendar_mass_older_than": {
+            "347_bce": 3.14832348e-12,
+            "400_bce": 1.04115536e-30
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 3,
+            "hpd_symmetric_difference_years": 2.0,
+            "absolute_hpd_mass_delta": 0.00203336259,
+            "absolute_median_delta_years": 0.00265203669,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 3.05855676e-13,
+              "400_bce": 3.48797444e-31
+            }
+          }
+        }
+      },
+      "santana_2024_dataset": {
+        "lab_id": "Beta-510610",
+        "material": "ovicaprid bone",
+        "context": "P13.81",
+        "age_c14_bp": 2980,
+        "lab_sigma_c14_years": 30,
+        "calibration": {
+          "curve": "IntCal20",
+          "adjusted_age_c14_bp": 2980,
+          "adjusted_sigma_c14_years": 30.0,
+          "median_cal_bp": 3154.60152,
+          "hpd_signed_years_old_young": [
+            [
+              -1375,
+              -1353
+            ],
+            [
+              -1299,
+              -1111
+            ],
+            [
+              -1091,
+              -1085
+            ],
+            [
+              -1063,
+              -1058
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              3323.75,
+              3301.75
+            ],
+            [
+              3248.5,
+              3060.25
+            ],
+            [
+              3039.75,
+              3033.75
+            ],
+            [
+              3012.5,
+              3006.5
+            ]
+          ],
+          "hpd_mass": 0.954580412,
+          "calendar_mass_older_than": {
+            "347_bce": 1.0,
+            "400_bce": 1.0
+          },
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 4,
+            "hpd_symmetric_difference_years": 2.75,
+            "absolute_hpd_mass_delta": 0.00053484607,
+            "absolute_median_delta_years": 0.000279221797,
+            "absolute_calendar_mass_delta": {
+              "347_bce": 0.0,
+              "400_bce": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

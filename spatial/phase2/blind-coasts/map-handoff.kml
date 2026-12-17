@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Five coastal windows · independent imagery review</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="A">
+      <name>Sado · Abul · full window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.428607,-8.681721,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blind-coasts/A-pair.png<br/>Image source: A1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.71144065,38.44761357,0
+              -8.65185029,38.44745166,0
+              -8.65203197,38.40960095,0
+              -8.71159123,38.40976264,0
+              -8.71144065,38.44761357,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="A1">
+      <name>A1 · Pale wedge</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.439431%2C-8.667530">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/A-pair.png<br/>Image source: A1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.66752972,38.43943130,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A1-window">
+      <name>A1 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.440153,-8.667870,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/A-pair.png<br/>Image source: A1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.67192835,38.44228254,0
+              -8.66379257,38.44225947,0
+              -8.66381222,38.43802380,0
+              -8.67194752,38.43804686,0
+              -8.67192835,38.44228254,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="A2">
+      <name>A2 · Curved streak in water</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.423899%2C-8.688795">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/A-pair.png<br/>Image source: A1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-8.68879469,38.42389859,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A2-window">
+      <name>A2 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.424124,-8.688793,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/A-pair.png<br/>Image source: A1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -8.69468066,38.42720353,0
+              -8.68288049,38.42717219,0
+              -8.68290729,38.42104396,0
+              -8.69470646,38.42107529,0
+              -8.69468066,38.42720353,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="B">
+      <name>Mesas de Asta · full window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.788082,-6.177933,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blind-coasts/B-pair.png<br/>Image source: B1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.20635804,36.80768114,0
+              -6.14813331,36.80629806,0
+              -6.14953551,36.76848310,0
+              -6.20773171,36.76986429,0
+              -6.20635804,36.80768114,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="B1">
+      <name>B1 · Dark scalloped band</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.788301%2C-6.177539">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/B-pair.png<br/>Image source: B1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.17753941,36.78830103,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="B1-window">
+      <name>B1 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.788345,-6.177482,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/B-pair.png<br/>Image source: B1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.18069152,36.79247614,0
+              -6.17397456,36.79231661,0
+              -6.17427238,36.78421323,0
+              -6.18098863,36.78437271,0
+              -6.18069152,36.79247614,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="B2">
+      <name>B2 · Pale north–south strip</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.795514%2C-6.170103">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/B-pair.png<br/>Image source: B1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.17010330,36.79551373,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="B2-window">
+      <name>B2 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.795559,-6.170101,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/B-pair.png<br/>Image source: B1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.17162488,36.80136244,0
+              -6.16815407,36.80127979,0
+              -6.16857861,36.78975505,0
+              -6.17204890,36.78983767,0
+              -6.17162488,36.80136244,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="C">
+      <name>Loukkos · Lixus · full window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@35.199734,-6.110132,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blind-coasts/C-pair.png<br/>Image source: C1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.13800028,35.21932675,0
+              -6.08093552,35.21796313,0
+              -6.08228958,35.18014038,0
+              -6.13932795,35.18150210,0
+              -6.13800028,35.21932675,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="C1">
+      <name>C1 · Pale grid in upper bend</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=35.202850%2C-6.117879">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/C-pair.png<br/>Image source: C1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11787931,35.20285045,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="C1-window">
+      <name>C1 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@35.202943,-6.117986,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/C-pair.png<br/>Image source: C1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.12057376,35.20584392,0
+              -6.11519731,35.20571584,0
+              -6.11539811,35.20004226,0
+              -6.12077418,35.20017032,0
+              -6.12057376,35.20584392,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="D">
+      <name>Barbate · full window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.203984,-5.909911,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blind-coasts/D-pair.png<br/>Image source: D1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -5.93949717,36.22218846,0
+              -5.88171281,36.22359518,0
+              -5.88032572,36.18577751,0
+              -5.93808236,36.18437272,0
+              -5.93949717,36.22218846,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="D1">
+      <name>D1 · Pale fork</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.193088%2C-5.904109">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/D-pair.png<br/>Image source: D1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.90410872,36.19308804,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="D1-window">
+      <name>D1 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.193182,-5.903946,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/D-pair.png<br/>Image source: D1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -5.90768277,36.19502892,0
+              -5.90035114,36.19520695,0
+              -5.90020824,36.19133520,0
+              -5.90753950,36.19115720,0
+              -5.90768277,36.19502892,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="D2">
+      <name>D2 · Striped enclosure</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.198522%2C-5.899306">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/D-pair.png<br/>Image source: D1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.89930602,36.19852171,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="D2-window">
+      <name>D2 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.198522,-5.899306,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/D-pair.png<br/>Image source: D1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -5.90274786,36.20289922,0
+              -5.89619315,36.20305815,0
+              -5.89586457,36.19414409,0
+              -5.90241853,36.19398522,0
+              -5.90274786,36.20289922,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="E">
+      <name>Tinto · Domingo Rubio · full window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.199966,-6.910928,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blind-coasts/E-pair.png<br/>Image source: E1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.93970009,37.21939944,0
+              -6.88112805,37.21836568,0
+              -6.88218573,37.18053229,0
+              -6.94072857,37.18156465,0
+              -6.93970009,37.21939944,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="E1">
+      <name>E1 · Narrow hooked curve</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.197666%2C-6.900465">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blind-coasts/E-pair.png<br/>Image source: E1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.90046510,37.19766605,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="E1-window">
+      <name>E1 · review only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.198160,-6.900395,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blind-coasts/E-pair.png<br/>Image source: E1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.90395614,37.19975570,0
+              -6.89674915,37.19962791,0
+              -6.89683416,37.19656518,0
+              -6.90404086,37.19669296,0
+              -6.90395614,37.19975570,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="D-control">
+      <name>Older striped cells · southwest</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.188702%2C-5.908449">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blind-coasts/D-pair.png<br/>Image source: D1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.90844925,36.18870181,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="D-comparison">
+      <name>Barbate comparison crop</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.195445,-5.905365,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blind-coasts/D-pair.png<br/>Image source: D1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -5.91974142,36.20536939,0
+              -5.89174423,36.20604969,0
+              -5.89098878,36.18552026,0
+              -5.91897868,36.18484046,0
+              -5.91974142,36.20536939,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="C-comparison">
+      <name>Loukkos comparison crop</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@35.206739,-6.120321,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blind-coasts/C-pair.png<br/>Image source: C1<br/>Image caption: May 2025 reader window. A box marks where to look, not a feature perimeter.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.13097798,35.21600574,0
+              -6.10903058,35.21548322,0
+              -6.10966942,35.19747197,0
+              -6.13161199,35.19799414,0
+              -6.13097798,35.21600574,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

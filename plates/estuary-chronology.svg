@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="836" viewBox="0 0 1360 836" role="img" aria-labelledby="title detail">
+<title id="title">The date changes when the calibration changes</title>
+<desc id="detail">Six alternative age estimates for a single marine shell, then three bulk sediment dates from a different archive. These are not dates of destruction.</desc>
+<rect width="1360" height="836" fill="#fbfaf5"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="40" y="39" font-size="15" fill="#465e60" font-weight="600" text-anchor="start">LOWER GUADALQUIVIR    /    CHRONOLOGY CHECK                                        12 DEC 2026</text>
+<text x="40" y="85" font-size="36" fill="#123e40" font-weight="700" text-anchor="start">One shell, six calibrations. No dated destruction layer.</text>
+<text x="40" y="119" font-size="20" fill="#465e60" font-weight="400" text-anchor="start">Older to younger in calendar years before 1950. The comparison band is a modelled sediment interval, not a city date.</text>
+<text x="40" y="181" font-size="22" fill="#123e40" font-weight="700" text-anchor="start">CAR 21   /   Beta-412221</text>
+<text x="40" y="206" font-size="16" fill="#465e60" font-weight="400" text-anchor="start">Thick line: 95.45% HPD   •   Dot: median</text>
+<rect x="553" width="31" y="224" height="451" fill="#efe0b7"/>
+<line x1="407" x2="407" y1="224" y2="675" stroke="#d7dedb" stroke-width="1"/>
+<text x="407" y="215" font-size="16" fill="#465e60" font-weight="400" text-anchor="middle">3400</text>
+<line x1="543" x2="543" y1="224" y2="675" stroke="#d7dedb" stroke-width="1"/>
+<text x="543" y="215" font-size="16" fill="#465e60" font-weight="400" text-anchor="middle">3200</text>
+<line x1="679" x2="679" y1="224" y2="675" stroke="#d7dedb" stroke-width="1"/>
+<text x="679" y="215" font-size="16" fill="#465e60" font-weight="400" text-anchor="middle">3000</text>
+<line x1="815" x2="815" y1="224" y2="675" stroke="#d7dedb" stroke-width="1"/>
+<text x="815" y="215" font-size="16" fill="#465e60" font-weight="400" text-anchor="middle">2800</text>
+<line x1="951" x2="951" y1="224" y2="675" stroke="#d7dedb" stroke-width="1"/>
+<text x="951" y="215" font-size="16" fill="#465e60" font-weight="400" text-anchor="middle">2600</text>
+<line x1="1087" x2="1087" y1="224" y2="675" stroke="#d7dedb" stroke-width="1"/>
+<text x="1087" y="215" font-size="16" fill="#465e60" font-weight="400" text-anchor="middle">2400</text>
+<line x1="1223" x2="1223" y1="224" y2="675" stroke="#d7dedb" stroke-width="1"/>
+<text x="1223" y="215" font-size="16" fill="#465e60" font-weight="400" text-anchor="middle">2200</text>
+<line x1="612" x2="612" y1="192" y2="675" stroke="#985124" stroke-width="2"/>
+<text x="621" y="179" font-size="16" fill="#985124" font-weight="700" text-anchor="start">1150 BCE</text>
+<text x="569" y="158" font-size="16" fill="#985124" font-weight="700" text-anchor="middle">S1  ·  3185–3140</text>
+<line x1="569" x2="569" y1="166" y2="222" stroke="#ba9b57" stroke-width="1"/>
+<text x="1310" y="176" font-size="16" fill="#465e60" font-weight="600" text-anchor="end">Older – younger</text>
+<text x="40" y="254" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">Thesis setup   /   +228 ± 142</text>
+<line x1="618" x2="1124" y1="248" y2="248" stroke="#60858a" stroke-width="7"/>
+<circle cx="856" cy="248" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="254" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">3090 – 2345</text>
+<text x="40" y="296" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">2024 setup   /   −108 ± 31</text>
+<line x1="575" x2="824" y1="290" y2="290" stroke="#60858a" stroke-width="7"/>
+<circle cx="701" cy="290" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="296" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">3152 – 2787</text>
+<text x="40" y="338" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">Historical pairing   /   −108 ± 31</text>
+<line x1="476" x2="674" y1="332" y2="332" stroke="#60858a" stroke-width="7"/>
+<circle cx="578" cy="332" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="338" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">3299 – 3008</text>
+<text x="40" y="380" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">Marine20   /   all pairs</text>
+<line x1="467" x2="734" y1="374" y2="374" stroke="#177876" stroke-width="7"/>
+<circle cx="606" cy="374" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="380" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">3312 – 2920</text>
+<text x="40" y="422" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">Marine20   /   low-offset group</text>
+<line x1="433" x2="694" y1="416" y2="416" stroke="#177876" stroke-width="7"/>
+<circle cx="558" cy="416" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="422" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">3362 – 2977</text>
+<text x="40" y="464" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">Marine20   /   high-offset group</text>
+<line x1="578" x2="909" y1="458" y2="458" stroke="#177876" stroke-width="7"/>
+<circle cx="765" cy="458" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="464" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">3148 – 2662</text>
+<line x1="40" x2="1310" y1="489" y2="489" stroke="#bccdcb" stroke-width="1"/>
+<text x="40" y="523" font-size="21" fill="#123e40" font-weight="700" text-anchor="start">EL PRADILLO   /   Selected sediment dates</text>
+<text x="40" y="559" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">KIA-58864   /   Unit D</text>
+<line x1="782" x2="863" y1="553" y2="553" stroke="#456387" stroke-width="7"/>
+<circle cx="840" cy="553" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="559" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">2848 – 2730</text>
+<text x="40" y="602" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">MAMS-73241   /   Unit D</text>
+<line x1="783" x2="848" y1="596" y2="596" stroke="#456387" stroke-width="7"/>
+<circle cx="835" cy="596" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="602" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">2847 – 2751</text>
+<text x="40" y="645" font-size="18" fill="#123e40" font-weight="500" text-anchor="start">MAMS-73249   /   Unit E</text>
+<line x1="782" x2="844" y1="639" y2="639" stroke="#456387" stroke-width="7"/>
+<circle cx="825" cy="639" r="7" stroke="#fbfaf5" stroke-width="2" fill="#123e40"/>
+<text x="1310" y="645" font-size="18" fill="#465e60" font-weight="400" text-anchor="end">2849 – 2757</text>
+<line x1="40" x2="1310" y1="694" y2="694" stroke="#bccdcb" stroke-width="1"/>
+<text x="40" y="728" font-size="18" fill="#465e60" font-weight="400" text-anchor="start">The three lower bars show published 95% ranges of bulk sediment. Other dates include reversals and reworked material.</text>
+<text x="40" y="758" font-size="18" fill="#465e60" font-weight="400" text-anchor="start">Offsets are in radiocarbon years. Thesis and historical pairings use Marine13. The 2024 setup uses Marine20.</text>
+<text x="40" y="800" font-size="16" fill="#465e60" font-weight="400" text-anchor="start">Sources: Barragán (2015, 2024); Soares &amp; Valério (2025); López-Sáez et al. (2018); Schirrmacher et al. (2026), Table 3. Derived comparison.</text>
+</g></svg>

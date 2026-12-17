@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>La Algaida · well symbols and borehole controls</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="frames">
+      <name>All five WMS windows</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.832612,-6.320072,16z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/sill/AMS_1956-1957.png<br/>Image source: sill-AMS_1956-1957<br/>Image caption: © Instituto Geográfico Nacional de España · see paired image and annotations.<br/>Observation: Map and orthophoto display limits, not an ancient shore.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.33627579,36.81864284,0
+              -6.30269497,36.81958131,0
+              -6.30385712,36.84658030,0
+              -6.33744971,36.84564092,0
+              -6.33627579,36.81864284,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="minutas">
+      <name>Pozo de la Viuda · minutas</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.835477%2C-6.322985">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/sill/minutas.png<br/>Image source: sill-minutas<br/>Image caption: © Instituto Geográfico Nacional de España · see paired image and annotations.<br/>Observation: Historical well symbol. Shared mapping lineage possible.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32298452,36.83547742,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="catastrones">
+      <name>Pozo de la Viuda · catastrones</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.835927%2C-6.323677">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/sill/catastrones.png<br/>Image source: sill-catastrones<br/>Image caption: © Instituto Geográfico Nacional de España · see paired image and annotations.<br/>Observation: Historical well symbol. Shared mapping lineage possible.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32367655,36.83592659,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="MTN50">
+      <name>Pozo de la Viuda · MTN50</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.835955%2C-6.322647">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/sill/MTN50.png<br/>Image source: sill-MTN50<br/>Image caption: © Instituto Geográfico Nacional de España · see paired image and annotations.<br/>Observation: Historical well symbol. Shared mapping lineage possible.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32264651,36.83595541,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A3-WGS84">
+      <name>A3 · WGS84 scenario</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.882594%2C-6.282442">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Geological reference, not a measured channel axis.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.28244167,36.88259444,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A3-ED50">
+      <name>A3 · ED50 scenario</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.881329%2C-6.283794">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Geological reference, not a measured channel axis.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.28379418,36.88132901,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A4-WGS84">
+      <name>A4 · WGS84 scenario</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.830847%2C-6.320156">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/sill/PNOA2022.png<br/>Image source: sill-PNOA2022<br/>Image caption: © Instituto Geográfico Nacional de España · see paired image and annotations.<br/>Observation: Geological reference, not a measured channel axis.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32015556,36.83084722,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A4-ED50">
+      <name>A4 · ED50 scenario</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.829581%2C-6.321511">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/sill/PNOA2022.png<br/>Image source: sill-PNOA2022<br/>Image caption: © Instituto Geográfico Nacional de España · see paired image and annotations.<br/>Observation: Geological reference, not a measured channel axis.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32151090,36.82958051,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="1143-7-0006">
+      <name>1143-7-0006 · IGME record</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.835913%2C-6.322707">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Source: © NC Geological Survey of Spain (IGME). Pozo]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32270666,36.83591263,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="1144-3-0020">
+      <name>1144-3-0020 · IGME record</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.831545%2C-6.319249">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Source: © NC Geological Survey of Spain (IGME). Zanjas y Socavones]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.31924929,36.83154505,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="1143-7-0002">
+      <name>1143-7-0002 · IGME record</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.875353%2C-6.286027">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Source: © NC Geological Survey of Spain (IGME). Pozo]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.28602729,36.87535325,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="MS8">
+      <name>MS8 · IGME record</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.838999%2C-6.312720">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Source: © NC Geological Survey of Spain (IGME). 1967 electrical sounding, not a drill core.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.31271953,36.83899893,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="MS10">
+      <name>MS10 · IGME record</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.873514%2C-6.286254">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Source: © NC Geological Survey of Spain (IGME). 1967 electrical sounding, not a drill core.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.28625387,36.87351354,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="index">
+      <name>IGME coverage query</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.855000,-6.290000,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Observation: Search denominator, not a site.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.38000000,36.78000000,0
+              -6.20000000,36.78000000,0
+              -6.20000000,36.93000000,0
+              -6.38000000,36.93000000,0
+              -6.38000000,36.78000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,477 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "guadalete",
+  "question": "Do a dated coastal deposit and knowledge of Gadeira establish transmission of a lost passage?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"l96","originFamily":"series:PSM","originKeys":["series:PSM"],"kind":"research record","capability":"direct","locator":"https://oai.e-spacio.uned.es/server/api/core/bitstreams/38dfb105-fa96-48c2-a78a-dcef040ebc59/content","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"Table 4.4, Fig. 4.23","completeness":"Named entries, dates or passages only."},"limitations":["Reporting stage, not original certificates."]},
+    {"id":"d00","originFamily":"series:PSM","originKeys":["series:PSM"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/CadizHuelva-Dabrio2000.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"Table 1, Figs. 2 and 4","completeness":"Named entries, dates or passages only."},"limitations":["Same assay series."]},
+    {"id":"l02","originFamily":"series:PSM","originKeys":["series:PSM"],"kind":"research record","capability":"direct","locator":"https://ocot.usal.es/wp-content/uploads/sites/30/2017/10/lario2002.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"Table 1","completeness":"Named entries, dates or passages only."},"limitations":["Later calibrations of same material."]},
+    {"id":"public","originFamily":"release:SeaProxy","originKeys":["series:PSM","release:SeaProxy"],"kind":"research record","capability":"direct","locator":"https://dist.altervista.org/seaproxy/cadiz/data_test.json","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"PSM fields, cited map snapshot","completeness":"Named entries, dates or passages only."},"limitations":["Mutable export; no per-row formula."]},
+    {"id":"paper","originFamily":"study:Caporizzo24","originKeys":["study:Caporizzo24","series:PSM","release:SeaProxy"],"kind":"research record","capability":"direct","locator":"https://www.vliz.be/imisdocs/publications/408890.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"§§3.1, 4.2 and Table 3","completeness":"Named entries, dates or passages only."},"limitations":["No individual PSM108 Table 3 row."]},
+    {"id":"curve","originFamily":"curve:Marine20","originKeys":["curve:Marine20"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/marine20.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"Curve columns 1–3","completeness":"Named entries, dates or passages only."},"limitations":["Open water calibration, local offsets unknown."]},
+    {"id":"study","originFamily":"survey:Axan","originKeys":["survey:Axan"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisCadiz-Alonso2015.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"Table I and Figs. 2–4","completeness":"Named entries, dates or passages only."},"limitations":["Site labels and facies not proof of passage."]},
+    {"id":"reprint","originFamily":"survey:Axan","originKeys":["survey:Axan","campaign:LaMartela"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/DonaBlancaLaMartela%26SanPedro-Caporizzo2021.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"§5.4.2 and Tables 2–3","completeness":"Named entries, dates or passages only."},"limitations":["S1 reused."]},
+    {"id":"gpr","originFamily":"campaign:LaMartela","originKeys":["campaign:LaMartela"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/10498/30033/4/P%c3%a1ginas%20desdeNon-Intrusive%20Methodologies%20for%20Large%20Area%20Urban%20Research-1.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"pp. 99–104","completeness":"Named entries, dates or passages only."},"limitations":["Geophysical interpretation only."]},
+    {"id":"tell","originFamily":"excavation:DB003","originKeys":["excavation:DB003"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/38984/AAA_DB003_v5.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"p. 19","completeness":"Named entries, dates or passages only."},"limitations":["North wall dump, not a berth."]},
+    {"id":"mar","originFamily":"fragment:Eupolis199","originKeys":["fragment:Eupolis199"],"kind":"research record","capability":"direct","locator":"https://stephanos.symmachus.org/headword_121775.html","accessedAt":"2026-12-13","coverage":{"spatial":"Classical Athens","temporal":"First millennium BCE","collection":"Γάδειρα, final quotation","completeness":"Named entries, dates or passages only."},"limitations":["Single excerpt, comic intent."]},
+    {"id":"edition","originFamily":"fragment:Eupolis199","originKeys":["fragment:Eupolis199"],"kind":"research record","capability":"direct","locator":"https://digi.hadw-bw.de/view/frc8_2/0202","accessedAt":"2026-12-13","coverage":{"spatial":"Classical Athens","temporal":"First millennium BCE","collection":"Eupolis fr. 199","completeness":"Named entries, dates or passages only."},"limitations":["Stephanus again."]},
+    {"id":"cor","originFamily":"study:Fantuzzi","originKeys":["study:Fantuzzi"],"kind":"research record","capability":"direct","locator":"https://diposit.ub.edu/server/api/core/bitstreams/657838d1-b495-4e6d-992c-8df6731d9b1e/content","accessedAt":"2026-12-13","coverage":{"spatial":"Corinth and western Punic zone","temporal":"First millennium BCE","collection":"Abstract and pp. 13–17","completeness":"Named entries, dates or passages only."},"limitations":["Origin of ceramics, not speaker."]},
+    {"id":"strabo","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3A%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"3.1.9","completeness":"Named entries, dates or passages only."},"limitations":["Later itinerary."]},
+    {"id":"cult","originFamily":"author:Philostratus","originKeys":["author:Philostratus"],"kind":"research record","capability":"direct","locator":"https://ancientlibrary.net/philostratus-life-of-apollonius-of-tyana/5/","accessedAt":"2026-12-13","coverage":{"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","collection":"Life 5.4","completeness":"Named entries, dates or passages only."},"limitations":["Late literary witness."]},
+    {"id":"crit","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/553","accessedAt":"2026-12-13","coverage":{"spatial":"Classical Athens","temporal":"First millennium BCE","collection":"108e and 114b","completeness":"Named entries, dates or passages only."},"limitations":["Literary source."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Classical Athens","temporal":"First millennium BCE","collection":"24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Same author."]}
+  ],
+  "claims": [
+    {
+      "id": "chain",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "GX-21805 is reported as 2985 ± 50 before and 2545 ± 100 after the old reservoir correction.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","population":"PSM108/6","source":["l96","d00","l02"]},
+      "evidence": [
+        {"sourceId":"l96","locator":"172","note":"Adjacent columns.","relation":"supports"},
+        {"sourceId":"d00","locator":"Table 1","note":"Reprints adjusted value.","relation":"supports"},
+        {"sourceId":"l02","locator":"173","note":"Reprints original value.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Lario calendar estimates differ."
+      ],
+      "alternatives": [
+        "Different calibration of one assay."
+      ],
+      "whatWouldChange": "Laboratory certificate.",
+      "unsearched": [
+        "Archived aliquot paperwork."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Match all three lab identifiers."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "shift",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Fifteen of sixteen matched map records subtract another 440 and add 85 to the printed error, including five non-shell records.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","population":"PSM export IDs","source":["public","l96","d00","l02"]},
+      "evidence": [
+        {"sourceId":"public","locator":"571–593, PSM subset","note":"Snapshot fields.","relation":"supports"},
+        {"sourceId":"l96","locator":"172","note":"Raw and adjusted.","relation":"supports"},
+        {"sourceId":"d00","locator":"Table 1","note":"Legacy field.","relation":"supports"},
+        {"sourceId":"l02","locator":"173","note":"Coverage and matching.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "One unchanged control; four original rows unmatched."
+      ],
+      "alternatives": [
+        "Alternate field semantics or preprocessing."
+      ],
+      "whatWouldChange": "Verified dataset version contradicting the mapping.",
+      "unsearched": [
+        "Ingestion rules."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Stratify by material and retain PSM109/4."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "fit",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The map input reproduces each of three calendar centres and half widths to within two years under the specified diagnostic.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","population":"PSM102/18, 108/6, 110/2","source":["public","paper","curve"]},
+      "evidence": [
+        {"sourceId":"public","locator":"585,589,593","note":"Age and error.","relation":"supports"},
+        {"sourceId":"paper","locator":"§3.1","note":"Reported settings.","relation":"supports"},
+        {"sourceId":"curve","locator":"Marine20","note":"Independent numerical implementation input.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Spread and centre do not identify the exact calibration software."
+      ],
+      "alternatives": [
+        "Different rounding or interval reconstruction."
+      ],
+      "whatWouldChange": "Archived calibration runs.",
+      "unsearched": [
+        "Full-precision arrays."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Try the two earlier columns."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "process",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The legacy correction was deliberately or inadvertently repeated during a particular processing stage.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","population":"PSM workflow","source":["public","paper"]},
+      "evidence": [
+        {"sourceId":"public","locator":"fields","note":"Repeated shift.","relation":"context"},
+        {"sourceId":"paper","locator":"Table 3","note":"Two control rows.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Worksheet and database version chain unknown."
+      ],
+      "alternatives": [
+        "Reused upstream transfer or transformed property."
+      ],
+      "whatWouldChange": "Versioned export and transformation formulae.",
+      "unsearched": [
+        "Intermediate files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check both control IDs and plants."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "PSM workflow",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "position",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The shared digital coordinates show PSM107 and 109 were drilled in the same place.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","population":"Two sites","source":["public","d00","l96"]},
+      "evidence": [
+        {"sourceId":"public","locator":"588,590","note":"Shared locator.","relation":"context"},
+        {"sourceId":"d00","locator":"Fig. 2","note":"Separate holes.","relation":"contradicts"},
+        {"sourceId":"l96","locator":"4.23","note":"Separate logs.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "Coordinates coincide."
+      ],
+      "alternatives": [
+        "Coarse or duplicated locator."
+      ],
+      "whatWouldChange": "Original signed survey.",
+      "unsearched": [
+        "Collar register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare both published figures."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "earlier",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "The original GX-21805 measurement favours pre-Platonic shell growth under all four tested reference scenarios.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"First millennium BCE","population":"Conditional carbon ages","source":["l96","curve"]},
+      "evidence": [
+        {"sourceId":"l96","locator":"172","note":"Original measurement.","relation":"supports"},
+        {"sourceId":"curve","locator":"Marine20","note":"Raw-input scenarios.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Local reservoir history and reworking unresolved."
+      ],
+      "alternatives": [
+        "Different local carbon reservoir."
+      ],
+      "whatWouldChange": "Dated contemporary local terrestrial pair.",
+      "unsearched": [
+        "Species and life position."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare zero and three regional offsets."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Conditional carbon ages",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "reversal",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The S1 deeper shell is 280 radiocarbon years younger than the shallower sample.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"First millennium BCE","population":"S1 lower two dates","source":["study","reprint"]},
+      "evidence": [
+        {"sourceId":"study","locator":"I and 3","note":"4.8 and 6 m.","relation":"supports"},
+        {"sourceId":"reprint","locator":"Table 3","note":"Same samples.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Original prose treats ages as close."
+      ],
+      "alternatives": [
+        "Redeposition or label issue."
+      ],
+      "whatWouldChange": "Original lot linkage.",
+      "unsearched": [
+        "Original logs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check both sets of printed intervals."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "s1",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "S1 provides a secure date for a single high-energy closure.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"First millennium BCE","population":"Facies assignments","source":["study","reprint"]},
+      "evidence": [
+        {"sourceId":"study","locator":"Fig. 3","note":"Migrating sands and marsh.","relation":"context"},
+        {"sourceId":"reprint","locator":"pp. 9–13","note":"Unit conflict.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Assignment, event and mechanism differ."
+      ],
+      "alternatives": [
+        "Storm sequence or changing channel."
+      ],
+      "whatWouldChange": "Concordant contacts, shell preservation and event sedimentology.",
+      "unsearched": [
+        "Core log and certificates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate multiple inlets."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Facies assignments",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "absence",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The target ID PSM108/6 is not listed as an index point in the fourteen rows of Table 3.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"Holocene","population":"Caporizzo 2024 Table 3","source":["paper","public"]},
+      "evidence": [
+        {"sourceId":"paper","locator":"Table 3","note":"No PSM108 entry.","relation":"fails-to-find"},
+        {"sourceId":"public","locator":"589","note":"Terrestrial limit.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Prose includes a compatible age endpoint."
+      ],
+      "alternatives": [
+        "Reported in another category."
+      ],
+      "whatWouldChange": "Table or supplement showing index membership.",
+      "unsearched": [
+        "Underlying model inputs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["PSM102 and 110 do appear."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Identifier in the table if printed as a named index point.",
+        "expectationBasis": "Column 1 lists sample IDs.",
+        "preservation": "good",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different alias",
+          "Other tables",
+          "Different category"
+        ],
+        "attempts": [
+          {
+            "sourceId": "paper",
+            "date": "2026-12-13",
+            "operation": "Check the displayed fourteen rows",
+            "coverage": "One table only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Not a test of the underlying computation."
+          }
+        ],
+        "contrast": {
+          "target": "Named index point in the printed table",
+          "rival": "A limiting point only",
+          "ifTarget": "Expect an ID in column 1.",
+          "ifRival": "Not listed in this table.",
+          "opportunity": "One table with two PSM positive controls.",
+          "basis": "No inference of omission from any model.",
+          "traceMoreLikelyUnder": "target"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "settlement",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A fourth-century BCE refuse assemblage by the north wall includes a Greek red-figure fragment.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"First millennium BCE","population":"DB003 cut 9","source":["tell"]},
+      "evidence": [
+        {"sourceId":"tell","locator":"19","note":"Dry wall-side context.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The deposit is not a wharf."
+      ],
+      "alternatives": [
+        "Secondary discard."
+      ],
+      "whatWouldChange": "New stratigraphic revision.",
+      "unsearched": [
+        "Stratified waterside assemblage."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not match to unnumbered deep sherds."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "closure",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The settlement lost all maritime access before Plato.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"First millennium BCE","population":"Seaward connections","source":["gpr","reprint","d00"]},
+      "evidence": [
+        {"sourceId":"gpr","locator":"104","note":"Possible harbour.","relation":"context"},
+        {"sourceId":"reprint","locator":"12–15","note":"Alternative deposition history.","relation":"context"},
+        {"sourceId":"d00","locator":"Fig. 4","note":"Channel migration.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No dated least-depth transect."
+      ],
+      "alternatives": [
+        "Movement of landing or natural breach."
+      ],
+      "whatWouldChange": "Contemporaneous inlet floors and vessel clearance.",
+      "unsearched": [
+        "Unsampled routes."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish end of the town, local use and sea access."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Seaward connections",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "comic",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Stephanus cites Eupolis using a Gadeiran adjective of saltfish.",
+      "scope": {"spatial":"Classical Athens","temporal":"First millennium BCE","population":"Marikas fragment","source":["mar","edition"]},
+      "evidence": [
+        {"sourceId":"mar","locator":"Γάδειρα","note":"Attributed words.","relation":"supports"},
+        {"sourceId":"edition","locator":"199 K–A","note":"Same fragment.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Comic question, not a voyage."
+      ],
+      "alternatives": [
+        "Mockery or metaphor."
+      ],
+      "whatWouldChange": "Textual reattribution.",
+      "unsearched": [
+        "Full dramatic context."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read the Phrygian alternative."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "route",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "A route for western product knowledge to reach the Greek world existed before Plato.",
+      "scope": {"spatial":"Classical Athens","temporal":"First millennium BCE","population":"Classical exchange","source":["mar","cor"]},
+      "evidence": [
+        {"sourceId":"mar","locator":"Marikas","note":"Product label.","relation":"supports"},
+        {"sourceId":"cor","locator":"1, 15–17","note":"Ceramic source groups at Corinth.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No particular delivery or speaker traced to Athens."
+      ],
+      "alternatives": [
+        "Indirect carriage and report."
+      ],
+      "whatWouldChange": "Revised provenance or chronology.",
+      "unsearched": [
+        "Actual crew and itinerary."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate product recognition from personal transmission."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Classical exchange",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "oracle",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The later port, oracle and sacrifice prove a pre-Platonic Athenian foundation on the Guadalete.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"First millennium BCE","population":"Menestheus","source":["strabo","cult","crit"]},
+      "evidence": [
+        {"sourceId":"strabo","locator":"3.1.9","note":"Relative geography.","relation":"context"},
+        {"sourceId":"cult","locator":"5.4","note":"Sacrifice.","relation":"context"},
+        {"sourceId":"crit","locator":"114b","note":"Different names.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Port and oracle not co-located by the text."
+      ],
+      "alternatives": [
+        "Later Greek naming of a western locale."
+      ],
+      "whatWouldChange": "Pre-Platonic in-place dedication.",
+      "unsearched": [
+        "Direct ancient locator."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish Mneseus and Menestheus."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Menestheus",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The Guadalete sequence identifies the source of the obstruction in Atlantis.",
+      "scope": {"spatial":"Guadalete and Bay of Cádiz","temporal":"First millennium BCE","population":"Transmission and physical loss","source":["tim","crit","mar","d00"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"25d","note":"Outer route.","relation":"context"},
+        {"sourceId":"crit","locator":"108e,114b","note":"Named western region.","relation":"context"},
+        {"sourceId":"mar","locator":"199","note":"Commercial vocabulary.","relation":"context"},
+        {"sourceId":"d00","locator":"4","note":"Estuarine fill.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No unique event or dated transmitting document."
+      ],
+      "alternatives": [
+        "Trade lore, independent coastal change and literary construction."
+      ],
+      "whatWouldChange": "Event layer, associated society and independent pre-Platonic testimony.",
+      "unsearched": [
+        "Specific contact."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare blocked access with moving channels."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Transmission and physical loss",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Sample and correction history",
+    "Contact geometry",
+    "Access at the shallowest point",
+    "Independent narrative transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

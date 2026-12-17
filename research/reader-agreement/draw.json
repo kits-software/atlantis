@@ -1,0 +1,54 @@
+{
+  "seed": "e50dfa6e97149d6169deab7fc4a394dc",
+  "ranked": [
+    0,
+    5,
+    12,
+    14,
+    6,
+    11,
+    8,
+    15,
+    9,
+    2,
+    4,
+    10,
+    7,
+    3,
+    1,
+    13
+  ],
+  "designHash": "e27eabae38cc21e1235f01cec20ae58463d865ba39940fd7596b11104d036ab8",
+  "sites": {
+    "F": [
+      "Aiguillon, France",
+      -1.164,
+      46.315,
+      30
+    ],
+    "G": [
+      "Santander Bay, Spain",
+      -3.792,
+      43.424,
+      30
+    ],
+    "H": [
+      "Seudre, France",
+      -1.066,
+      45.793,
+      30
+    ],
+    "I": [
+      "Vilaine estuary, France",
+      -2.41,
+      47.493,
+      30
+    ],
+    "J": [
+      "Authie, France",
+      1.615,
+      50.365,
+      31
+    ]
+  }
+}

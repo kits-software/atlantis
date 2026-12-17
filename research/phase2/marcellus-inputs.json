@@ -1,0 +1,119 @@
+{
+  "caseId": "marcellus",
+  "date": "2026-12-12",
+  "scope": "Exploratory test of the reporting community’s island, never the size of Atlantis.",
+  "files": {
+    "gshhg.zip": {
+      "url": "https://github.com/GenericMappingTools/gshhg-gmt/releases/download/2.3.7/gshhg-bin-2.3.7.zip",
+      "sha256": "28600e8f7a08645aab43079326df6504212ec5ccb2b4bcf3b5f4f12ed60e82bc"
+    },
+    "canarias.html": {
+      "url": "https://www.gobiernodecanarias.org/transparencia/temas/institucional-organizativa/instituciones/informacion-sobre-las-islas-canarias/geografia-canarias/index.html",
+      "sha256": "3a8946e325f0d22f77f77c532cecb8bcc5d918cda779610eaa20ffc1eb6790e0"
+    },
+    "macaronesia.pdf": {
+      "url": "https://jmferpal.webs.ull.es/Book_Chapters_files/Cap.1%20The%20islands%20of%20Macaronesia.pdf",
+      "sha256": "f6c4e1074e53c53130b52f6da49d1c740e526833e43b6385641f24a364caa1e5"
+    },
+    "diehl-1903-vol1-p177.jpg": {
+      "url": "https://archive.org/download/proclidiadochii04procgoog/page/n235.jpg",
+      "sha256": "b66a07ecb37ae2779402a0634884e82f5a67587f50ad9d0728fcab59be8ffae5"
+    },
+    "diehl-1903-vol1-p181.jpg": {
+      "url": "https://archive.org/download/proclidiadochii04procgoog/page/n239.jpg",
+      "sha256": "a990094cbefd65e1e3be047c07e55d5372b8a2396619c39fada8ee20fffb70fb"
+    }
+  },
+  "labels": {
+    "206": "Tenerife",
+    "234": "Fuerteventura",
+    "246": "Gran Canaria",
+    "317": "Santiago",
+    "368": "Lanzarote",
+    "377": "Santo Antão",
+    "386": "São Miguel",
+    "391": "Madeira",
+    "397": "La Palma",
+    "435": "Boa Vista",
+    "524": "Samos",
+    "531": "Fogo",
+    "549": "Pico",
+    "602": "Terceira",
+    "642": "La Gomera",
+    "665": "São Nicolau",
+    "753": "Kos",
+    "760": "El Hierro",
+    "777": "Maio",
+    "815": "Ikaria",
+    "827": "São Jorge",
+    "873": "São Vicente",
+    "892": "Sal",
+    "1038": "Faial",
+    "1195": "Flores",
+    "1506": "Santa Maria",
+    "1957": "Brava",
+    "1984": "Graciosa (Azores)",
+    "2416": "Porto Santo",
+    "2692": "Santa Luzia",
+    "3115": "La Graciosa",
+    "4206": "Corvo",
+    "5239": "Deserta Grande",
+    "5418": "Alegranza",
+    "7395": "Raso",
+    "8798": "Lobos",
+    "9024": "Bugio",
+    "10211": "Branco",
+    "11896": "Selvagem Grande",
+    "12836": "Islet 12836",
+    "14835": "Islet 14835",
+    "16742": "Montaña Clara",
+    "19424": "Islet 19424",
+    "20427": "Islet 20427"
+  },
+  "archiveNote": "GSHHG 2.3.7 June 2017, LGPL v3, Wessel & Smith. Local analysis only. See README.TXT and LICENSE.TXT. Identifiers refer to full resolution; descriptive island labels use the regional maps in Fernández-Palacios, Figs. 3–7. Uncertain islets retain only IDs.",
+  "regionBoxes": {
+    "Azores": [
+      -32,
+      36,
+      -24.5,
+      41
+    ],
+    "Madeira": [
+      -18,
+      30.7,
+      -15,
+      34
+    ],
+    "Selvagens": [
+      -16.3,
+      29.9,
+      -15.5,
+      30.35
+    ],
+    "Canaries": [
+      -19,
+      27,
+      -13,
+      29.8
+    ],
+    "Cabo Verde": [
+      -26,
+      14,
+      -22,
+      18
+    ]
+  },
+  "stadesM": [
+    157.5,
+    177,
+    185,
+    210
+  ],
+  "survey": "Use every level-1 full-resolution polygon with midpoint in the five boxes and area >=1 square km. Compare high and intermediate generalizations using the polygon ancestor, preserving all IDs. Strabo controls outside scope.",
+  "test": "A sensitivity envelope, not an ancient error estimate. Compare 1,000 stades as span or circuit at each unit; separate the control region from the target region. No inference from absence of a match to a modern shoreline.",
+  "controls": {
+    "524": 600,
+    "753": 550,
+    "815": 300
+  }
+}

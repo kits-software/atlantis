@@ -1,0 +1,85 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 3,
+  "features": [
+    {
+      "featureId": "route",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.54991667,
+          36.770081
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.770081%2C-6.549917",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "POS482 · closest published fix",
+      "observation": "Navigation only, not a ping.",
+      "precision": "Simplified route, no time stamp.",
+      "sensitivity": "public",
+      "sourceRecord": "https://maps.geomar.de/mapgen_ds/expeditions/POS482/track"
+    },
+    {
+      "featureId": "corner",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.41159166,
+          36.77406832
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.774068%2C-6.411592",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Chart frame · southwest",
+      "observation": "Corner of the analysis crop.",
+      "precision": "Historical fit, roughly 110 m withheld residual; not a bar position.",
+      "sensitivity": "public",
+      "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html"
+    },
+    {
+      "featureId": "cast",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -6.56918333,
+          36.70858333
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.708583%2C-6.569183",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "GeoB19520-3",
+      "observation": "Nearest listed deployment to frame, not a shore contact.",
+      "precision": "Table 3, 0.001 arcminute, assumed WGS84.",
+      "sensitivity": "public",
+      "sourceRecord": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.770081%2C-6.549917",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.770081%2C-6.549917",
+    "https://www.google.com/maps/search/?api=1&query=36.774068%2C-6.411592",
+    "https://www.google.com/maps/search/?api=1&query=36.708583%2C-6.569183"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 3,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "POS482 · navigation controls only"
+}

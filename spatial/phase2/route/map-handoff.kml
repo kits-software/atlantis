@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Changes of passage: context locators</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="tam">
+      <name>Taman / Hermonassa · Regional reference at the approach to Maeotis; not the Tuzla borehole or an ancient sailing line.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=45.219000%2C36.714200">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Regional reference at the approach to Maeotis; not the Tuzla borehole or an ancient sailing line.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>36.71420000,45.21900000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="leu">
+      <name>Leucas · Polis locator, not the cut, its date or the course of the portage.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.810000%2C20.717000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Polis locator, not the cut, its date or the course of the portage.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>20.71700000,38.81000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rho">
+      <name>Lower Rhône · Modern river reference; not the Massaliotic entrance or a Roman canal identification.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=43.654400%2C4.598900">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern river reference; not the Massaliotic entrance or a Roman canal identification.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>4.59890000,43.65440000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

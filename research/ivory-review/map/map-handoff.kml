@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Valencina museum · public reference only</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="feature-001">
+      <name>Valencina museum · public reference only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.417439%2C-6.077652">Open in Google Maps</a><br/>Feature role: known-site<br/>Location class: known-public]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.07765184,37.41743878,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

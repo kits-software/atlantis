@@ -1,0 +1,39 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 1,
+  "features": [
+    {
+      "featureId": "feature-001",
+      "featureRole": "known-site",
+      "geometry": {
+        "coordinates": [
+          -6.077651844448525,
+          37.41743878204462
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.417439%2C-6.077652",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Valencina museum · public reference only",
+      "sensitivity": "public",
+      "precisionNote": "Published reference only, no excavation coordinates or specimen custody implied",
+      "source": "https://patricia.dipusevilla.es/ver-punto/es/01972037-d764-7c70-ad6f-fd6b1fca3122"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.417439%2C-6.077652",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=37.417439%2C-6.077652"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 1,
+  "precisionClass": "exact-point",
+  "schemaVersion": "2.0",
+  "title": "Valencina museum · public reference only"
+}

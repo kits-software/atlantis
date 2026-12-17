@@ -1,0 +1,662 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlantis-historical-source-complex",
+  "question": "Has any real polity or historical source complex been distinguished from natural, modern, literary-composite, and null alternatives strongly enough to identify Atlantis?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"src-hinojos-coverage","originFamily":"OF-IB-HINOJOS","kind":"surveys-and-project-cartography","capability":"authoritative-record","locator":"research/phase2/hinojos-survey-crosswalk.json","accessedAt":"2026-12-12","coverage":{"spatial":"Hinojos marsh and Pacil de Cardales","temporal":"2006–2012","collection":"IGT principal report and two plans, annual reports, contractor summary and two map sheets","completeness":"Bounded to the cited records and image windows."},"limitations":["Targeted profiles. Project numbering changed and the 2012 sheets are layouts, not survey vectors."]},
+    {"id":"src-hinojos-locators","originFamily":"OF-IB-HINOJOS","kind":"originator-publications","capability":"context","locator":"research/phase2/hinojos-survey-crosswalk.json","accessedAt":"2026-12-12","coverage":{"spatial":"Hinojos marsh and Pacil de Cardales","temporal":"2004 and 2011","collection":"Kühne coordinate statements","completeness":"Bounded to the cited records and image windows."},"limitations":["The author gives no datum or mapping of both outlines to R labels."]},
+    {"id":"src-ign-mdt05","originFamily":"IGN-MDT05-coverage-one","kind":"public-terrain-model","capability":"authoritative-record","locator":"research/phase2/hinojos-relief.json","accessedAt":"2026-12-12","coverage":{"spatial":"Hinojos marsh and Pacil de Cardales","temporal":"first coverage, local flight date not established","collection":"bounded WCS and Coverage API subsets of MDT05","completeness":"Bounded to the cited records and image windows."},"limitations":["Same acquisition family. WCS whole metres and repeated exact levels in API defeat calibrated local 30 cm measurement."]},
+    {"id":"src-hinojos-aerial","originFamily":"OF-IB-PNOA-HIST","kind":"official-orthophotos","capability":"authoritative-record","locator":"research/phase2/hinojos-aerial-sources.json","accessedAt":"2026-12-12","coverage":{"spatial":"Hinojos marsh and Pacil de Cardales","temporal":"1956–57, 2004, 2010 and 2022","collection":"Four 1200 m square IGN WMS exports","completeness":"Bounded to the cited records and image windows."},"limitations":["Terrain, moisture and vegetation are coupled. The reader and the edge analysis share pixels."]},
+    {"id":"src-csic-lab","originFamily":"OF-IB-HINOJOS","kind":"laboratory-certificates","capability":"authoritative-record","locator":"https://digital.csic.es/handle/10261/395772","accessedAt":"2026-12-12","coverage":{"spatial":"Hinojos submitted specimens","temporal":"2010 letters","collection":"October, November and December Beta certificates","completeness":"16 depth-labelled rows"},"limitations":["Labels describe submissions. Independently verified collection depths and sherd provenience are unavailable."]},
+    {"id":"src-csic-tables","originFamily":"OF-IB-HINOJOS","kind":"linked-publications-and-drilling-logs","capability":"authoritative-record","locator":"research/phase2/hinojos-csic-audit.md","accessedAt":"2026-12-12","coverage":{"spatial":"Hinojos and Carrizosa","temporal":"2006–2018 field and publication records","collection":"Vorsevi drilling sheets and boxes, 2014 and 2015 Table 2, 2016 Fig. 4, 2018 Table 1","completeness":"selected primary cross-checks, original bag register outstanding"},"limitations":["Shared field programme. A shared assay code cannot establish an archaeological context."]},
+    {"id":"src-csic-geophysics","originFamily":"OF-IB-HINOJOS","kind":"contractor-report","capability":"authoritative-record","locator":"https://digital.csic.es/handle/10261/395760","accessedAt":"2026-12-12","coverage":{"spatial":"Cabannas I traverse","temporal":"2009 observations, 2010 report","collection":"Ground radar and separate electrical and magnetic observations","completeness":"shallow radar penetration along one traverse"},"limitations":["Salinity attenuated radar. Electrical anomalies have natural as well as cultural explanations."]},
+    {"id":"src-hellanicus","originFamily":"P-Oxy-VIII-1084","kind":"documentary-edition","capability":"authoritative-record","locator":"https://papyri.info/current/59974","accessedAt":"2026-12-12","coverage":{"spatial":"Oxyrhynchus papyrus, Princeton AM 4096","temporal":"100–199 CE copy","collection":"DCLP 59974, cols i–ii","completeness":"fragmentary survivor"},"limitations":["Restored letters and catalogue titles cannot be counted as surviving text."]},
+    {"id":"src-names","originFamily":"PerseusDL-canonical-greekLit-91595f89","kind":"derived-greek-stem-scan","capability":"authoritative-record","locator":"research/phase2/western-name-audit.json","accessedAt":"2026-12-12","coverage":{"spatial":"Greek allowlist","temporal":"selected pre-Platonic works","collection":"62 works, 891370 whitespace tokens, three Greek pattern families","completeness":"all selected editions at pinned commit"},"limitations":["Exploratory lexical screen, sensitive to variants, homonyms, lost works and paraphrase."]},
+    {"id":"src-pn-calibration","originFamily":"PN-PLN-B-228881","kind":"recalibration-of-one-assay","capability":"context","locator":"research/phase2/donana-calibration-sensitivity.json","accessedAt":"2026-12-12","coverage":{"spatial":"Doñana PN/PLN","temporal":"2015, 2020 and 2025 tables","collection":"B-228881 shell, 4060 ± 40 radiocarbon yr BP","completeness":"published envelopes and declared model sensitivities"},"limitations":["Different calibrations of one assay are dependent. Shell age need not date deposition."]},
+    {"id":"src-five-shells","originFamily":"OF-IB-HINOJOS","kind":"published-table-comparison","capability":"context","locator":"research/phase2/event-a-dates.json","accessedAt":"2026-12-12","coverage":{"spatial":"Doñana estuary","temporal":"2015 Table 2 and raw-age sensitivity","collection":"S7, S9, S11, PN and ML measurements as printed","completeness":"five published comparison rows"},"limitations":["One published correlation. Includes the PN assay and an older ML result. Reworking or differential offsets may explain dispersion."]},
+    {"id":"src-formal-textual-pilot","originFamily":"atlantis-selected-textual-control-pilot","kind":"derived-analysis","capability":"context","locator":"research/phase2/formal-textual-discriminator.json","accessedAt":"2026-08-13","coverage":{"spatial":"Greek and selected western textual traditions","temporal":"secure pre-Platonic witnesses plus declared later controls","collection":"purposively selected motif and structural controls","completeness":"small exploratory matched sample"},"limitations":["Passage selection and manual coding were not blinded","Descriptive subset tails are not p-values","The sample is not a complete surviving corpus"]},
+    {"id":"src-perseus-english-scan","originFamily":"PerseusDL-canonical-greekLit-91595f89","kind":"authoritative-text-corpus-derived-scan","capability":"authoritative-record","locator":"research/phase2/background-corpus-scan.json","accessedAt":"2026-08-13","coverage":{"spatial":"Greek literary corpus, not a geographic survey","temporal":"62 selected works composed before the likely Timaeus-Critias date","collection":"1,346,309 English-translation words in the frozen allowlist","completeness":"complete for deterministic windows in the allowlist, incomplete for surviving and lost literature generally"},"limitations":["Translation vocabulary changes lexical joins","Unequal work length and overlapping windows prevent independent statistical trials","Keyword co-occurrence does not encode semantic relations"]},
+    {
+      "id": "src-perseus-greek-scan",
+      "originFamily": "PerseusDL-canonical-greekLit-91595f89",
+      "kind": "authoritative-text-corpus-derived-scan",
+      "capability": "authoritative-record",
+      "locator": "research/phase2/preplatonic-greek-concordance.json",
+      "accessedAt": "2026-08-13",
+      "coverage": {
+        "spatial": "Greek literary corpus, not a geographic survey",
+        "temporal": "the same 62 selected pre-Platonic works",
+        "collection": "891,370 Greek tokens in the frozen allowlist",
+        "completeness": "complete for the declared stem rules and allowlist, incomplete for semantic relations and lost texts"
+      },
+      "limitations": [
+        "Accent-insensitive stems are neither lemmatized nor exhaustive",
+        "Homographs and inflectional ambiguity remain",
+        "Manual semantic review followed retrieval and was not blinded"
+      ]
+    },
+    {"id":"src-plato-target-freeze","originFamily":"PerseusDL-canonical-greekLit-790c8428","kind":"authoritative-target-text-seal","capability":"authoritative-record","locator":"research/phase2/plato-target-freeze.json","accessedAt":"2026-08-13","coverage":{"spatial":"Plato target narrative, not a geographic survey","temporal":"Timaeus 20d-26e and Critias 108e-121c","collection":"Greek Burnet 1905 and English Bury 1929 Perseus TEI editions","completeness":"complete for the declared target ranges and hash-bound fragments"},"limitations":["Target freezing does not validate the narrative as history","English is a coding aid and Greek remains the language authority","Candidate and control source-family selection remains exploratory"]},
+    {"id":"src-textual-witness-freeze","originFamily":"PerseusDL-canonical-greekLit-91595f89","kind":"authoritative-text-corpus-derived-seal","capability":"context","locator":"research/phase2/textual-witness-freeze.json","accessedAt":"2026-08-13","coverage":{"spatial":"Greek literary comparanda, not a geographic survey","temporal":"declared pre-Platonic witnesses and controls in the frozen local corpus","collection":"15 named fragments in six witness bundles, 19 purposive-control fragments, and 15 seeded random fragments in six matched bundles","completeness":"complete for the declared CTS units and local Greek/English edition files; incomplete for literature outside the frozen corpus"},"limitations":["Named comparanda and purposive controls were selected after resemblance to Plato was known","Multiple passages from one author-work remain one origin family","Stesichorus, Hellanicus, Hanno, and later Helike narratives remain outside this freeze"]},
+    {"id":"src-textual-relation-protocol","originFamily":"atlantis-relation-protocol-seal-2026-08-13","kind":"derived-analysis-protocol","capability":"context","locator":"research/phase2/textual-relation-protocol.json","accessedAt":"2026-08-13","coverage":{"spatial":"textual relation comparison only","temporal":"the frozen Plato target and declared pre-Platonic comparanda","collection":"ten score groups, five coreference joins, five temporal-causal checks, status schema, hard negatives, and scoring rule","completeness":"protocol and score key sealed; first metadata-masked Greek packet assembly passes the automatic fatal-metadata gate but all atomic passages remain corpus-searchable; manual span/residue/recognizability review, disjoint per-coder/pass deliveries, coder outputs, and independent validation remain incomplete"},"limitations":["A protocol is not historical evidence","Same-model coding passes are instrument checks rather than independent coders","Even a positive result could support structured literary inheritance, not direct borrowing, historical truth, or location"]},
+    {"id":"src-hinojos-claim-family","originFamily":"OF-IB-HINOJOS","kind":"published-project-interpretation","capability":"indirect","locator":"research/phase2/hinojos-source-lineage-audit.json","accessedAt":"2026-08-13","coverage":{"spatial":"published Hinojos and wider estuary study areas","temporal":"project publications reviewed through the case cutoff","collection":"imagery interpretation, cores, and project reports located in the public review","completeness":"project-family synthesis; raw geophysical and original georeferenced imagery remain unavailable"},"limitations":["Repeated papers share one origin family","Raw magnetometry, ERT, GPR, and the original georeferenced satellite frame were not available","Displaced artefacts do not establish a primary occupied context"]},
+    {"id":"src-pnoa-historical-imagery","originFamily":"OF-IB-PNOA-HIST","kind":"official-historical-orthophoto-review","capability":"primary-measurement","locator":"research/phase2/hinojos-historical-imagery-persistence-test.json","accessedAt":"2026-08-13","coverage":{"spatial":"the published Hinojos city center and wider declared control AOI","temporal":"official imagery dates from 1956 through 2022","collection":"available official orthophoto frames and declared comparison dates","completeness":"substantial multi-date optical coverage, not subsurface coverage"},"limitations":["Optical imagery cannot rule out deeply buried archaeology","Differences in season, resolution, and drainage visibility affect appearance","The test addresses persistence of the published surface geometry, not all occupation"]},
+    {"id":"src-donana-public-archive-audit","originFamily":"atlantis-public-archive-search-2026","kind":"reproducible-public-source-search","capability":"context","locator":"research/phase2/donana-public-heritage-archive-audit.json","accessedAt":"2026-08-13","coverage":{"spatial":"declared Doñana-Hinojos AOI and aliases","temporal":"public web state at recorded access dates","collection":"named public heritage and documentary routes in the audit","completeness":"partial; restricted, unindexed, non-public, and inaccessible item-level records remain outside coverage"},"limitations":["Public-record absence is not archaeological absence","Exact restricted report identifiers do not expose their item-level contents","The missing S6-CV1 catalogue could exist outside indexed public routes"]},
+    {"id":"src-valencina-sequence","originFamily":"Valencina-excavation-geomagnetic-program","kind":"phase-resolved-archaeological-synthesis","capability":"authoritative-record","locator":"research/phase2/valencina-ditch-sequence-test.json","accessedAt":"2026-08-13","coverage":{"spatial":"excavated and geomagnetically mapped portions of Valencina","temporal":"Copper Age ditch construction, recutting, and abandonment phases","collection":"published excavation relationships and revised enclosure plans","completeness":"strong for documented cuts and recuts, incomplete for every site sector"},"limitations":["One research and excavation lineage is not multiple independent votes","Unexcavated sectors remain unknown","Ditch form does not by itself establish hydraulic or navigable function"]},
+    {"id":"src-spartel-refresh","originFamily":"public-bathymetry-grid-comparison","kind":"derived-palaeogeographic-control","capability":"context","locator":"research/phase2/spartel-public-data-refresh.json","accessedAt":"2026-08-13","coverage":{"spatial":"Spartel-Majuán AOI in public EMODnet, GMRT, and GEBCO products","temporal":"modern bathymetry evaluated against declared late-glacial sea levels","collection":"available public grids and metadata reviewed in the refresh","completeness":"regional coverage; common grids are too coarse and partly lineage-shared for the 5 m summit claim"},"limitations":["Coarse public grids cannot resolve the published 5 m summit model","Products share some source soundings and are not fully independent","TV-GIB remains restricted and the historical SeaDataNet target identity is unresolved"]},
+    {"id": "src-spartel-lineage-audit", "originFamily": "atlantis-public-marine-source-route-audit-2026-08-13", "kind": "reproducible-public-source-and-lineage-audit", "capability": "context", "locator": "research/phase2/spartel-high-resolution-source-lineage-audit.json", "accessedAt": "2026-08-13", "coverage": {"spatial": "five-kilometre Spartel-Majuán AOI and exact candidate marine-data identities", "temporal": "current official public routes on 2026-08-13 plus preserved historical identifiers", "collection": "IEO, SeaDataNet, SHOM, Ifremer/TV-GIB, and exact SEANOE searches", "completeness": "substantial public-route coverage; registered, restricted, renamed, unindexed, and differently titled data may remain"}, "limitations": ["A route audit observes distribution, not seabed", "The old SeaDataNet target may have migrated or represented a distinct selection", "No registration, request, authentication, or contact was authorized"]},
+    {"id": "src-spartel-published-summit-geometry", "originFamily": "TV-GIB-Gutscher-2005-published-figure", "kind": "reproducible-published-map-digitization", "capability": "context", "locator": "research/phase2/spartel-published-summit-geometry.json", "accessedAt": "2026-08-23", "coverage": {"spatial": "printed Figure 4 mark for the reported 52 m Spartel high", "temporal": "TV-GIB July 2003 survey as published in 2005", "collection": "hash-bound PDF render, frozen manual map anchors, WGS84 conversion, and 500 m and 1 km uncertainty challenges", "completeness": "complete for the printed mark; incomplete for the original grid georeferencing and author-supplied summit coordinate"}, "limitations": ["Analyst digitization is not an author-supplied survey coordinate", "North-up, locally linear, equal-scale map axes are assumed", "TV-GIB vertical datum and original 5 m grid remain unavailable"]},
+    {"id": "src-noaa-spartel-survey-inventory", "originFamily": "NOAA-NCEI-multibeam-catalogue-2026-08-23", "kind": "reproducible-official-spatial-catalogue-audit", "capability": "context", "locator": "research/phase2/spartel-noaa-survey-inventory.json", "accessedAt": "2026-08-23", "coverage": {"spatial": "official 1 km summit, 5 km AOI, and 10 km control queries", "temporal": "live NOAA/NCEI catalogue state on 2026-08-23", "collection": "trackline and generalized footprint layers with response hashes and survey-ID deduplication", "completeness": "complete for returned current NOAA features; incomplete for surveys absent from NOAA and exact beam coverage"}, "limitations": ["Generalized catalogue footprint overincludes the summit", "NOAA silence does not cover European or unindexed surveys", "Exact coverage requires raw beam or equivalent sounding geometry"]},
+    {"id": "src-ew0107-raw-aoi-audit", "originFamily": "EW0107-Maurice-Ewing-Hydrosweep-2001", "kind": "reproducible-primary-measurement-audit", "capability": "primary-measurement", "locator": "research/phase2/spartel-ew0107-raw-aoi-audit.json", "accessedAt": "2026-08-23", "coverage": {"spatial": "one southern Hydrosweep transit swath inside the five-kilometre AOI; neither the separately digitized published high nor its conservative one-kilometre envelope is sampled", "temporal": "survey data acquired 2001-07-13 and official bytes accessed 2026-08-23", "collection": "NOAA/NCEI EW0107 file 0107hs.d194.mb21.gz with generated navigation, summary controls, and a hash-bound summit-geometry input", "completeness": "complete decoding of the relevant 59-hard-beam file and full official raw-file inventory; incomplete vertical datum, tide, draft, sound-velocity, summit, and wider-AOI coverage"}, "limitations": ["Raw sonar depths are not datum-normalized elevations", "The nearest valid survey beam is 1,365.983 metres from the nominal published high and 365.983 metres outside its one-kilometre robustness envelope", "EW0107 and the earlier GMRT grid are one measurement lineage, not independent corroboration"]},
+    {"id": "src-so175-independent-summit-audit", "originFamily": "SO175-RV-Sonne-EM120-2003", "kind": "reproducible-primary-measurement-and-processed-grid-audit", "capability": "primary-measurement", "locator": "research/phase2/spartel-so175-independent-summit-audit.json", "accessedAt": "2026-08-23", "coverage": {"spatial": "raw EM120 depth soundings and finite 40 m processed-grid nodes throughout the frozen 500 m and 1 km published-high envelopes", "temporal": "survey passage on 2003-12-15; PANGAEA publication in 2019; bytes audited 2026-08-23", "collection": "checksum-validated legacy Kongsberg P and D datagrams plus hash-bound NetCDF coordinate and summit-row ranges; complete-grid SHA-256 independently streamed", "completeness": "606,534 positive-depth/positive-range raw entries and all 712 finite processed nodes inside one kilometre; incomplete calibrated vertical datum, tide/heave lineage, installation offsets, and total propagated uncertainty"}, "limitations": ["The 16.07 m shallowest raw entry is an uncleaned near-horizontal outlier rejected by the manual grid cleaning", "PANGAEA reports no tide, pitch, or heave post-correction and no TPU", "SeaDataNet describes a conflicting 35 m/tide-corrected lineage that is not transferred to the downloaded 40 m file", "Acquisition is independent of EW0107/GMRT and TV-GIB, but Gutscher's SO175 report authorship means it is not interpretively blind"]},
+    {"id": "src-so175-vertical-morphology-sensitivity", "originFamily": "SO175-RV-Sonne-EM120-2003", "kind": "derived-analysis", "capability": "context", "locator": "research/phase2/spartel-so175-vertical-sensitivity.json", "accessedAt": "2026-08-23", "coverage": {"spatial": "all 712 finite 40 m nodes inside the frozen one-kilometre summit circle for raw/component controls and 621 nodes with complete finite 3x3 neighborhoods for median/core controls", "temporal": "SO175 passage on 2003-12-15, the same-day official Puertos del Estado/IMEDEA HAMSOM weather-residual field, and the current public Tarifa 2003 tide-gauge catalogue", "collection": "hash-bound grid ranges, complete offset-by-threshold matrix, 4/8-neighbor topology checks, missing-neighbor accounting, grid-header/cruise-report processing review, bilinear-hourly weather-residual interpolation, and hash-bound Tarifa year/month/dataset metadata", "completeness": "complete for the declared raw/component matrix; 91 complete-neighborhood centers explicitly unsearchable and never imputed; the public Tarifa 2003 route lists only 1 January and no 15 December record; astronomical tide, absolute datum, installation reference, calibrated uncertainty, and records outside that public route remain absent"}, "limitations": ["Controls were fixed after the original threshold counts and are sensitivity analyses rather than independent preregistration", "The plus/minus 5 m offset range is diagnostic, not a calibrated uncertainty interval", "The HAMSOM variable is weather residual only and cannot be applied as total tide or datum correction", "Tarifa catalogue silence is public-route bounded and does not prove no observation, prediction, harmonic constants, or archive record exists elsewhere", "The grid header says MB-System 5.5.2334 while the PANGAEA record says 5.6; both are retained"]},
+    {
+      "id": "src-near-east-adversarial-controls", "originFamily": "atlantis-near-east-bounded-control-audit-2026-08-13", "kind": "authoritative-text-source-audit", "capability": "context", "locator": "research/phase2/near-eastern-adversarial-controls.json", "accessedAt": "2026-08-13",
+      "coverage": {"spatial": "selected Egyptian, Mesopotamian, Cypriot, and western-voyage textual comparanda", "temporal": "Middle Kingdom Egypt through Neo-Assyrian royal inscriptions, plus the insecure Hanno recension", "collection": "two exact RINAP inscriptions, one Medinet Habu program, one Egyptian literary manuscript, and the existing Hanno lane", "completeness": "small, purposive external adversarial-control set; not an exhaustive ancient Near-Eastern corpus"},
+      "limitations": ["A bounded source set cannot prove absence from lost or unindexed texts", "Royal inscription motif union can join different cities and events falsely", "No transmission bridge to Plato is established"]
+    },
+    {"id": "src-oracc-rinap-audit", "originFamily": "ORACC-RINAP-frozen-distribution-and-derived-scan-2026-08-13", "kind": "frozen-authoritative-text-corpus-derived-audit", "capability": "context", "locator": "research/phase2/oracc-rinap-relation-audit.json", "accessedAt": "2026-08-13", "coverage": {"spatial": "Neo-Assyrian royal-inscription corpus rather than a geographic survey", "temporal": "RINAP royal inscriptions dated 744-612 BCE", "collection": "all five frozen RINAP archives: 1,037 catalogue texts, 989 English-indexed texts, 48 without English index coverage, 168 scheduled source pages prepared, and all 31 five-family document unions typed-reviewed in translation", "completeness": "complete for the declared English-index scheduler and 31 five-family translation reviews; incomplete for source-language semantics, broken exemplars, non-RINAP corpora, and lost texts"}, "limitations": ["The ontology is target-derived and English-index retrieval can miss or distort ancient-language relations", "Repeated royal formulae, recensions, exemplars, and Q-composites are not independent historical origins", "No qualified Akkadian source-language review or independently supported transmission bridge to Plato has occurred"]},
+    {"id": "src-so175-vertical-reference-audit", "originFamily": "SO175-RV-Sonne-EM120-2003", "kind": "derived-version-and-vertical-reference-audit", "capability": "context", "locator": "research/phase2/spartel-so175-vertical-reference-audit-2026-08-23.json", "accessedAt": "2026-08-23", "coverage": {"spatial": "raw vertical fields and published v1/v2 40 m cells inside the frozen one-kilometre summit circle", "temporal": "SO175 acquisition on 2003-12-15 and PANGAEA 2019/2020 processing branches", "collection": "raw configuration/datagram diagnostics, v1/v2 range audit, within-cell count and dispersion products, published processing narratives, and public tide/datum controls", "completeness": "complete for the declared remote cell ranges and metadata controls; no v2 full-object byte seal, observed target-day tide, trustworthy vessel height, datum transformation, or TPU"}, "limitations": ["V1 and v2 are one observation family", "V2 uses modeled OTPS tide and does not supply absolute-datum uncertainty", "Metadata conflict over grid spacing, CTD sufficiency, swath width, and software version"]},
+    {"id": "src-rc2911-ncei-summit-catalogue-audit", "originFamily": "NCEI-RC2911-current-trackline-catalogue-2026-08-23", "kind": "reproducible-official-catalogue-audit", "capability": "authoritative-record", "locator": "research/phase2/spartel-rc2911-summit-catalogue-audit-2026-08-23.json", "accessedAt": "2026-08-23", "coverage": {"spatial": "the exact rectangle enclosing the frozen one-kilometre published-high circle, plus whole-survey identity control", "temporal": "current NCEI catalogue state on 2026-08-23 for a 1988 survey", "collection": "exact bathymetry M77T point-count and survey-membership queries, All Parameters and XYZ depth sensitivities, whole-survey recovery, and MGDS generalized-geometry comparison", "completeness": "complete for the declared current NCEI catalogue queries; incomplete for gated source bytes, unindexed copies, catalogue errors, and non-NCEI holdings"}, "limitations": ["The result is catalogue silence, not source-file or seabed absence", "The whole-survey 38,488-record count is not a target-area count", "NCEI source bytes require an email-backed order and MGDS bytes require terms-and-purpose acceptance; neither route was used"]}
+  ],
+  "claims": [
+    {"id":"claim-hinojos-profile-coverage","type":"derivation","state":"supported","proposition":"IGT recorded four electrical profiles totalling 252 m by row despite a 414 m subtotal. Its two Cardales electrical profiles were drawn outside the tangent pair.","scope":{"spatial":"Hinojos published claim and coverage controls","temporal":"2004 and 2011 claims compared with specified source dates","population":"All 16 reported IGT rows and both companion plans","source":"Hinojos map and IGN terrain review, December 2026"},"evidence":[{"sourceId":"src-hinojos-coverage","relation":"supports","locator":"IGT pp. 23 and 30, Fig. 6, Planos 1–2 and hinojos-profile-lengths.json","note":"TE-1/2 and TE-5/6 are the four electrical profiles. Radar and magnetic lines do cross the pair."}],"counterEvidence":["IGT regarded several other signals as potentially cultural. The 2009 survey used different lines."],"alternatives":["Unlisted measurements","Incorrect subtotal"],"whatWouldChange":"A corrected schedule or georeferenced survey log could show further coverage.","unsearched":["Unreported profile traces"],"selection":{"predeclared":false,"targetLabelsWithheld":false,"controls":["Radar and magnetometry totals","Labels on both plans"],"stoppingRule":"Reconcile all rows and both plans."}},
+    {"id":"claim-hinojos-fixed-relief","type":"derivation","state":"supported","proposition":"For the specified 230 by 140 metre terrain screen, only the later WGS84 interpretation clears the threshold at either fixed position under the two tested datums.","scope":{"spatial":"Hinojos published claim and coverage controls","temporal":"2004 and 2011 claims compared with specified source dates","population":"Two fixed author positions, two datums, two related grids, 18 rotations and 24 neighbours per position","source":"Hinojos map and IGN terrain review, December 2026"},"evidence":[{"sourceId":"src-ign-mdt05","relation":"supports","locator":"quality and tests, paired WCS and API responses","note":"At B, 11 API and 10 WCS angles clear the numerical screen. No offset control passes there."},{"sourceId":"src-hinojos-locators","relation":"context","locator":"2004 position and 2011 p. 4","note":"The later position is 207 m from the nominal coordinate at the west tolerance limit."}],"counterEvidence":["Exact 30 cm height is not resolved. Box search results are sensitive to data delivery."],"alternatives":["Natural relief","Later human modification","Elevation quantization or classification"],"whatWouldChange":"Recalculate on raw classified returns or an independently checked high-precision surface with the source datum resolved.","unsearched":["Local vertical checkpoints and raw ground points"],"selection":{"predeclared":true,"targetLabelsWithheld":false,"controls":["24 spatial offsets per placement","Datum sensitivity","Whole printed position box"],"stoppingRule":"Execute the sealed grid, angles and offset controls in full. Freeze applies to this diagnostic, not to the underlying landscape selection."}},
+    {"id":"claim-hinojos-shape","type":"derivation","state":"supported","proposition":"At the later WGS84 locator a same-axes ellipse exceeds the rectangle in all three aerial boundary contrasts and all five terrain overlap comparisons. Equal-area results differ.","scope":{"spatial":"Hinojos published claim and coverage controls","temporal":"2004 and 2011 claims compared with specified source dates","population":"Fixed centre, four optical dates, five terrain levels and three shape families","source":"Hinojos map and IGN terrain review, December 2026"},"evidence":[{"sourceId":"src-hinojos-aerial","relation":"supports","locator":"hinojos-aerial-comparison.json, WGS842011","note":"Same-axes ellipse exceeds rectangle. Equal-area ellipse trails in two of three bands."},{"sourceId":"src-ign-mdt05","relation":"supports","locator":"hinojos-shape-controls.json, api and syntheticControls","note":"Same-axes ellipse leads in area overlap. Unclosed ridges also pass the original screen."}],"counterEvidence":["The rectangle beats an equal-area ellipse on all five terrain comparisons."],"alternatives":["Curved landform","Modified ground with obscured edges","Dimensions and placement uncertain"],"whatWouldChange":"A registered original feature outline and independently demonstrated construction corners would change the comparison.","unsearched":["Original IRS geometry and pre-modern land-use records"],"selection":{"predeclared":false,"targetLabelsWithheld":false,"controls":["Equal-axis and equal-area ellipse","Six noiseless controls"],"stoppingRule":"Report all widths and levels without selecting a preferred template area."}},
+    {
+      "id": "claim-cabannas-deep-absence",
+      "type": "absence",
+      "state": "not-supported",
+      "proposition": "There was no structure beneath the depth reached by the Cabannas I radar traverse.",
+      "scope": {"spatial":"Cabannas I traverse","temporal":"2009 observations, 2010 report","population":"Deposits below the few decimetres reached by the radar at this traverse.","source":"csic-geophysics"},
+      "evidence": [{"sourceId":"src-csic-geophysics","relation":"fails-to-find","locator":"WorleyParsons pp. 3–6, GPR results","note":"Salinity limited penetration to the upper few decimetres. A deep test was unavailable."}],
+      "counterEvidence": ["Separate electrical anomalies elsewhere admit several explanations."],
+      "alternatives": ["A buried trace lies below effective penetration","No diagnostic feature crosses the profile"],
+      "whatWouldChange": "An independent instrument or observation demonstrably capable of sampling the deeper target, with preserved traces, appropriate controls and adequate coverage.",
+      "unsearched": ["Other traverses and independent raw traces"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare reported penetration and hypothesized feature depth"],"stoppingRule":"One contractor report, separated by instrument and location."},
+      "silence": {"expectedObservation":"A coherent diagnostic return from a deep structure if the radar could reach it.","expectationBasis":["The contractor documents a physical limit to the observation. No diagnostic deep return is expected under either explanation."],"preservation":"variable","detectability":"outside-reported-depth","coverage":"none","access":"partial","missingnessMechanisms":["Saline attenuation","Single-line coverage"],"attempts":[{"sourceId":"src-csic-geophysics","date":"2026-12-12","operation":"Compare methods, profile extent and reported GPR performance.","coverage":"One approximately 80 m traverse at Cabannas I, top few decimetres only.","outcome":"unsearchable","result":"No anomaly reported along the traverse.","limitations":["No demonstrated penetration to deeper strata."]}],"contrast":{"target":"Structure below the penetration limit","rival":"Natural sediment below the penetration limit","ifTarget":"No diagnostic deep return","ifRival":"No diagnostic deep return","opportunity":"Upper few decimetres only","basis":"The reported salinity attenuates the signal before it reaches either proposed deep context.","traceMoreLikelyUnder":"similar"},"inference":"supports-absence","claimedStrength":"not-testable"}
+    },
+    {
+      "id": "claim-s6-depth-conflict",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The certificate and two publications report incompatible collection depths for B-287646.",
+      "scope": {"spatial":"Hinojos submitted specimens","temporal":"2010 letters","population":"October, November and December Beta certificates","source":"csic-lab"},
+      "evidence": [{"sourceId":"src-csic-lab","relation":"supports","locator":"November 2010 pp. 1–2 and 4","note":"S6 shell at 500 cm, 4370 ± 40 conventional BP."},{"sourceId":"src-csic-tables","relation":"supports","locator":"2014 and 2015 Table 2, Vorsevi sheets 13 and 18","note":"Same assay at 50 cm, S6 then CV1. The competing depths would fall in different boxes."}],
+      "counterEvidence": ["Both articles agree with each other and the age matches the certificate."],
+      "alternatives": ["Transcription error at either stage","Reused assay with a different context label"],
+      "whatWouldChange": "A dated correction and matching field identifiers would reconcile the readings.",
+      "unsearched": ["Original submission and picking sheets"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Conventional and measured ages checked separately","S7 and S9 depth checks"],"stoppingRule":"Compare both publications, the original certificate and the S6 drilling record."}
+    },
+    {
+      "id": "claim-s1-chronology",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The two S1 Beta assays predate the July 2016 drilling date stated in the later article.",
+      "scope": {"spatial":"Hinojos submitted specimens","temporal":"2010 letters","population":"October, November and December Beta certificates","source":"csic-lab"},
+      "evidence": [{"sourceId":"src-csic-lab","relation":"supports","locator":"6 December 2010 p. 2","note":"Beta-288897 and 288898 already appear with depths and ages."},{"sourceId":"src-csic-tables","relation":"supports","locator":"2018 §3.2 and Table 1, 2006 Vorsevi sheet 11","note":"The printed drilling date is later than the laboratory letter. An earlier S1 drilling is documented."}],
+      "counterEvidence": ["The project compilation has conflicting laboratory IDs."],
+      "alternatives": ["Field-year typo","Archived sediment or repeat drilling"],
+      "whatWouldChange": "Link dated field bags to laboratory accession numbers for both drillings.",
+      "unsearched": ["Original Accium receipts"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Earlier S1 log","Original letter versus compilation"],"stoppingRule":"Compare the two Beta IDs individually without assigning a unique physical core."}
+    },
+    {
+      "id": "claim-hellanicus-copy",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "DCLP dates the surviving copy of P.Oxy. VIII 1084 to the second century CE, while col. ii preserves a Poseidon and Lycus genealogy.",
+      "scope": {"spatial":"Oxyrhynchus papyrus, Princeton AM 4096","temporal":"100–199 CE copy","population":"DCLP 59974, cols i–ii","source":"hellanicus"},
+      "evidence": [{"sourceId":"src-hellanicus","relation":"supports","locator":"DCLP 59974 dating metadata and col. ii lines 8–16","note":"The survival date and attributed author date are distinct."}],
+      "counterEvidence": ["The Venetus A scholion credits a much earlier author and preserves a related genealogy."],
+      "alternatives": ["Direct copy of earlier work","Epitome or parallel tradition"],
+      "whatWouldChange": "A revised edition or independent textual link could change the dating or attribution.",
+      "unsearched": ["Lost portions and unavailable exemplars"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check restored elements separately from legible text","P.Oxy. XI 1359 is separate"],"stoppingRule":"Compare surviving papyrus body, metadata and cited indirect testimony separately."}
+    },
+    {
+      "id": "claim-pn-envelope",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "All three printed B-228881 calibration envelopes contain the entire 4249–4149 cal BP comparison window.",
+      "scope": {"spatial":"Doñana PN/PLN","temporal":"2015, 2020 and 2025 tables","population":"B-228881 shell, 4060 ± 40 radiocarbon yr BP","source":"pn-calibration"},
+      "evidence": [{"sourceId":"src-pn-calibration","relation":"supports","locator":"publication_records, reported_envelope_overlap_cal_bp","note":"Each contains the full 100-year span. The source count for the shell remains one."}],
+      "counterEvidence": ["Conditional in-window mass varies across marine offset scenarios."],
+      "alternatives": ["Shell predates sediment emplacement","Different local marine offsets"],
+      "whatWouldChange": "Corrected reported endpoints would change the envelope comparison.",
+      "unsearched": ["Original model run settings and specimen history"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Three published intervals","Alternative marine offsets"],"stoppingRule":"Compare all reported endpoints without choosing a preferred fit."}
+    },
+    {
+      "id": "claim-five-shell-model",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Five conventional radiocarbon ages are overdispersed relative to one expected age with a shared offset and only independent laboratory error (T=46.923913, 4 df).",
+      "scope": {"spatial":"Doñana estuary","temporal":"2015 Table 2 and raw-age sensitivity","population":"S7, S9, S11, PN and ML measurements as printed","source":"five-shells"},
+      "evidence": [{"sourceId":"src-five-shells","relation":"supports","locator":"rows, allFive, addedIndependentScatter","note":"The narrow common-age model fits poorly. This is not a test of wave count."}],
+      "counterEvidence": ["Five published calendar envelopes still intersect. Extra scatter can remove the model discrepancy."],
+      "alternatives": ["Reworking within one event","Differential reservoir offsets","Multiple episodes"],
+      "whatWouldChange": "Specimen-specific offsets and depositional histories would permit a better model.",
+      "unsearched": ["Original ML identification and shell taphonomy"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Leave each core out","Extra independent scatter","Repeat with S1 separately"],"stoppingRule":"Keep all five printed ages in the primary result and label all exclusions as sensitivity checks."}
+    },
+    {
+      "id": "claim-s6-cv1-context",
+      "type": "identity",
+      "state": "unknown",
+      "proposition": "The S6 laboratory sample and the shallow CV1 deposit with transported pottery have a demonstrated common recovery context.",
+      "scope": {"spatial":"Hinojos and Carrizosa","temporal":"2006–2018 field and publication records","population":"Vorsevi drilling sheets and boxes, 2014 and 2015 Table 2, 2016 Fig. 4, 2018 Table 1","source":"csic-tables"},
+      "evidence": [{"sourceId":"src-csic-lab","relation":"context","locator":"November 2010 pp. 1–2 and 4","note":"The label gives 500 cm."},{"sourceId":"src-csic-tables","relation":"context","locator":"Table 2 in 2014 and 2015, Fig. 4 in 2016","note":"The printed 50 cm depths and shared code do not resolve the link to any sherd."}],
+      "counterEvidence": ["CV1 drilling is described as shallower than 3 m. The literal label exceeds it."],
+      "alternatives": ["One corrupted depth field","Laboratory citation transferred between records"],
+      "whatWouldChange": "A matched set of original field and laboratory records with item IDs and depths would establish or exclude the link.",
+      "unsearched": ["Bag labels, core picking sheet and Mérida inventory"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["S6 box boundaries and publication depths"],"stoppingRule":"Compare documented identifiers and leave unlinked objects unassigned."},
+      "referenceClass": "Shared assay codes across deep and shallow sampling records",
+      "baseRate": {"status":"unknown","basis":"No representative sample of corrected field records.","implication":"No probability assigned to a decimal error."},
+      "identityGates": [{"id":"common-assay-code","state":"supported"},{"id":"consistent-printed-depth","state":"contradicted"},{"id":"common-recovery-unit","state":"unknown"},{"id":"item-to-unit-link","state":"unknown"}]
+    },
+    {
+      "id": "claim-cabannas-radar",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The published Cabannas I radar profile returned no reported anomaly along that traverse.",
+      "scope": {"spatial":"Cabannas I traverse","temporal":"2009 observations, 2010 report","population":"Ground radar and separate electrical and magnetic observations","source":"csic-geophysics"},
+      "evidence": [{"sourceId":"src-csic-geophysics","relation":"fails-to-find","locator":"WorleyParsons pp. 3–6, GPR results","note":"The report gives 81 m in results, 80 m in methods and penetration limited to a few decimetres."}],
+      "counterEvidence": ["Separate electrical anomalies elsewhere admit several explanations."],
+      "alternatives": ["A buried trace lies below effective penetration","No diagnostic feature crosses the profile"],
+      "whatWouldChange": "A reprocessed profile with a demonstrated deeper response or an independent depth-capable survey would reopen the question.",
+      "unsearched": ["Other traverses and independent raw traces"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare reported penetration and hypothesized feature depth"],"stoppingRule":"One contractor report, separated by instrument and location."},
+      "silence": {"expectedObservation":"A return from a resolvable dielectric boundary within effective penetration.","expectationBasis":["The contractor describes shallow interface detection and signal attenuation."],"preservation":"variable","detectability":"low","coverage":"partial","access":"partial","missingnessMechanisms":["Saline attenuation","Single-line coverage"],"attempts":[{"sourceId":"src-csic-geophysics","date":"2026-12-12","operation":"Compare methods, profile extent and reported GPR performance.","coverage":"One approximately 80 m traverse at Cabannas I, top few decimetres only.","outcome":"no-match","result":"No anomaly reported along the traverse.","limitations":["No demonstrated penetration to deeper strata."]}],"contrast":{"target":"Structure below the penetration limit","rival":"Natural sediment below the penetration limit","ifTarget":"No diagnostic deep return","ifRival":"No diagnostic deep return","opportunity":"Upper few decimetres only","basis":"The reported salinity attenuates the signal before it reaches either proposed deep context.","traceMoreLikelyUnder":"similar"},"inference":"supports-non-observation","claimedStrength":"weak"}
+    },
+    {
+      "id": "claim-gadeira-eumelos",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "No single work in the frozen 62-work selection matched both the Gadeira and Eumelos patterns.",
+      "scope": {"spatial":"Greek allowlist","temporal":"selected pre-Platonic works","population":"62 works, 891370 whitespace tokens, three Greek pattern families","source":"names"},
+      "evidence": [{"sourceId":"src-names","relation":"fails-to-find","locator":"nameScan.worksContainingGadeira and hits","note":"Two works matched Gadeira. Neither also matched Eumelos."}],
+      "counterEvidence": ["The known Critias 114b control yields all three pattern families in 31 tokens."],
+      "alternatives": ["Variant spelling, paraphrase or lost witness","Plato assembled the names"],
+      "whatWouldChange": "A verified co-occurrence in the frozen editions would reverse this result. A new witness would expand the scope.",
+      "unsearched": ["Other editions, languages and lost works"],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Known positive Critias 114b","Homeric homonyms and adjectival matches"],"stoppingRule":"Process every edition in the existing allowlist once."},
+      "silence": {"expectedObservation":"Both stem families would register in one work if that work preserved both names in the specified forms.","expectationBasis":["The known target triggers both patterns. The patterns separately recover other attestations."],"preservation":"variable","detectability":"moderate","coverage":"complete","access":"adequate","missingnessMechanisms":["Word division or damaged text","Unmatched inflection or spelling","Excluded and lost works"],"attempts":[{"sourceId":"src-names","date":"2026-12-12","operation":"Scan Greek stems after normalizing each selected edition and intersect work identifiers.","coverage":"62 works, 891370 whitespace tokens, PerseusDL commit 91595f89.","outcome":"no-match","result":"2 Gadeira and 12 Eumelos hits, zero shared works.","limitations":["Known target and exploratory patterns. Homonyms included."]}],"contrast":{"target":"One selected work explicitly preserves both matching forms","rival":"The forms occur only in different selected works","ifTarget":"A work identifier appears in both hit lists","ifRival":"The intersection is empty","opportunity":"All selected editions were readable at the pinned revision.","basis":"Exact matching within a work does not require the names to be nearby.","traceMoreLikelyUnder":"target"},"denominator":{"unit":"Greek work","universe":"Pre-existing Greek concordance corpus, selected authors and works at commit 91595f89","total":62,"searched":62,"failed":0,"inaccessible":0,"unsearchable":0,"excluded":0,"accountingRule":"One preferred Greek edition per selected work, verified against its pinned Git blob.","frozenArtifact":"research/phase2/preplatonic-greek-concordance.json","frozenSha256":"ce827698f31d1c8c22f9753de33cbe99eaa5e68f85a150c562ec9cde18fc8522"},"inference":"supports-non-observation","claimedStrength":"moderate"}
+    },
+    {
+      "id": "claim-unitary-atlantis-identified",
+      "proposition": "One reviewed polity or site has been identified as the historical Atlantis behind Plato's complete account.",
+      "type": "identity",
+      "state": "not-supported",
+      "referenceClass": "Reviewed claimed Atlantis locations and real archaeological or palaeogeographic controls tested against the same non-compensatory identity gates",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "No representative population of historically true Atlantis-like cases exists; the reviewed AOIs are theory-led rather than randomly sampled.",
+        "implication": "Candidate rank and feature resemblance cannot be interpreted as a probability of identity."
+      },
+      "scope": {
+        "spatial": "all AOIs in the current Atlantis case",
+        "temporal": "literal circa-9600 BCE date and tested transformed-date alternatives",
+        "population": "reviewed archaeological, geological, palaeogeographic, and textual candidates",
+        "source": "current public research bundle"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-pnoa-historical-imagery",
+          "relation": "contradicts",
+          "locator": "persistence test decision and reopening rule",
+          "note": "Official multi-date imagery rejects the published surface city geometry as a persistent archaeological structure."
+        },
+        {
+          "sourceId": "src-valencina-sequence",
+          "relation": "contradicts",
+          "locator": "stratigraphic relationships and result.effect",
+          "note": "Cuts, recuts, and revised enclosure phases contradict a synchronous concentric ring capital."
+        },
+        {
+          "sourceId": "src-spartel-refresh",
+          "relation": "context",
+          "locator": "resolution limit and acquisition gate",
+          "note": "Regional grids disfavor a large habitable island but cannot close the exact 5 m summit test."
+        }
+      ],
+      "alternatives": [
+        "A transformed multi-place historical source complex",
+        "A literary construction using inherited Greek materials",
+        "No recoverable real-world referent"
+      ],
+      "counterEvidence": [
+        "Western Iberia contains real large ditched settlements and a regional circa-4-ka high-energy-process substrate",
+        "Spartel's exact high-resolution summit remains unresolved"
+      ],
+      "whatWouldChange": "One secure context must satisfy the non-compensatory geography, chronology, polity, engineered-capital, catastrophe, and transmission gates with independent origin families.",
+      "unsearched": [
+        "Restricted Doñana item-level reports and the S6-CV1 catalogue",
+        "Normalized TV-GIB 5 m or raw EM300 summit data plus a genuinely independent AOI sounding family",
+        "Any presently unknown primary occupied coastal context tied to the same event"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "natural rings",
+          "modern drainage",
+          "known drowned settlements",
+          "western ditched settlements",
+          "literary composite and null models"
+        ],
+        "stoppingRule": "Keep active until every necessary identity gate is independently corroborated or contradicted"
+      },
+      "identityGates": [
+        {"id": "geography", "state": "not-supported"},
+        {"id": "literal-date-habitable-island", "state": "unknown"},
+        {"id": "state-and-capital-package", "state": "not-supported"},
+        {"id": "same-event-catastrophe", "state": "not-supported"},
+        {"id": "pre-platonic-transmission", "state": "not-supported"}
+      ]
+    },
+    {
+      "id": "claim-composite-beats-literary-null",
+      "proposition": "The named four-family inherited-material composite explains Plato's relation structure better than the literary-construction null and matched controls.",
+      "type": "inference",
+      "state": "not-supported",
+      "referenceClass": "Four-witness source ensembles drawn from the declared matched pre-Platonic controls while preserving origin-family structure",
+      "baseRate": {
+        "status": "estimated",
+        "basis": "Three of forty distinct-family subsets tie the named ensemble on the exploratory source-cover score, but both sources and coding were resemblance-selected.",
+        "implication": "The 0.075 descriptive tail calibrates only this selected set and is neither a population rate nor a p-value."
+      },
+      "scope": {
+        "spatial": "Greek and selected western textual traditions",
+        "temporal": "reviewed pre-Platonic corpus and declared later controls",
+        "population": "selected structural source families and matched controls",
+        "source": "formal textual pilot and frozen Perseus scans"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-formal-textual-pilot",
+          "relation": "context",
+          "locator": "named_composite and blocked subset summaries",
+          "note": "The named composite has high motif-union coverage, but three of forty distinct-family control subsets tie it and selection was not blinded."
+        },
+        {
+          "sourceId": "src-perseus-english-scan",
+          "relation": "context",
+          "locator": "diagnostic_join_summary and manual maxima review",
+          "note": "No lexical full bundle appears, while ordinary three-to-five-module co-occurrence is common."
+        },
+        {
+          "sourceId": "src-perseus-greek-scan",
+          "relation": "context",
+          "locator": "diagnostic joins and manual maxima review",
+          "note": "Greek lexical rare-join absences survive, but the scan is not blinded semantic relation coding."
+        },
+        {
+          "sourceId": "src-textual-witness-freeze",
+          "relation": "context",
+          "locator": "namedComparanda, purposiveControls, seededRandomControls, and selection",
+          "note": "Exact CTS inputs and same-span seeded controls are frozen, but the named passages remain explicitly post-selected and therefore exploratory."
+        },
+        {
+          "sourceId": "src-textual-relation-protocol",
+          "relation": "context",
+          "locator": "scoreBearingGroups, hardNegatives, scoring, calibration, and independence",
+          "note": "The protocol now prevents attempted events, intended punishment, report chains, repeated retellings, or same-family passages from being promoted into stronger relations. No coding result yet exists."
+        }
+      ],
+      "alternatives": [
+        "Plato independently constructed the account from generally available motifs",
+        "The selected families look strong because they were chosen after resemblance review",
+        "An unreviewed or lost source supplied a different structure"
+      ],
+      "counterEvidence": [
+        "Three of forty distinct-family control subsets tie the named composite on the exploratory score",
+        "Two AI coding passes would not constitute independent professional philological adjudication"
+      ],
+      "whatWouldChange": "The generated metadata-masked packets must pass two-reviewer manual span, residue, and recognizability audits, then be delivered to disjoint coder cohorts under independent seals and beat the frozen author-work-matched controls on relation, coreference, and temporal-causal structure before qualified Greek-competent human or genuinely independent validation.",
+      "unsearched": [
+        "Two-reviewer manual name-span and recognizability audit of the generated packets plus independently sealed coder/pass orders",
+        "Important western witnesses outside the local allowlist",
+        "Qualified independent human relation coding"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["matched structural controls", "matched negative controls", "author-stratified random windows"],
+        "stoppingRule": "Do not promote the composite until metadata-masked, recognition-monitored relation-level and family-blocked tests pass qualified independent validation"
+      }
+    },
+    {
+      "id": "claim-reviewed-corpus-lacks-full-bundle",
+      "proposition": "The declared deterministic scans and manual maxima review located no passage in the 62-work Perseus allowlist with the complete Atlantis relation bundle outside Plato.",
+      "type": "non-observation",
+      "state": "supported",
+      "scope": {
+        "spatial": "the declared Greek literary allowlist",
+        "temporal": "works admitted as pre-Platonic by the corpus protocol",
+        "population": "all deterministic English and Greek windows plus manually reviewed maxima",
+        "source": "PerseusDL snapshot 91595f89"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-perseus-english-scan",
+          "relation": "fails-to-find",
+          "locator": "diagnostic_join_summary.full_nine_module_bundle and reported maxima",
+          "note": "The deterministic English scan found no six-to-nine-module window and manual review rejected every maximum as a semantic full bundle."
+        },
+        {
+          "sourceId": "src-perseus-greek-scan",
+          "relation": "fails-to-find",
+          "locator": "diagnostic joins and manual review of maxima",
+          "note": "The Greek stem scan found no full bundle and no western-center join with catastrophe or erasure."
+        }
+      ],
+      "alternatives": [
+        "The ontology or lexical rules miss a differently worded relation",
+        "A passage outside the allowlist or a lost text contains the bundle",
+        "The complete bundle exists only across separated passages"
+      ],
+      "counterEvidence": [
+        "The Melian Dialogue reaches six lexical modules before semantic review",
+        "The corpus omits Plato and is not the complete surviving pre-Platonic record"
+      ],
+      "whatWouldChange": "A reproducible passage in the frozen allowlist whose syntax and referents join the complete relation bundle.",
+      "unsearched": [
+        "Lost literature",
+        "Surviving authors and works outside the allowlist",
+        "Semantic embeddings or exhaustive lemmatized relation extraction"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["manual review of every maximum", "English-versus-Greek language sensitivity"],
+        "stoppingRule": "Review all declared diagnostic maxima and preserve corpus-bounded wording"
+      },
+      "silence": {
+        "expectedObservation": "At least one window and manual passage review would recover the required relations if the complete bundle were explicit in the allowlist and detectable by the declared rules.",
+        "contrast": {"target":"An explicit joined passage detectable in the selected editions","rival":"Separate motifs or a relation beyond the lexical rules","ifTarget":"A maximum passes contextual review","ifRival":"Candidates fail at least one relation","opportunity":"Fixed Greek and English windows plus maxima review","basis":"The scans retrieve component passages but do not cover every expression.","traceMoreLikelyUnder":"target"},
+        "expectationBasis": [
+          "The rules recover lower-order maritime, war, center, catastrophe, and moral modules throughout the corpus",
+          "Every maximum and rare join was manually checked in context"
+        ],
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "substantial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Lexical synonymy and inflection",
+          "Translation variation",
+          "Relation spread across windows",
+          "Excluded or lost works",
+          "Ambiguous coreference"
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "moderate",
+        "attempts": [
+          {
+            "sourceId": "src-perseus-english-scan",
+            "date": "2026-07-24",
+            "operation": "Deterministic nine-module scan of overlapping 250-word English windows followed by manual review of every maximum",
+            "aliases": ["western engineered center", "imperial war", "marine erasure", "Egyptian archive"],
+            "coverage": "62 works, 1,346,309 words, 250-word windows at 125-word stride",
+            "outcome": "no-match", "result": "No semantic full bundle; no western engineered center joined to catastrophe or erasure",
+            "limitations": ["Translation vocabulary", "Window boundaries", "Exploratory hand-built ontology"]
+          },
+          {
+            "sourceId": "src-perseus-greek-scan",
+            "date": "2026-07-24",
+            "operation": "Accent-insensitive Greek stem concordance followed by manual review of all diagnostic maxima",
+            "aliases": ["Greek stems for the same nine conceptual modules"],
+            "coverage": "62 works, 891,370 Greek tokens, 250-token windows at 125-token stride",
+            "outcome": "no-match", "result": "No full bundle and no western-center-catastrophe or western-center-erasure join",
+            "limitations": ["Not lemmatized", "Homographs", "Not blinded semantic coding"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "claim-hinojos-public-record-not-located",
+      "proposition": "The exact item-level Hinojos report and S6-CV1 catalogue needed to test the primary-context claim were not located in the declared public archive routes.",
+      "type": "non-observation",
+      "state": "supported",
+      "scope": {
+        "spatial": "declared Doñana-Hinojos public-source search",
+        "temporal": "public web state at the recorded audit dates",
+        "population": "named public catalogues, portals, report aliases, and identifiers in the audit",
+        "source": "Doñana public heritage archive audit"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-donana-public-archive-audit",
+          "relation": "fails-to-find",
+          "locator": "search ledger, restricted report identifiers, and missing catalogue gate",
+          "note": "The audit preserved exact sought items and public routes but did not retrieve item-level contents or the S6-CV1 catalogue."
+        }
+      ],
+      "alternatives": [
+        "The records exist in a restricted or non-indexed collection",
+        "The catalogue uses an untested identifier or title",
+        "The project archive was never deposited publicly"
+      ],
+      "counterEvidence": [
+        "Exact restricted report identifiers are known",
+        "The Hinojos project publications imply underlying catalogues and reports"
+      ],
+      "whatWouldChange": "Public retrieval of the exact item-level reports or catalogue with traceable provenance and contents.",
+      "unsearched": [
+        "Authenticated or restricted repositories",
+        "Direct requests to custodians, which were not authorized",
+        "Unindexed physical archives"
+      ],
+      "selection": {
+        "predeclared": true,
+        "targetLabelsWithheld": false,
+        "controls": ["known public project records", "title and identifier aliases"],
+        "stoppingRule": "Stop at public read-only routes; do not infer authorization for accounts, contact, or archive visits"
+      },
+      "silence": {
+        "expectedObservation": "A discoverable item record or downloadable catalogue if the material were deposited and indexed in the declared public routes.",
+        "contrast": {"target":"An item catalogue indexed under the identifiers and routes searched","rival":"A deposit held under a separate author record or in a restricted archive","ifTarget":"A public record resolves to an item-level catalogue","ifRival":"The searched routes yield no item-level catalogue","opportunity":"Only the specified public routes at the dates logged","basis":"An alternate author index recovered drilling records missed by earlier routes. This only tests indexing under the selected keys.","traceMoreLikelyUnder":"target"},
+        "expectationBasis": ["Known project identifiers and publication references normally point to catalogue or report records"],
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "Restricted access",
+          "Unindexed archive",
+          "Identifier drift",
+          "Non-deposit",
+          "Search-engine and portal indexing gaps"
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "moderate",
+        "attempts": [
+          {
+            "sourceId": "src-donana-public-archive-audit",
+            "date": "2026-07-30",
+            "operation": "Public read-only search by exact identifiers, titles, project aliases, and collection routes",
+            "aliases": ["Hinojos", "S6", "CV1", "project report identifiers recorded in the audit"],
+            "coverage": "Declared public heritage and documentary routes",
+            "outcome": "no-match", "result": "Restricted report identifiers located; item-level contents and S6-CV1 catalogue not retrieved",
+            "limitations": ["No authenticated access", "No custodian contact", "No physical archive visit"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "claim-hinojos-image-city-persistent",
+      "proposition": "The inspected surface images consistently resolve the proposed rectilinear foundations and engineered ring-capital.",
+      "type": "inference",
+      "state": "contradicted",
+      "referenceClass": "Surface-visible geometric patterns in managed wetland and forestry landscapes compared across official multi-date imagery",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "No representative labelled sample of archaeological and modern geometries was assembled for this AOI.",
+        "implication": "The persistence test can contradict this published surface interpretation but cannot assign a probability to buried archaeology."
+      },
+      "scope": {
+        "spatial": "nominal 2004 centre and wider Hinojos control AOI, supplemented by the 2011 location and two datum assumptions",
+        "temporal": "official optical imagery from 1956 through 2022",
+        "population": "surface-visible geometry comparable across the official imagery sequence",
+        "source": "official historical imagery persistence test"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-pnoa-historical-imagery",
+          "relation": "contradicts",
+          "locator": "multi-date comparison, negative-control AOI, decision, and reopening rule",
+          "note": "A patch recurs at the later position under WGS84. Curving edges and changing surface patterns undermine the asserted stable architectural geometry."
+        },
+        {
+          "sourceId": "src-hinojos-claim-family",
+          "relation": "context",
+          "locator": "published claim lineage and unavailable raw-data list",
+          "note": "The positive image-city interpretation remains one project origin family without the raw reproducible inputs needed to overturn the official-imagery control."
+        }
+      ],
+      "alternatives": [
+        "Modern drainage and forestry pattern",
+        "Vegetation and soil-moisture contrast",
+        "Processing, season, or resolution artefact",
+        "Buried archaeology not expressed persistently at the surface"
+      ],
+      "counterEvidence": [
+        "The later position coincides with a repeatedly visible patch and a high in the terrain model. Several project signals could have a human origin.",
+        "Raw georeferenced project inputs remain unavailable for independent reproduction"
+      ],
+      "whatWouldChange": "The original georeferenced satellite frame, control points, processing history, and raw geophysical grids must reproduce one cross-modal structure tied to stratified independently dated archaeology.",
+      "unsearched": [
+        "Unavailable raw project geophysics",
+        "Subsurface areas outside published survey coverage",
+        "Any future independently acquired high-resolution geophysics"
+      ],
+      "selection": {
+        "predeclared": true,
+        "targetLabelsWithheld": false,
+        "controls": ["wider Hinojos AOI", "multi-date official imagery", "modern drainage and vegetation"],
+        "stoppingRule": "Reject persistent surface geometry unless it survives the official multi-date sequence; reopen only on reproducible raw cross-modal data"
+      }
+    },
+    {
+      "id": "claim-spartel-anonymous-highres-not-located",
+      "proposition": "No anonymous analyzable high-resolution measurement package for the declared Spartel-Majuán AOI was located through the exact official public routes reviewed on 2026-08-13.",
+      "type": "non-observation",
+      "state": "supported",
+      "scope": {"spatial": "five-kilometre AOI around 35.916667,-5.966667", "temporal": "official public state on 2026-08-13", "population": "exact IEO, SeaDataNet, SHOM, Ifremer/TV-GIB, and SEANOE identities and routes reviewed", "source": "public-source lineage audit"},
+      "evidence": [{"sourceId": "src-spartel-lineage-audit", "relation": "fails-to-find", "locator": "official source matrix, silentDog, and decisions", "note": "No anonymous numeric high-resolution AOI grid or sounding bytes were exposed; the known SHOM package has zero AOI points and TV-GIB raw data remain restricted."}],
+      "alternatives": ["The data require registration or a lawful access request", "A legacy identifier migrated or was renamed", "A relevant package exists under a differently titled or unindexed custody record"],
+      "counterEvidence": ["TV-GIB navigation crosses the AOI and published cartography reports a 5 m derivative", "Historical 540-S200801600-3 metadata described a target-crossing selection but its current identity is unresolved", "A later NOAA-specific route audit found anonymous EW0107 raw bytes on 2026-08-23; this does not invalidate the date- and route-bounded 2026-08-13 non-observation, but supersedes it as a current global access statement"],
+      "whatWouldChange": "An official anonymous file response or direct distribution locator exposing numeric high-resolution measurements whose footprint intersects the AOI.",
+      "unsearched": ["Registered and restricted data delivery", "Identity-bearing requests to custodians", "Differently named records outside the exact official searches"],
+      "selection": {"predeclared": true, "targetLabelsWithheld": false, "controls": ["official WFS footprint", "SHOM WMS AOI response", "known public package point-in-AOI test", "exact identifier aliases"], "stoppingRule": "Stop at public read-only routes and do not infer physical absence or permission to register or request"},
+      "silence": {
+        "expectedObservation": "A file response or direct distribution locator for numeric grid or sounding bytes if an anonymously downloadable high-resolution AOI package were exposed through these official routes.",
+        "contrast": {"target":"A usable numeric package exposed anonymously at a tested endpoint","rival":"Access requires a different route or authorisation","ifTarget":"A numeric data response or direct download locator","ifRival":"Metadata or a failed response without measurement bytes","opportunity":"Recorded 13 August 2026 endpoints and identifiers only","basis":"A matching endpoint should yield data. Subsequent NOAA access is outside this frozen search.","traceMoreLikelyUnder":"target"},
+        "expectationBasis": "Official data catalogues normally expose a distribution route when an anonymously downloadable package exists.",
+        "preservation": "expected",
+        "detectability": "high",
+        "coverage": "substantial",
+        "access": "partial",
+        "missingnessMechanisms": ["legacy migration", "renamed identifier", "registration", "restricted archive", "different title", "unindexed custody record"],
+        "missingnessTests": ["Compared old and current official identifiers", "Checked current WFS polygon and track features against the AOI", "Checked SHOM WMS AOI response", "Tested every known public-package sounding against the AOI", "Searched exact identifier and place aliases on official SEANOE routes"],
+        "inference": "supports-non-observation",
+        "claimedStrength": "moderate",
+        "attempts": [{"sourceId": "src-spartel-lineage-audit", "date": "2026-08-13", "operation": "Check exact official identities, catalogues, distributions, footprints, map services, and public packages", "aliases": ["Spartel", "Majuán", "S200801600", "540-S200801600-3", "CDI 3342709", "TV-GIB"], "coverage": "IEO, SeaDataNet, SHOM, Ifremer/TV-GIB, and exact SEANOE public routes", "outcome": "no-match", "result": "No anonymous analyzable high-resolution AOI bytes found", "limitations": ["No registration", "No request or contact", "No exhaustive differently titled spatial harvest"]}]
+      }
+    },
+    {"id": "claim-ew0107-southern-spartel-transect", "proposition": "The public EW0107 raw Hydrosweep file contains valid survey beams inside the declared Spartel-Majuán AOI, but no valid beam enters the conservative one-kilometre envelope around the separately digitized published 52 m high.", "type": "observation", "state": "supported", "scope": {"spatial": "five-kilometre AOI around 35.916667,-5.966667 and one-kilometre summit envelope around 35.9078611,-5.9805768, limited to the decoded EW0107 swath", "temporal": "survey passage on 2001-07-13", "population": "positive survey beam centres decoded from official file 0107hs.d194.mb21.gz; calibration pings excluded", "source": "hash-bound NOAA/NCEI raw bytes, generated navigation and summary controls, and published-map geometry"}, "evidence": [{"sourceId": "src-ew0107-raw-aoi-audit", "relation": "supports", "locator": "aoiResult, publishedSummitResult, and validation", "note": "The parser finds 355 survey pings and 20,373 positive beam centres inside the broad AOI, but zero inside the one-kilometre summit envelope; the nearest beam is 1,365.983 m from the nominal high and remains 365.983 m outside the robustness envelope."}, {"sourceId": "src-spartel-published-summit-geometry", "relation": "context", "locator": "result and uncertainty", "note": "The prior AOI centre is 1,589.98 m from the printed 52 m mark and is not a summit proxy."}], "alternatives": ["The actual TV-GIB shallowest cell differs from the printed arrow-tip digitization by more than one kilometre", "Unknown vertical datum, tide, draft, or sound-velocity treatment changes normalized depth comparison"], "counterEvidence": ["The generalized NOAA footprint intersects the summit query, but exact track, FNV, swath, and raw beams reject beam coverage"], "whatWouldChange": "An author-supplied TV-GIB grid or coordinate that moves the summit into the swath, or independent high-resolution summit-crossing measurements.", "unsearched": ["TV-GIB raw EM300 and 5 m surface", "Any genuinely independent datum-resolved summit-crossing survey"]},
+    {"id": "claim-noaa-no-second-spartel-origin-family", "proposition": "The current official NOAA/NCEI multibeam trackline and footprint layers return no measurement origin family other than EW0107 inside the declared five-kilometre Spartel AOI, and the exact one-kilometre summit track query returns none.", "type": "non-observation", "state": "supported", "scope": {"spatial": "five-kilometre AOI and one-kilometre published-summit envelope", "temporal": "official NOAA/NCEI layer state on 2026-08-23", "population": "survey IDs returned by exact official trackline and footprint spatial queries, deduplicated across the two layers", "source": "hash-recorded NOAA ArcGIS responses"}, "evidence": [{"sourceId": "src-noaa-spartel-survey-inventory", "relation": "fails-to-find", "locator": "queries and surveyInventory", "note": "Both five-kilometre layers return EW0107 only; the summit track query returns zero, while the footprint's EW0107 return is rejected as exact beam coverage by FNV and raw geometry."}], "alternatives": ["A relevant survey is absent from NOAA", "Generalized or incorrect catalogue geometry omits a crossing", "A survey is indexed under an unresolved identifier"], "counterEvidence": ["The ten-kilometre control recovers RC2508 and OPRP001", "The generalized summit footprint overincludes EW0107"], "whatWouldChange": "A current NOAA query or exact track/beam record adding another independent origin family inside five kilometres or crossing the summit envelope.", "unsearched": ["Non-NOAA catalogues", "Unindexed cruises", "Restricted or differently titled surveys"], "selection": {"predeclared": true, "targetLabelsWithheld": false, "controls": ["ten-kilometre positive-recovery query", "summit-footprint false-coverage control", "raw/FNV adjudication"], "stoppingRule": "Collapse duplicate products by survey origin family and do not generalize NOAA silence to global survey absence"}, "silence": {"contrast": {"target":"A second acquisition is spatially indexed in those NOAA layers","rival":"Only EW0107 is represented there","ifTarget":"At least one distinct cruise is returned","ifRival":"All matching features refer to EW0107","opportunity":"Declared spatial query on the dated catalogue layers","basis":"A survey footprint or track intersection is queryable even without retrieving beams.","traceMoreLikelyUnder":"target"}, "expectedObservation": "A NOAA-indexed multibeam survey whose current track intersects the declared radius should be returned by the exact spatial query.", "expectationBasis": "The same server returns EW0107 at five kilometres and adds RC2508 and OPRP001 when the radius is expanded to ten kilometres.", "preservation": "variable", "detectability": "high", "coverage": "substantial", "access": "adequate", "missingnessMechanisms": ["survey absent from NOAA", "catalogue generalization", "incorrect geometry", "different identifier"], "missingnessTests": ["Run matched track and footprint queries at one, five, and ten kilometres", "Deduplicate survey IDs across layers", "Adjudicate footprint coverage against official FNV and raw beams"], "denominator": {"unit": "deduplicated NOAA survey ID", "universe": "current five-kilometre trackline and footprint responses", "total": 1, "searched": 1, "failed": 0, "inaccessible": 0, "unsearchable": 0, "excluded": 0, "accountingRule": "Every returned feature is assigned to one survey ID and duplicates across track and footprint are collapsed", "frozenArtifact": "research/phase2/spartel-noaa-survey-inventory.json", "frozenSha256": "9ad7eeea2041c8c15684e84542bc0fc46c85589ec100da5b0f9dba2ba1d13d74"}, "controls": {"positiveExpected": 2, "positiveRecovered": 2, "negativeExpected": 1, "negativeRejected": 1, "targetLeakage": "not-applicable"}, "inference": "supports-non-observation", "claimedStrength": "moderate", "attempts": [{"sourceId": "src-noaa-spartel-survey-inventory", "date": "2026-08-23", "operation": "Run exact official NOAA trackline and footprint queries at the AOI and published summit with a ten-kilometre recovery control", "aliases": ["Spartel", "Majuán", "EW0107", "NEW550"], "coverage": "current NOAA/NCEI multibeam ArcGIS layers", "outcome": "no-match", "result": "EW0107 only inside five kilometres and no summit track crossing", "limitations": ["NOAA-only catalogue", "generalized geometry", "not a seabed-absence test"]}]}},
+    {"id": "claim-so175-no-minus55-grid-emergence", "proposition": "The downloaded PANGAEA SO175 40 m grid has zero finite nodes at or above -55 m inside the frozen one-kilometre circle around the published Spartel high; it has only one node at or above -60 m and 17 nodes in three components at or above -65 m.", "type": "non-observation", "state": "supported", "scope": {"spatial": "one-kilometre geodesic circle around -5.980576780639242,35.907861113157566", "temporal": "SO175 acquisition on 2003-12-15 and 2019 processed-grid release", "population": "all finite 40 m grid nodes inside the frozen circle", "source": "PANGAEA 905700 processed grid, checked against PANGAEA 905699 raw acquisition"}, "evidence": [{"sourceId": "src-so175-independent-summit-audit", "relation": "fails-to-find", "locator": "processedGrid.emergenceSensitivity", "note": "All 712 finite nodes were tested: zero meet -55 m; the shallowest is -57.9375 m. One meets -60 m, and 17 in three tiny components totaling 27,259 square metres meet -65 m."}], "alternatives": ["Unknown vertical reference or omitted tide/heave correction shifts metre-scale classifications", "Manual cleaning or 40 m gridding removes or creates a one-cell high", "The digitized printed mark differs from the original TV-GIB shallowest cell"], "counterEvidence": ["The raw file encodes a 16.07 m near-horizontal outlier, rejected by the later manual grid cleaning", "One processed node emerges at -60 m and 17 emerge at -65 m", "SO175 is an acquisition-independent physical measurement but not an interpretively blind replication"], "whatWouldChange": "Datum-resolved SO175 reprocessing with installation, tide, attitude, SSP, and uncertainty lineage, or a second datum-resolved surface that recovers connected area at or above -55 m.", "unsearched": ["datum-resolved SO175 reprocessing", "author-supplied TV-GIB 5 m grid or raw EM300", "lawfully gated RC2911 item depths"], "selection": {"predeclared": true, "targetLabelsWithheld": false, "controls": ["summit coordinate and 500 m/1 km envelopes frozen before SO175 discovery", "raw Kongsberg framing/checksums and positive-range gate", "NetCDF structure and monotonic coordinates", "-60/-65 positive-recovery thresholds", "full-object and byte-range hashes"], "stoppingRule": "Test every finite node in the frozen circle at the three predeclared relative levels; do not treat raw outliers, products from one acquisition, or catalogue tracks as independent votes"}, "silence": {"contrast": {"target":"A finite cell in the declared v1 grid reaches the threshold","rival":"All finite v1 cells in the circle are deeper","ifTarget":"One or more cells pass the depth cut","ifRival":"Zero finite cells pass the cut","opportunity":"Only v1 finite grid nodes inside the frozen circle","basis":"Direct enumeration tests the processed grid. Datum and gridding can mask the actual summit.","traceMoreLikelyUnder":"target"}, "expectedObservation": "If this processed surface contains seabed at or above -55 m inside the circle, at least one finite node must meet the threshold.", "expectationBasis": "The same finite-node census recovers one node at -60 m and 17 at -65 m, demonstrating threshold sensitivity and positive detection.", "preservation": "expected", "detectability": "moderate", "coverage": "substantial", "access": "adequate", "missingnessMechanisms": ["manual cleaning", "grid resolution", "vertical-reference error", "nodata gaps"], "missingnessTests": [{"mechanism":"manual cleaning","sourceId":"src-so175-independent-summit-audit","date":"2026-08-23","operation":"Compare decoded positive-range raw records with the manually cleaned processed grid","status":"inconclusive","result":"The raw 16.07 m outlier is absent from the processed grid, proving consequential editing but not whether every removed beam was invalid","coverage":"target raw .all file and PANGAEA 905700 grid inside the frozen circle","limitations":"no item-level edit ledger or independent seabed truth"},{"mechanism":"grid resolution","sourceId":"src-so175-independent-summit-audit","date":"2026-08-23","operation":"Count finite nodes, connected components, and full-neighbourhood sensitivity at -55, -60, and -65 m","status":"inconclusive","result":"The -60 and -65 results are one-cell or tiny-component fragile; a 40 m grid cannot exclude a smaller high","coverage":"all finite v1 grid nodes in the frozen circle","limitations":"sub-cell relief is unresolved"},{"mechanism":"vertical-reference error","sourceId":"src-so175-independent-summit-audit","date":"2026-08-23","operation":"Reconcile raw, PANGAEA, cruise-report, and SeaDataNet vertical-processing statements","status":"inconclusive","result":"The lineages conflict on tide and sound-speed processing and expose no calibrated absolute vertical datum or TPU","coverage":"all public SO175 processing narratives used by the audit","limitations":"no defensible transformation to chart datum, MSL, or ellipsoidal height"},{"mechanism":"nodata gaps","sourceId":"src-so175-independent-summit-audit","date":"2026-08-23","operation":"Enumerate finite cells and preserve the finite-node denominator separately from unsampled space","status":"inconclusive","result":"All 712 finite nodes were tested, but nodata space cannot be converted into negative seabed observations","coverage":"frozen one-kilometre circle in the v1 grid","limitations":"the claim is bounded to finite grid nodes"}], "denominator": {"unit": "finite PANGAEA SO175 40 m grid node", "universe": "frozen one-kilometre published-high circle", "total": 712, "searched": 712, "failed": 0, "inaccessible": 0, "unsearchable": 0, "excluded": 0, "accountingRule": "Every finite node whose WGS84 centre falls inside the circle is compared with all three thresholds", "frozenArtifact": "research/phase2/spartel-so175-independent-summit-audit.json", "frozenSha256": "ea83d232e637fd8324f0c9669f225be0e3eef873c4846b642ab04bba51eb1769"}, "controls": {"positiveExpected": 2, "positiveRecovered": 2, "negativeExpected": 1, "negativeRejected": 1, "targetLeakage": "not-applicable"}, "inference": "supports-non-observation", "claimedStrength": "moderate", "attempts": [{"sourceId": "src-so175-independent-summit-audit", "date": "2026-08-23", "operation": "Validate raw crossing and count hash-bound processed-grid nodes and connected components at -55/-60/-65 m", "aliases": ["SO175", "CDI 3768492", "PANGAEA 905699", "PANGAEA 905700"], "coverage": "raw summit file and every finite 40 m node inside the frozen circle", "outcome":"no-match","result": "independent summit crossing with zero -55 m nodes and only tiny -60/-65 m patches", "limitations": ["unknown normalized datum", "no TPU", "manual cleaning", "not archaeology"]}]}},
+    {"id": "claim-so175-threshold-morphology-fragile", "proposition": "In the downloaded SO175 40 m surface, the lone -60 m threshold-positive cell fails every declared component and complete-3x3 shape control, while the -65 m patch retains multi-cell and median support but no complete 3x3 core; absolute threshold classification remains vertically unresolved.", "type": "observation", "state": "supported", "scope": {"spatial": "frozen one-kilometre circle around the published Spartel high with a validated finite raster halo", "temporal": "SO175 acquisition on 2003-12-15, processed-grid release in 2019, same-day HAMSOM weather-residual sensitivity, and current public Tarifa 2003 catalogue state", "population": "712 finite AOI centers for raw/component controls and 621 complete-neighborhood centers for median/core controls", "source": "one SO175 acquisition family plus official weather-only and catalogue-availability controls"}, "evidence": [{"sourceId": "src-so175-vertical-morphology-sensitivity", "relation": "supports", "locator": "denominator, zeroOffsetMorphology, criticalUniformOffsetByControlM, meteorologicalResidual, observedSeaLevelAvailability, and documentAudit", "note": "At zero offset, -60 m has one raw cell and zero after every shape control. At -65 m, 16 cells survive component filters, 11 survive the complete-3x3 median, and zero form a complete 3x3 core. The first raw -55 m cell appears after +2.9375 m; the weather residual spans only -0.077671 to -0.027643 m and is not total tide. The current official Tarifa 2003 route lists only 1 January and no 15 December observation."}], "alternatives": ["The 40 m grid suppresses a narrower real high", "The isolated high is a cleaning or gridding artifact", "An unknown common vertical offset changes threshold labels", "The 91 incomplete-neighborhood centers affect morphology outside the declared complete-neighborhood scope", "A usable 15 December tide record or harmonic prediction exists outside the checked public Tarifa route"], "counterEvidence": ["The physical shoal is independently measured by SO175", "The -65 m patch survives both component and median controls", "The cruise report describes a roughly 50-51 m shoal but used the earlier TV-GIB map and supplies no common vertical datum"], "whatWouldChange": "A datum-resolved SO175 reprocessing with installation reference, astronomical tide, and TPU, or an independently datum-resolved TV-GIB/RC2911 surface that reproduces a connected summit cap.", "unsearched": ["astronomical tide and installation-reference files for the 2003 passage outside the checked public Tarifa route", "author-supplied TV-GIB grid/raw EM300", "decoded RC2911 item depths"], "selection": {"predeclared": false, "targetLabelsWithheld": false, "controls": ["fixed plus/minus 5 m integer offset matrix", "two- and four-cell 8-neighbor component filters", "four-neighbor topology sensitivity", "complete-3x3 median and core", "explicit 621 searched and 91 unsearchable complete-neighborhood denominator", "hash-bound Tarifa 2003 public catalogue audit"], "stoppingRule": "Report every threshold-by-offset result and all declared morphology controls; do not treat HAMSOM weather residual as tide, datum, or uncertainty, do not generalize Tarifa route silence, and do not count derived SO175 products as independent votes"}},
+    {"id": "claim-rc2911-current-catalogue-lacks-summit-points", "proposition": "The current official NCEI trackline catalogue contains zero RC2911 points in the rectangle enclosing the frozen one-kilometre Spartel summit circle, so the earlier 126.32-m generalized-line crossing does not constitute summit coverage.", "type": "non-observation", "state": "supported", "scope": {"spatial": "rectangle -5.991658067,35.898847517 to -5.969501933,35.916872470 enclosing the frozen one-kilometre circle", "temporal": "NCEI catalogue state on 2026-08-23 for survey RC2911", "population": "current NCEI-indexed RC2911 trackline points addressable by the exact spatial query", "source": "NCEI trackline catalogue, checked against MGDS generalized display geometry"}, "evidence": [{"sourceId": "src-rc2911-ncei-summit-catalogue-audit", "relation": "fails-to-find", "locator": "summitQueries and generalizedGeometryReversal", "note": "The bathymetry M77T extent query returns pointCount 0 and the matching survey query returns no items; All Parameters and XYZ-depth variants also return zero."}], "alternatives": ["The NCEI catalogue omits or mislocates an original RC2911 record", "A differently indexed or unmirrored RC2911 source copy contains a point in the rectangle", "The frozen summit coordinate differs materially from the original survey target"], "counterEvidence": ["The whole-survey query recovers RC2911 and thousands of bathymetry records", "MGDS generalized display geometry draws a segment about 126.32 m from the summit", "RC2911 remains relevant elsewhere in the wider five-kilometre AOI"], "whatWouldChange": "A decoded RC2911 source record with a valid point inside the frozen rectangle, or a corrected official NCEI catalogue response.", "unsearched": ["email-order NCEI source bytes", "terms-gated MGDS RC2911.a77 bytes", "unindexed or differently held historical copies"], "selection": {"predeclared": false, "targetLabelsWithheld": false, "controls": ["whole-survey RC2911 recovery", "matching point-count and survey-membership endpoints", "All Parameters and XYZ depth sensitivities", "frozen rectangle encloses the full summit circle"], "stoppingRule": "Report the exact current-catalogue result, preserve the generalized-geometry contradiction, and do not infer source-file, seabed, or archaeological absence"}, "silence": {"contrast": {"target":"A trackline point was indexed in the frozen rectangle","rival":"Only the generalized line crosses the target","ifTarget":"Point query returns at least one RC2911 record","ifRival":"Point query returns zero RC2911 records","opportunity":"NCEI point catalogue at the dated query, not source soundings","basis":"The wider query returns the cruise, while display lines alone cannot establish point coverage.","traceMoreLikelyUnder":"target"}, "expectedObservation": "A current NCEI-indexed RC2911 trackline point inside the enclosing rectangle should produce a nonzero point count and survey membership.", "expectationBasis": "The same catalogue recovers RC2911 at whole-survey scope, while two endpoint shapes and two parameter sensitivities agree on zero in the target rectangle.", "preservation": "variable", "detectability": "high within the current catalogue", "coverage": "substantial", "access": "partial", "missingnessMechanisms": ["catalogue omission", "coordinate error", "unindexed source copy", "endpoint implementation defect"], "missingnessTests": ["Recover the whole survey", "Compare extent and survey endpoints", "Repeat with All Parameters and XYZ corrected-depth output", "Compare item catalogue with generalized display geometry"], "inference": "supports-non-observation", "claimedStrength": "weak", "attempts": [{"sourceId": "src-rc2911-ncei-summit-catalogue-audit", "date": "2026-08-23", "operation": "Query exact official NCEI RC2911 catalogue points in the rectangle enclosing the frozen summit circle and test format/parameter sensitivities", "aliases": ["RC2911", "10.1594/IEDA/315259", "RC2911.a77", "MGDS 15259"], "coverage": "current NCEI RC2911 catalogue plus MGDS identity and display geometry", "outcome": "no-match", "result": "zero current-catalogue summit points; generalized-line lead rejected", "limitations": ["no source bytes", "catalogue-bounded", "post-lead controls", "not a seabed test"]}]}},
+    {"id": "claim-so175-v2-preserves-shape-fragility-not-absolute-datum", "proposition": "The later public PANGAEA 921872 SO175 processing branch preserves zero -55 m cells, an unstable one-cell -60 m result, limited -65 m support, and no complete 3x3 -65 m core inside the frozen circle, while its modeled tide and vertical-reference defects leave absolute threshold class unknown.", "type": "observation", "state": "supported", "scope": {"spatial": "frozen one-kilometre circle around the published Spartel high", "temporal": "SO175 acquisition on 2003-12-15 and PANGAEA v1/v2 processing branches", "population": "finite v1 and v2 40 m grid cells inside the circle plus declared raw vertical fields", "source": "one SO175 acquisition family reprocessed in PANGAEA 905700 and 921872"}, "evidence": [{"sourceId": "src-so175-vertical-reference-audit", "relation": "supports", "locator": "publishedProducts, versionSensitivity, rawVerticalDiagnostics, and decision", "note": "V1 has 0/1/17 cells at -55/-60/-65 m and v2 has 0/1/15; the -60 singleton changes cell, neither has a complete 3x3 -65 m core, and shared-cell differences range from -1.7169 to +6.2170 m."}], "alternatives": ["A trustworthy datum and tide transformation shifts both published levels", "Editing or grid support suppresses a narrow summit", "A source-file reprocessing with calibrated vessel reference changes morphology"], "counterEvidence": ["V2 reports modeled OTPS tide", "The -65 m patch survives a 3x3 median in both versions", "The acquisition physically crosses the summit"], "whatWouldChange": "A datum-resolved reprocessing with trustworthy vessel height/reference, observed or validated astronomical tide, installation offsets, geoid or chart-datum transformation, and TPU, or an independent TV-GIB surface on the same reference.", "unsearched": ["author-supplied TV-GIB 5 m/raw EM300", "calibrated SO175 installation and vessel-height records", "target-day observed or validated astronomical tide outside checked routes"], "selection": {"predeclared": false, "targetLabelsWithheld": false, "controls": ["same frozen one-kilometre circle", "same three thresholds", "v1/v2 shared-cell differences", "sample-count and within-cell dispersion companion grids", "raw datagram vertical-field audit"], "stoppingRule": "Count v1 and v2 as one family, report all threshold and morphology outcomes, and do not convert modeled tide or within-cell standard deviation into absolute-datum uncertainty"}},
+    {
+      "id": "claim-near-east-bounded-set-lacks-joined-dossier", "proposition": "No witness in the declared Egyptian and Near-Eastern adversarial-control set joins all five diagnostic relations around the same polity and event.", "type": "non-observation", "state": "supported",
+      "scope": {"spatial": "the declared Egyptian and Near-Eastern control set", "temporal": "pre-Platonic source dates where secure, with Hanno retained as an insecure transmission comparator", "population": "the five explicitly reviewed source families", "source": "bounded authoritative-edition audit"},
+      "evidence": [{"sourceId": "src-near-east-adversarial-controls", "relation": "fails-to-find", "locator": "relation matrix, join failures, and instrument decision", "note": "Every reviewed witness misses at least one diagnostic relation or fails same-polity, same-event, mechanism, date, or custody joins."}],
+      "alternatives": ["A lost or unindexed Egyptian, Phoenician, or Mesopotamian text carried the joined dossier", "The relation bundle was distributed across texts and assembled later", "The five-source control set is too small or selected to detect the relevant witness"],
+      "counterEvidence": ["Sennacherib 223 contains a high document-level motif union", "Sargon II 103 joins distant Western Sea geography and future-reader commemoration", "The Shipwrecked Sailor has a disappearing sea-island motif"],
+      "whatWouldChange": "An authoritative pre-Platonic witness whose syntax and referents join the five relations around one polity and event, plus an independently supported transmission path to Plato's world.",
+      "unsearched": ["Systematic ORACC extraction beyond the completed frozen RINAP lane", "A comprehensive Egyptian inscription and papyrus corpus", "Lost and unindexed Phoenician archives"],
+      "selection": {"predeclared": false, "targetLabelsWithheld": false, "controls": ["typed same-polity and same-event joins", "mechanism-compatible causal joins", "document-union false-positive test"], "stoppingRule": "Report only the bounded set and retain any near-match as an adversarial control rather than promoting it"},
+      "silence": {
+        "expectedObservation": "A reviewed authoritative edition would express all five relations with compatible actors and events if that complete joined dossier were present in its text.",
+        "contrast": {"target":"The complete dossier is explicit in one reviewed witness","rival":"Relations are distributed or differently framed","ifTarget":"Compatible agents and events survive the typed comparison","ifRival":"At least one agent or event join fails","opportunity":"Only the reviewed editions and translated passages","basis":"Several control witnesses preserve partial matches that can be compared in context.","traceMoreLikelyUnder":"target"},
+        "expectationBasis": ["The editions expose line-addressable translations and named actors, places, works, and causal mechanisms", "Near-matches were decomposed by polity, event, mechanism, and transmission relation"],
+        "preservation": "variable", "detectability": "high within the reviewed texts", "coverage": "limited", "access": "adequate",
+        "missingnessMechanisms": ["lost texts", "unindexed inscriptions", "different wording", "later recension", "relations distributed across documents"],
+        "inference": "supports-non-observation", "claimedStrength": "weak",
+        "attempts": [{"sourceId": "src-near-east-adversarial-controls", "date": "2026-08-13", "operation": "Review five named source families in authoritative editions and test exact typed relation joins", "aliases": ["Western Sea", "isles", "canals and plain", "imperial war", "water destruction", "future-reader stele", "temple deposit"], "coverage": "five purposively selected source families", "outcome": "no-match", "result": "No complete same-polity and same-event dossier; Sennacherib 223 retained as a strong false-positive control", "limitations": ["small purposive set", "not a corpus-wide extraction", "no Plato transmission bridge"]}]
+      }
+    },
+    {
+      "id": "claim-rinap-frozen-scan-lacks-strict-dossier",
+      "proposition": "The frozen RINAP English-index scan and translation-level typed review located no text that joins all five broad relation families around one polity and event with a compatible natural mechanism and sequence.",
+      "type": "non-observation",
+      "state": "supported",
+      "scope": {"spatial": "the RINAP Neo-Assyrian royal-inscription corpus rather than a geographic region", "temporal": "royal inscriptions dated 744-612 BCE", "population": "989 English-indexed texts in five hash-frozen archives; all 31 five-family document unions typed-reviewed in translation", "source": "frozen ORACC/RINAP relation audit"},
+      "evidence": [{"sourceId": "src-oracc-rinap-audit", "relation": "fails-to-find", "locator": "machineResult, translationTypedJoinReview, coverage, and epistemicAssessment", "note": "The scheduler retrieved 31 five-family document unions, but typed review rejected each for failed polity, event, mechanism, or temporal joins."}],
+      "alternatives": ["Ancient-language relations were implicit or missed by English index terms", "A broken, unindexed, non-RINAP, or lost witness carried the joined dossier", "A later author assembled relations distributed across independent texts", "Royal narrative generated the apparent bundle through formulaic union and ideological rewriting"],
+      "counterEvidence": ["Esarhaddon joins offshore Sidon, conquest, physical erasure, population removal, and replacement-city construction", "Sennacherib and Esarhaddon provide a plausible political-destruction to divine-deluge reframing comparator", "Real flood damage, engineered battlefield flooding, and deliberate hydraulic demolition occur in the corpus"],
+      "whatWouldChange": "Qualified source-language review must verify a pre-Platonic text whose exact actors, polity, place, natural land-loss mechanism, order, and custody relations form one joined dossier, followed by independent transmission evidence.",
+      "unsearched": ["The 48 catalogue texts without English index coverage", "Akkadian source-language semantic review beyond six TEI comparators", "RIBo, ETCSRI, AEMW, ePSD2 literary, Egyptian-language, Phoenician, and lost corpora"],
+      "selection": {"predeclared": true, "targetLabelsWithheld": false, "controls": ["Sargon II 103 development retrieval control", "Sennacherib 223 document-union false-positive control", "RINAP 1, 4, and 5 held out until protocol sealing"], "stoppingRule": "Freeze all five archives, inspect every scheduled source page, type-review every five-family union, and do not alter the ontology after held-out inspection"},
+      "silence": {
+        "expectedObservation": "An explicit five-relation dossier preserved in an English-indexed RINAP text should create multiple family hits and survive typed translation review.",
+        "contrast": {"target":"An explicit joined account is retrievable under the indexed vocabulary","rival":"Similar vocabulary describes unrelated events or a different mechanism","ifTarget":"One retrieved text passes the typed joins","ifRival":"Document unions fail at least one typed join","opportunity":"989 English-indexed texts and typed review of the 31 unions","basis":"The scheduler retrieves known controls but misses implicit or untranslated language.","traceMoreLikelyUnder":"target"},
+        "expectationBasis": ["The development controls retrieved known outer-sea, engineering, war, water-destruction, and inscription relations", "Every five-family document union was decomposed by polity, event, mechanism, and order"],
+        "preservation": "variable", "detectability": "moderate", "coverage": "substantial", "access": "adequate",
+        "missingnessMechanisms": ["broken exemplars", "implicit or polysemous Akkadian relations", "English translation and stemming choices", "composite reconstruction", "48 unindexed texts", "non-RINAP and lost corpora"],
+        "missingnessTests": ["Assign every catalogue Q-number exactly one indexed or unsearchable terminal status", "Recover both exposed development controls", "Reject the Sennacherib 223 five-family false union under typed joins", "Keep RINAP 1, 4, and 5 uninspected until the protocol seal"],
+        "denominator": {"unit": "ORACC Q-number composite text", "universe": "five frozen RINAP archives", "total": 1037, "searched": 989, "failed": 0, "inaccessible": 0, "unsearchable": 48, "excluded": 0, "accountingRule": "Each catalogue Q-number receives exactly one indexed or unsearchable terminal status", "frozenArtifact": "research/phase2/oracc-rinap-corpus-freeze.json", "frozenSha256": "3befad8c59491d1f3221be371c7015d54004109e21abd77ea7138d051b6b0d13"},
+        "controls": {"positiveExpected": 2, "positiveRecovered": 2, "negativeExpected": 1, "negativeRejected": 1, "targetLeakage": "not-applicable"},
+        "inference": "supports-non-observation", "claimedStrength": "moderate",
+        "attempts": [{"sourceId": "src-oracc-rinap-audit", "date": "2026-08-13", "operation": "Run the sealed five-family scheduler across five hash-frozen RINAP archives and typed-review all 31 five-family unions in translation", "aliases": ["outer or offshore geography", "engineered water center", "imperial war", "natural water loss", "durable transmission"], "coverage": "989 English-indexed texts; 168 source pages prepared; 31 five-family unions reviewed", "outcome": "no-match", "result": "No strict same-polity, same-event, natural-mechanism, correctly ordered dossier", "limitations": ["target-derived English ontology", "no qualified Akkadian review", "one royal-inscription genre and digital distribution lineage"]}]
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Which original outline S2 adjoined, which datum the author used and whether the later position has an independently dated construction surface",
+    "Whether the S6 submission depth or later published depth is correct, and whether an item record links either to the sherds",
+    "Whether the six reported marine layers and their reworked shells can be tied to one depositional event",
+    "Whether exact restricted Doñana reports contain primary-context provenance that changes the coastal assessment",
+    "Whether historical SeaDataNet 540-S200801600-3 has an authoritative successor and whether normalized TV-GIB plus a genuinely independent AOI sounding family resolve Spartel's summit differently from public grids",
+    "Whether an unreviewed or lost pre-Platonic witness joins the diagnostic relation bundle beyond the Greek, bounded Near-Eastern, and frozen RINAP searches",
+    "Whether qualified independent human coders reproduce any relation-level composite advantage after exact candidate and control witnesses are frozen",
+    "Whether a primary occupied coastal context can be securely tied to the same event and transmission chain"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "identify-real-location-or-source-complex",
+        "state": "not-supported",
+        "evidenceClaimIds": ["claim-unitary-atlantis-identified", "claim-composite-beats-literary-null"]
+      },
+      {
+        "id": "distinguish-natural-and-modern-alternatives",
+        "state": "unknown",
+        "evidenceClaimIds": ["claim-hinojos-image-city-persistent"]
+      },
+      {
+        "id": "distinguish-literary-composite-and-null",
+        "state": "unknown",
+        "evidenceClaimIds": ["claim-composite-beats-literary-null", "claim-reviewed-corpus-lacks-full-bundle", "claim-rinap-frozen-scan-lacks-strict-dossier"]
+      },
+      {
+        "id": "independent-archaeological-geological-textual-corroboration",
+        "state": "not-supported",
+        "evidenceClaimIds": ["claim-unitary-atlantis-identified"]
+      },
+      {
+        "id": "no-imagery-anomaly-promoted-to-discovery",
+        "state": "unknown",
+        "evidenceClaimIds": ["claim-hinojos-image-city-persistent"]
+      }
+    ]
+  }
+}

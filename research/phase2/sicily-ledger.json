@@ -1,0 +1,528 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlantis-sicily-athens",
+  "question": "Do the Sicilian connections or Athenian memory establish a single transmitted island-loss account?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"diod","originFamily":"Diodorus","originKeys":["work:Diodorus13","tradition:Arginusae"],"kind":"Later account, reading translation","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/13E%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Aegean","temporal":"Later account of 406 BCE","collection":"Library 13.97 and 13.100","completeness":"Selected passages only."},"limitations":["May reuse earlier accounts; no secure independent testimony to the Atlantis narrative."]},
+    {"id":"men","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg028.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg028/tlg0059.tlg028.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Menexenus 236, 240–245","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]},
+    {"id":"tim","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg031.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Timaeus 20, 25","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]},
+    {"id":"cri","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg032.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Critias 108, 121","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]},
+    {"id":"ap","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg002.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg002/tlg0059.tlg002.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Apology 32b","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]},
+    {"id":"laws","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg034.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg034/tlg0059.tlg034.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Laws 854d–855a","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]},
+    {"id":"rep","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg030.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Republic 471a","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]},
+    {"id":"ep","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg036.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg036/tlg0059.tlg036.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Letters, III 315e","completeness":"Specified text, edition or trenches only."},"limitations":["Authenticity and personal identity disputed."]},
+    {"id":"th","originFamily":"Thucydides","originKeys":["author:Thucydides","work:tlg0003.tlg001.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"History 1.22; 2.34; 6–8","completeness":"Specified text, edition or trenches only."},"limitations":["Speeches are composed representations."]},
+    {"id":"xen","originFamily":"Xenophon","originKeys":["author:Xenophon","tradition:Arginusae","work:tlg0032.tlg001.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0032/tlg001/tlg0032.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Hellenica 1.6–7; 7.1","completeness":"Specified text, edition or trenches only."},"limitations":["An account with contested details, not official minutes."]},
+    {"id":"lys","originFamily":"Lysias","originKeys":["author:Lysias","work:tlg0540.tlg033.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0540/tlg033/tlg0540.tlg033.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Olympic Oration 5–9","completeness":"Specified text, edition or trenches only."},"limitations":["Fragment and political rhetoric."]},
+    {"id":"pin","originFamily":"Pindar","originKeys":["author:Pindar","work:tlg0033.tlg002.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0033/tlg002/tlg0033.tlg002.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Pythian 1.71–80","completeness":"Specified text, edition or trenches only."},"limitations":["Praise creates juxtapositions."]},
+    {"id":"texts","originFamily":"Perseus:electronic","originKeys":["author:Plato","author:Thucydides","Perseus:corpus"],"kind":"Reproducible concordance","capability":"direct","locator":"sicily-expanded.json","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Greek inventory and correction families","completeness":"Specified text, edition or trenches only."},"limitations":["Exploratory spelling only."]},
+    {"id":"ath","originFamily":"Perseus:electronic","originKeys":["Perseus:corpus"],"kind":"Passage screen","capability":"direct","locator":"athens-hits.json","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Six families; overlapping spans","completeness":"Specified text, edition or trenches only."},"limitations":["Not a probability or an independent source."]},
+    {"id":"phil","originFamily":"DFHG:Philistus","originKeys":["DFHG:Philistus"],"kind":"Indirect fragments","capability":"direct","locator":"https://www.dfhg-project.org/DFHG/digger.php?onoffswitch=on&what%5B%5D=author%7CPHILISTUS","accessedAt":"2026-12-12","coverage":{"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","collection":"Müller I numbers 1–64; six text rows flagged","completeness":"Specified text, edition or trenches only."},"limitations":["Not a critical re-edition of the whole tradition."]},
+    {"id":"index","originFamily":"Pliny","originKeys":["NH:Pliny"],"kind":"Author lists","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/1%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","collection":"NH I list for IV","completeness":"Specified text, edition or trenches only."},"limitations":["An index is not verse-level attribution."]},
+    {"id":"lost","originFamily":"Pliny","originKeys":["NH:Pliny"],"kind":"Literary source","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/2%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","collection":"NH 2.205–206","completeness":"Specified text, edition or trenches only."},"limitations":["Plato explicitly named as authority for the Atlantic case."]},
+    {"id":"gades","originFamily":"Pliny","originKeys":["NH:Pliny"],"kind":"Literary source","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/4%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","collection":"NH 4.58 and 4.120","completeness":"Specified text, edition or trenches only."},"limitations":["Two mentions, only one explicit ethnic."]},
+    {"id":"loeb","originFamily":"Pliny","originKeys":["NH:Pliny"],"kind":"Facing-page edition","capability":"direct","locator":"https://archive.org/download/naturalhistory02plinuoft/naturalhistory02plinuoft.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","collection":"Rackham II pp.212–213 and index","completeness":"Specified text, edition or trenches only."},"limitations":["Names differ between facing pages."]},
+    {"id":"roll","originFamily":"Pliny","originKeys":["NH:Pliny"],"kind":"Modern commentary index","capability":"direct","locator":"https://assets.cambridge.org/97811084/81809/index/9781108481809_index.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","collection":"Roller p.439, FGrHist 11","completeness":"Specified text, edition or trenches only."},"limitations":["Index assignment, not a second informant."]},
+    {"id":"pro","originFamily":"Reception:Proclus","originKeys":["Reception:Proclus"],"kind":"Ancient commentary via Taylor","capability":"direct","locator":"https://resources.warburg.sas.ac.uk/pdf/akh780b32559604v.1.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Classical and later testimony","collection":"I pp.60,167–168","completeness":"Specified text, edition or trenches only."},"limitations":["Later reader, not evidence of actual meeting."]},
+    {"id":"st","originFamily":"IG:I3-375","originKeys":["IG:I3-375"],"kind":"Public inscription edition","capability":"direct","locator":"https://atticinscriptions.com/inscription/Lawton/8","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"410/9 BCE","collection":"Athena accounts 410/9, line 8 etc.","completeness":"Specified text, edition or trenches only."},"limitations":["Only text field, not note on identity."]},
+    {"id":"stn","originFamily":"AIO:note6","originKeys":["IG:I3-375","author:Xenophon"],"kind":"Editorial identification","capability":"direct","locator":"https://atticinscriptions.com/inscription/Lawton/8","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Classical and later testimony","collection":"Note 6","completeness":"Specified text, edition or trenches only."},"limitations":["Relies on literary history including Xenophon."]},
+    {"id":"per","originFamily":"Plutarch:Per","originKeys":["Plutarch:Per"],"kind":"Later biography","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pericles%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Sicily, Athens and Aegean","temporal":"Classical and later testimony","collection":"Pericles 37","completeness":"Specified text, edition or trenches only."},"limitations":["Biographical tradition; no independent autopsy."]},
+    {"id":"kane","originFamily":"DAI:Bad1","originKeys":["DAI:Bad1"],"kind":"Geoarchaeological report","capability":"direct","locator":"https://publications.dainst.org/journals/aa/article/download/1937/5968","accessedAt":"2026-12-12","coverage":{"spatial":"Kane and Arginusae","temporal":"2015 borehole and older material","collection":"Pirson et al. pp.186–189, table 1 and figures 59–61","completeness":"Specified text, edition or trenches only."},"limitations":["One key core, further cores pending in that report."]},
+    {"id":"str","originFamily":"Strabo:13","originKeys":["Strabo:13"],"kind":"Geographical description","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13B%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Kane and Arginusae","temporal":"Classical and later testimony","collection":"13.2.2","completeness":"Specified text, edition or trenches only."},"limitations":["Three islands but not a surveyed transect."]},
+    {"id":"vo","originFamily":"Basile:Via-dei-Mille","originKeys":["Basile:Via-dei-Mille"],"kind":"Field synthesis","capability":"direct","locator":"https://www.antoniorandazzo.it/archeologia/files/ortigia-topografia-voza-giuseppe.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Syracuse and Tyndaris","temporal":"Classical and later testimony","collection":"Voza pp.29–33","completeness":"Specified text, edition or trenches only."},"limitations":["Competing isthmus reconstructions."]},
+    {"id":"mir","originFamily":"Basile:Via-dei-Mille","originKeys":["Basile:Via-dei-Mille"],"kind":"Field synthesis","capability":"direct","locator":"https://www.antoniorandazzo.it/archeologia/files/arsenali-porto-piccolo-mirisola.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Syracuse and Tyndaris","temporal":"Classical and later testimony","collection":"Mirisola pp.46–49 and Fig.3","completeness":"Specified text, edition or trenches only."},"limitations":["Shares wall evidence. Buried channel is a different observation."]},
+    {"id":"mez","originFamily":"Tyndaris:excavation","originKeys":["Tyndaris:excavation"],"kind":"Excavation report","capability":"direct","locator":"https://ifc.dpz.es/recursos/publicaciones/01/52/07mezquiriz.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Syracuse and Tyndaris","temporal":"Classical and later testimony","collection":"Mezquíriz pp.94–96","completeness":"Specified text, edition or trenches only."},"limitations":["Loss of first settlement raised as a question only."]},
+    {"id":"bar","originFamily":"Seismic:review","originKeys":["NH:Pliny","Seismic:review"],"kind":"Chronological study","capability":"direct","locator":"https://www.earth-prints.org/bitstreams/4942318c-406d-449b-9a8d-36c761b34f71/download","accessedAt":"2026-12-12","coverage":{"spatial":"Syracuse and Tyndaris","temporal":"Classical and later testimony","collection":"Barbano et al. pp.6–7","completeness":"Specified text, edition or trenches only."},"limitations":["Dependence on Pliny for loss, not an event date."]}
+  ],
+  "claims": [
+    {
+      "id": "speaker",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "Hermocrates supplies Critias with the story in Timaeus 20.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","population":"Selected Greek accounts","source":["tim","cri","pro"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"20c–d","note":"Hermocrates says Critias told them and asks him to repeat it.","relation":"contradicts"},
+        {"sourceId":"cri","locator":"108a–c","note":"Later turn promised, subject unspecified.","relation":"context"},
+        {"sourceId":"pro","locator":"Taylor p.60","note":"Ancient identification as a Syracusan is reception.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An important speaker can have a role in a lost sequel."
+      ],
+      "alternatives": [
+        "Plato uses a historical figure as interlocutor."
+      ],
+      "whatWouldChange": "A different extant speaking order or early textual variant.",
+      "unsearched": [
+        "Lost accounts and oral circulation"
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check both speaking turns."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Selected Greek accounts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "threat",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Pindar juxtaposes western victories with Greek victories over Persia; Lysias juxtaposes the fleets of the King and Sicilian tyrant.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","population":"Selected Greek accounts","source":["pin","lys"]},
+      "evidence": [
+        {"sourceId":"pin","locator":"1.71–80","note":"Cumae, Salamis, Cithaeron and Himera.","relation":"supports"},
+        {"sourceId":"lys","locator":"33.5–8","note":"Threat rhetoric, not a joined invasion.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both texts use political framing."
+      ],
+      "alternatives": [
+        "Contemporary rhetoric can organize unrelated theatres."
+      ],
+      "whatWouldChange": "Reassigned places or attributions in the Greek.",
+      "unsearched": [
+        "Lost accounts and oral circulation"
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check role of Sparta."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "projection",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "Thucydides 6.90 reports a completed assault on Greece led by a western island state.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"415–413 BCE","population":"Selected Greek accounts","source":["th","xen"]},
+      "evidence": [
+        {"sourceId":"th","locator":"6.6, 6.33, 6.90.2–4 and 7.87","note":"Athenians project conquest conditionally and lose the expedition.","relation":"contradicts"},
+        {"sourceId":"xen","locator":"7.1.20–22","note":"Different later force aids Sparta and returns to Syracuse.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both mention western forces and Iberians."
+      ],
+      "alternatives": [
+        "Real recruitment and rhetorical projection are separate."
+      ],
+      "whatWouldChange": "Evidence for the same expedition with reversed agency.",
+      "unsearched": [
+        "Other military accounts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check condition and principal."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Selected Greek accounts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "lexical-pair",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The specified purpose-before-passive-prefix pattern occurs only in Thucydides 6.78.2 and Critias 121c within the 255 files.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","population":"Electronic file hits","source":["texts"]},
+      "evidence": [
+        {"sourceId":"texts","locator":"four panels; initialNarrowWithPurpose","note":"One in each of two panels; 1 and 3 token distances.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Laws 854d has correction without the cue; the wider scan adds homographs."
+      ],
+      "alternatives": [
+        "Morphology and sentence structure can conceal an equivalent thought."
+      ],
+      "whatWouldChange": "New match using these rules within the pinned files.",
+      "unsearched": [
+        "Non-extant texts, other languages and wordings."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Retain failures to retrieve known semantic controls."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "punishment",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The punishment Zeus intends in Critias 121c is explicitly a lethal submergence.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","population":"Platonic works","source":["cri","tim","laws","rep","th"]},
+      "evidence": [
+        {"sourceId":"cri","locator":"121b–c","note":"The surviving speech breaks at its introduction.","relation":"context"},
+        {"sourceId":"tim","locator":"25c–d","note":"Later disaster narrated separately.","relation":"context"},
+        {"sourceId":"laws","locator":"854d–855a","note":"Improvement and incurability distinguished.","relation":"context"},
+        {"sourceId":"rep","locator":"471a","note":"Correction and destruction distinguished in a limited context.","relation":"context"},
+        {"sourceId":"th","locator":"6.78.2","note":"A wish that a rival suffer but survive.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The account of destruction invites moral interpretation."
+      ],
+      "alternatives": [
+        "Defeat as correction, separate catastrophe or unspecified judgment."
+      ],
+      "whatWouldChange": "An early continuation or explicit causal statement.",
+      "unsearched": [
+        "Lost continuation, if any."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test alternative punishments without assuming the missing speech."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Platonic works",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "athens-words",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The six selected word families form spans of at most 60 tokens in Menexenus 243b–c and Timaeus 25b; the wider third hit overlaps the first.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","population":"Minimal windows in the same 255 files","source":["ath"]},
+      "evidence": [
+        {"sourceId":"ath","locator":"full and counts","note":"Widths 21 and 43, plus an 87-token bridge into an earlier context.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Two close Polybian virtue pairs use Rome instead of strength."
+      ],
+      "alternatives": [
+        "Shared civic rhetoric; manual choice of forms."
+      ],
+      "whatWouldChange": "A corrected replay changing the windows or subjects.",
+      "unsearched": [
+        "Unrepresented speeches and variants."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Drop individual families and vary span."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "athens-roles",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Menexenus passes from Sicily to a coalition against Athens and a victory with men lost at sea. Timaeus also praises Athens but places its fighting force under the earth.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","population":"Platonic works","source":["men","tim"]},
+      "evidence": [
+        {"sourceId":"men","locator":"242e–243d","note":"Relief of Mytilene in a different campaign from Sicily.","relation":"supports"},
+        {"sourceId":"tim","locator":"25b–d","note":"The island, not the Athenian force, disappears into the sea.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both scenes combine praise of resistance and collective loss."
+      ],
+      "alternatives": [
+        "Related literary staging without event identity."
+      ],
+      "whatWouldChange": "Different actors or sequence on a better reading.",
+      "unsearched": [
+        "Lost accounts and oral circulation"
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check what disappears and when."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "arg-victory",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Xenophon tells of lost crews, a recovery obstructed by a storm and the subsequent vote; Socrates objects to the proceedings.",
+      "scope": {"spatial":"Kane and Arginusae","temporal":"406 BCE and subsequent accounts","population":"Battle and proceedings","source":["xen","diod","ap","th"]},
+      "evidence": [
+        {"sourceId":"xen","locator":"1.6.27–38; 1.7.2,15,34","note":"Callicratidas disappears, and the Athenians return to the islands.","relation":"supports"},
+        {"sourceId":"diod","locator":"13.97.1–2 and 100.2–3","note":"60 + 80 + 10 = 150; storm and unrecovered dead. Same total scale, different components.","relation":"context"},
+        {"sourceId":"ap","locator":"32b","note":"Socrates objects to collective trial, not an independent trial transcript.","relation":"context"},
+        {"sourceId":"th","locator":"2.34.3","note":"An empty bier is a commemorative convention, not this event.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Numbers and functions of vessels differ between texts."
+      ],
+      "alternatives": [
+        "Idealizing funeral rhetoric compresses the military record."
+      ],
+      "whatWouldChange": "Independent contemporary muster, rescue or trial record.",
+      "unsearched": [
+        "Contemporaneous naval returns."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not harmonize 60 and 110."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "note",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "The treasury inscription IG I³ 375 itself attributes the execution of the generals to the battle of Arginusae.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"410/9 and 406 BCE","population":"Stone versus commentary","source":["st","stn","per"]},
+      "evidence": [
+        {"sourceId":"st","locator":"l.8 and parallel payments","note":"Earlier treasury account concerning payments to officials.","relation":"contradicts"},
+        {"sourceId":"stn","locator":"note 6","note":"Editor supplies later career and sources.","relation":"context"},
+        {"sourceId":"per","locator":"37","note":"Biographical attribution elsewhere.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The official name is genuine."
+      ],
+      "alternatives": [
+        "Later identification is plausible but distinct from the text."
+      ],
+      "whatWouldChange": "A new join containing a dated later addendum.",
+      "unsearched": [
+        "Direct inspection of original stele."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read inscription without annotations."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Stone versus commentary",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "name",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The index for Pliny IV and the Crete notice specify a Philistides of Mallos. The facing-page Gades translation changes the name.",
+      "scope": {"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","population":"Attribution across editions","source":["index","gades","loeb","roll"]},
+      "evidence": [
+        {"sourceId":"index","locator":"Book IV sources","note":"Mallote.","relation":"supports"},
+        {"sourceId":"gades","locator":"4.58 versus 4.120","note":"Ethnic explicit for Crete only.","relation":"supports"},
+        {"sourceId":"loeb","locator":"212–213 and index","note":"Latin Philistide, English Philistus, index Philistides.","relation":"supports"},
+        {"sourceId":"roll","locator":"439","note":"Mallos FGrHist 11 F3 at p.244.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A different Philistides is conceivable."
+      ],
+      "alternatives": [
+        "The Syracusan is proposed from name variation."
+      ],
+      "whatWouldChange": "A manuscript with an ethnic at 4.120.",
+      "unsearched": [
+        "Full manuscript collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep translation and Latin one lineage."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "islands",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "Pliny describes the small island of old Gades as already submerged.",
+      "scope": {"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","population":"Named islands in Pliny","source":["gades","lost"]},
+      "evidence": [
+        {"sourceId":"gades","locator":"4.120","note":"Present island versus former site of town.","relation":"contradicts"},
+        {"sourceId":"lost","locator":"2.205–206","note":"Atlantic authority is Plato; partial Sicilian loss is separate.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The earlier town location can have changed."
+      ],
+      "alternatives": [
+        "Migration or urban reconfiguration without island loss."
+      ],
+      "whatWouldChange": "Different textual referent in 4.120.",
+      "unsearched": [
+        "Exact coastal geography."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare present and past verbs."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Named islands in Pliny",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "west-search",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The six flagged Müller text fields did not supply a western island sinking narrative.",
+      "scope": {"spatial":"Western Mediterranean and Gades","temporal":"Classical and later testimony","population":"DFHG primary text fields selected by the disclosed pattern","source":["phil"]},
+      "evidence": [
+        {"sourceId":"phil","locator":"FHG I nos.3,23,30,34 and 50 twice","note":"Migration, naming, campaign preparation and foundation.","relation":"fails-to-find"}
+      ],
+      "counterEvidence": [
+        "The corpus preserves genuine Iberian and Carthaginian references."
+      ],
+      "alternatives": [
+        "Indirect transmission and fragment selection obscure material."
+      ],
+      "whatWouldChange": "A quotation coupling western geography and actual land loss.",
+      "unsearched": [
+        "Other editions, paraphrases, apparatus and lost books."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check duplicated number 50."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A western island and its actual submergence in one flagged witness.",
+        "expectationBasis": "A retained quotation containing selected forms may preserve its subject and action.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "Lost history",
+          "Lexical selection and inflection",
+          "Excerpted names without narrative"
+        ],
+        "attempts": [
+          {
+            "sourceId": "phil",
+            "date": "2026-12-12",
+            "operation": "Search all 71 fr_t fields by sicily-inputs fragmentPattern and read all six returned fields.",
+            "coverage": "Müller I DFHG numbers 1 to 64; Greek and Latin; not 71 complete works",
+            "result": "no-match",
+            "limitations": "Short fragments, no guarantee this story would survive or match."
+          }
+        ],
+        "contrast": {
+          "target": "Philistus had such a story",
+          "rival": "He supplied only different western traditions",
+          "ifTarget": "A matching fragment only if relevant text was preserved and selected",
+          "ifRival": "Western names but other events",
+          "opportunity": "Six nominated text fields from 71 displayed",
+          "basis": "Only a tiny, unrepresentative share of a lost work.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "wall",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Archaic revetment and the buried trough establish a navigable pre-350 canal across Ortygia.",
+      "scope": {"spatial":"Syracuse and Tyndaris","temporal":"Classical and later testimony","population":"Reported structures and seismic profile","source":["vo","mir","th"]},
+      "evidence": [
+        {"sourceId":"vo","locator":"30–33","note":"Local segment; orientation disputed.","relation":"context"},
+        {"sourceId":"mir","locator":"46–49","note":"One reconstruction plus a distinct buried trough.","relation":"context"},
+        {"sourceId":"th","locator":"6.3.2","note":"No longer entirely surrounded, not dated engineering plans.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The city possessed useful harbours."
+      ],
+      "alternatives": [
+        "Revetment, partial causeway or natural channel."
+      ],
+      "whatWouldChange": "Original cut, lining, bed and sealed construction horizon.",
+      "unsearched": [
+        "Full Basile–Mirabella sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate ancient, Hellenistic and later works."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Reported structures and seismic profile",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "tyndaris",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The loss in Pliny 2.206 occurred before Plato composed the dialogues.",
+      "scope": {"spatial":"Syracuse and Tyndaris","temporal":"Classical and later testimony","population":"Earliest settlement and late report","source":["lost","mez","bar"]},
+      "evidence": [
+        {"sourceId":"lost","locator":"2.206","note":"Partial loss with no date.","relation":"context"},
+        {"sourceId":"mez","locator":"94–96","note":"Question about earliest phase.","relation":"context"},
+        {"sourceId":"bar","locator":"6–7","note":"Alternate mechanisms raised, not settled locally.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An early phase might have been affected."
+      ],
+      "alternatives": [
+        "Earlier buildings could have been lost much later."
+      ],
+      "whatWouldChange": "Securely bracketed local failure surface.",
+      "unsearched": [
+        "Lamboglia section and a common event marker."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["A terminus for a structure does not date its loss."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Earliest settlement and late report",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "kane",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The five Bad 1 dates come from material 10–88 cm below the proposed transition, not the boundary itself.",
+      "scope": {"spatial":"Kane and Arginusae","temporal":"2015 borehole and older material","population":"Kane table and section","source":["kane","str","th"]},
+      "evidence": [
+        {"sourceId":"kane","locator":"Table 1, Figs. 59–61 and p.189","note":"1.65–2.43 m below surface versus 1.55 m boundary.","relation":"supports"},
+        {"sourceId":"str","locator":"13.2.2","note":"Three islands, not a local date.","relation":"context"},
+        {"sourceId":"th","locator":"8.101.2","note":"Mainland phrase, no count here.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The setting was episodically flooded."
+      ],
+      "alternatives": [
+        "Proposed added material and progressive land connection, not an abrupt loss."
+      ],
+      "whatWouldChange": "In-situ bracketing samples and complementary cross-sections.",
+      "unsearched": [
+        "Full cross-section and later reevaluation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check depths, inversions and provenance."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "origin",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The sources identify Syracuse, Gades or the Arginusae as the lost polity behind Atlantis.",
+      "scope": {"spatial":"Sicily, Athens and Aegean","temporal":"Fifth and fourth centuries BCE and later reception","population":"Historically identified event and carrier","source":["men","xen","gades","kane","tim"]},
+      "evidence": [
+        {"sourceId":"men","locator":"243","note":"Local literary parallel.","relation":"context"},
+        {"sourceId":"xen","locator":"1.6","note":"Individuals and ships lost.","relation":"context"},
+        {"sourceId":"gades","locator":"4.120","note":"Named western island still present.","relation":"context"},
+        {"sourceId":"kane","locator":"Bad 1","note":"An Aegean comparison, not a western site.","relation":"context"},
+        {"sourceId":"tim","locator":"25b–d","note":"Target only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The parallels place elements of the story in real historical contexts."
+      ],
+      "alternatives": [
+        "Common civic rhetoric, multiple sources or invention."
+      ],
+      "whatWouldChange": "An independently dated western event tied to a specific pre-dialogue transmission.",
+      "unsearched": [
+        "Unknown carriers and lost texts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["One polity must pass every gate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Historically identified event and carrier",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "single-polity",
+          "state": "not-supported"
+        },
+        {
+          "id": "same-loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "dated-transmission",
+          "state": "unknown"
+        },
+        {
+          "id": "alternatives-separated",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "What the lost histories contained",
+    "Order and independence of composition",
+    "Cause and date of local losses"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "identity",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "origin"
+        ]
+      },
+      {
+        "id": "dated-loss",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "tyndaris"
+        ]
+      }
+    ]
+  }
+}

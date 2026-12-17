@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Window C   /   Loukkos · Lixus",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "Sentinel-C",
+    "provider": "Copernicus via Earth Search",
+    "product": "Sentinel-2 C1",
+    "sensor": "MSI",
+    "acquiredAt": "2025-05-25",
+    "resolution": "10 m",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+    "publicLocator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "Grid north",
+    "locationLabel": "Loukkos · Lixus · EPSG:32629",
+    "processing": [
+      "L2A RGB fixed stretch; grey = excluded."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "rectangle",
+      "points": [
+        [
+          163,
+          145
+        ],
+        [
+          212,
+          208
+        ]
+      ],
+      "label": "Pale grid in upper bend",
+      "observation": "Reader window, not a site boundary.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#ffdb62"
+    }
+  ]
+}

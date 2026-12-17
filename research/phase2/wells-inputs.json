@@ -1,0 +1,523 @@
+{
+  "caseId": "wells",
+  "files": {
+    "log.pdf": {"bytes":126698,"sha256":"3a0f5001e970013461619c47c511900c5875fd0b862954128c6517a7fc09be79","url":"https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1","extractOf":"gades/arteaga-2001-rampas.pdf","pdfPages":"11,13,14","dpi":165},
+    "san-rafael-2012.pdf": {"bytes":9828527,"sha256":"5d432d790b92a8dc9f686a6f254c0d8a7e2d6ed29319d681f7d6792d7117e72a","url":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/6750/1/AAA_2012_042_pajuelosaez_sanrafael49_cadiz.pdf"},
+    "puerto-chico-2012.pdf": {"bytes":1104952,"sha256":"9d57270ce5d4333b65bf2943383987c304ea2fdb10b78f8183f643289f9be867","url":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/6752/1/AAA_2012_044_pandomolina_prtochico_cadiz.pdf"},
+    "estudio-aguas.pdf": {"bytes":15151179,"sha256":"69165cd58e994536279970353228773c9e6ecbacce43377996b50b29cae9d3c7","url":"https://www.aguasdecadiz.es/wp-content/uploads/2020/06/Estudio-aguas-subsuelo.pdf"},
+    "trial.pdf": {"bytes":285402,"sha256":"ba3f1a8c4eb74d4ae0ea9230696c535e1351371bbac401a210bf4f1238eba725","url":"https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/7731","extractOf":"gades/arteaga-2001-aaa.pdf","pdfPages":"4,5","dpi":145},
+    "challenge.pdf": {"bytes":243433,"sha256":"cfd351ffbe75497e4ef38f00788cf639daca6ced596d7fc2a517b24805b52b81","url":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/6750/1/AAA_2012_042_pajuelosaez_sanrafael49_cadiz.pdf","extractOf":"san-rafael-2012.pdf","pdfPages":"7,8","dpi":145},
+    "ateneo.pdf": {
+      "bytes": 25441760,
+      "sha256": "138ae96f230c6bd3c2f4981f040bb0ef334085e3e7f6b03457aad10dcb4f589c",
+      "url": "https://ateneocadiz.es/wp-content/uploads/2025/06/Revista-Ateneo-de-Cadiz-08.pdf"
+    },
+    "atlas.pdf": {
+      "bytes": 20941819,
+      "sha256": "cb1873ad90a0bd602762eba4c9b76a887c9bedb47fdf153b342c91a4879da4ef",
+      "url": "https://www.programapleamar.es/sites/default/files/recursos/documentos/inventario_de_patrimonio_def_recuperado.pdf"
+    },
+    "city.pdf": {
+      "bytes": 14668563,
+      "sha256": "321222ddc4c4a7d32b1a4985c6488846edf661f168591068d16881d5dfc6b8f6",
+      "url": "https://www.aguasdecadiz.es/wp-content/uploads/2021/10/Libro_FPAP_web.pdf"
+    },
+    "flow.pdf": {
+      "bytes": 10410338,
+      "sha256": "df4c6e6795f8532fdeee87e8db7c92f824f09d376041e89e117978e801eb6713",
+      "url": "https://upcommons.upc.edu/server/api/core/bitstreams/127b5633-e570-469a-82c9-c48bca2c2a11/content"
+    },
+    "fortress.pdf": {
+      "bytes": 1193765,
+      "sha256": "c1c5bdbdefc66bff9597da6037fbf017d7085b08e33bdef98122a3a50c2346b5",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/24944/1/AAA_2009_680_sanchezaragon_castillosanctipetri_cadiz.pdf"
+    },
+    "geoday.pdf": {
+      "bytes": 1546690,
+      "sha256": "fea507191172f2a3d5d0ec406c47f6723bd98c72b612507b35c99bd2db5c6694",
+      "url": "https://sge.usal.es/archivos_pdf/geolodia21/guias_geolodia21/gdia21guia_cadiz.pdf"
+    },
+    "grave.pdf": {
+      "bytes": 4277614,
+      "sha256": "6dff6c51c7a3cbb5ab15e0e3d89d12db321d5e8e78598d563209e89e2baca640",
+      "url": "https://revistas.ucm.es/index.php/CMPL/article/download/62397/4564456548642/4564456558900"
+    },
+    "greek.xml": {
+      "bytes": 3783851,
+      "sha256": "5c44c39ccfb0c2fbd096354987b39195edbd1cb63c03339c61f70fc7e8e2032d",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml"
+    },
+    "guard2.pdf": {
+      "bytes": 5083620,
+      "sha256": "94d6d4d86b0b72f2f6f8fd4bcd69af658821e07d4e30c2b8a6b89d5977c33abb",
+      "url": "https://rodin.uca.es/bitstream/10498/38989/1/Memoria%20Pozos_compressed.pdf"
+    },
+    "guardearly.pdf": {
+      "bytes": 20632524,
+      "sha256": "1a7cea28e3183855e12eec665e6104ef25f3d10dbfb9cfd47ad36ef0a0f62130",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/25721/1/AAA_2012_343_blancojimenez_sanseveriano10_cadiz.pdf"
+    },
+    "guardexc.pdf": {
+      "bytes": 2346546,
+      "sha256": "e56da2d3b39c38c9ca40b7a24880d01c6738e00e23fdab407f147ec1c7353e47",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/19844/1/AAA_2014_024_blancojimenez_sanseveriano10_cadiz.pdf"
+    },
+    "guardia.pdf": {
+      "bytes": 1078938,
+      "sha256": "fe1587d60f260d24cc3d92d90f2a72e4a60bd9c24fef2ac10c9503fc851cc5cd",
+      "url": "https://rodin.uca.es/bitstream/10498/38990/1/AAA%20pozos%20Guardia%20Civil_compressed.pdf"
+    },
+    "guardold.pdf": {
+      "bytes": 3306580,
+      "sha256": "6336ffd216aaeee7d4559ac3ec663d35cb04f2c98b22cb37019bc739f71968b5",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/38985/Memoria%20Guardia%20Civil_compressed.pdf?sequence=1"
+    },
+    "guide.pdf": {
+      "bytes": 1664588,
+      "sha256": "364b5ad8f66d40d28c97fe1f53953a67b818f9ad6705d1b467c17a46b3f0407c",
+      "url": "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/a300892e-66dd-bc27-ad6b-b2d02956ad89"
+    },
+    "horozco.pdf": {
+      "bytes": 12340695,
+      "sha256": "193e72bc605c25ce8015ef02797cd88caf0e9dcf5e02240bf48e69715e77a050",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/27810/84-7786-574-4-completo.pdf?isAllowed=y&sequence=1"
+    },
+    "indic.pdf": {
+      "bytes": 24281878,
+      "sha256": "3c140f195c3f168d8feb9fe7ee766ad353938b5846f337567ebd5ac2fe678566",
+      "url": "https://repositorio.iaph.es/bitstream/11532/345997/1/Torregorda%20a%20S.Petri%20Indicad.geoarq.%20Saez%20et%20al_2022.pdf"
+    },
+    "locus2.pdf": {
+      "bytes": 2935959,
+      "sha256": "a935dac734533d5376f74714a21b099678cd4078e258c1ecee7653c4e3afe926",
+      "url": "https://repositorio.iaph.es/bitstream/11532/368118/1/EST_PALEO_TAFO_ORGANICO_BAHIA_CADIZ_PROY_DELTA_2013.pdf"
+    },
+    "mainake.pdf": {
+      "bytes": 1423609,
+      "sha256": "4a0df7df1f5a75231845160c81764ea1ac2603d82b707e65abdb12837fe8ee8a",
+      "url": "https://www.uma.es/media/files/Desastres_naturales_en_los_paisajes_costeros_de_la_antigua_Iberia_-_diptico.pdf"
+    },
+    "man.pdf": {
+      "bytes": 16095195,
+      "sha256": "3ff7f42ddd3dc1617f8af22ff047c363c7aa2db1ab180b52ed38fa74878adcc9",
+      "url": "https://www.man.es/man/dam/jcr%3Aa6ee7107-f821-4a29-875d-ee6f6135350d/2021-aae-ciclo-iii.pdf"
+    },
+    "mon.pdf": {
+      "bytes": 20465113,
+      "sha256": "86e95ce2f325e90493093480137fea54da22dc1fc19eef111e4814fc663697a7",
+      "url": "https://idus.us.es/server/api/core/bitstreams/a872f07a-4732-4a02-ab48-1c18a7877154/content"
+    },
+    "quay.pdf": {
+      "bytes": 7901421,
+      "sha256": "96c111ee51a85a1cd854a8685a4c4fe84d9bd685930fe02e2c47fbb6682d8b64",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/40583/4052c56e-8fdc-80f5-30c3-f091a44b430e.pdf?isAllowed=y&sequence=1"
+    },
+    "rampa.pdf": {
+      "bytes": 2697166,
+      "sha256": "713cf2569bc520a1f624b084d4ef6e982448467d480a74af62884cd4edea2b57",
+      "url": "https://rodin.uca.es/bitstream/10498/24958/1/Rampa%20281-308.pdf"
+    },
+    "regim.pdf": {
+      "bytes": 2782070,
+      "sha256": "a9aa9c64c3e506f822a4f43999acd57c0b4f26735ce8f174071a5703dc9270b3",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/14961/1/AAA_1986_036_perdigonesmoreno_regimientodeinfateria_cadiz.pdf"
+    },
+    "relief.pdf": {
+      "bytes": 10287391,
+      "sha256": "ea5e2686208e883b63610ec75756c7239ec15e8e20f03e04a0c212b143ca37c2",
+      "url": "https://www.aguasdecadiz.es/wp-content/uploads/2023/11/2023-11-PGRS-Cadiz_web.pdf"
+    },
+    "supply.pdf": {
+      "bytes": 6701061,
+      "sha256": "2ba0c12b42d4a07229bb811bc14bbed49f59c53cfd9582c83377d5dc54d0258f",
+      "url": "https://revistas.usal.es/uno/index.php/0514-7336/es/article/download/zephyrus201881141163/18931/63479"
+    },
+    "cadiz.pdf": {
+      "bytes": 745177,
+      "sha256": "31ec3f30b2b95c62db65307ce2443883ebb36872a48ade5eddc4bacd8a241b9d",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/Cadiz3.pdf"
+    },
+    "cadiz0.pdf": {
+      "bytes": 138452,
+      "sha256": "5d25857c73072c1bc538cdeb1d3da203665fd11476bbba6737737556ec58f8c8",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/Mareografos/Cadiz0.pdf"
+    },
+    "cadiz1.pdf": {
+      "bytes": 718359,
+      "sha256": "4ee7b167ca6e3e9b46a7af3287728d09f8d594a44d938431ba1a1551eb90a972",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/Cadiz1.pdf"
+    },
+    "cadiz2.pdf": {
+      "bytes": 733914,
+      "sha256": "389ceab087614dd6b9ab862e0f7d9f1db1db76542e53a5c91d5f9caba4ff6142",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/Cadiz2.pdf"
+    },
+    "petri.pdf": {
+      "bytes": 718278,
+      "sha256": "69287cbbb10588e689139c55368cf59d60d29c9da90691080a105109ae8fe0ca",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/SanctiPetri1.pdf"
+    },
+    "petri0.pdf": {
+      "bytes": 134218,
+      "sha256": "4e343dab568e03fad19377a971c4ec70834d68fe0cd9e7e7aa85e264dd873785",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/Mareografos/SanctiPetri0.pdf"
+    },
+    "petri2.pdf": {
+      "bytes": 733872,
+      "sha256": "9b1bb281ca60f194e453a1d49b88a4cc46f89f0bccebcad99f662b6ec8694f8b",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/SanctiPetri2.pdf"
+    },
+    "petri3.pdf": {
+      "bytes": 745201,
+      "sha256": "229a02db9ebfb4843a7af19f347be5a07c92d34bf054f4e84a4dd41c1b5caf81",
+      "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/SanctiPetri3.pdf"
+    },
+    "channel.pdf": {
+      "bytes": 205030,
+      "sha256": "7200becb35effa11f97c4c92217a0baad2b8fd15138533959c4acc0d7b3f489e",
+      "url": "https://www.scielo.org.mx/pdf/ciemar/v31n4/v31n4a2.pdf"
+    },
+    "dogs.pdf": {
+      "bytes": 973470,
+      "sha256": "4e4e91a37f64fc131f28ee603fdc00c742fd9c8d716fd88cfd20e2952a68d88e",
+      "url": "https://rodin.uca.es/bitstream/10498/40362/1/791_Portero.pdf"
+    },
+    "ign.pdf": {
+      "bytes": 101077,
+      "sha256": "83e865c928715d96ae0b193e969b6a7a954e498fb9843ba9436f498515ded868",
+      "url": "https://astronomia.ign.es/en/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2026.pdf"
+    },
+    "lubet.pdf": {
+      "bytes": 202832,
+      "sha256": "9392ae8b1b3f5d67759f721579ffe584e03f79d7105d4b6fef076f9adfbfe3f6",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/3386/1/AAA_2006_034_sanchez_callelubet_cadiz_borrador.pdf"
+    },
+    "mem.pdf": {
+      "bytes": 94841,
+      "sha256": "4b223ae94716c59827dfbec465934b20891f518c9b7670d02b2e188f5b3597cc",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/9215831.pdf"
+    },
+    "source.pdf": {
+      "bytes": 327110,
+      "sha256": "6c4f13d750d4ac44881cec0c841fe8cddcdb7d029d61ccf4f7ea251143a6fadc",
+      "url": "https://revistas.ucm.es/index.php/CFCG/es/article/download/41552/39629/57352"
+    },
+    "wave.pdf": {
+      "bytes": 677475,
+      "sha256": "9e721b2dbe7841175e0672d789def9786b881ad7131fc524d71bfce07b4f890d",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/19701/Controlling_factors_of_sedimentary_dynam.pdf?sequence=1"
+    },
+    "boja.html": {
+      "bytes": 278373,
+      "sha256": "51fe5f5e21a55ef6962aac2949e86b0623cc11281b9bb62b085427e9038924aa",
+      "url": "https://www.juntadeandalucia.es/boja/2012/52/24"
+    },
+    "cat.html": {
+      "bytes": 41798,
+      "sha256": "2b6f3f26d84c91d234cb28c624d50e77e5b9cd336293dacf9e89aa3005898ac7",
+      "url": "https://institucional.cadiz.es/area/contenido/castillo-de-santa-catalina"
+    },
+    "fort.json": {
+      "bytes": 24818,
+      "sha256": "d0f8cbb25215160aa4aa1b26ea2f47cafb405710e496b6197d51387a6fe7ffe3",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5050413.json"
+    },
+    "igme.html": {
+      "bytes": 49357,
+      "sha256": "3d848da28887bd295d944c40bb8e5f586be0f9dc5d8f0e00e79c33d58463126f",
+      "url": "https://info.igme.es/ielig/LIGInfo.aspx?Codigo=GR028"
+    },
+    "junquera.html": {
+      "bytes": 206218,
+      "sha256": "1a1d6c48ec41aa69e680f5c16ad10ca8caa8ce67a7ce383402e79c0d94c49097",
+      "url": "https://www.diariodecadiz.es/ocio/investigador-Pozo-Jara-inicio-Junquera_0_720528461.amp.html"
+    },
+    "loc.html": {
+      "bytes": 119807,
+      "sha256": "b22206b89623a60c478bd3cee8e5cac655ad0862246583ad3a94e1ce312f331c",
+      "url": "https://www.cuevadelpajaroazul.com/horario-y-ubicacion/"
+    },
+    "locator.html": {
+      "bytes": 70230,
+      "sha256": "4e8d9ff048fd97e277312594579a827f095da920b08be2385e5adb9850c0fbe0",
+      "url": "https://mapcarta.com/es/N9863760682"
+    },
+    "plaza.html": {
+      "bytes": 77151,
+      "sha256": "237ec2e67ddfe557a2799a0495ce4abf094b4f230919751ae2caa451d2f382ab",
+      "url": "https://mapcarta.com/es/33035074"
+    },
+    "pliny.html": {
+      "bytes": 178472,
+      "sha256": "42f8050a36f843e65902a183248a1ac427bc0294a1e0d99c6312245aaed952bb",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/2*.html"
+    },
+    "poly.html": {
+      "bytes": 76185,
+      "sha256": "8378f38c6be20d686e40b887fc41f384e650b0fdf516e45b0dc436a160489916",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/34*.html"
+    },
+    "quay.html": {
+      "bytes": 64496,
+      "sha256": "33d3e9c96135289dedc6f445c3c348358a35d734f6eb364be860d38991720801",
+      "url": "https://produccioncientifica.uca.es/documentos/691f68f63da2765d9c7ccf6c"
+    },
+    "reg.html": {
+      "bytes": 20128,
+      "sha256": "72ffcd43a76af7cb3430a66259da8c2e25a057010744ba3495a30be8a9cea62f",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/14961"
+    },
+    "report.html": {
+      "bytes": 21401,
+      "sha256": "e25f8e1271b9b3fbe59d04e5a0a55ae791ef0edb7fbc269545bdc5534d68d7cc",
+      "url": "https://www.sanfernando.es/ayto/noticias/DetalleNoticia.asp?NoticiaID=48913"
+    },
+    "strabo.html": {
+      "bytes": 77213,
+      "sha256": "105d30c1ee6ebe5a9b828cc8e659717a492e06baa513a941a32263b9c7ea694c",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3E*.html"
+    },
+    "tavira.html": {
+      "bytes": 189492,
+      "sha256": "ff3ce521530687482fe9f639b49d54f32f603809bd10118dca151472728db1f5",
+      "url": "https://estoespasionporcadiz.blogspot.com/2019/05/"
+    },
+    "urrutia.html": {
+      "bytes": 76486,
+      "sha256": "47b6130c7b84ad4e0e1ce06fc912f7ec9c7dc2466f88b9df425addc61cd3ef7f",
+      "url": "https://mapcarta.com/es/W270482085"
+    },
+    "ward.png": {
+      "bytes": 683825,
+      "sha256": "6b27457da390cd01561a2a57f737b116ffdb3c55395e41fd15a48a73894a94ba",
+      "url": "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:25830&BBOX=206150,4046200,207150,4047200&WIDTH=1500&HEIGHT=1500&FORMAT=image/png"
+    },
+    "district.png": {
+      "bytes": 702894,
+      "sha256": "42c75b175688dd8d8eff352c3b5046007bcd818587d893a269a8848e9394d8ec",
+      "url": "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:25830&BBOX=205000,4045000,206600,4046600&WIDTH=1600&HEIGHT=1600&FORMAT=image/png"
+    },
+    "water.pdf": {
+      "bytes": 560961,
+      "sha256": "3ae1d4a2d84be3691d870b1a3c72f39e63b2c1f2ce9dd17b67e983cced8cebba",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/27810/84-7786-574-4-completo.pdf?isAllowed=y&sequence=1",
+      "extractOf": "horozco.pdf",
+      "pdfPages": "29,42,120,121,218,233",
+      "dpi": 134
+    },
+    "bone.pdf": {
+      "bytes": 343874,
+      "sha256": "5871d7c2c7ad6de8b7e81f11ed6c37ad666300fbdb5af1d84637641a98c894db",
+      "url": "https://rodin.uca.es/bitstream/10498/38989/1/Memoria%20Pozos_compressed.pdf",
+      "extractOf": "guard2.pdf",
+      "pdfPages": "27,29,30,74,75,76,77,79",
+      "dpi": 168
+    },
+    "units.pdf": {
+      "bytes": 337403,
+      "sha256": "8f6a40580457519f041ae66adbf20171b80f675db5d0ef9869e7345fc6efd391",
+      "url": "https://rodin.uca.es/bitstream/10498/38990/1/AAA%20pozos%20Guardia%20Civil_compressed.pdf",
+      "extractOf": "guardia.pdf",
+      "pdfPages": "5,8,9,16,24,25",
+      "dpi": 143
+    },
+    "collection.pdf": {
+      "bytes": 166186,
+      "sha256": "5fb29f01e9c46d4e221b388e5808f4a6bd7728b058474045b4bb198140d9d32b",
+      "url": "https://www.man.es/man/dam/jcr%3Aa6ee7107-f821-4a29-875d-ee6f6135350d/2021-aae-ciclo-iii.pdf",
+      "extractOf": "man.pdf",
+      "pdfPages": "344,346,347,348",
+      "dpi": 134
+    },
+    "pavement.pdf": {
+      "bytes": 154558,
+      "sha256": "7d82a25c7dde538917bc6928cedf22324ea15913fed3707057f30365bd0cb5c1",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/14961/1/AAA_1986_036_perdigonesmoreno_regimientodeinfateria_cadiz.pdf",
+      "extractOf": "regim.pdf",
+      "pdfPages": "4,5",
+      "dpi": 145
+    },
+    "east.pdf": {
+      "bytes": 856927,
+      "sha256": "1a5a46d9ab7f66e3bf0017a1fa272b26c11712550269f4b2783b29700a0a0461",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/40583/4052c56e-8fdc-80f5-30c3-f091a44b430e.pdf?isAllowed=y&sequence=1",
+      "extractOf": "quay.pdf",
+      "pdfPages": "26,27",
+      "dpi": 144
+    },
+    "ground.pdf": {
+      "bytes": 104153,
+      "sha256": "f6375b6ed96df11ba2afb209622e3ce754d585779647e36a424002a70008c350",
+      "url": "https://sge.usal.es/archivos_pdf/geolodia21/guias_geolodia21/gdia21guia_cadiz.pdf",
+      "extractOf": "geoday.pdf",
+      "pdfPages": "4",
+      "dpi": 140
+    },
+    "memoir.pdf": {
+      "bytes": 358749,
+      "sha256": "66f5804b4c9971917fdb52f24a308baceff5e4642fec05b5686aa5797c798060",
+      "url": "https://rodin.uca.es/bitstream/10498/24958/1/Rampa%20281-308.pdf",
+      "extractOf": "rampa.pdf",
+      "pdfPages": "16,17,18",
+      "dpi": 139
+    },
+    "harbour.pdf": {
+      "bytes": 331212,
+      "sha256": "9d36edff43e4721a21aa7c12c00b3883e4eb63cae1e29f80b8ddd2fd885739f2",
+      "url": "https://repositorio.iaph.es/bitstream/11532/380592/3/Templo%20Melaqr.%20Lucentum_44_%20SaezRam.2025.pdf",
+      "extractOf": "gades/saez-2025.pdf",
+      "pdfPages": "6,7,18",
+      "dpi": 112
+    },
+    "equation.pdf": {
+      "bytes": 132918,
+      "sha256": "dca76255903e60ab629f6502d88670250b6e20eafcbf74c1e74a27a86504c36e",
+      "url": "https://upcommons.upc.edu/server/api/core/bitstreams/127b5633-e570-469a-82c9-c48bca2c2a11/content",
+      "extractOf": "flow.pdf",
+      "pdfPages": "68",
+      "dpi": 142
+    },
+    "workshop.pdf": {
+      "bytes": 66246,
+      "sha256": "4dbbc3d0e82fb73b43d9547a3735ba9afb91d8eb7c5b25143e3e97a768efcf67",
+      "url": "https://www.uma.es/media/files/Desastres_naturales_en_los_paisajes_costeros_de_la_antigua_Iberia_-_diptico.pdf",
+      "extractOf": "mainake.pdf",
+      "pdfPages": "2",
+      "dpi": 113
+    },
+    "field.pdf": {
+      "bytes": 33858,
+      "sha256": "1a7c5fd98c71c56ed2b114257f1016045f587546cbbcc25ab8cd4cbd285268af",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/19844/1/AAA_2014_024_blancojimenez_sanseveriano10_cadiz.pdf",
+      "extractOf": "guardexc.pdf",
+      "pdfPages": "10,11",
+      "dpi": 136
+    },
+    "address.pdf": {
+      "bytes": 151376,
+      "sha256": "a61a358e571d8a8004c6b6eb7414df883425c4224f7eae0f9483fd2436c2c99f",
+      "url": "https://www.aguasdecadiz.es/wp-content/uploads/2021/10/Libro_FPAP_web.pdf",
+      "extractOf": "city.pdf",
+      "pdfPages": "121",
+      "dpi": 109
+    },
+    "fort.pdf": {
+      "bytes": 64842,
+      "sha256": "5217d804f2f4fec19ea9fb7e204b83702f3b70047b780ac91fc0a6e067ec533b",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/24944/1/AAA_2009_680_sanchezaragon_castillosanctipetri_cadiz.pdf",
+      "extractOf": "fortress.pdf",
+      "pdfPages": "3,4,6",
+      "dpi": 129
+    }
+  },
+  "designSha256": "8fb2fd3ef43f59db0a4739926c371dfaf1ed9bccacb52ce3daf545b52f8df60d",
+  "assays": {
+    "UE39": 2150,
+    "UE36": 2100,
+    "Beta-591064": 2280,
+    "CNA-5022.1.1": 2330,
+    "Beta-591067": 2320,
+    "Beta-540789": 2280
+  },
+  "sigmaBP": 30,
+  "locators": {
+    "UE39": "Pajuelo et al. p. 503 / Fig. 4: charcoal, quay foundation sounding",
+    "UE36": "ibid. charcoal in silting exposed between ramps",
+    "Beta-591064": "Niveau et al., Memoria p. 29; Well 3 canid 1; shorter report Fig. 12",
+    "CNA-5022.1.1": "Memoria pp. 74-75, Well 4; match by code, not individual",
+    "Beta-591067": "Memoria pp. 74,76, Well 4; do not infer order from listing",
+    "Beta-540789": "Memoria pp. 74,77, Well 4; different sample from Beta-591064"
+  },
+  "printed": {
+    "UE39": [
+      [
+        356,
+        286,
+        30
+      ],
+      [
+        235,
+        90,
+        64.4
+      ]
+    ],
+    "UE36": [
+      [
+        197,
+        47,
+        null
+      ]
+    ],
+    "Beta-591064": [
+      [
+        401,
+        351,
+        51.3
+      ],
+      [
+        302,
+        208,
+        44.1
+      ]
+    ],
+    "Beta-540789": [
+      [
+        403,
+        352,
+        60
+      ],
+      [
+        297,
+        228,
+        33.6
+      ],
+      [
+        221,
+        211,
+        1.8
+      ]
+    ],
+    "Beta-591067": [
+      [
+        458,
+        442,
+        1.5
+      ],
+      [
+        418,
+        355,
+        83.6
+      ],
+      [
+        282,
+        231,
+        10.2
+      ]
+    ],
+    "CNA-5022.1.1": [
+      [
+        477,
+        441,
+        4.1698
+      ],
+      [
+        433,
+        362,
+        95.8302
+      ]
+    ]
+  },
+  "notes": [
+    "BCE endpoints, older first. CNA upper table reports relative areas normalized within a 95% set, not full posterior percentages. All are readings, not verified original certificates.",
+    "Figure labels transcribed visually; file hashes protect identity, not reading accuracy. Compare different summaries of each sample separately. No assumed diet, date of well cutting, sudden event, or preservation of navigability.",
+    "Ghostscript page subsets are reading extracts of the indexed originals, not separate sources. Some contain simplified font mappings. URL-only records and methods are scoped in the ledger."
+  ],
+  "web": {
+    "quay": "https://www.researchgate.net/publication/397942003_2024_Instalaciones_portuarias_punico-cartaginesas_de_Gadir_En_B_COSTA_J_RAMON_M_BOFILL_A_MEZQUIDA_H_JIMENEZ_Eds_Actas_del_X_Congreso_Internacional_de_Estudios_Fenicios_y_Punicos_Ibiza_2022_pp_495-506_",
+    "thesis": "https://www.academia.edu/102221183/Sobre_la_funcionalidad_original_de_los_pozos_p%C3%BAnicos_de_Gadir",
+    "curveMix": "https://www.radiocarbon.org.uk/oxcalhelp/hlp_analysis_inform.html",
+    "literary": "https://doi.org/10.1515/phil-2024-0031",
+    "custody": "https://dialnet.unirioja.es/descarga/libro/962860.pdf",
+    "curveOffset": "https://www.aequa.es/CyG/revista/volumen_39/CyG_39_3y4_conversion.pdf"
+  }
+}

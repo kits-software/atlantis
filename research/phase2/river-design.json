@@ -1,0 +1,54 @@
+{
+  "question": "Does the proposed Nuios–Nias and Massa–Masitholos pairing alone match two river–cape–river triples?",
+  "artifact": "river-grid.json",
+  "sha256": "9a3ab0b799c83606b6a42af9db333e340c9c465240b3e0a24d76c81a1dd8972d",
+  "target": "L8/L20",
+  "alternatives": [
+    "L4/L8",
+    "L4/L20",
+    "L8/L20"
+  ],
+  "runs": [
+    {
+      "id": "x0y30",
+      "basis": "Exact east shift and up to 30 arcminutes variation in south shift.",
+      "tested": [
+        "comparison",
+        "tested"
+      ],
+      "compatible": [
+        "comparison",
+        "fits",
+        "x0y30"
+      ]
+    },
+    {
+      "id": "x30y30",
+      "basis": "Allow the same 30 arcminutes of variation in either axis.",
+      "tested": [
+        "comparison",
+        "tested"
+      ],
+      "compatible": [
+        "comparison",
+        "fits",
+        "x30y30"
+      ]
+    },
+    {
+      "id": "x30y50",
+      "basis": "Relax latitude to the largest spread among the three pairs.",
+      "tested": [
+        "comparison",
+        "tested"
+      ],
+      "compatible": [
+        "comparison",
+        "fits",
+        "x30y50"
+      ]
+    }
+  ],
+  "declared": "compatible-not-unique",
+  "limitations": "Exploratory thresholds selected after reading this one grid. A match does not establish copying, common geography or an island location."
+}

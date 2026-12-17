@@ -1,0 +1,357 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "frames",
+      "type": "Feature",
+      "properties": {
+        "name": "All five WMS windows",
+        "featureRole": "image-footprint",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "3 km square in EPSG:25830; 2 m output pixels.",
+        "sourceRecord": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+        "observation": "Map and orthophoto display limits, not an ancient shore.",
+        "fieldwork_authorized": false,
+        "imageSourceId": "sill-AMS_1956-1957",
+        "imagePath": "plates/sill/AMS_1956-1957.png",
+        "imageCaption": "© Instituto Geográfico Nacional de España · see paired image and annotations."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.33627579,
+              36.81864284
+            ],
+            [
+              -6.30269497,
+              36.81958131
+            ],
+            [
+              -6.30385712,
+              36.8465803
+            ],
+            [
+              -6.33744971,
+              36.84564092
+            ],
+            [
+              -6.33627579,
+              36.81864284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "minutas",
+      "type": "Feature",
+      "properties": {
+        "name": "Pozo de la Viuda · minutas",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Hand-picked symbol centre, not well survey accuracy.",
+        "sourceRecord": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+        "observation": "Historical well symbol. Shared mapping lineage possible.",
+        "fieldwork_authorized": false,
+        "imageSourceId": "sill-minutas",
+        "imagePath": "plates/sill/minutas.png",
+        "imageCaption": "© Instituto Geográfico Nacional de España · see paired image and annotations."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.32298452,
+          36.83547742
+        ]
+      }
+    },
+    {
+      "id": "catastrones",
+      "type": "Feature",
+      "properties": {
+        "name": "Pozo de la Viuda · catastrones",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Hand-picked symbol centre, not well survey accuracy.",
+        "sourceRecord": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+        "observation": "Historical well symbol. Shared mapping lineage possible.",
+        "fieldwork_authorized": false,
+        "imageSourceId": "sill-catastrones",
+        "imagePath": "plates/sill/catastrones.png",
+        "imageCaption": "© Instituto Geográfico Nacional de España · see paired image and annotations."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.32367655,
+          36.83592659
+        ]
+      }
+    },
+    {
+      "id": "MTN50",
+      "type": "Feature",
+      "properties": {
+        "name": "Pozo de la Viuda · MTN50",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Hand-picked symbol centre, not well survey accuracy.",
+        "sourceRecord": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+        "observation": "Historical well symbol. Shared mapping lineage possible.",
+        "fieldwork_authorized": false,
+        "imageSourceId": "sill-MTN50",
+        "imagePath": "plates/sill/MTN50.png",
+        "imageCaption": "© Instituto Geográfico Nacional de España · see paired image and annotations."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.32264651,
+          36.83595541
+        ]
+      }
+    },
+    {
+      "id": "A3-WGS84",
+      "type": "Feature",
+      "properties": {
+        "name": "A3 · WGS84 scenario",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Printed DMS; datum unstated, A4 west inferred. Alternative interpretation only.",
+        "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf",
+        "observation": "Geological reference, not a measured channel axis.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.28244167,
+          36.88259444
+        ]
+      }
+    },
+    {
+      "id": "A3-ED50",
+      "type": "Feature",
+      "properties": {
+        "name": "A3 · ED50 scenario",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Printed DMS; datum unstated, A4 west inferred. Alternative interpretation only.",
+        "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf",
+        "observation": "Geological reference, not a measured channel axis.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.28379418,
+          36.88132901
+        ]
+      }
+    },
+    {
+      "id": "A4-WGS84",
+      "type": "Feature",
+      "properties": {
+        "name": "A4 · WGS84 scenario",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Printed DMS; datum unstated, A4 west inferred. Alternative interpretation only.",
+        "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf",
+        "observation": "Geological reference, not a measured channel axis.",
+        "fieldwork_authorized": false,
+        "imageSourceId": "sill-PNOA2022",
+        "imagePath": "plates/sill/PNOA2022.png",
+        "imageCaption": "© Instituto Geográfico Nacional de España · see paired image and annotations."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.32015556,
+          36.83084722
+        ]
+      }
+    },
+    {
+      "id": "A4-ED50",
+      "type": "Feature",
+      "properties": {
+        "name": "A4 · ED50 scenario",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Printed DMS; datum unstated, A4 west inferred. Alternative interpretation only.",
+        "sourceRecord": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf",
+        "observation": "Geological reference, not a measured channel axis.",
+        "fieldwork_authorized": false,
+        "imageSourceId": "sill-PNOA2022",
+        "imagePath": "plates/sill/PNOA2022.png",
+        "imageCaption": "© Instituto Geográfico Nacional de España · see paired image and annotations."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3215109,
+          36.82958051
+        ]
+      }
+    },
+    {
+      "id": "1143-7-0006",
+      "type": "Feature",
+      "properties": {
+        "name": "1143-7-0006 · IGME record",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Geological survey index; no surveyed precision asserted.",
+        "sourceRecord": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle&returnGeometry=true&outSR=4326&f=json",
+        "observation": "Source: © NC Geological Survey of Spain (IGME). Pozo",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.32270666,
+          36.83591263
+        ]
+      }
+    },
+    {
+      "id": "1144-3-0020",
+      "type": "Feature",
+      "properties": {
+        "name": "1144-3-0020 · IGME record",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Geological survey index; no surveyed precision asserted.",
+        "sourceRecord": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle&returnGeometry=true&outSR=4326&f=json",
+        "observation": "Source: © NC Geological Survey of Spain (IGME). Zanjas y Socavones",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.31924929,
+          36.83154505
+        ]
+      }
+    },
+    {
+      "id": "1143-7-0002",
+      "type": "Feature",
+      "properties": {
+        "name": "1143-7-0002 · IGME record",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Geological survey index; no surveyed precision asserted.",
+        "sourceRecord": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle&returnGeometry=true&outSR=4326&f=json",
+        "observation": "Source: © NC Geological Survey of Spain (IGME). Pozo",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.28602729,
+          36.87535325
+        ]
+      }
+    },
+    {
+      "id": "MS8",
+      "type": "Feature",
+      "properties": {
+        "name": "MS8 · IGME record",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Geological survey index; no surveyed precision asserted.",
+        "sourceRecord": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/3/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ID_KEY%2CNAME_SEV%2CCODE_H50%2CCODE_DOCU%2CVALU_DATE%2CFILE_NAME&returnGeometry=true&outSR=4326&f=json",
+        "observation": "Source: © NC Geological Survey of Spain (IGME). 1967 electrical sounding, not a drill core.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.31271953,
+          36.83899893
+        ]
+      }
+    },
+    {
+      "id": "MS10",
+      "type": "Feature",
+      "properties": {
+        "name": "MS10 · IGME record",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Geological survey index; no surveyed precision asserted.",
+        "sourceRecord": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_SIGEOF/MapServer/3/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ID_KEY%2CNAME_SEV%2CCODE_H50%2CCODE_DOCU%2CVALU_DATE%2CFILE_NAME&returnGeometry=true&outSR=4326&f=json",
+        "observation": "Source: © NC Geological Survey of Spain (IGME). 1967 electrical sounding, not a drill core.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.28625387,
+          36.87351354
+        ]
+      }
+    },
+    {
+      "id": "index",
+      "type": "Feature",
+      "properties": {
+        "name": "IGME coverage query",
+        "featureRole": "research-aoi",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "WGS84 search envelope only.",
+        "sourceRecord": "https://mapas.igme.es/gis/rest/services/BasesDatos/IGME_PuntosAgua/MapServer/0/query?where=1%3D1&geometry=-6.38%2C36.78%2C-6.2%2C36.93&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Id%2CEscala%2CCOTA_msnm%2CNaturaleza%2CPROF_m%2CMetodo_Perforacion%2CFECHA_OBRA%2CURLDetalle&returnGeometry=true&outSR=4326&f=json",
+        "observation": "Search denominator, not a site.",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.38,
+              36.78
+            ],
+            [
+              -6.2,
+              36.78
+            ],
+            [
+              -6.2,
+              36.93
+            ],
+            [
+              -6.38,
+              36.93
+            ],
+            [
+              -6.38,
+              36.78
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "Exploratory prompts fixed after Critias 121b–c and Thucydides 6.78.2 were identified. Targets visible. Not a probability, pre-registration, or independent scoring of sealed packets.",
+  "scope": "62 existing comparators; separately all 36 Greek files attributed to Plato at the pinned repository tree regardless of authenticity; additional named controls Xenophon Hellenica and Lysias 33. Never join across works.",
+  "purpose": "ινα",
+  "passiveStem": "σωφρονισθ",
+  "broadStem": "σωφρονι",
+  "maxDistances": [
+    1,
+    3,
+    6,
+    12,
+    25
+  ],
+  "method": "Strip Greek diacritics and fold final sigma. Split at non-Greek letters. Find purpose word before the next candidate stem by testing each matching token for the nearest earlier purpose within 25 token positions. Width 1 = adjacent. Keep all narrow-stem forms including those without a close purpose word. Windows may cross sentences; inspect syntax manually. No semantic exclusions from spelling alone.",
+  "controls": [
+    "Thucydides 6.78.2 (positive, adjacent)",
+    "Critias 121c (positive, separated)",
+    "Timaeus 25d (destruction without the spelling)",
+    "Gorgias 525a–c (comparison about punishment, semantic recovery not assumed)"
+  ],
+  "limits": "One editorial family. Verse and quotation handling checked separately. Neither an exact repeated sentence nor a search of every term for teaching, chastisement or good judgment."
+}

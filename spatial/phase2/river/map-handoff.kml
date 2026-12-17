@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Western river comparisons · modern references only</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="massa">
+      <name>Massa</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=30.073841%2C-9.666693">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: Sidi R’bat estuary reference near the mouth.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-9.66669300,30.07384100,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="noun">
+      <name>Noun</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=29.140194%2C-10.409161">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: Oued Assaka / Noun coastal stream point.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-10.40916100,29.14019400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="draa">
+      <name>Drâa</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.681000%2C-11.117000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: Getty TGN 1111146 lower river reference.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-11.11700000,28.68100000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="fakoSummit">
+      <name>Fako</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=4.203000%2C9.170000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: General Information, volcano 224010]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>9.17000000,4.20300000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="marxRepresentative">
+      <name>Plateau</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=6.500000%2C10.500000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: Table 3, item 29, printed p. 32 (PDF p. 6): modern representative 10°30′ E, 6°30′ N, not the ancient coordinates or a surveyed source. See §4.7, printed pp. 40–41, for the broadened interpretation.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>10.50000000,6.50000000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="menchum">
+      <name>Menchum</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=6.291400%2C10.027700">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: p. 23 and Fig. 8, published planned-dam vicinity near Menchum Falls. Inland positive control, not a headwater locator.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>10.02770000,6.29140000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="garoua">
+      <name>Garoua</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=9.293100%2C13.402800">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: PDF p. 193, hydrometric stations table, Bénoué station at Garoua]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>13.40280000,9.29310000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="lokoja">
+      <name>Lokoja</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=7.800000%2C6.766700">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/river/comparison.png<br/>Image source: river-comparison<br/>Image caption: Derived modern reference map. No ancient shoreline or route inferred.<br/>Observation: PDF p. 42, Niger River station 1834101 at Lokoja]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>6.76670000,7.80000000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

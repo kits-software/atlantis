@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sybaris / Thurii / Copia · DARE 16740, settlement-complex reference (2 km precision), not a flood or excavation point</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="feature-001">
+      <name>Sybaris / Thurii / Copia · DARE 16740, settlement-complex reference (2 km precision), not a flood or excavation point</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.717057%2C16.492774">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>16.49277450,39.71705745,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

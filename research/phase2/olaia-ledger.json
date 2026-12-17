@@ -1,0 +1,521 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "olaia",
+  "question": "Do the eastern strip and northern deposits document a dated lost island passage?",
+  "asOf": "2026-12-15",
+  "sources": [
+    {"id":"geometry","originFamily":"survey:Wachsmann","originKeys":["survey:Wachsmann"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Portugal-Wachsmann2009.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"Holocene","collection":"pp.226 and 229–232, table 3 p.249","completeness":"Named entries, dates or passages only."},"limitations":["Schematic sections, no common surveyed level with rescue grid."]},
+    {"id":"profile","originFamily":"excavation:Pereira","originKeys":["excavation:Pereira"],"kind":"research record","capability":"direct","locator":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/87/73","accessedAt":"2026-12-15","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"Iron Age to Late Antiquity","collection":"Silva, Almeida and Pereira pp.189–202 figs.6–14","completeness":"Named entries, dates or passages only."},"limitations":["Selection of illustrated pottery; numbers local to excavation squares."]},
+    {"id":"fill","originFamily":"excavation:Pereira","originKeys":["excavation:Pereira"],"kind":"research record","capability":"direct","locator":"https://www.museunacionalarqueologia.gov.pt/wp-content/uploads/Cat-De-Ulisses-Viriato-COMP.pdf","accessedAt":"2026-12-15","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"Iron Age","collection":"Pereira, De Ulisses a Viriato p.62","completeness":"Named entries, dates or passages only."},"limitations":["Summary; proposed function is not observed water level."]},
+    {"id":"early","originFamily":"report:Rocha","originKeys":["report:Rocha"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/portugalia2190unse/portugalia2190unse.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Original pp.310–313","completeness":"Named entries, dates or passages only."},"limitations":["Historical observations, older phases inferred."]},
+    {"id":"review","originFamily":"study:Almeida","originKeys":["survey:Wachsmann","study:Almeida"],"kind":"research record","capability":"direct","locator":"https://digital.csic.es/bitstream/10261/241573/1/VOLUMEN4mytra.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","collection":"p.1498 geographical discussion only","completeness":"Named entries, dates or passages only."},"limitations":["Follows the 2002 survey discussion; not an independent core."]},
+    {"id":"phases","originFamily":"excavation:Pereira","originKeys":["excavation:Pereira"],"kind":"research record","capability":"direct","locator":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=124359","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","collection":"Official work 124359","completeness":"Named entries, dates or passages only."},"limitations":["Public summary, not report sheets."]},
+    {"id":"road","originFamily":"plan:Guerra","originKeys":["plan:Guerra"],"kind":"research record","capability":"direct","locator":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/87/73","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Silva et al. fig.3","completeness":"Named entries, dates or passages only."},"limitations":["Adaptation of 1969 design, not as-built."]},
+    {"id":"other","originFamily":"excavation:Pereira","originKeys":["excavation:Pereira"],"kind":"research record","capability":"direct","locator":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/87/73","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Silva et al. fig.5","completeness":"Named entries, dates or passages only."},"limitations":["Reuses same design family."]},
+    {"id":"control","originFamily":"excavation:Pereira","originKeys":["excavation:Pereira"],"kind":"research record","capability":"direct","locator":"https://zenodo.org/api/records/7920514/files/2023%20EAO%2032%20215-248%20A%20utiliza%C3%A7%C3%A3o%20dos%20mam%C3%ADferos%20no%20povoado%20da%201.%C2%AA%20e%20da%202.%C2%AA%20Idade%20do%20Ferro%20de%20Santa%20Olaia%20(Figueira%20da%20Foz).pdf/content","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"p.218 fig.2","completeness":"Named entries, dates or passages only."},"limitations":["Modified after Pereira, not an independent survey."]},
+    {"id":"site","originFamily":"excavation:Pereira","originKeys":["excavation:Pereira"],"kind":"research record","capability":"direct","locator":"https://biblioteca.patrimoniocultural.gov.pt/Catalogo/winlibimg.aspx?doc=32692&img=10949","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Pereira 1986 p.29","completeness":"Named entries, dates or passages only."},"limitations":["Indexed text only; direct request refused."]},
+    {"id":"image","originFamily":"orthophotography:DGT","originKeys":["orthophotography:DGT"],"kind":"research record","capability":"direct","locator":"https://www.dgterritorio.gov.pt/atividades/cartografia/cartografia-topografica/ortofotos/ortofotos-digitais","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"1995 and 2025 orthophotos","completeness":"Named entries, dates or passages only."},"limitations":["1995 predates neither road; positional adjustment."]},
+    {"id":"terrain","originFamily":"grid:MDT","originKeys":["grid:MDT"],"kind":"research record","capability":"direct","locator":"https://www.dgterritorio.gov.pt/atividades/cartografia/cartografia-topografica/modelos-digitais","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Replayed previous terrain cells","completeness":"Named entries, dates or passages only."},"limitations":["Masked path is a modern sensitivity only."]},
+    {"id":"tooth","originFamily":"study:Martins","originKeys":["excavation:Pereira","study:Martins"],"kind":"research record","capability":"direct","locator":"https://zenodo.org/api/records/7920514/files/2023%20EAO%2032%20215-248%20A%20utiliza%C3%A7%C3%A3o%20dos%20mam%C3%ADferos%20no%20povoado%20da%201.%C2%AA%20e%20da%202.%C2%AA%20Idade%20do%20Ferro%20de%20Santa%20Olaia%20(Figueira%20da%20Foz).pdf/content","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","collection":"p.219 table 1","completeness":"Named entries, dates or passages only."},"limitations":["Younger tooth sector only."]},
+    {"id":"thesis","originFamily":"study:Martins","originKeys":["excavation:Pereira","study:Martins"],"kind":"research record","capability":"direct","locator":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/17017127-602a-4eca-8e86-f1f35839f9cd/content","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","collection":"pp.12–14","completeness":"Named entries, dates or passages only."},"limitations":["Same laboratory result."]},
+    {"id":"plate","originFamily":"study:Martins","originKeys":["excavation:Pereira","study:Martins"],"kind":"research record","capability":"direct","locator":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/8eaa887b-1a15-4781-9a29-91e87c7c7d96/content","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","collection":"Plates 5,12,17,20,25","completeness":"Named entries, dates or passages only."},"limitations":["No laboratory code on plates."]},
+    {"id":"wood","originFamily":"survey:Wachsmann","originKeys":["survey:Wachsmann"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Portugal-Wachsmann2009.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","collection":"pp.229–232,249,253","completeness":"Named entries, dates or passages only."},"limitations":["Not a direct date on an eastern deposit."]},
+    {"id":"logs","originFamily":"catalogue:LNEG","originKeys":["catalogue:LNEG"],"kind":"research record","capability":"direct","locator":"https://ogcapi.lneg.pt/collections/sondabase-sondagem/items?f=json&limit=500&bbox=-8.85,40.1,-8.6,40.25","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Wider region","completeness":"Named entries, dates or passages only."},"limitations":["Not all engineering investigations."]},
+    {"id":"box","originFamily":"catalogue:LNEG","originKeys":["catalogue:LNEG"],"kind":"research record","capability":"direct","locator":"https://ogcapi.lneg.pt/collections/sondabase-sondagem/items?f=json&limit=100&bbox=-8.732,40.160,-8.707,40.181","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Local rectangle","completeness":"Named entries, dates or passages only."},"limitations":["Public release only."]},
+    {"id":"entry","originFamily":"archive:Endovelico","originKeys":["archive:Endovelico"],"kind":"research record","capability":"direct","locator":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=3263677","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Survey 3263677","completeness":"Named entries, dates or passages only."},"limitations":["Report not linked."]},
+    {"id":"later","originFamily":"archive:Endovelico","originKeys":["archive:Endovelico"],"kind":"research record","capability":"direct","locator":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=3338017","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Work 3338017","completeness":"Named entries, dates or passages only."},"limitations":["Topography and recommendation, not 2002 grid."]},
+    {"id":"bore","originFamily":"engineering:A14","originKeys":["engineering:A14"],"kind":"research record","capability":"direct","locator":"https://spgeotecnia.pt/wp-content/uploads/2024/08/pdfJCIfZ5.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","collection":"Fig.1 km 7+775","completeness":"Named entries, dates or passages only."},"limitations":["Western site, not Mota identification."]},
+    {"id":"krater","originFamily":"object:CIG7331","originKeys":["object:CIG7331"],"kind":"research record","capability":"direct","locator":"https://bd.iberiagraeca.net/pdf/7331","accessedAt":"2026-12-13","coverage":{"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","collection":"CIG 7331","completeness":"Named entries, dates or passages only."},"limitations":["Unspecified find context."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Literary Atlantic","temporal":"First millennium BCE","collection":"24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Narrative, not independent evidence."]}
+  ],
+  "claims": [
+    {
+      "id": "drawing",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The northern spans agree within all three pick tolerances, unlike the long southern span.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"Holocene through Late Antiquity","population":"Five spans on three drawings","source":["geometry"]},
+      "evidence": [{"sourceId":"geometry","locator":"p.226; figs.4–6; olaia-profile.json; olaia-scale.json and olaia-scale-audit.json","note":"SO-06 to drawn edge 17.0 versus 16.7 m. SO-01 to SO-02 roughly 56 versus 26.","relation":"supports"}],
+      "counterEvidence": ["SO-03 to SO-02 changes classification with tolerance."],
+      "alternatives": ["Drafting, trench extent or projection rather than an incorrect station."],
+      "whatWouldChange": "Original scale drawings and survey tie.",
+      "unsearched": ["Original station log."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["All three southern pairs, including the tolerance-sensitive short pair."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "dates",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The two SO-06 shell depths in table 3 are deeper than the reported gravelly sand.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"Holocene through Late Antiquity","population":"All 13 local rows; SO-06 subset","source":["geometry"]},
+      "evidence": [{"sourceId":"geometry","locator":"pp.230–231,249; olaia-profile.json depth","note":"Sand at 2–3 m; table depths 4.3 and 8.0 m. The shallow plot looks closer to 3.7 m.","relation":"supports"}],
+      "counterEvidence": ["The upper plotted mark and table do not give identical depths."],
+      "alternatives": ["Different level references or schematic plotting."],
+      "whatWouldChange": "Field log reassigning the sample to the sand.",
+      "unsearched": ["Benchmarks and original sample tickets."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check both marks and the deep SO-02 and SO-04 age reversals."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "reversals",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Three same-core pairs have disjoint published intervals with the deeper sample younger; one also reverses on conventional age.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"Holocene through Late Antiquity","population":"28 within-core pairs","source":["geometry"]},
+      "evidence": [{"sourceId":"geometry","locator":"Table 3 notes and rows 174231–243; olaia-profile.json","note":"The adjacent bottom SO-02 pair gives 4430 then 4220 radiocarbon BP.","relation":"supports"}],
+      "counterEvidence": ["Two pairs cross correction flags. One interval gap is just ten years."],
+      "alternatives": ["Reworking, differential reservoir effects or recording issues."],
+      "whatWouldChange": "Original lab reports or revised ranges.",
+      "unsearched": ["Sample-specific marine corrections."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Retain discontinuous intervals and distinguish calibrated and conventional order."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "platform",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Pereira describes stone raising the lower work area before floors and furnaces were built.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"Holocene through Late Antiquity","population":"Industrial ground","source":["fill"]},
+      "evidence": [{"sourceId":"fill","locator":"p.62, industrial area","note":"Rough stone underlying work surfaces.","relation":"supports"}],
+      "counterEvidence": ["Lagoon damp is the proposed explanation, not a measured tide."],
+      "alternatives": ["Levelling, seasonal flood protection or groundwater."],
+      "whatWouldChange": "Plans locating the fill in a different phase.",
+      "unsearched": ["Original floor profiles and levels."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep construction before use distinct from sediment after use."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "grid",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "One of seven eligible left molars shares the square and second layer number drawn below the Roman-bearing unit; it is not identified by lab code.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"Holocene through Late Antiquity","population":"47 illustrated items, 12 explicit grid keys and 16 loose molar rows","source":["profile","plate","thesis"]},
+      "evidence": [{"sourceId":"profile","locator":"figs.6–14, pp.189–201","note":"S1/16 W shows 1 above 2; S1/25 has Republican pottery in 1 and 2; S1/11 and S0/21 include late forms in 1.","relation":"supports"},{"sourceId":"plate","locator":"plates 5 and 20(6)","note":"156 F1862; controls 159 and 161 are right.","relation":"supports"},{"sourceId":"thesis","locator":"pp.13–14","note":"The published dated specimen is from sector S1; early list includes S1/16 layers 4–6.","relation":"supports"}],
+      "counterEvidence": ["The section is one face. The publication is selective."],
+      "alternatives": ["A different catalogued or unlisted tooth was sent."],
+      "whatWouldChange": "Signed submission naming another specimen.",
+      "unsearched": ["Submission, face record and square correlations."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare all sectors, both sides and late-period controls. Layer number alone is not a continuous unit."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "tide",
+      "referenceClass": "Working surfaces and sandy bodies on occupied estuary margins",
+      "baseRate": {"status":"unknown","basis":"One selected shoreline reconstruction and one excavation.","implication":"Cannot estimate how often marginal sand and occupation imply navigable depth."},
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The excavation and northern sand date the same period of navigable water.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"Holocene through Late Antiquity","population":"Northern slope, intertidal sediment and SO-06","source":["geometry","profile","fill"]},
+      "evidence": [{"sourceId":"geometry","locator":"p.231, fig.6","note":"Possible beach, no demonstrated tie to a dated floor.","relation":"context"},{"sourceId":"profile","locator":"p.189","note":"Discard and rising surface near the turn of the era.","relation":"context"},{"sourceId":"fill","locator":"p.62","note":"Levelling before industrial use.","relation":"context"}],
+      "counterEvidence": ["The proposed Roman deposit overlies abandonment, whereas the shell is below sand."],
+      "alternatives": ["A migrating bar, seasonal wet ground and later discard without navigable depth."],
+      "whatWouldChange": "Common elevation, dated sediment continuity, tidal indicators and route depths.",
+      "unsearched": ["Station coordinates and cross-square contacts."],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare dated material on both sides of the hill."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "ditch",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The historical report describes a wet ditch and two bridges in the eastern depression.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","population":"Eastern crossing","source":["early"]},
+      "evidence": [
+        {"sourceId":"early","locator":"pp.310–311","note":"Wood to north, masonry to south.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The road had already modified the hill."
+      ],
+      "alternatives": [
+        "Historical drainage in a natural gap."
+      ],
+      "whatWouldChange": "Pre-road survey with different positions.",
+      "unsearched": [
+        "Original bridge designs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish 80 m depression from ditch size."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "rock",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The low bedrock interruption was an open Iron Age tidal passage.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","population":"Eastern neck","source":["review","site","early"]},
+      "evidence": [
+        {"sourceId":"review","locator":"p.1498","note":"Age and origin unresolved.","relation":"context"},
+        {"sourceId":"site","locator":"p.29","note":"Later fill.","relation":"context"},
+        {"sourceId":"early","locator":"pp.310–313","note":"Human cutting considered.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An isolated pool could mimic a strait."
+      ],
+      "alternatives": [
+        "Cut ditch or intermittently flooded saddle."
+      ],
+      "whatWouldChange": "Dated continuous stratigraphy across the cut.",
+      "unsearched": [
+        "Eastern borehole sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate north-slope wall."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Eastern neck",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "road",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The road design has two curving crossings and a distinct numbered alignment.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1969 design","population":"Fig.3 blue strip","source":["road"]},
+      "evidence": [
+        {"sourceId":"road","locator":"p.187","note":"Three lines traverse the strip.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Proposal is not proof of construction."
+      ],
+      "alternatives": [
+        "Culvert, track or other crossing rather than bridges."
+      ],
+      "whatWouldChange": "Original construction key.",
+      "unsearched": [
+        "Surveyed as-built plan."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude dashed normals."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "scale",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The two stair baselines and the first curve imply scales within one percent.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","population":"Three graphic scale checks","source":["road","control","other"]},
+      "evidence": [
+        {"sourceId":"road","locator":"Fig.3","note":"Curve labels and normals.","relation":"supports"},
+        {"sourceId":"control","locator":"p.218","note":"Fifteen metre scale.","relation":"supports"},
+        {"sourceId":"other","locator":"p.188","note":"Twenty metre scale.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The archaeological plans may share an original."
+      ],
+      "alternatives": [
+        "Consistent schematic reduction."
+      ],
+      "whatWouldChange": "Original cadastral grid and station list.",
+      "unsearched": [
+        "Sheet distortion."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check bend independently."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "locations",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The primary fit puts the numbered alignment and the return within twelve metres of different limiting cells.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","population":"Two modern thresholds","source":["road","control","image","terrain"]},
+      "evidence": [
+        {"sourceId":"road","locator":"p.187","note":"Blue crossings.","relation":"supports"},
+        {"sourceId":"control","locator":"p.218 fig.2","note":"Orientation and baseline.","relation":"supports"},
+        {"sourceId":"image","locator":"2025","note":"Roof anchor.","relation":"supports"},
+        {"sourceId":"terrain","locator":"ola-dtm","note":"Two limiting centres.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "An altered bend changes positions up to 20 m."
+      ],
+      "alternatives": [
+        "Agreement due to road corridor, not an ancient feature."
+      ],
+      "whatWouldChange": "Independent pre-fill control traverse.",
+      "unsearched": [
+        "Survey ties."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Stress 405 placements and retain outliers."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "origins",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The two unnumbered crossings are the same bridges described in the early account.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","population":"Bridge identity","source":["early","road"]},
+      "evidence": [
+        {"sourceId":"early","locator":"pp.310–311","note":"Two reported structures.","relation":"context"},
+        {"sourceId":"road","locator":"Fig.3","note":"Two crossing paths.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The nominal and transferred early reductions disagree."
+      ],
+      "alternatives": [
+        "Replacement or entirely changed paths."
+      ],
+      "whatWouldChange": "Historic parcel and bridge references.",
+      "unsearched": [
+        "Materials or construction dates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not include layout station 20 as a fourth route."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Bridge identity",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "earlier",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Plate 12 no.11 is the strongest candidate for the older dated molar.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","population":"Loose cattle teeth","source":["plate","thesis","tooth"]},
+      "evidence": [
+        {"sourceId":"plate","locator":"12 and 17","note":"Matching tooth, size, dispatch note and context.","relation":"supports"},
+        {"sourceId":"thesis","locator":"p.14","note":"Pending result.","relation":"supports"},
+        {"sourceId":"tooth","locator":"p.219","note":"Later assay in same unit.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No laboratory ID on plate."
+      ],
+      "alternatives": [
+        "Other unlisted tooth in the same context."
+      ],
+      "whatWouldChange": "Dispatch slip identifying another sample.",
+      "unsearched": [
+        "Accession behind F?."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Retain entry 10 as context mismatch."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "younger",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Seven of sixteen transcribed loose later lower third molars meet the sector and side criteria.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","population":"Plate 20 refs.151–166","source":["plate","thesis","tooth"]},
+      "evidence": [
+        {"sourceId":"plate","locator":"20 (6) and 25 (1)","note":"Six numbered plus one unnumbered.","relation":"supports"},
+        {"sourceId":"thesis","locator":"p.13","note":"Left lower third molar in S1.","relation":"supports"},
+        {"sourceId":"tooth","locator":"p.219","note":"Same age and code.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No explicit lab crosswalk."
+      ],
+      "alternatives": [
+        "Destructively sampled specimen might not be listed."
+      ],
+      "whatWouldChange": "Repository mapping to a numbered specimen.",
+      "unsearched": [
+        "Lab receipt."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude S2 and right-sided teeth."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "order",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "A fifty-year lag in the wood scenario reverses which temporal order has greater weight on both curves.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","population":"Separate age distributions","source":["wood","tooth"]},
+      "evidence": [
+        {"sourceId":"wood","locator":"Table 3","note":"Wood below the drawn contact.","relation":"supports"},
+        {"sourceId":"tooth","locator":"Table 1","note":"Younger molar from a different area.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Lag unmeasured and correction flag unclear."
+      ],
+      "alternatives": [
+        "Reworked wood or later tooth deposition."
+      ],
+      "whatWouldChange": "Lab corrections and short-lived material tied to use.",
+      "unsearched": [
+        "Date on the contact."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Two resolutions and terrestrial curves."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "krater",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The red-figure fragment record gives a style date but indeterminate context.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"400–350 BCE attribution","population":"Sond.III-3","source":["krater"]},
+      "evidence": [
+        {"sourceId":"krater","locator":"CIG 7331","note":"Listed by inventory.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No sealed floor in entry."
+      ],
+      "alternatives": [
+        "Intermediated transport or residual material."
+      ],
+      "whatWouldChange": "Context sheet tied to the accession.",
+      "unsearched": [
+        "Object slip."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate an earlier vessel."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "engineering",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The 7+775 profile dates sediment in the eastern gap.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","population":"Borehole identity","source":["bore","image"]},
+      "evidence": [
+        {"sourceId":"bore","locator":"Fig.1","note":"A14 junction rather than site.","relation":"context"},
+        {"sourceId":"image","locator":"Regional view","note":"Distinct road geometry.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Nearby river valley does not tie the boreholes."
+      ],
+      "alternatives": [
+        "Similar place name on a different reach."
+      ],
+      "whatWouldChange": "Chainage georeferencing reversing the assignment.",
+      "unsearched": [
+        "Station coordinates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Reject transfer of the alluvium thickness."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Borehole identity",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "survey",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 2002 survey record and the conservation topography record are different interventions.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","population":"Endovélico metadata","source":["entry","later"]},
+      "evidence": [
+        {"sourceId":"entry","locator":"3263677","note":"Prospection.","relation":"supports"},
+        {"sourceId":"later","locator":"3338017","note":"Topography and proposed geophysics.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Empty report links say little about repository holdings."
+      ],
+      "alternatives": [
+        "Further unpublished work."
+      ],
+      "whatWouldChange": "Full report proving repeat acquisition.",
+      "unsearched": [
+        "Raw EM data."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep registry lineage together."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "quiet",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "No records were returned by the specified local Sondabase query.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"1860s–2025","population":"Local public box","source":["box","logs"]},
+      "evidence": [
+        {"sourceId":"box","locator":"numberMatched and numberReturned","note":"Zero in the local window.","relation":"fails-to-find"},
+        {"sourceId":"logs","locator":"regional box","note":"Five results.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The road report mentions separate boreholes."
+      ],
+      "alternatives": [
+        "Private engineering data outside the catalogue."
+      ],
+      "whatWouldChange": "Local return in a refreshed catalogue.",
+      "unsearched": [
+        "Unindexed geotechnical work."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Wider box contains five entries."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A registered and correctly located borehole could be returned.",
+        "expectationBasis": "Five regional catalogue hits.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different catalogue remit",
+          "Private contractor files",
+          "Incomplete positions"
+        ],
+        "attempts": [
+          {
+            "sourceId": "box",
+            "date": "2026-12-13",
+            "operation": "Request the specified public OGC rectangle",
+            "coverage": "Publicly returned records only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "No test of unpublished files."
+          }
+        ],
+        "contrast": {
+          "target": "Drilling took place",
+          "rival": "No drilling",
+          "ifTarget": "Engineering records may be unindexed.",
+          "ifRival": "No result expected.",
+          "opportunity": "Catalogue selection unknown.",
+          "basis": "Different regional project depths.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "This crossing identifies Santa Olaia as the lost island behind Plato's account.",
+      "scope": {"spatial":"Santa Olaia, lower Mondego","temporal":"First millennium BCE","population":"Geographical comparison","source":["tim","review","wood"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"24e–25d","note":"Sequence required.","relation":"context"},
+        {"sourceId":"review","locator":"1498","note":"Uncertain bedrock break.","relation":"context"},
+        {"sourceId":"wood","locator":"fig.5","note":"Facies, not a simultaneous disaster.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No coeval loss or transmission is established."
+      ],
+      "alternatives": [
+        "Changing tidal access, artificial drainage or a literary composite."
+      ],
+      "whatWouldChange": "A dated event covering both approaches and an earlier named witness.",
+      "unsearched": [
+        "Buried pre-road surface."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep identity gates separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Geographical comparison",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Date of the neck",
+    "Bridge identities",
+    "Younger molar slip",
+    "Trial alignment versus construction",
+    "Former route",
+    "Transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

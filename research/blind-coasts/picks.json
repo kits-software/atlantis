@@ -1,0 +1,135 @@
+{
+  "firstSha256": {
+    "A": "b5f48ef282420cfae003622adb9eb59d8093ca1f94028596bf7c17ffd8fd5eae",
+    "B": "33cf2c78d99d46cfeca83c012cbeb385283b247ed492f67b4357d53f8eb27a5a",
+    "C": "bdb6581309f3b69d848a7dfb6f13a5db9222420f258839a4fba00f81c74b81ad",
+    "D": "c8cf6783f4cf51657b8fe884b5df290b9f5b14559ac1c7b1460ffe6e50727d61",
+    "E": "f3bdf8b66324d73a35649a338674835fef1a6252ffe92cac0a98fdec9aac58a4"
+  },
+  "reportedAtUTC": "2026-12-17T11:24:05Z",
+  "readerConditions": "Separate fresh-context readers, one unlabelled first-date RGB PNG only each; 520 × 420, grid north, 10 m pixels, upper-left origin, grey mask. Identical request for 0–2 choices, ordinary rival and prediction. No place, topic or shape in instructions. Workspace name may be visible, recognition possible. These are condensed readings, not transcripts. Listed in priority order, [centre x,y], [left,top,right,bottom], title, expectation. Sealed before visual review of second dates; acquisitions already selected.",
+  "picks": {
+    "A": [
+      [
+        [
+          383,
+          89
+        ],
+        [
+          345,
+          58,
+          416,
+          105
+        ],
+        "Pale wedge",
+        "Sharp lower-right corner bounded by tracks? Expect corner fixed, tone variable."
+      ],
+      [
+        [
+          198,
+          262
+        ],
+        [
+          147,
+          226,
+          250,
+          294
+        ],
+        "Curved streak in water",
+        "Suspended sediment? Expect shift or disappearance. A fixed bend would prompt a bed check."
+      ]
+    ],
+    "B": [
+      [
+        [
+          263,
+          207
+        ],
+        [
+          234,
+          162,
+          294,
+          252
+        ],
+        "Dark scalloped band",
+        "Bends west and south of tan field, not a closed ring. Drainage vegetation? Same curves, changing width or tone."
+      ],
+      [
+        [
+          327,
+          125
+        ],
+        [
+          312,
+          61,
+          343,
+          189
+        ],
+        "Pale north–south strip",
+        "Nearly parallel edges. Worked soil? Expect a fixed southern tip and changing brightness."
+      ]
+    ],
+    "C": [
+      [
+        [
+          188,
+          177
+        ],
+        [
+          163,
+          145,
+          212,
+          208
+        ],
+        "Pale grid in upper bend",
+        "Several crossings, fields or ditches? Expect intersections to stay fixed even if tone changes. Drop if they shift."
+      ]
+    ],
+    "D": [
+      [
+        [
+          308,
+          332
+        ],
+        [
+          277,
+          310,
+          343,
+          353
+        ],
+        "Pale fork",
+        "Two pale arms around a dark tongue. Stable side channel or exposed bar? Check both bends for a shift."
+      ],
+      [
+        [
+          353,
+          273
+        ],
+        [
+          324,
+          224,
+          383,
+          323
+        ],
+        "Striped enclosure",
+        "Tapering block. Internal junctions should persist for banks; perimeter only would suggest crop rows."
+      ]
+    ],
+    "E": [
+      [
+        [
+          353,
+          233
+        ],
+        [
+          322,
+          211,
+          386,
+          245
+        ],
+        "Narrow hooked curve",
+        "West turn, then east and northeast. Creek or vegetation boundary? Check shape and width independently of stepped mask."
+      ]
+    ]
+  }
+}

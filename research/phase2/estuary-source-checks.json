@@ -1,0 +1,391 @@
+{
+  "asOf": "2026-12-12 UTC",
+  "scope": {
+    "question": "Do the numbered MT cores and independently reported profiles date a wave ending a demonstrably occupied Rajaldabas settlement?",
+    "area": "Lower Guadalquivir, Sanlúcar de Barrameda–Trebujena, published Rajaldabas / Monteagudo / Majada Vieja names; Bronze occupation, later sedimentation and modern documentation.",
+    "access": "public unauthenticated historical and academic records, reports, catalogues only; no contact or fieldwork",
+    "stop": "Stop at a dated contact, exhausted distinct primary public records for this join, or unresolvable archive gap. Exclude inferred coordinates and do not republish source plates.",
+    "audience": "Local case records, non-sensitive public summary."
+  },
+  "extension": "Test published comparators at Lebrija, CAR21 and El Pradillo; separately test Greek contact and the later Huelva destruction proposal from §5 of the 2022 synthesis. No merging of periods. Exploratory, not a preregistered broad absence test.",
+  "access": "Anonymous public research; local source copies in ignored sources/cache/open-data/estuary for verification only. No account or contact. URLs are citations, not permission to publish images. No unlicensed source plates duplicated in public outputs.",
+  "retained": [
+    {
+      "file": "barrio.pdf",
+      "sha256": "14c819a640b391ba13f37a628798444528a5344dd8cbedee07093b75255fa8ee",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7407/1/AAA_1994_007_barrionuevocontreras_cadiz.pdf",
+      "title": "Barrionuevo Contreras, Aguilar Moya & González Rodríguez, 1994 survey published 1999, printed 33–36, fig. 1, n.18",
+      "originFamily": "Survey-1994",
+      "limit": "Maps nos. 29 and 86 separately. The description of no. 86 depends on Ménanteau 1978.",
+      "rights": "CC BY-NC-ND 4.0"
+    },
+    {
+      "file": "sudoc-unimarc.xml",
+      "sha256": "ede93149b57e8c808e47fef62b915996d3505ecf5520bf3c651f69d950d18a06",
+      "url": "https://www.sudoc.fr/006635687.xml",
+      "title": "ABES UNIMARC PPN 006635687, fields 035, 200, 215, 328; holding records",
+      "originFamily": "ABES",
+      "limit": "Thesis and shelf identifiers, not a scan of pages.",
+      "rights": "ABES open metadata; retain attribution"
+    },
+    {
+      "file": "sudoc-multiwhere.xml",
+      "sha256": "b6e499285f573145e4fda13dba38673eb5cc86e0083a2f476f5cfc6c4eef2853",
+      "url": "https://www.sudoc.fr/services/multiwhere/006635687",
+      "title": "ABES location service PPN 006635687",
+      "originFamily": "ABES",
+      "limit": "Three holdings, not evidence of availability online.",
+      "rights": "ABES open metadata; retain attribution"
+    },
+    {
+      "file": "case.pdf",
+      "sha256": "885dcfe50f67e67ad7e7fa12f7fefaac2c5cc96a38a9ebdd28a37ad35c7da37f",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/22907/TesisMercedesdeCaso%20%284%29.pdf?isAllowed=y&sequence=1",
+      "title": "de Caso Bernal, Las relaciones comerciales marítimas, Universidad de Cádiz, pp. 75 and 77, bibliography Caro Bellido A. (1982)",
+      "originFamily": "de-Caso-review",
+      "limit": "Secondary bridge to 1982 p. 115. Caro citation inconsistent with journal index.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "origin.pdf",
+      "sha256": "30a78404f4890bf04c2d1008bd91c1057afb919efa09e83f10d241896eafa2f6",
+      "url": "https://proyectohinojos.es/wp-content/uploads/2018/01/RodriguezVillarias_Longhand_11Jan2018.pdf",
+      "title": "Rodríguez-Ramírez & Villarías-Robles, Paleo-geography of the Gulf of Cadiz, extended conference manuscript, PDF pp. 11, 15, 17–19",
+      "originFamily": "Hinojos",
+      "limit": "Figs. 5–6 and Table 1 inherit 2015. Strong impact language already here, not new evidence.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "fr.pdf",
+      "sha256": "a17a0cc274ecf31ab85b7f73a3c595a05be5ec9dd0ee56c68d748fe574d2aa2b",
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1379920/pdf",
+      "title": "Villarías-Robles et al. 2024, figs. 5B and 9, p. 16 nn.143–144",
+      "originFamily": "Hinojos",
+      "limit": "Schematic period 1200–900 BCE; wider regional interpretation, not a registered contact.",
+      "rights": "CC BY"
+    },
+    {
+      "file": "1986.pdf",
+      "sha256": "bfdef34b37d320a8d680340417b746d7a106e0f4d2cdf810c3118b6eb1132ffc",
+      "url": "https://www.juntadeandalucia.es/export/drupaljda/1986_SISTEMATICAS_OCR.pdf",
+      "title": "Caro Bellido, Acosta Martínez & Escacena Carrasco, AAA 1986 II, printed pp. 168–174, esp. figs. 2–3 and p.173",
+      "originFamily": "Alcazaba-1986",
+      "limit": "Separate the two columns, yellow layers II and IV, and destruction in VIII.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "fauna.pdf",
+      "sha256": "08a9d913d63261bd39ec886512dcf396c112b2b4fec6244d708de774e0af66da",
+      "url": "https://repositorio.iaph.es/bitstream/11532/200309/1/1052-1052-1-PB.pdf",
+      "title": "E. & M. Bernáldez Sánchez 2000, PH 32, printed pp. 147–149, tables 3–7",
+      "originFamily": "Alcazaba-1986",
+      "limit": "Additional specialist analysis, same cut. Not independent settlement dates.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "gvt.pdf",
+      "sha256": "de87edccb8d08fcb8c1749828c5d01b0f08924804ceda473aa612ddfba4ca6d1",
+      "url": "https://repositorio.iaph.es/bitstream/11532/381550/1/TD_garc%C3%ADa_vi%C3%B1as_2025.pdf",
+      "title": "García Viñas, dissertation, title leaf dated June 2016, pp. 135–136 and fig. 6.28",
+      "originFamily": "Alcazaba-1986",
+      "limit": "2016 title date, not filename year. DMS is a published reference, not a surveyed trench corner.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "profile.pdf",
+      "sha256": "31c1bb531da0a5a31ab20d933105344ed038ba4e19e858477a636660cff9ac98",
+      "url": "https://idus.us.es/server/api/core/bitstreams/5478bf57-92e9-4b0c-aa1e-b199ec27bfce/content",
+      "title": "Gavilán Ceballos & Escacena Carrasco 2009, p. 337 fig.16",
+      "originFamily": "Alcazaba-1986",
+      "limit": "West section, same excavation. Local vs regional hiatus remains open.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "c95.pdf",
+      "sha256": "271b50b6cdcd362fab825c0b0dc5906da501c708fed51c502726c183803dfea0",
+      "url": "https://idus.us.es/server/api/core/bitstreams/5ddb1a50-8d91-44a0-a87b-d6c07d7ea371/content",
+      "title": "Belén & Escacena, Acerca del horizonte de la Ría de Huelva, pp. 93–94",
+      "originFamily": "Lebrija-comparison",
+      "limit": "Compares published excavations; Pimentel not directly inspected.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "cast.pdf",
+      "sha256": "0eaa808251062b32f813d01f15d3a1bb2e026071891d4fc364225fdc95013cd3",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17402/1/AAA_1998_137_quirosesteban_cerrocastillo_sevilla.pdf",
+      "title": "Quirós Esteban & Rodrigo Cámara, AAA 1998 III-2, p. 1028, fig. 7",
+      "originFamily": "Castillo-1998",
+      "limit": "Third cut. Some finds reworked. Regional continuity claim not proof of continuous use in the same cut.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "barragan.pdf",
+      "sha256": "e23066f8cc4684398362e9c2cbe54c6046e98041abfab71695f10a31e0432d72",
+      "url": "https://idus.us.es/bitstreams/fb1413a9-8aff-4425-957b-ac8db0236d16/download",
+      "title": "D. Barragán Mallofret, La transgresión flandriense, thesis title page 2015, Seville repository 2016; printed pp. 79,81–82,89,94,152,157–158,226–227,231–233,289–290",
+      "originFamily": "CAR-21",
+      "limit": "Original CAR log and older calibration; indirect discussion of Ménanteau. Not all evidence in this document is independent of the cited works.",
+      "rights": "CC BY-NC-ND 4.0"
+    },
+    {
+      "file": "b24.pdf",
+      "sha256": "fbcc3f026ccd996ef29fbdf5b0c5dab3c88067046efdeb492c693ad67c5602a4",
+      "url": "https://danielbarraganarqueologia.com/wp-content/uploads/2025/11/Barragan-2024.-Holocene-coastline-evolution-in-the-northern-area-of-the-Guadalquivir-palaeoestuary._compressed.pdf",
+      "title": "D. Barragán Mallofret 2024, CuPAUAM 50.2, pp. 18–19,23,32–33,45–47, figs. 4,35,36,37. DOI 10.15366/cupauam2024.50.2.001",
+      "originFamily": "CAR-21",
+      "limit": "Reanalysis, not a second shell. High/low/medium energy language at different scales.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "del.pdf",
+      "sha256": "9eafcc1368c42bb61ae1055b6bfbe710c6e0c2fb9a243b0da26eac79dcc8b0d3",
+      "url": "https://recyt.fecyt.es/index.php/CUGEO/article/download/117029/85880",
+      "title": "Soares & Valério 2025, Cuaternario y Geomorfología 39, p. 60, Table 1",
+      "originFamily": "Andalusia-paired-dates",
+      "limit": "Nine paired contexts, none directly brackets this shell in its own setting; scenarios only.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "h97.pdf",
+      "sha256": "5534bd2916987d29079348b91d0fd932898c89110699f08b1e1a3d0281fd8606",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7661/1/AAA_1997_080_fernandezjurado_actividadesurgencias_huelva.pdf",
+      "title": "Fernández Jurado & García Sanz, 1997 test published 2001, AAA_1997_080, pp. 336–339",
+      "originFamily": "Huelva-1997",
+      "limit": "Small first investigation; cannot assign M-6 to E.T.311.",
+      "rights": "CC BY-NC-ND 4.0"
+    },
+    {
+      "file": "arch.pdf",
+      "sha256": "89e6e69071cbad82b26439b5ac84058cb2d7e3aa0c6b4462ca73ad4d30016527",
+      "url": "https://www.archaeopress.com/Archaeopress/download/9781803277400",
+      "title": "Bermejo Meléndez et al., La Huelva Protohistórica cien años después del descubrimiento, 2024, pp. 67–69, 78",
+      "originFamily": "Huelva-1998-reanalysis",
+      "limit": "Alternative architectural assessment, not an independent event exposure.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "alv.pdf",
+      "sha256": "7ad13a42e1ca699559f79a9bc30b1641298d90f1302e8f782cb39fa7d75c3814",
+      "url": "https://riuma.uma.es/xmlui/bitstream/handle/10630/35961/A%CC%81lvarez-Marti%CC%81-Aguilar%202024%20-%20Crisis%20y%20adaptacio%CC%81n%20en%20la%20Huelva%20tarte%CC%81sica.pdf?sequence=1",
+      "title": "Álvarez-Martí-Aguilar, Crisis y adaptación en la Huelva tartésica, 2024, pp. 259–261, 270–271",
+      "originFamily": "Huelva-1998-reanalysis",
+      "limit": "Chapter from arch.pdf volume. Relays Osuna p. 179, juxtaposes dates; additional events proposed.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "histia.pdf",
+      "sha256": "52d7b4e6370ee3fa6703737e1f3da055e7ea3bb4b1d38131aea3ee8e249ea537",
+      "url": "https://www.uhu.es/publicaciones/ojs/index.php/huelvahistoria/es/article/download/945/3059/10803",
+      "title": "Llompart et al. 2010, Huelva en su historia 13, pp. 1–2 and 6–8",
+      "originFamily": "Huelva-1989",
+      "limit": "Secondary context, not a destruction association.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "p87.pdf",
+      "sha256": "dd26cfcbf87d469f09393934d4dbc176969808e1bf7be6f1bd160c5b79e4aa37",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/15622/1/AAA_1987_103_fernandezjuradojes_callepuerto29_huelva.pdf",
+      "title": "Fernández Jurado & Rufete Tomico, 1987 excavation at then Puerto 29, p. 275",
+      "originFamily": "Puerto-1987",
+      "limit": "Different from parcel called 29 in 2005. Origin of sediment uncertain.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    },
+    {
+      "file": "p05.pdf",
+      "sha256": "59178240162cbd6501027ce9d391cb1c38c9b60328f53fe243899d6d3b3d4ff3",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/3104/1/AAA_2005_204_haroordonez_callepuerto.pdf",
+      "title": "de Haro Ordóñez et al. 2005, Puerto 29, pp. 1601, 1605–1606",
+      "originFamily": "Puerto-2005",
+      "limit": "Names 1987 parcel as renumbered 27. Secondary slope wash rather than assumed wave.",
+      "rights": "Publicly accessible; redistribution not assumed"
+    }
+  ],
+  "additionalWeb": [
+    {
+      "title": "Ménanteau 1978, pp. 55–58",
+      "url": "https://doi.org/10.3406/casa.1978.2263",
+      "originFamily": "Menanteau-1975",
+      "limit": "Four displayed pages checked directly via anonymous Persée; fig. 6 is regional, fig. 7 and plate VIII show a section and photograph; no digitized location or plate redistributed."
+    },
+    {
+      "title": "BIS catalogue",
+      "url": "https://catalogue.bis-sorbonne.fr/search/o?SEARCH=006635687",
+      "originFamily": "ABES",
+      "limit": "Paper holdings, not a digital witness."
+    },
+    {
+      "title": "BIS use limits",
+      "url": "https://www.bis-sorbonne.fr/chercher-une-these",
+      "originFamily": "BIS",
+      "limit": "Check copy rules for each medium."
+    },
+    {
+      "title": "Casa de Velázquez",
+      "url": "https://www.casadevelazquez.org/bibliotheque/pret-entre-bibliotheques",
+      "originFamily": "Casa",
+      "limit": "Library-to-library route, item eligibility unverified; unsent."
+    },
+    {
+      "title": "Gades no. 9 index",
+      "url": "https://dialnet.unirioja.es/ejemplar/117554",
+      "originFamily": "Caro-bibliography",
+      "limit": "Caro article pp. 71–90, cannot resolve the citation to p.124."
+    },
+    {
+      "title": "EWE chronology 2022 manuscript §§4.4 and 5",
+      "url": "https://www.academia.edu/109512499/Extreme_Wave_Events_in_the_Guadalquivir_Estuary_in_the_Late_Holocene_Paleogeographical_and_Cultural_Implications",
+      "originFamily": "Hinojos",
+      "limit": "Regional model and speculative Tarshish reading; no new local section."
+    },
+    {
+      "title": "El Pradillo Tables 2 and 3, §§3.1–3.5, 4–5",
+      "url": "https://www.mdpi.com/2076-3263/16/11/476",
+      "originFamily": "EP-Kiel",
+      "limit": "Independent cores. Reference 8 is the 2022 chapter. Numerical subset with provenance in pradillo-inputs.json. CC BY."
+    },
+    {
+      "title": "Cerro Macareno municipal summary",
+      "url": "https://www.larinconada.es/es/ciudad/historia-de-la-rinconada/el-cerro-macareno",
+      "originFamily": "Cerro-Macareno",
+      "limit": "Occupation summary, not a date on the shell."
+    },
+    {
+      "title": "Cano et al. 2026 §3.3–3.4",
+      "url": "https://raco.cat/index.php/Pyrenae/article/download/980000010702/552734",
+      "originFamily": "Hacienda",
+      "limit": "Eastern sector only. Local PDF access denied, indexed text available."
+    },
+    {
+      "title": "Gustavo A. Rey, 2011-11-21",
+      "url": "https://www.huelvainformacion.es/opinion/articulos/terremoto-tsunami-Huelva-siglo-VII_0_535446794.html",
+      "originFamily": "Huelva-1998-reanalysis",
+      "limit": "Excavation co-director; recollection, not independent trench or assay."
+    },
+    {
+      "title": "Empúries chapter index",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=1230952",
+      "originFamily": "Huelva-1998-reanalysis",
+      "limit": "ISBN 84-393-5307-3, pp. 177–188. The 2000/2001 references are not treated as replications."
+    },
+    {
+      "title": "Domínguez Monedero, Los primeros griegos en Iberia, Palacios 7",
+      "url": "https://www.academia.edu/3663354/The_first_Greeks_in_the_Iberian_Peninsula_Los_primeros_griegos_en_Iberia_in_Spanish_",
+      "originFamily": "Palacios-2004",
+      "limit": "Interpretation with a restored initial; not an account of inundation."
+    },
+    {
+      "title": "Herodotus 1.163",
+      "url": "https://lexundria.com/hdt/1.163/mcly",
+      "originFamily": "Herodotus",
+      "limit": "Tartessos and Arganthonios, not a specific port excavation."
+    },
+    {
+      "title": "Herodotus 4.152",
+      "url": "https://lexundria.com/hdt/4.152/mcly",
+      "originFamily": "Herodotus",
+      "limit": "Trade journey and profit."
+    },
+    {
+      "title": "NET Isaiah 23:10 textual note",
+      "url": "https://classic.net.bible.org/verse.php?book=isa&chapter=23&verse=10",
+      "originFamily": "Isaiah-editions",
+      "limit": "Variants affect the reading of port loss. Not an excavated datum."
+    }
+  ],
+  "existingSources": [
+    "rodriguez-event-a-2015.pdf, Figs. 1/2/5/8 and pp. 31, 37; hash and URL in rajaldabas-chronology.json",
+    "lopez-saez-s1-2018.pdf pp. 62–63, 72; https://doi.org/10.1016/j.jasrep.2018.09.014; 463b8b3eaba8ab8a2e0d1818a0881b19425bace87c0b3e6d5bb3773309dc70af"
+  ],
+  "routes": [
+    {
+      "terms": "Marisma de Rajaldabas · Majada Vieja · Marisma de Monteagudo",
+      "where": "Spanish archaeological surveys and name variants",
+      "result": "The same survey supplies the two-name key and the conflicting no. 29. Jerez online plan listed a Roman pottery workshop; native URL failed on recheck. Do not equate it with an inventory number solely by name."
+    },
+    {
+      "terms": "Les Marismas du Guadalquivir, Ménanteau, quaternaire récent",
+      "where": "Sudoc exact title, PPN and holdings; BIS catalogue; HAL, theses.fr, BnF, Internet Archive, Open Library",
+      "result": "One Sudoc title with multiple holdings. No matching scan located on those public routes; theses.fr ordinary coverage begins too late. Gallica and WorldCat denied, Google Books rate-limited. No conclusion that a copy cannot be obtained."
+    },
+    {
+      "terms": "D-AMS-1217-179 / D-AMS-1217-180 / MT2 / MT-2 / core / sondeo / Trebujena",
+      "where": "Article tables, figures, exact lab IDs, Hinojos register and related geoscience papers",
+      "result": "No original numbered MT2 log tied to the 1975 section located in the accessible material. Restricted records and independent unpublished submissions not tested. No inference of physical absence."
+    },
+    {
+      "terms": "Caro Bellido Notas ... marismas Gades 1982; Calle Alcazaba; Tejera Gaspar Huerto Pimentel",
+      "where": "Publisher catalogues, Junta AAA, IAPH repositories, university archives, Prensa Histórica",
+      "result": "Retrieved 1986 documentation via full Junta volume using HTTP range resume. Tejera volume 26 original not consulted; Ministry route denied and Dialnet failed locally. Later comparisons only."
+    },
+    {
+      "terms": "CAR 21 Cerro Macareno Beta-412221 3200; Marine20 ΔR Andalucía",
+      "where": "Author paper, Seville dissertation, regional offset paper",
+      "result": "Same underlying shell and alternate calibration. Original Beta certificates and CALIB output unavailable in the checked material."
+    },
+    {
+      "terms": "El Pradillo MAMS-73249 MAMS-77430; 2800 3100; EP-II",
+      "where": "Journal full HTML, version history, author-copy text",
+      "result": "Table 3 numeric fields extracted and checked against second journal render. Table 2 via author text. PDF, direct HTML fetch and supplementary route unavailable to local client; XML route showed challenge. Use journal prose, not inferred typography from Fig. 3."
+    },
+    {
+      "terms": "Méndez Núñez 7–13; Osuna; E.T.311; maremoto; Puerto 29; Huelva; Heracles; Histia; arroyada",
+      "where": "Junta, RIUMA, publisher volume, Huelva journal, RACO and conference record",
+      "result": "Separate excavation years, competing explanations and transmission. Initial pass lacked the technical record and Empúries chapter. The later huelva-records.md check recovered the full chapter, not the unit file. RACO text only."
+    },
+    {
+      "terms": "Isaiah 23:10 mezaḥ harbor Tarshish; Herodotus 1.163 and 4.152",
+      "where": "2022 hypothesis and critical notes against public historical translations",
+      "result": "Translation-level comparison only, not a Hebrew manuscript collation or priority claim."
+    }
+  ],
+  "indexExamples": [
+    {
+      "query": "\"Rajaldabas\" \"Bronce\" yacimiento arqueología erosión 2025 2026 marismas Sanlúcar",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"Majada Vieja\" \"Sanlúcar\" \"Bronce\" yacimiento inventario arqueológico Menanteau Monteagudo",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"Lebrija\" \"Cogotas\" \"Alcazaba\" corte estratigráfico huerto Pimentel C14 fecha \"Bronce\" cerámica Sevilla Caro Escacena interrupción",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"Notas sobre el Calcolítico\" \"Caro\" 1982 \"Marismas\" 124 Bajo Guadalquivir \"Rajaldabas\" Monteagudo \"Trebujena\" pdf",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"El Pradillo\"  \"EP-II-1\" XRF geosciences 476 2026 data archived Kiel soil coring sediment archive duplicate dating interval",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"Beta-412221\" \"Cerro Macareno\" 3200 \"CAR 21\"  tsunami marismas marea recalibración",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "Soares Valerio 2025 ΔR Marine20 \"Andalusia\" 216 radiocarbon curve calibration site:recyt.fecyt.es \"270\"",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"Huelva\" \"Tsunami\" 6th century BCE Tartessos palaeotsunami harbor evidence Onoba site strata new evidence 2026 Tinto Odiel tsunami tartessian tsunami",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "Huelva Hi/estia Hestia arcaica lectura nueva inscripción huelva griega 2024 2025 2026 epigrafia \"hestia\" objeción alternativa Huelva \"Hiestia\" grafito",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"Tartessos\" \"tsunami\" \"Isaiah\" Huelva river philological Tarshish Isaiah 23:10 \"Nile\" harbor coastline evidence Hebrew interpretation Gades Kritias literary Menanteau",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "site:raco.cat \"Cano\" \"Huelva\" \"siglo\" \"Hacienda\" 2026 arroya arenas pyrenae",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    },
+    {
+      "query": "\"Heracles\" \"Huelva\" Domínguez 2010 cuenco en \"Palacios\" 7 2004  IONIA copa publicación lectura epigrafia \"ΡΑΚΛΕΟΣΗΜΙ\"",
+      "scope": "Search index, no date filter. Consulted materials above, not the result snippet count."
+    }
+  ]
+}

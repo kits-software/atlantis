@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-12-12",
+  "files": {
+    "marine98.14c": {
+      "url": "https://raw.githubusercontent.com/bryanlougheed/juliacal/5848b161f3696a9707e3ccc3b76bba3d0297b71d/Marine98.14c",
+      "sha256": "4b44263250198fe695cb9f0c95d67ea481893b8a967a3096e582f9fe2c1ffc29"
+    },
+    "intcal98.14c": {
+      "url": "https://raw.githubusercontent.com/bryanlougheed/juliacal/5848b161f3696a9707e3ccc3b76bba3d0297b71d/IntCal98.14c",
+      "sha256": "9bab832435c06fb6f1683af8979d76dc7dac6f313fc9beafdd5cb6d9ae081366"
+    },
+    "3Col_marine98.14C": {
+      "url": "https://raw.githubusercontent.com/cran/IntCal/master/inst/extdata/3Col_marine98.14C",
+      "sha256": "ca180b8e876d4873a46b5a4718edc5da51e0a2ba7154d69e26fdd89baa3d851d"
+    },
+    "3Col_intcal98.14C": {
+      "url": "https://raw.githubusercontent.com/cran/IntCal/master/inst/extdata/3Col_intcal98.14C",
+      "sha256": "982e2bf94403c2246854fa54fab5689e2a424a40f27de1ce8a2d0780ef65a5e3"
+    },
+    "calib.pdf": {
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/93ED6660675D15A6A9B5B6023720DEA2/S0033822200013904a.pdf/extended-14c-data-base-and-revised-calib-30-14c-age-calibration-program.pdf",
+      "sha256": "87cbd88583ab287e6369f1766a15be9fefbe5abec308708d89eab794f0f7b56f"
+    },
+    "nuevas.pdf": {
+      "url": "https://www.aranzadi.eus/fileadmin/docs/CKQ/ckq09-web.pdf",
+      "sha256": "7f3fcdfa6e49bebc3a0b3bd7db8be915eadc6c2d8618b6336700179cf6de963a"
+    }
+  },
+  "question": "Which archived curve, sign, error convention and interval construction approximate the printed 2004 ranges? A forensic diagnostic, not validation of the setting or of a historical event."
+}

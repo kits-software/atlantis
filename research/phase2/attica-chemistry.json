@@ -1,0 +1,194 @@
+{
+  "files": {
+    "sites.xls": "3dcaa3b491efb580864b0a61418d57a8f2b6c161437594460e30021a4c29e5b2",
+    "samples.xls": "58495c28530896e52fb4198f0aada1f0418d10ee86b8d703f7469920bdf48aa0"
+  },
+  "source": {
+    "CorinthDMS": "37°54'16.9\" N, 22°52'45.2\" E",
+    "workshopDMS": {
+      "Camposoto": "36°27'00.1\"N, 6°12'44.3\"W",
+      "Villa Maruja - Janer": "36°27'17.9\"N, 6°12'58.8\"W",
+      "Campo de Hockey": "36°26'44.2\"N, 6°12'36.7\"W",
+      "Retamarillo": "36°26'45.8\"N, 6°12'40.8\"W",
+      "Torre Alta": "36°27'40.2\"N, 6°12'21.1\"W",
+      "Pery Junquera": "36°27'39.8\"N, 6°12'35.9\"W",
+      "Calle Real": "36°27'25.9\"N, 6°12'23.1\"W",
+      "Gallineras": "36°26'18.3\"N, 6°12'43.3\"W",
+      "Eucaliptos": "36°26'38.2\"N, 6°13'34.1\"W",
+      "Res. La Ermita": "36°26'31.0\"N, 6°12'38.5\"W",
+      "Císter-San Agustín": "36°43'15.2\"N, 4°25'07.7\"W",
+      "Martiricos": "36°43'44.6\"N, 4°25'39.0\"W",
+      "Juan XXIII": "36°42'41.2\"N, 4°26'42.8\"W"
+    },
+    "referencesWithXRF": 37,
+    "withoutXRF": [
+      "WPS 18/15",
+      "WPS 18/17",
+      "WPS 18/24",
+      "WPS 18/26",
+      "WPS 18/29"
+    ],
+    "rows": {
+      "PAB 18/43": 56,
+      "PAB 18/44": 57,
+      "PAB 18/149": 159,
+      "PAB 18/157": 166,
+      "CPA-31": 173
+    },
+    "firstPhaseAbsent": [
+      "CPA-8",
+      "CPA-30"
+    ],
+    "PAB": 151,
+    "CPA": 7,
+    "geology": 4,
+    "selectedHeaders": [
+      "MgO",
+      "Al2O3",
+      "SiO2",
+      "K2O",
+      "CaO",
+      "TiO2",
+      "Fe2O3",
+      "V",
+      "Cr",
+      "Ni",
+      "Zn",
+      "Rb",
+      "Sr",
+      "Y",
+      "Zr",
+      "Ba",
+      "La",
+      "Ce",
+      "Nd",
+      "Th"
+    ]
+  },
+  "definition": "Nearest of two site-pooled log centroids. Distances in listed coordinates; not an origin model.",
+  "referenceDistricts": [
+    "Cadiz",
+    "Malaga"
+  ],
+  "publishedFabric": {
+    "PAB 18/43": "FG1",
+    "PAB 18/44": "FG1",
+    "PAB 18/149": "FG7",
+    "PAB 18/157": "FG6",
+    "CPA-31": "singleton"
+  },
+  "simpleLog": {
+    "misclassified": [
+      "WPS 18/25"
+    ],
+    "maxWithinRegion": {
+      "Cadiz": 1.21787,
+      "Malaga": 1.38922
+    },
+    "comparisons": {
+      "PAB 18/43": [
+        "Cadiz",
+        0.48689,
+        1.99089
+      ],
+      "PAB 18/44": [
+        "Cadiz",
+        0.76531,
+        1.87623
+      ],
+      "PAB 18/149": [
+        "Malaga",
+        1.9301,
+        0.7962
+      ],
+      "PAB 18/157": [
+        "Cadiz",
+        1.32368,
+        1.32561
+      ],
+      "CPA-31": [
+        "Cadiz",
+        1.25229,
+        1.75904
+      ]
+    }
+  },
+  "centeredLog": {
+    "misclassified": [
+      "WPS 18/25"
+    ],
+    "maxWithinRegion": {
+      "Cadiz": 0.94646,
+      "Malaga": 1.23272
+    },
+    "comparisons": {
+      "PAB 18/43": [
+        "Cadiz",
+        0.46971,
+        1.67483
+      ],
+      "PAB 18/44": [
+        "Cadiz",
+        0.67524,
+        1.67549
+      ],
+      "PAB 18/149": [
+        "Malaga",
+        1.61611,
+        0.78206
+      ],
+      "PAB 18/157": [
+        "Cadiz",
+        0.92914,
+        1.2995
+      ],
+      "CPA-31": [
+        "Cadiz",
+        1.01662,
+        1.69416
+      ]
+    }
+  },
+  "withoutOneElement": {
+    "errorCounts": {
+      "MgO": 1,
+      "Al2O3": 1,
+      "SiO2": 1,
+      "K2O": 1,
+      "CaO": 1,
+      "TiO2": 1,
+      "Fe2O3": 1,
+      "V": 1,
+      "Cr": 1,
+      "Ni": 1,
+      "Zn": 1,
+      "Rb": 1,
+      "Sr": 1,
+      "Y": 1,
+      "Zr": 1,
+      "Ba": 1,
+      "La": 1,
+      "Ce": 1,
+      "Nd": 1,
+      "Th": 1
+    },
+    "nearerCadiz": {
+      "PAB 18/43": 20,
+      "PAB 18/44": 20,
+      "PAB 18/149": 0,
+      "PAB 18/157": 14,
+      "CPA-31": 20
+    }
+  },
+  "withoutOneWorkshop": {
+    "nearerCadiz": {
+      "PAB 18/43": 13,
+      "PAB 18/44": 13,
+      "PAB 18/149": 0,
+      "PAB 18/157": 7,
+      "CPA-31": 13
+    }
+  },
+  "AthensSamplesInThisPanel": 0,
+  "directSailingDemonstrated": false
+}

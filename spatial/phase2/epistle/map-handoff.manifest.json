@@ -1,0 +1,173 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 9,
+  "features": [
+    {
+      "featureId": "emp",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          3.119886,
+          42.134956
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=42.134956%2C3.119886",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Emp\u00faries \u00b7 museum area"
+    },
+    {
+      "featureId": "pech",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          2.956447,
+          43.045639
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=43.045639%2C2.956447",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Pech Maho"
+    },
+    {
+      "featureId": "sig",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          2.979537,
+          43.028854
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=43.028854%2C2.979537",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Sigean \u00b7 museum"
+    },
+    {
+      "featureId": "grau",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -0.239671,
+          39.635332
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.635332%2C-0.239671",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Grau Vell \u00b7 tower"
+    },
+    {
+      "featureId": "sag",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -0.277884,
+          39.678484
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.678484%2C-0.277884",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Sagunt \u00b7 museum"
+    },
+    {
+      "featureId": "san",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.191521,
+          36.468414
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.468414%2C-6.191521",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "San Fernando \u00b7 Castillo de San Romualdo"
+    },
+    {
+      "featureId": "ugarit",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          35.785126,
+          35.60231
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.602310%2C35.785126",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Ugarit"
+    },
+    {
+      "featureId": "tyre",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          35.195833,
+          33.269167
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=33.269167%2C35.195833",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Tyre"
+    },
+    {
+      "featureId": "acre",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          35.066667,
+          32.916667
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=32.916667%2C35.066667",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Acre"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=42.134956%2C3.119886",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=42.134956%2C3.119886",
+    "https://www.google.com/maps/search/?api=1&query=43.045639%2C2.956447",
+    "https://www.google.com/maps/search/?api=1&query=43.028854%2C2.979537",
+    "https://www.google.com/maps/search/?api=1&query=39.635332%2C-0.239671",
+    "https://www.google.com/maps/search/?api=1&query=39.678484%2C-0.277884",
+    "https://www.google.com/maps/search/?api=1&query=36.468414%2C-6.191521",
+    "https://www.google.com/maps/search/?api=1&query=35.602310%2C35.785126",
+    "https://www.google.com/maps/search/?api=1&query=33.269167%2C35.195833",
+    "https://www.google.com/maps/search/?api=1&query=32.916667%2C35.066667"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 9,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Merchants, moorings and a missing message"
+}

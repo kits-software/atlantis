@@ -1,0 +1,567 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "myous",
+  "question": "Do a silted harbour and the North Fountain identify a historical source of the catastrophe?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"her","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/5b%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"5.32–37 and 6.8","completeness":"Named entries, dates or passages only."},"limitations":["Narrative, not a berth count."]},
+    {"id":"th","originFamily":"author:Thucydides","originKeys":["author:Thucydides"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/52","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"3.19","completeness":"Named entries, dates or passages only."},"limitations":["No port plan."]},
+    {"id":"ion","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14A%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"14.1.9–10","completeness":"Named entries, dates or passages only."},"limitations":["Distance along a route."]},
+    {"id":"egy","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/16D%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Red Sea","temporal":"Archaic to Imperial","collection":"16.4.5, 16.4.24","completeness":"Named entries, dates or passages only."},"limitations":["Translation can confuse names."]},
+    {"id":"pin","originFamily":"catalogue:Vici","originKeys":["author:Strabo","catalogue:Vici"],"kind":"research record","capability":"direct","locator":"https://vici.org/vici/64599/?lang=en","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"64599","completeness":"Named entries, dates or passages only."},"limitations":["Uses Strabo."]},
+    {"id":"pau","originFamily":"author:Pausanias","originKeys":["author:Pausanias"],"kind":"research record","capability":"direct","locator":"https://www.theoi.com/Text/Pausanias7A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"7.2.10–11","completeness":"Named entries, dates or passages only."},"limitations":["Late causal account."]},
+    {"id":"vit","originFamily":"author:Vitruvius","originKeys":["author:Vitruvius"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Vitruvius/4%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"4.1.4","completeness":"Named entries, dates or passages only."},"limitations":["Undated engulfment tradition."]},
+    {"id":"mag","originFamily":"inscription:Magnesia93a","originKeys":["inscription:Magnesia93a"],"kind":"research record","capability":"direct","locator":"https://epigraphy.packhum.org/text/260545","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"ll. 9–11","completeness":"Named entries, dates or passages only."},"limitations":["Partly restored transition."]},
+    {"id":"stone","originFamily":"inscription:Milet1040","originKeys":["inscription:Milet1040"],"kind":"research record","capability":"direct","locator":"https://edizionicafoscari.unive.it/media/pdf/article/axon/2024/1/art-10.30687-Axon-2532-6848-2024-01-005_lWv9Xtx.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"p. 165 no. 8","completeness":"Named entries, dates or passages only."},"limitations":["Religious institution, not housing."]},
+    {"id":"campaign","originFamily":"campaign:Myous","originKeys":["campaign:Myous"],"kind":"research record","capability":"direct","locator":"https://ukaas.ktb.gov.tr/Eklenti/130224%2C18arastirma2pdf.pdf?0=","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"§2.4 and conclusions","completeness":"Named entries, dates or passages only."},"limitations":["Preliminary depth model."]},
+    {"id":"log","originFamily":"campaign:Myous","originKeys":["campaign:Myous"],"kind":"research record","capability":"direct","locator":"https://ukaas.ktb.gov.tr/Eklenti/130336,17arkeometriukaaspdf.pdf?0","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"pp. 14–16 Fig. 4","completeness":"Named entries, dates or passages only."},"limitations":["No continuous sill."]},
+    {"id":"summary","originFamily":"campaign:Myous","originKeys":["campaign:Myous"],"kind":"research record","capability":"direct","locator":"https://ciesm.org/online/monographs/24/WM_24_51_56.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"pp. 53–54","completeness":"Named entries, dates or passages only."},"limitations":["Same investigation."]},
+    {"id":"model","originFamily":"campaign:Myous","originKeys":["campaign:Myous"],"kind":"research record","capability":"direct","locator":"https://www.uni-marburg.de/de/fb19/mgg/doc/jahrbuecher/jahrbuch_2004.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Ionian Myus","temporal":"Archaic to Imperial","collection":"pp. 223–225 Fig. 2","completeness":"Named entries, dates or passages only."},"limitations":["Regional model; differential movement."]},
+    {"id":"bafa","originFamily":"core:Bafa09","originKeys":["core:Bafa09"],"kind":"research record","capability":"direct","locator":"https://livrepository.liverpool.ac.uk/3084332/1/Redating.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Bafa","temporal":"Archaic to Imperial","collection":"Table 3","completeness":"Named entries, dates or passages only."},"limitations":["Other basin and modeled chronology."]},
+    {"id":"tos","originFamily":"excavation:Toscanos","originKeys":["excavation:Toscanos"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic to Imperial","collection":"Figs. 161.03–05","completeness":"Named entries, dates or passages only."},"limitations":["Reproduces excavation."]},
+    {"id":"later","originFamily":"excavation:Toscanos","originKeys":["excavation:Toscanos"],"kind":"research record","capability":"direct","locator":"https://oai.e-spacio.uned.es/server/api/core/bitstreams/c707668a-7564-4764-8025-f1473e0feedf/content","accessedAt":"2026-12-13","coverage":{"spatial":"Lower Vélez","temporal":"Archaic to Imperial","collection":"pp. 62–66","completeness":"Named entries, dates or passages only."},"limitations":["Reports earlier fieldwork."]},
+    {"id":"crit","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/553","accessedAt":"2026-12-13","coverage":{"spatial":"Athenian Acropolis","temporal":"Fourth century BCE","collection":"108e,109d,111a–112d,113e,117a","completeness":"Named entries, dates or passages only."},"limitations":["Literary reconstruction."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Atlantic","temporal":"Fourth century BCE","collection":"20e,24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Same author."]},
+    {"id":"old","originFamily":"excavation:Broneer","originKeys":["excavation:Broneer"],"kind":"research record","capability":"direct","locator":"https://www.ascsa.edu.gr/uploads/media/hesperia/146495.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","collection":"pp. 325, 346–347, 395, 428–432","completeness":"Named entries, dates or passages only."},"limitations":["Stair collapse alternatives."]},
+    {"id":"new","originFamily":"excavation:Broneer","originKeys":["excavation:Broneer"],"kind":"research record","capability":"direct","locator":"https://wrap.warwick.ac.uk/id/eprint/189890/8/Regional%2Bvariation%2Bin%2BMycenaean%2Bpottery_I.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","collection":"pp. 266–268, 283–284","completeness":"Named entries, dates or passages only."},"limitations":["Notebook reassessment."]},
+    {"id":"claim","originFamily":"excavation:Broneer","originKeys":["excavation:Broneer","author:Plato"],"kind":"research record","capability":"direct","locator":"https://www.geosociety.gr/images/arxeio-teuxwn/GSG_XLIII_1.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","collection":"pp. 108–117","completeness":"Named entries, dates or passages only."},"limitations":["Interprets excavation using Plato."]},
+    {"id":"klep","originFamily":"excavation:Klepsydra","originKeys":["excavation:Klepsydra"],"kind":"research record","capability":"direct","locator":"https://www.ascsa.edu.gr/uploads/media/hesperia/146770.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","collection":"p. 206","completeness":"Named entries, dates or passages only."},"limitations":["Not the northern well outlet."]}
+  ],
+  "claims": [
+    {
+      "id": "fleet",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Herodotus puts a returning force at Myus, not an enumerated set of berths.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Naxos campaign","source":["her"]},
+      "evidence": [
+        {"sourceId":"her","locator":"5.32–37","note":"Preparation and later dispatch are separate.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The earlier count is two hundred."
+      ],
+      "alternatives": [
+        "Fleet dispersed or riding offshore."
+      ],
+      "whatWouldChange": "A berth inventory or explicit return total.",
+      "unsearched": [
+        "Naval records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the three ships at Lade."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "access",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "Myus recurs as a point of approach in pre-Platonic naval narratives.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Literary routes","source":["her","th"]},
+      "evidence": [
+        {"sourceId":"her","locator":"5.36–37","note":"Sailing to a force there.","relation":"supports"},
+        {"sourceId":"th","locator":"3.19","note":"Coastal voyage then landward departure.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Neither names the basin used."
+      ],
+      "alternatives": [
+        "A landing on an outer roadstead."
+      ],
+      "whatWouldChange": "Different route identification.",
+      "unsearched": [
+        "Precise landing position."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare Strabo's later craft."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Literary routes",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "misplaced",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "Strabo's three islands and winding harbour describe Ionian Myus.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Two Strabo routes","source":["pin","egy","ion"]},
+      "evidence": [
+        {"sourceId":"pin","locator":"64599","note":"Applies description in Turkey.","relation":"context"},
+        {"sourceId":"egy","locator":"16.4.5, 24","note":"Thebaid and Nile route.","relation":"contradicts"},
+        {"sourceId":"ion","locator":"14.1.10","note":"Maeander approach.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The name is similar in translation."
+      ],
+      "alternatives": [
+        "Different names in different seas."
+      ],
+      "whatWouldChange": "Revised itinerary.",
+      "unsearched": [
+        "Exact Red Sea berth."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare Greek cases and neighbouring names."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "silt",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Pausanias describes silt closing a small gulf and a move to Miletus.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"7.2.10–11","source":["pau"]},
+      "evidence": [
+        {"sourceId":"pau","locator":"7.2.11","note":"Story and reported visit distinguished.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The witness is late."
+      ],
+      "alternatives": [
+        "Retrospective explanation."
+      ],
+      "whatWouldChange": "Variant reading.",
+      "unsearched": [
+        "Independent date and site."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare Vitruvius."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "use",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Magnesia inscription places proceedings in a sanctuary at Myus.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Arbitration","source":["mag"]},
+      "evidence": [
+        {"sourceId":"mag","locator":"9–11","note":"Location words survive; connection partly supplied.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No housing attested there."
+      ],
+      "alternatives": [
+        "Visitors to a peripheral sanctuary."
+      ],
+      "whatWouldChange": "Different reading of the stone.",
+      "unsearched": [
+        "Find register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the priesthood decree."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "evacuation",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The Eirenias dossier supplies an exact evacuation date.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Civic records","source":["stone","mag","vit"]},
+      "evidence": [
+        {"sourceId":"stone","locator":"1040.7–9","note":"Posting, not exodus.","relation":"context"},
+        {"sourceId":"mag","locator":"9–11","note":"Hearings.","relation":"context"},
+        {"sourceId":"vit","locator":"4.1.4","note":"Undated.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Competing chronologies use late reports."
+      ],
+      "alternatives": [
+        "Political union before residential departure."
+      ],
+      "whatWouldChange": "Dated departure order and final occupation.",
+      "unsearched": [
+        "Domestic deposits."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use versus residence."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Civic records",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "absence",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The 2002 proceedings report no marine or lagoon sediment at MYU 2 or 4.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Inner two holes","source":["log","summary"]},
+      "evidence": [
+        {"sourceId":"log","locator":"pp. 15–16","note":"Specific non-detection.","relation":"fails-to-find"},
+        {"sourceId":"summary","locator":"p. 54","note":"Broader possible embayments.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Nearby marine material."
+      ],
+      "alternatives": [
+        "An inlet outside the sampled hollows."
+      ],
+      "whatWouldChange": "Reclassified marine layer.",
+      "unsearched": [
+        "Intervening channel."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Marine microfauna detected in MYU 1."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Marine indicators if water persisted and sediment accumulated in each sampled hollow.",
+        "expectationBasis": "Positive marine indicators in the outer cores.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Channel bypass",
+          "Stripping before fill",
+          "Sparse sampling"
+        ],
+        "attempts": [
+          {
+            "sourceId": "log",
+            "date": "2026-12-13",
+            "operation": "Check the explicit inner-basin test and figure 4",
+            "coverage": "Two holes reaching rock.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "No continuous profile across mouth."
+          }
+        ],
+        "contrast": {
+          "target": "Persistent deep harbour at both points",
+          "rival": "Shallow dry margin",
+          "ifTarget": "Marine sediment more likely if retained.",
+          "ifRival": "Dry margin yields no such layer.",
+          "opportunity": "Two sites; patchy preservation.",
+          "basis": "Cannot generalize to the outer mouth.",
+          "traceMoreLikelyUnder": "target"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "rock",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "At minus 0.50 m water level the rock margins are minus 0.05 and plus 0.85 m.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Fourth century BCE","population":"Inner bedrock","source":["log","model"]},
+      "evidence": [
+        {"sourceId":"log","locator":"p. 16","note":"Elevations and assumed water.","relation":"supports"},
+        {"sourceId":"model","locator":"p. 225","note":"Separate regional curve.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different model lowers the levels."
+      ],
+      "alternatives": [
+        "Local fault displacement."
+      ],
+      "whatWouldChange": "Collar revisions and water indicators.",
+      "unsearched": [
+        "Survey datum."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test both assumptions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "dating",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Myus lost direct sea access before Plato.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Myus inlet","source":["log","campaign","model","ion"]},
+      "evidence": [
+        {"sourceId":"log","locator":"pp. 15–16","note":"Plant bound.","relation":"context"},
+        {"sourceId":"campaign","locator":"p. 4","note":"Earlier conclusion.","relation":"context"},
+        {"sourceId":"model","locator":"p. 223","note":"Later first-century CE assignment.","relation":"context"},
+        {"sourceId":"ion","locator":"14.1.10","note":"River route.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Major revisions and unresolved thresholds."
+      ],
+      "alternatives": [
+        "Multiple openings closed at different times."
+      ],
+      "whatWouldChange": "Dated continuous barrier and vessel test.",
+      "unsearched": [
+        "AZA sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare inner and outer sites."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Myus inlet",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "bafa",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The two contextual raw contrasts differ in magnitude and direction.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Bafa carbon checks","source":["bafa"]},
+      "evidence": [
+        {"sourceId":"bafa","locator":"Table 3","note":"Shell older than seed; twig older than shell.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "First pair differs by a centimetre."
+      ],
+      "alternatives": [
+        "Residence time and wood age."
+      ],
+      "whatWouldChange": "Sample corrections.",
+      "unsearched": [
+        "True local pairing."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Other core, no transfer."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "landing",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "Toscanos lost all sea access before 350 BCE.",
+      "scope": {"spatial":"Vélez","temporal":"Archaic to Imperial","population":"Trench 44","source":["tos","later"]},
+      "evidence": [
+        {"sourceId":"tos","locator":"161.05","note":"Platform and fill.","relation":"context"},
+        {"sourceId":"later","locator":"pp. 65–66","note":"Substantial later infill.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Construction age is not fill age."
+      ],
+      "alternatives": [
+        "Relocation of trade before shoaling."
+      ],
+      "whatWouldChange": "Dated sealing layer and cross-channel sill.",
+      "unsearched": [
+        "Original logs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Construction versus use assemblage."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Trench 44",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "water",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1938 excavation met replenishing water and the excavator distinguished an outletless well.",
+      "scope": {"spatial":"Athenian Acropolis","temporal":"1938–1939","population":"Shaft and controls","source":["old"]},
+      "evidence": [
+        {"sourceId":"old","locator":"p. 325 and p. 429 n. 194","note":"Pumping, rain and head differences.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Aquifers may change."
+      ],
+      "alternatives": [
+        "Groundwater recovered after earlier interruption."
+      ],
+      "whatWouldChange": "Contrary field logs.",
+      "unsearched": [
+        "Contemporaneous ancient flow."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare Klepsydra and Asklepieion."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "objects",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "AP 2557 and AP 2574 are a deep bowl and tripod discussed in a reassessment of the landing.",
+      "scope": {"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","population":"Two vessels","source":["old","new"]},
+      "evidence": [
+        {"sourceId":"old","locator":"Figs. 44b and 81b, pp. 431–432","note":"Plate and registration.","relation":"supports"},
+        {"sourceId":"new","locator":"p. 267","note":"Notebook association.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Find position not independently surveyed."
+      ],
+      "alternatives": [
+        "Discard after use."
+      ],
+      "whatWouldChange": "Notebook correction and joins.",
+      "unsearched": [
+        "Original pp. 132–134."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare 76b."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "collapse",
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "An earthquake stopped groundwater at the North Fountain.",
+      "scope": {"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","population":"Loss mechanism","source":["claim","old","new"]},
+      "evidence": [
+        {"sourceId":"claim","locator":"p. 112","note":"Seismic interpretation.","relation":"context"},
+        {"sourceId":"old","locator":"pp. 325, 428–429","note":"Access collapse and water.","relation":"context"},
+        {"sourceId":"new","locator":"pp. 283–284","note":"Relative date of fill.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Modern recharge and alternative framework failure."
+      ],
+      "alternatives": [
+        "Decayed supports or changed demand."
+      ],
+      "whatWouldChange": "Dated coseismic displacement and hydraulic change.",
+      "unsearched": [
+        "Structural measurements."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Flow versus accessibility."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Loss mechanism",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "causal": {
+        "cause": "Seismic rupture",
+        "effect": "Loss of water",
+        "temporalOrderEvidence": {
+          "state": "unknown",
+          "reason": "The fill may postdate the damage."
+        },
+        "mechanismEvidence": {
+          "state": "unknown",
+          "reason": "No measured hydraulic diversion."
+        },
+        "sameEventEvidence": {
+          "state": "unknown",
+          "reason": "No matched fault rupture."
+        },
+        "testableConsequence": "Dated fracture and change in the water-bearing system.",
+        "consequenceEvidence": {
+          "state": "not-supported",
+          "reason": "Collapse alone is not water loss."
+        },
+        "alternatives": [
+          "Rot",
+          "Access blocked",
+          "Temporary interruption"
+        ]
+      }
+    },
+    {
+      "id": "earlier",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Klepsydra investigators report at least twenty prehistoric wells or pits.",
+      "scope": {"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","population":"Nearby water use","source":["klep"]},
+      "evidence": [
+        {"sourceId":"klep","locator":"p. 206","note":"Earlier use, point of emergence uncertain.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Does not prove constant flow."
+      ],
+      "alternatives": [
+        "Seasonal draw."
+      ],
+      "whatWouldChange": "Revised deposit dating.",
+      "unsearched": [
+        "Ancient outlet."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinct wells."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "houses",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "Northern residences beyond an excavated wall are identified as the guardians’ houses in Critias.",
+      "scope": {"spatial":"Athenian Acropolis","temporal":"Bronze Age to modern excavation","population":"Status of occupants","source":["claim","crit"]},
+      "evidence": [
+        {"sourceId":"claim","locator":"p. 111","note":"Proposed identification.","relation":"context"},
+        {"sourceId":"crit","locator":"112a–c","note":"Outer and upper groups differ.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different enclosure and no identifying records."
+      ],
+      "alternatives": [
+        "Civilian residences."
+      ],
+      "whatWouldChange": "Dated administrative evidence for occupations.",
+      "unsearched": [
+        "Wall and residence link."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test outer and upper language."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Status of occupants",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "contrast",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The narrative contrasts deep-water sediment loss at Athens with shallow obstructive mud at Atlantis.",
+      "scope": {"spatial":"Athenian Acropolis","temporal":"Fourth century BCE","population":"Two dialogues","source":["crit","tim"]},
+      "evidence": [
+        {"sourceId":"crit","locator":"111a–b, 108e","note":"Opposed depositional outcomes.","relation":"supports"},
+        {"sourceId":"tim","locator":"25d","note":"Origin of obstruction.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Different processes need not be paired deliberately."
+      ],
+      "alternatives": [
+        "Independent description of two settings."
+      ],
+      "whatWouldChange": "Different text or physical referent.",
+      "unsearched": [
+        "Authorial source."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test nongeographic disappearance in 109d."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The northern well or the Myus inlet independently identifies the historical source of Atlantis.",
+      "scope": {"spatial":"Ionian Myus","temporal":"Archaic to Imperial","population":"Loss candidates","source":["crit","old","pau","log"]},
+      "evidence": [
+        {"sourceId":"crit","locator":"112d","note":"Athenian water.","relation":"context"},
+        {"sourceId":"old","locator":"429","note":"Physical comparison.","relation":"context"},
+        {"sourceId":"pau","locator":"7.2.11","note":"Lost entrance.","relation":"context"},
+        {"sourceId":"log","locator":"p.15","note":"Lagoon transition.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No matched event, polity or route of transmission."
+      ],
+      "alternatives": [
+        "Literary construction and independent local changes."
+      ],
+      "whatWouldChange": "A specific pre-Platonic witness tied to dated deposits.",
+      "unsearched": [
+        "Matched contact."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare consequences separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Loss candidates",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Sill elevation",
+    "Last residents",
+    "Fortification and well failure cause",
+    "Early textual transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "asOf": "2026-12-12",
+  "collection": "https://digital.csic.es/browse?type=author&value=Proyecto+Hinojos%2C+Tesoro+de+Do%C3%B1ana&authority_lang=es_ES",
+  "projectAuthorHandles": [
+    "395706",
+    "395714",
+    "395715",
+    "395720",
+    "395726",
+    "395760",
+    "395765",
+    "395772",
+    "395781"
+  ],
+  "originFamily": "OF-IB-HINOJOS",
+  "rights": "Public consultation. Raw copies retained in local ignored cache only. No redistribution of reports or authority for fieldwork.",
+  "cacheDirectory": "sources/cache/open-data/hinojos-csic",
+  "files": {
+    "celestino.pdf": {
+      "url": "https://proyectohinojos.es/wp-content/uploads/2018/02/Celestinoetal_RazonesConservDonnana_2016.pdf",
+      "sha256": "488bc40aea6f2d2c9b3694306f976b95c8370421b543c750af65f0293add316c"
+    },
+    "vor.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395706/1/1_VORSEVI_Informe_18jul2006.pdf",
+      "sha256": "b3444171050234d8f1b780b20f82295bf4a91e494e4d1fb2411fa54065aa7ff7"
+    },
+    "igt.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395714/1/2_IGT_INFORME_DEFINITIVO_2006.pdf",
+      "sha256": "20b53bc68b02baca48f74c15894dd479e642d1aa8506e6ef75260e1e7ef56b91"
+    },
+    "aug09.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395726/1/5_VORSEVI_Informe_21ago2009.pdf",
+      "sha256": "1300ba0b1fa846a59d61be04d9cd256ec73715c2e871dc081f1b62d02a9e7346"
+    },
+    "oct09.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395726/2/5_VORSEVI_Informe_28oct2009.pdf",
+      "sha256": "81122fb16a4c46eaae46109e2e40208e5bceb022a4a1423580ba757abbfb03ad"
+    },
+    "uppsala.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395720/1/4_Dataciones_S1_Upsala_June2007.pdf",
+      "sha256": "e2266fbd95ac22d62da974fececbe78e24634a467c2657f7f36c09a6c910ea72"
+    },
+    "wp.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395760/1/6_WorleyParsons_FinalReport_Revised.pdf",
+      "sha256": "2af452130a7a0f9fcb5be31ab6ab7c11cc93b9f619fd5a58e0f63225538123a5"
+    },
+    "june.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395772/1/8_BetaAnalytic_280846_color_28junio2010.pdf",
+      "sha256": "c1f04534e070babc41ca6e087144e868f14ac4e95092b81ce7bb93a30dbb5385"
+    },
+    "oct.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395772/4/8_BetaAnalytic_datings284999_to_285008_12octubre2010.pdf",
+      "sha256": "d5cf034d8d6db13d2b988b2dff103d7a7e7fefcb2fe4655a876b532508f29ca9"
+    },
+    "nov.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395772/3/8_BetaAnalytic_Datings_Nov2010.pdf",
+      "sha256": "8a0385292e675655869a8c2523601b56f7d6c282123064e320a00fe472890fc1"
+    },
+    "beta10.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395772/2/8_BetaAnalytic_Datings_Dec2010.pdf",
+      "sha256": "0e1cc0875575cae80cceaf5768e5f680a487f6845c6da0e114def846746b5574"
+    },
+    "s7s11.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395772/5/8_Dataciones_adicionales_S7%26S11_Beta%26DAMS_2014.pdf",
+      "sha256": "4a543345598b779538e464994037316339e47cd2cbee2fccf99e011abfcb4667"
+    },
+    "s114.pdf": {
+      "url": "https://digital.csic.es/bitstream/10261/395772/6/8_DatacionesS1_DAMS%26Beta_2014.pdf",
+      "sha256": "4bc3986b41dce5baf5899a77b61e72124cf0dbd097eedcca9ff18e02716e878d"
+    }
+  },
+  "otherFilesInParentDirectory": {
+    "hinojos-results-2008.pdf": {
+      "url": "https://web.archive.org/web/20100406184254id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2008.pdf",
+      "sha256": "3aece1d615f4f8a7893494b848a605600eaf256c3a0034d1cb7cff0b703d1eab"
+    },
+    "rodriguez-estuary-2014.pdf": {
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/75bf969d-f88b-4b16-8e90-6f22faf06a84/content",
+      "sha256": "949190a56dcae6ac2d2118e9448fe8475fe056c462926d14c4960ffe7a0ecb2a"
+    },
+    "zazo-1999-geo26.pdf": {
+      "url": "https://sge.usal.es/archivos/geogacetas/Geo26/Art30.pdf",
+      "sha256": "0ae3c9ec2a816271730f842299fb99dcb37fcd0be39be54c712bd18cdfd08b34"
+    },
+    "jimenez-moreno-holocene-2015.pdf": {
+      "url": "https://paleosresearch.com/wp-content/uploads/2023/09/Jimenez-Moreno-et-al.-2015.The-holocene.pdf",
+      "sha256": "1e05b67232a1a8a80d1d437c9ab2ad878adef94e51c7c0a83963f9bd1d737d10"
+    },
+    "caura-2015.pdf": {
+      "url": "https://idus.us.es/server/api/core/bitstreams/3618508a-20b7-4560-a127-b14e812e3fed/content",
+      "sha256": "b476aceba99912dc02ec923589362db0898ae76f6ec9ccd08a86792d34b479df"
+    },
+    "caura-2026.pdf": {
+      "url": "https://tp.revistas.csic.es/index.php/tp/article/download/1113/1387",
+      "sha256": "87299bd2d8cb509275047536e5126c35bbfa23606124f3a0c010be82a18dbc8c"
+    }
+  },
+  "uppsala": {
+    "file": "uppsala.pdf",
+    "date": "2007-06-08",
+    "fields": [
+      "id",
+      "top_cm",
+      "base_cm",
+      "delta13C_per_mil",
+      "age_14C_BP",
+      "sigma_yr"
+    ],
+    "observations": [
+      [
+        "Ua-34150",
+        200,
+        200,
+        -25.3,
+        4290,
+        70
+      ],
+      [
+        "Ua-34151",
+        600,
+        600,
+        -25.3,
+        4085,
+        40
+      ],
+      [
+        "Ua-34152",
+        840,
+        860,
+        -25.3,
+        5600,
+        60
+      ],
+      [
+        "Ua-34153",
+        1000,
+        1000,
+        -24.5,
+        5995,
+        60
+      ],
+      [
+        "Ua-34154",
+        1005,
+        1005,
+        2.1,
+        5685,
+        55
+      ],
+      [
+        "Ua-34155",
+        1200,
+        1200,
+        -25.1,
+        5220,
+        60
+      ]
+    ],
+    "undated_cm": [
+      700
+    ],
+    "limit": "Manual transcription. Bulk soluble humics and carbonate treatments. No per-row material assignment inferred."
+  },
+  "s6": {
+    "id": "B-287646",
+    "labCore": "S6",
+    "labDepthCm": 500,
+    "labReportedAgeBP": 4370,
+    "sigma": 40,
+    "publishedDepthCm": 50,
+    "publishedLabels": [
+      "S6",
+      "CV1"
+    ],
+    "publishedYear": [
+      2014,
+      2015
+    ],
+    "boreholeBoxesCm": [
+      [
+        0,
+        470
+      ],
+      [
+        470,
+        770
+      ],
+      [
+        770,
+        1080
+      ],
+      [
+        1080,
+        1200
+      ]
+    ],
+    "status": "same_assay_depth_and_physical_context_unresolved",
+    "datesPottery": false
+  },
+  "s11": {
+    "certificateBinCm": [
+      1100,
+      1200
+    ],
+    "twoBetaAssays": [
+      "B-285007",
+      "B-287648"
+    ],
+    "publishedEventBedCm": [
+      1150,
+      1200
+    ],
+    "damsBoundarySample": "D-AMS 001538",
+    "status": "do_not_pool_or_substitute"
+  },
+  "s1": {
+    "betaIDs": [
+      "B-288897",
+      "B-288898"
+    ],
+    "reportDate": "2010-12-06",
+    "paperCollectionMonth": "2016-07",
+    "datedDepthCmByPaper": [
+      580,
+      1000
+    ],
+    "independent2016Assays": false,
+    "physicalCoreLink": "unknown",
+    "dams006936DepthCm": [
+      820,
+      850
+    ],
+    "dams006936DepthSources": [
+      "s114.pdf",
+      "López-Sáez et al. 2018 Table 1"
+    ],
+    "materialCheck": "Original Accium certificate needed. Archive lists -17.8 per mil for 006936. Do not select a calibration curve on that basis alone."
+  },
+  "geophysics": {
+    "igt": "2006 limited test coverage and isolated possible anthropogenic anomalies",
+    "worley": "2009 survey, 2010 report. GPR limited to decimetres. ERT anomalies ambiguous. Separate terrace magnetic signals undated.",
+    "deepAbsenceSupported": false
+  },
+  "pottery": {
+    "source": "celestino.pdf, pp. 90–91, Fig. 4",
+    "location": "Veta de Carrizosa",
+    "visibleGroups": 6,
+    "scaleCm": [0, 2],
+    "inventoryCount": null,
+    "individualFindDepths": null,
+    "matchedToBeta287646": false,
+    "transportMechanism": "marine abrasion and redistribution proposed by authors, alternatives unresolved"
+  },
+  "confirmedSettlement": false,
+  "fieldworkAuthorized": false
+}

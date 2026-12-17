@@ -1,0 +1,25 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          16.4927745,
+          39.71705745
+        ],
+        "type": "Point"
+      },
+      "id": "feature-001",
+      "properties": {
+        "featureRole": "control",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.717057%2C16.492774",
+        "locationClass": "known-public",
+        "name": "Sybaris / Thurii / Copia \u00b7 DARE 16740, settlement-complex reference (2 km precision), not a flood or excavation point",
+        "sensitivity": "public"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

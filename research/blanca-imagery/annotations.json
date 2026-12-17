@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Doña Blanca · the curve before the current grid",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "AMS56",
+    "provider": "IGN Spain",
+    "product": "Americano Serie B",
+    "sensor": "Air photograph",
+    "acquiredAt": "1956–1957",
+    "resolution": "1 m ortho at centre; 2 m display",
+    "license": "CC BY 4.0 scne.es",
+    "attribution": "AMS / IGN Spain",
+    "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+    "publicLocator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "north-up",
+    "locationLabel": "E216000–219000 N4056600–4059000 · EPSG:25830",
+    "processing": [
+      "IGN WMS JPEG, 2 m output. No local contrast stretch."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "points": [
+        [
+          170,
+          556
+        ],
+        [
+          230,
+          540
+        ],
+        [
+          310,
+          526
+        ],
+        [
+          353,
+          508
+        ],
+        [
+          394,
+          496
+        ],
+        [
+          439,
+          497
+        ],
+        [
+          500,
+          516
+        ],
+        [
+          570,
+          554
+        ],
+        [
+          645,
+          600
+        ],
+        [
+          695,
+          631
+        ],
+        [
+          726,
+          660
+        ],
+        [
+          750,
+          689
+        ],
+        [
+          778,
+          740
+        ],
+        [
+          813,
+          795
+        ]
+      ],
+      "label": "Upper arc",
+      "observation": "A broad tonal band has a curving edge. Compare with the narrow 2022 strip.",
+      "status": "observed",
+      "sensitivity": "public",
+      "kind": "line",
+      "color": "#FF673D"
+    },
+    {
+      "id": "2",
+      "points": [
+        [
+          60,
+          869
+        ],
+        [
+          280,
+          849
+        ],
+        [
+          815,
+          805
+        ],
+        [
+          1198,
+          772
+        ],
+        [
+          1450,
+          746
+        ]
+      ],
+      "label": "Straight crossing",
+      "observation": "The 1917 sheet shows a rail line here.",
+      "status": "observed",
+      "sensitivity": "public",
+      "kind": "line",
+      "color": "#54C9FF"
+    },
+    {
+      "id": "3",
+      "points": [
+        [
+          990,
+          913
+        ],
+        [
+          1172,
+          1028
+        ]
+      ],
+      "label": "Lower bend",
+      "observation": "The light band southeast of the crossing has a less certain connection to the north.",
+      "status": "observed",
+      "sensitivity": "public",
+      "kind": "ellipse",
+      "color": "#F5BC46"
+    }
+  ]
+}

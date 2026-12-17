@@ -1,0 +1,42 @@
+{
+  "inputSha256": "c7d7cd7f0d8306b7fbb2c8328805e17968602434fd71356c2291c834b118aa1f",
+  "portInputsSha256": "f4c08834a30a3dc060a2852764f3a409380e7ac8ee1ae223361c3b48b59c148f",
+  "catalogue": {
+    "linkScope": "published caption only",
+    "field": "P/04/II/121/2003",
+    "inventory": "A/DJ 8108/1",
+    "catalogueContext": "Indeterminado",
+    "sameNumberInDifferentCampaign": 121,
+    "fieldMatrix": null,
+    "directMarineAssociation": null
+  },
+  "otherDialogues": {
+    "004": {
+      "path": "data/tlg0059/tlg004/tlg0059.tlg004.perseus-grc2.xml",
+      "sha256": "4c9dca94a11ed9a9b4f2f24d0a65f1cefb2b8b794f23b6997b5a33a355e13e9a",
+      "sections": {
+        "109b": "aac74e1cbc74a70c61f5d79400824858723d4c667bad52169c7b0c53355f3b05",
+        "110a": "7f5d85577d8f37a25fda6fa45755ba038b9f8d383b9114c01e629e21eb6d1ad9"
+      }
+    },
+    "008": {
+      "path": "data/tlg0059/tlg008/tlg0059.tlg008.perseus-grc2.xml",
+      "sha256": "74c507549b04ecc26dba0c6e115f3dd33835eeda0aa1cfe356b0b0d752a26a1b",
+      "sections": {
+        "269a": "7c5e23a8d384c599380acd91271c360e07000ee53fc03500f7902482ae62bfaa",
+        "270d": "f3999d06fb3a1ed5c58fe0138c75af4035f75566f601cf8bb3e05f6d5b3b6e47"
+      }
+    },
+    "034": {
+      "path": "data/tlg0059/tlg034/tlg0059.tlg034.perseus-grc2.xml",
+      "sha256": "5684a3c60efafb4f2410d6c98902e0371a22ec32eb60ebe1644987eb7961a20e",
+      "sections": {
+        "677a": "d12a19bb9325009cdab1af077c11a0fc786b514ae5803d9de352539f9ed8b625",
+        "677b": "f1fe1281ff29c3582d3998b7c23af00098ba6a43faa4264894884b6c5f4196d0",
+        "677c": "02ac386992b56cabb6860a714321786e05781b11eef71b1b50d3e584046d863e",
+        "680a": "87c292948b7d09ba56a72cb16e34a8ebb27845761b4d93cc5c9e6a8ee47fa6d7"
+      }
+    }
+  },
+  "scope": "Source anchors and record identity only; not a new ancient testimony or an event date."
+}

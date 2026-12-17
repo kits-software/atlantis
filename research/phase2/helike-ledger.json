@@ -1,0 +1,555 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "helike-373",
+  "question": "Which observations tie the Achaean catastrophe to a dated physical event or to Plato?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0059.tlg031.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"th","originFamily":"author:Thucydides","originKeys":["author:Thucydides"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0003.tlg001.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"hd","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Eastern Mediterranean and western sea","temporal":"Before Plato vs later reception","collection":"tlg0016.tlg001.perseus-grc2.xml","completeness":"Cited sections or edition only."},"limitations":["Not an independent historical account of a sunken island."]},
+    {"id":"met","originFamily":"text:Aristotle","originKeys":["text:Aristotle"],"kind":"Greek TEI","capability":"direct","locator":"https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Meteorologica I.6; II.1,8, Fobes","completeness":"Cited sections or edition only."},"limitations":["Achaea is a region."]},
+    {"id":"old","originFamily":"text:Aristotle","originKeys":["text:Aristotle"],"kind":"Greek TEI","capability":"direct","locator":"https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Meteorologica I.6; II.1,8, Bekker","completeness":"Cited sections or edition only."},"limitations":["Another edition, not independent evidence."]},
+    {"id":"poly","originFamily":"author:Polybius","originKeys":["author:Polybius"],"kind":"Ancient text","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/e/roman/texts/polybius/2%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Histories 2.41.7–14","completeness":"Cited sections or edition only."},"limitations":["Later than Plato."]},
+    {"id":"str","originFamily":"text:Strabo","originKeys":["text:Strabo"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Geography 8.7.2","completeness":"Cited sections or edition only."},"limitations":["A quotation frame, not Heracleides' autograph."]},
+    {"id":"eng","originFamily":"text:Strabo","originKeys":["text:Strabo"],"kind":"Translation","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/8G%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Geography 8.7.2","completeness":"Cited sections or edition only."},"limitations":["Same work as Greek."]},
+    {"id":"diod","originFamily":"author:Diodorus","originKeys":["author:Diodorus"],"kind":"Translation","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/15C%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"History 15.48–50","completeness":"Cited sections or edition only."},"limitations":["Retrospective; shared lost authorities possible."]},
+    {"id":"sen","originFamily":"author:Seneca","originKeys":["author:Seneca"],"kind":"Latin","capability":"direct","locator":"https://www.thelatinlibrary.com/sen/sen.qn6.shtml","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Natural Questions 6.23.4, 6.32.8","completeness":"Cited sections or edition only."},"limitations":["Callisthenes is mediated, not available in full here."]},
+    {"id":"paus","originFamily":"author:Pausanias","originKeys":["author:Pausanias"],"kind":"Translation","capability":"direct","locator":"https://ftp.theoi.com/Text/Pausanias7B.html","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Description 7.24–25","completeness":"Cited sections or edition only."},"limitations":["Later visitor's account."]},
+    {"id":"stiros","originFamily":"study:Stiros","originKeys":["study:Stiros"],"kind":"Source criticism","capability":"direct","locator":"https://doi.org/10.1785/0220210092","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Textual discussion, Strabo","completeness":"Cited sections or edition only."},"limitations":["Emendation is a proposal, not a second recovered witness."]},
+    {"id":"names","originFamily":"analysis:panel","originKeys":["author:Plato"],"kind":"Exploratory concordance","capability":"direct","locator":"research/phase2/helike-names.json","accessedAt":"2026-12-12","coverage":{"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","collection":"Platonic subset of 255 editions","completeness":"Cited sections or edition only."},"limitations":["Derived; does not detect unnamed allusion."]},
+    {"id":"core","originFamily":"Engel:cores","originKeys":["Engel:cores"],"kind":"Sediment study","capability":"direct","locator":"https://www.researchgate.net/publication/294578762_New_Sediment_Cores_Reveal_Environmental_Changes_Driven_by_Tectonic_Processes_at_Ancient_Helike_Greece","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Bronze Age through historical","collection":"Table I and Figs. 4–8","completeness":"Cited sections or edition only."},"limitations":["Local depths; material dates are not dates of contacts."]},
+    {"id":"model","originFamily":"Engel:cores","originKeys":["Engel:cores"],"kind":"Recalculation","capability":"direct","locator":"research/phase2/helike-model.json","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","collection":"Eight core assays, age feasibility only","completeness":"Cited sections or edition only."},"limitations":["Derived sensitivity tests, not independent dates."]},
+    {"id":"robust","originFamily":"Engel:cores","originKeys":["Engel:cores"],"kind":"Sensitivity audit","capability":"direct","locator":"research/phase2/helike-robustness.json","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","collection":"Two curves and two thresholds","completeness":"Cited sections or edition only."},"limitations":["Grid only; depends on core inputs."]},
+    {"id":"tile","originFamily":"Ephorate:Nikolaiika","originKeys":["Ephorate:Nikolaiika"],"kind":"Excavation report","capability":"direct","locator":"https://www.academia.edu/9649799/Archaic_Terracotta_Reliefs_from_ancient_Helike","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Classical and later use","collection":"Kolia 2014, pp. 410–414, Figs. 3–7","completeness":"Cited sections or edition only."},"limitations":["Secondary deposition proposed."]},
+    {"id":"site","originFamily":"HelikeProject:excavation","originKeys":["HelikeProject:excavation"],"kind":"Excavation report","capability":"direct","locator":"https://www.academia.edu/7309542/Soter_S_and_D_Katsonopoulou_2011_Submergence_and_Uplift_of_Settlements_in_the_Area_of_Helike_Greece_from_the_Early_Bronze_Age_to_Late_Antiquity_Geoarchaeology_vol_26_No_4_584_610","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Classical and later use","collection":"2011, H18, H19; Table I, Figs. 9, 12","completeness":"Cited sections or edition only."},"limitations":["Possible mechanism, diagnostic year uncertain."]},
+    {"id":"coin","originFamily":"HelikeProject:excavation","originKeys":["HelikeProject:excavation"],"kind":"Coin catalogue","capability":"direct","locator":"https://www.academia.edu/39277303/_Coins_Including_Sikyonian_and_Corinthian_Issues_Found_at_the_Excavations_of_the_Helike_Project_in_Helike_of_Achaia_","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Classical and later use","collection":"Weir 2016, nos. 15, 21, 75","completeness":"Cited sections or edition only."},"limitations":["Coins above walls or in later contexts."]},
+    {"id":"gulf","originFamily":"survey:KirraAliki","originKeys":["survey:KirraAliki"],"kind":"Independent coastal cores","capability":"direct","locator":"https://nhess.copernicus.org/articles/11/2029/2011/nhess-11-2029-2011.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Kirra and Aliki","temporal":"Prehistoric to recent","collection":"Kortekaas et al. 2011, pp. 2034–39","completeness":"Cited sections or edition only."},"limitations":["Different source distances, settings, ages and preservation."]},
+    {"id":"dam","originFamily":"study:Katourlas","originKeys":["study:Katourlas"],"kind":"Geomorphology","capability":"direct","locator":"https://www.researchgate.net/publication/344019449_Earthquake-triggered_landslides_and_mudflows_Was_this_the_wave_that_engulfed_Ancient_Helike","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Classical and later use","collection":"Figs. 3–10 and Table 2","completeness":"Cited sections or edition only."},"limitations":["Hydrology only. Do not count reused archaeology."]},
+    {"id":"dem","originFamily":"model:Helike2025","originKeys":["Engel:cores"],"kind":"Scenario","capability":"direct","locator":"https://www.mdpi.com/2073-445X/14/7/1392","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","collection":"2025 reconstruction, subsidence input","completeness":"Cited sections or edition only."},"limitations":["Prescribed amplitude, not an independent measurement."]},
+    {"id":"runoff","originFamily":"study:Katourlas","originKeys":["study:Katourlas"],"kind":"Recalculation","capability":"direct","locator":"research/phase2/helike-model.json","accessedAt":"2026-12-12","coverage":{"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","collection":"Runoff scenario only","completeness":"Cited sections or edition only."},"limitations":["Upper assumed collection area."]}
+  ],
+  "claims": [
+    {
+      "id": "region",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Meteorologica treats an Achaean quake and wave and shoals outside the Pillars in separate passages.",
+      "scope": {"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","population":"Two editions, one work","source":["met","old"]},
+      "evidence": [
+        {"sourceId":"met","locator":"343b, 354a, 368b","note":"Achaea and wave; mud outside the Pillars; flooding discussion.","relation":"supports"},
+        {"sourceId":"old","locator":"I.6; II.1; II.8","note":"Same anchors.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both motifs occur in the same work."
+      ],
+      "alternatives": [
+        "A reader could join separate discussions."
+      ],
+      "whatWouldChange": "An explicit causal link in an early textual witness.",
+      "unsearched": [
+        "Full apparatus and scholia."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check archons Eucles and Asteius in order."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "named",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Polybius assigns sea loss to Helike and lists Boura separately.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Hellenistic account","population":"Histories 2.41","source":["poly"]},
+      "evidence": [
+        {"sourceId":"poly","locator":"2.41.7–8, 13–14","note":"Loss before Leuctra, then league history.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Later writers may pair the losses."
+      ],
+      "alternatives": [
+        "A common catastrophe with unequal outcomes."
+      ],
+      "whatWouldChange": "A reading extending the verb to Boura.",
+      "unsearched": [
+        "Lost sources for this account."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Boura is also named later."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "statue",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The checked Strabo text assigns sight of the place to Eratosthenes and the statue story to ferrymen.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Ancient texts, separate dates","population":"One passage","source":["str","eng","stiros"]},
+      "evidence": [
+        {"sourceId":"str","locator":"8.7.2","note":"The place, the ferrymen, the net fishers and Heracleides.","relation":"supports"},
+        {"sourceId":"eng","locator":"8.7.2","note":"Same attribution.","relation":"supports"},
+        {"sourceId":"stiros","locator":"Textual discussion","note":"Proposes amended readings.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The attribution itself is disputed."
+      ],
+      "alternatives": [
+        "Later embellishment or textual corruption."
+      ],
+      "whatWouldChange": "Manuscript-supported different subjects.",
+      "unsearched": [
+        "Full manuscript collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep seeing the place separate from seeing the bronze."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "passage",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Seneca describes the water above the two lost towns as impassable in his concluding example.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Roman reception","population":"Natural Questions 6.32.8","source":["sen","tim"]},
+      "evidence": [
+        {"sourceId":"sen","locator":"6.32.8","note":"Explicit navigation above the towns.","relation":"contradicts"},
+        {"sourceId":"tim","locator":"25d","note":"Contrasting consequence for Plato's sea.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "He does not measure navigation immediately after a disaster."
+      ],
+      "alternatives": [
+        "An early temporary obstruction could later clear."
+      ],
+      "whatWouldChange": "A textual variant denying navigation here.",
+      "unsearched": [
+        "Manuscript variants."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish 6.23.4 from the authorial close."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "sequence",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Diodorus puts the blow at night, then survivors in danger as daylight returns; his torch follows under another archon.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Ancient texts, separate dates","population":"Book 15","source":["diod","met"]},
+      "evidence": [
+        {"sourceId":"diod","locator":"15.48.1–3; 50.1–2","note":"Asteius then Alcisthenes.","relation":"supports"},
+        {"sourceId":"met","locator":"I.6","note":"Different presentation of the great comet.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Years of portents may differ by source."
+      ],
+      "alternatives": [
+        "Redaction rather than a second celestial event."
+      ],
+      "whatWouldChange": "Revised year rubric or anchoring clause.",
+      "unsearched": [
+        "Chronicle transmission."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude the modern ship footnote."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "plato",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The specified token search recovered no context-confirmed name of Achaean Helike or Boura in the Platonic files.",
+      "scope": {"spatial":"Achaea and literary comparisons","temporal":"Ancient texts, separate dates","population":"36 Platonic editions","source":["names","hd","poly"]},
+      "evidence": [
+        {"sourceId":"names","locator":"coverage, Platonic files","note":"Two other uses, no target.","relation":"fails-to-find"},
+        {"sourceId":"hd","locator":"1.145","note":"Both town names.","relation":"context"},
+        {"sourceId":"poly","locator":"2.41.7","note":"Later explicit loss.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Town and cult names occur elsewhere."
+      ],
+      "alternatives": [
+        "Unnamed borrowing is possible."
+      ],
+      "whatWouldChange": "A context-verified name in one of these files.",
+      "unsearched": [
+        "Lost, oral and variant forms."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check the Timaeus 39a spiral and known place hits."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "An explicit Achaean town name",
+        "expectationBasis": "Literal attribution could name its site.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "Anonymization",
+          "Lost text",
+          "Unrecognized inflection"
+        ],
+        "attempts": [
+          {
+            "sourceId": "names",
+            "date": "2026-12-12",
+            "operation": "Run helike_names.py and read the declared token contexts.",
+            "coverage": "574550 normalized tokens in the 36 Platonic files",
+            "result": "no-match",
+            "outcome": "no-match",
+            "limitations": "A motif need not retain the name."
+          }
+        ],
+        "contrast": {
+          "target": "Motif borrowed",
+          "rival": "Motif not borrowed",
+          "ifTarget": "Name may be suppressed",
+          "ifRival": "No reason to name it here",
+          "opportunity": "574550 normalized tokens in the 36 Platonic files",
+          "basis": "A motif need not retain the name.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "tile",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Kolia dates the sanctuary pottery by parallels around the first to second quarter boundary of the fourth century BCE.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Classical and later use","population":"Nikolaiika tile deposit","source":["tile"]},
+      "evidence": [
+        {"sourceId":"tile","locator":"pp. 412–413, Fig. 7","note":"AMA 2888 and fragments of another vessel; proposed discard.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The roof materials are older."
+      ],
+      "alternatives": [
+        "Later cleanup or disturbed deposit."
+      ],
+      "whatWouldChange": "Stratigraphic revision or vessel reassignment.",
+      "unsearched": [
+        "Complete find register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish roof manufacture and discard."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "coins",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Weir places both H19 coins on a sealed use floor below the wall collapse.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Classical and later use","population":"Two coin entries","source":["coin","site"]},
+      "evidence": [
+        {"sourceId":"coin","locator":"nos. 15, 21","note":"Above the walls.","relation":"contradicts"},
+        {"sourceId":"site","locator":"pp. 593, 601–604","note":"Original descriptions.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Early reports give an early fourth-century date to one coin."
+      ],
+      "alternatives": [
+        "Later deposition over damaged architecture."
+      ],
+      "whatWouldChange": "Corrected catalogue with a sealed context.",
+      "unsearched": [
+        "Pass drawings and section register."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No. 75 is from R26."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "local",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "H18 contains later construction as well as Classical remains.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Classical and later use","population":"H18 trench","source":["site"]},
+      "evidence": [
+        {"sourceId":"site","locator":"Table I, Fig. 12","note":"Roman road and Hellenistic and Classical walls.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Same trench need not mean direct superposition."
+      ],
+      "alternatives": [
+        "Newcomers used land of a former community."
+      ],
+      "whatWouldChange": "Rephasing from the original trench plan.",
+      "unsearched": [
+        "Detailed matrix."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep H19 separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "above",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "UtC 15379 is a plant fragment 200 mm above the HEL 8 transition.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","population":"Table I sample depth and contact","source":["core"]},
+      "evidence": [
+        {"sourceId":"core","locator":"Table I; Fig. 6; discussion","note":"6.60 m vs 6.80 m.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Authors propose a 373 correlation."
+      ],
+      "alternatives": [
+        "Later or reworked carbon in a changed environment."
+      ],
+      "whatWouldChange": "Depth correction or an intrusive sample.",
+      "unsearched": [
+        "Primary sample bag and continuous log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not transfer the older HEL 22 contact."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "order",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 373 BCE probe permits ordered overlying dates in HEL 1 and 8 but not in HEL 22 under both primary calibration screens.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","population":"Published depth slabs and individual 95.45% sets","source":["model","core"]},
+      "evidence": [
+        {"sourceId":"model","locator":"curves, feasible, ordered1And8 and ordered22Control","note":"Age ordering with no rate prior.","relation":"supports"},
+        {"sourceId":"core","locator":"Table I","note":"Terrestrial ages and sample depths.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Many years fit."
+      ],
+      "alternatives": [
+        "Unrelated contact ages or an earlier transition."
+      ],
+      "whatWouldChange": "Revised dated levels or a contradictory bracketing age.",
+      "unsearched": [
+        "Independent immediately underlying macrofossils."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Same check on the older contact."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "grid",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The common-rate fit of 373 BCE changes with the retained density set and does not single out 373 on the grid.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","population":"15 probes, two calibrations","source":["model","robust"]},
+      "evidence": [
+        {"sourceId":"model","locator":"curves, feasible vs sensitivity99","note":"Gaps preserved in both.","relation":"supports"},
+        {"sourceId":"robust","locator":"runs, model-sensitive","note":"Same samples; other dates survive.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A single rate is a strong simplifying restriction."
+      ],
+      "alternatives": [
+        "A hiatus, change in sediment supply or differential compaction."
+      ],
+      "whatWouldChange": "Corrected profiles altering tested feasibility.",
+      "unsearched": [
+        "Independent flux history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Recheck at 1 year and quarter year; compare filled gaps."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "bed",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The Engel study reports no direct high-energy indicator in its proposed Classical horizons of HEL 1 and 8.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","population":"Reviewed core observations","source":["core","gulf","site"]},
+      "evidence": [
+        {"sourceId":"core","locator":"pp. 150–152","note":"No diagnostic high-energy trace reported at those levels.","relation":"fails-to-find"},
+        {"sourceId":"gulf","locator":"p. 2039","note":"Historical Kirra inundation without secure local recovery.","relation":"context"},
+        {"sourceId":"site","locator":"pp. 603–604","note":"Other sites offer candidate evidence.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Sand or mixed fossils elsewhere are possible evidence."
+      ],
+      "alternatives": [
+        "A brief event need not leave a recoverable bed."
+      ],
+      "whatWouldChange": "A diagnostic trace in those profiles.",
+      "unsearched": [
+        "Unstudied intervals and unsampled sites."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Kirra is a warning, not a local detection rate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "An identified high-energy layer",
+        "expectationBasis": "Some marine incursions deposit recognizable material.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "No net delivery",
+          "Backwash or erosion",
+          "Sampling interval",
+          "Ambiguous facies"
+        ],
+        "attempts": [
+          {
+            "sourceId": "core",
+            "date": "2026-12-12",
+            "operation": "Check Engel HEL 1 and HEL 8 proposed Classical intervals for reported diagnostic high-energy deposition.",
+            "coverage": "Published sampled intervals in these two cores",
+            "result": "no-match",
+            "outcome": "no-match",
+            "limitations": "Bed delivery, retention and vertical sampling uncertain."
+          }
+        ],
+        "contrast": {
+          "target": "Transient marine incursion",
+          "rival": "Local ponding without such incursion",
+          "ifTarget": "Possible missed or absent deposit",
+          "ifRival": "No diagnostic marine bed required",
+          "opportunity": "Published sampled intervals in these two cores",
+          "basis": "Bed delivery, retention and vertical sampling uncertain.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "flood",
+      "causal": {
+        "cause": "Single earthquake-generated marine wave",
+        "effect": "Synchronous destruction and burial",
+        "temporalOrderEvidence": "Walls and later deposits only; intervals between unresolved.",
+        "mechanismEvidence": "Seaward collapse has more than one possible cause.",
+        "sameEventEvidence": "No demonstrated section-to-section isochron.",
+        "testableConsequence": "A synchronous marine bed sealing collapse across the affected plain.",
+        "consequenceEvidence": "Not established; detection opportunities limited.",
+        "alternatives": ["Local lowering with ponding", "Multiple terrestrial flows", "Later alluviation"]
+      },
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "One 373 BCE marine wave caused the burial of all the damaged structures.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","population":"Laterally linked destruction","source":["site","core","dam","dem"]},
+      "evidence": [
+        {"sourceId":"site","locator":"H19; Fig. 9","note":"Damage and seaward collapse.","relation":"context"},
+        {"sourceId":"core","locator":"Figs. 6–8","note":"Lagoon transition, not a mapped wave.","relation":"context"},
+        {"sourceId":"dam","locator":"Figs. 7–9","note":"Local terrestrial rival.","relation":"context"},
+        {"sourceId":"dem","locator":"Prescribed 4.5 m","note":"Model input.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An inundation tradition is real; burial need not be instantaneous."
+      ],
+      "alternatives": [
+        "Subsidence, flash flooding or separate episodes."
+      ],
+      "whatWouldChange": "Synchronous bracketed bed with provenance across intact floors.",
+      "unsearched": [
+        "Correlation plan and primary exposure logs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate lasting water from a passing surge."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Laterally linked destruction",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "dam",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The both-slides full-storage scenario takes about 20 hours with the entire basin delivering 150 mm per day.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Proposed 373/372 BCE event","population":"Idealized inflow","source":["dam","runoff"]},
+      "evidence": [
+        {"sourceId":"dam","locator":"Table 2 and discussion","note":"507720 cubic metres, 4.1 square kilometres.","relation":"supports"},
+        {"sourceId":"runoff","locator":"hydrology, both","note":"19.81 hours with no loss.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Incomplete filling can still lead to breach."
+      ],
+      "alternatives": [
+        "Different rainfall, antecedent flow or asynchronous slides."
+      ],
+      "whatWouldChange": "A revised contributing area or volume.",
+      "unsearched": [
+        "Ancient hydrograph."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Halve effective delivery; compare single-slide cases."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "civic",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "An autonomous Helike polity continued after the disaster.",
+      "scope": {"spatial":"Helike delta, Achaea","temporal":"Later fourth century BCE","population":"Civic authority","source":["coin","site","poly"]},
+      "evidence": [
+        {"sourceId":"coin","locator":"no. 75","note":"Provisional attribution of a different bronze.","relation":"context"},
+        {"sourceId":"site","locator":"H18","note":"Later structures.","relation":"context"},
+        {"sourceId":"poly","locator":"2.41.7–8","note":"Later list is not contemporary.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Later settlement does not name its civic authority."
+      ],
+      "alternatives": [
+        "Cult issue or occupation under another city."
+      ],
+      "whatWouldChange": "Secure dated local civic decrees identifying the issuing authority.",
+      "unsearched": [
+        "Contextualized institutional records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep a coin find separate from an issuer."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Civic authority",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Helike can be identified as the particular historical source of Plato's disaster sequence.",
+      "scope": {"spatial":"Achaea and literary comparisons","temporal":"Proposed 373/372 BCE event","population":"Causal source of the motif","source":["tim","str","th","paus","tile"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"24e–25d","note":"Different geography and consequence.","relation":"context"},
+        {"sourceId":"str","locator":"8.7.2","note":"Mediated recollection.","relation":"context"},
+        {"sourceId":"th","locator":"3.89","note":"Earlier alternative.","relation":"context"},
+        {"sourceId":"paus","locator":"7.24.12–13; 7.25.4,8–9","note":"Retrospective tradition.","relation":"context"},
+        {"sourceId":"tile","locator":"Fig. 7","note":"Chronological opportunity.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Nearby catastrophe and Poseidon could have been familiar."
+      ],
+      "alternatives": [
+        "Other disaster traditions, combinations or literary construction."
+      ],
+      "whatWouldChange": "Independent pre-dialogue bridge with diagnostic sequence and local link.",
+      "unsearched": [
+        "Lost writings and oral transmission."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No compensation across necessary links."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Causal source of the motif",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "event-resolution",
+          "state": "not-supported"
+        },
+        {
+          "id": "distinctive-relation",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "unknown"
+        },
+        {
+          "id": "alternative-discrimination",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Sediment delivery",
+    "Local event date",
+    "Rupture source",
+    "Civic succession",
+    "Transmission to Plato"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "single-mechanism",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "flood"
+        ]
+      },
+      {
+        "id": "source-link",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "createdAt": "2026-07-24",
+  "disclosure": "public",
+  "artifactRole": "derived spatial context plates",
+  "claimBoundary": "These maps show researcher-defined AOIs on a modern coastline. They are not source imagery, palaeogeographic reconstructions, archaeological discoveries, or evidence of Atlantis.",
+  "inputs": [
+    {
+      "path": "spatial/atlantis-aoi-features.geojson",
+      "sha256": "32c00180fa4cc752b336ebcb12ddb6fb2701f13d50bb97eb8ce8ea5b291584db",
+      "role": "public AOI and control geometries"
+    },
+    {
+      "path": "sources/cache/natural-earth/ne_50m_land.zip",
+      "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+      "sourceUrl": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip",
+      "accessed": "2026-07-24",
+      "license": "Natural Earth public domain",
+      "role": "modern land context only"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "plates/atlantis-aoi-atlas.png",
+      "sha256": "36771c5b839ebc15fa80baabaab7e3de21bb623bac0c757dbaada25644afd29f",
+      "embeddedMetadataReviewed": true
+    },
+    {
+      "path": "plates/atlantis-control-gallery.png",
+      "sha256": "41b0db71feb68a816e2b7c3096cc8d2648f67c3b017d97256bce2d01f963e81d",
+      "embeddedMetadataReviewed": true
+    }
+  ]
+}

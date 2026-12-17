@@ -1,0 +1,173 @@
+{
+  "inputSha256": "113a622ce65fdeb2501aaffa76833ec53df646a82cbbdc1cd3deca503e18d3a3",
+  "mode": "exploratory control, no independence or timing score",
+  "hebrew": {
+    "books": {
+      "Ezek": {
+        "verses": 1273,
+        "mainWords": 18730,
+        "nestedWordsCheckedSeparately": 136
+      },
+      "Isa": {
+        "verses": 1291,
+        "mainWords": 16932,
+        "nestedWordsCheckedSeparately": 56
+      },
+      "Jer": {
+        "verses": 1364,
+        "mainWords": 21836,
+        "nestedWordsCheckedSeparately": 140
+      }
+    },
+    "spellingOrLemma": [
+      [
+        "Ezek.1.16",
+        "26PGK",
+        "8658"
+      ],
+      [
+        "Ezek.10.9",
+        "268Zr",
+        "8658"
+      ],
+      [
+        "Ezek.27.12",
+        "26LUU",
+        "8659"
+      ],
+      [
+        "Ezek.27.25",
+        "26TF6",
+        "8659"
+      ],
+      [
+        "Ezek.28.13",
+        "26Prb",
+        "8658"
+      ],
+      [
+        "Ezek.38.13",
+        "26Ckg",
+        "8659"
+      ],
+      [
+        "Isa.2.16",
+        "236n2",
+        "8659"
+      ],
+      [
+        "Isa.23.1",
+        "23kX9",
+        "8659"
+      ],
+      [
+        "Isa.23.6",
+        "23jG7",
+        "8659"
+      ],
+      [
+        "Isa.23.10",
+        "23FVs",
+        "8659"
+      ],
+      [
+        "Isa.23.14",
+        "23H2p",
+        "8659"
+      ],
+      [
+        "Isa.60.9",
+        "23MoC",
+        "8659"
+      ],
+      [
+        "Isa.66.19",
+        "23gzR",
+        "8659"
+      ],
+      [
+        "Jer.10.9",
+        "24jsc",
+        "8659"
+      ]
+    ],
+    "sameClosingWords": [
+      "Ezek.27.36",
+      "Ezek.28.19"
+    ],
+    "anchorHashes": {
+      "Ezek.26.2": "a27a19724dddbc066c03e6610cfc57727fa8099302bc2d151abc4a0b36f0a4e6",
+      "Ezek.26.3": "db3659896facbaf80cdc6e620da67c0b339c638f8ba6e82efe5bb247381cff25",
+      "Ezek.26.7": "b11c78d2db7d3b4943c575654b0c8d907864fceb05851c9f7b6b358bb290e24a",
+      "Ezek.26.12": "1ae52d6c53ed536323d12678bf3e4fd6fe8d2fa7c9f535fad6b3aec89316d72d",
+      "Ezek.26.19": "de84c3a5eddd8e9b1226759a6ba39c30b66f5fe615d8b372d2ab857424e18134",
+      "Ezek.26.20": "ef3b0d88000828859aa80c46a9d7a373b2582c5497ae0001d84ff41c8ffea9cb",
+      "Ezek.26.21": "897f166a9f94385db673e31a73fa7355ea99824ad6406b2922e772a9d188a10a",
+      "Ezek.27.2": "49b33f0622702c3a0e95e7dd0250f63fba4203fcc2789ade4fcfb839a4fd18e0",
+      "Ezek.27.12": "6a9bdcdec3a799b3f114e7f674aed6fe180d3518120819da9cb42e178603dd14",
+      "Ezek.27.25": "92de41412678bbbd7ce3a4c05237e3b2a5d4ad68fed5ffdf2864c5a428a48e2d",
+      "Ezek.27.26": "fe5f1115e473d91d93f71c90ccbb25c8c49b435c6ffb02fb6892a3e497ccfba1",
+      "Ezek.27.32": "ce82f40cb9b8c3891206ded587743d3f4d7da80b2a8f2777669f8972b314feb4",
+      "Ezek.27.34": "e070813fec0897900f2a34c06b080369f4bd457eb427f8c935f74d04c3388758",
+      "Ezek.28.2": "bed0bab842621d719590d1d972eb17b7a462572b9090fba78ee710500475ad67",
+      "Ezek.28.12": "09351679d3a3c521459e34ce92519c558cc0e14667cb82dc4275c17e71451619",
+      "Ezek.28.13": "e8cfbc689aa9cb87901b71ff2e0290679123fe7104f6c46275738d4ac9a09cc9",
+      "Ezek.28.18": "ed959d39b09f0deb628ad640eb10aebd90847bb2c6a27e60626588123b88ae01",
+      "Ezek.29.17": "eb9a2caecaade377c30e1224e2444097898154865fcee4513d6b5eade3f2c496",
+      "Ezek.29.18": "38d321f68d53827ccb6decd63f6ee7774772701bf3f10d659cf2359e00c0dc59",
+      "Ezek.29.19": "22499fed1c2bc0379c091ffb58cbb8bb8cdd158ae83eb6bd12e45b24feec4f85",
+      "Jer.51.42": "f4a03b609a6287b642c949e6ea261d0aabf14f3eed681a20ec790f6fbc0d33a6"
+    }
+  },
+  "readingEditionHashes": {
+    "ez26:19": "0d0bb8ad5ed7a0f09a2c8e8140e41a88ef10fa889008ed9e0e75221c50a49a6f",
+    "ez26:20": "b6aaa3f27bc4c376ee2dd2cbc0da52d99211e1753206cdeaa9d99e8adc2c5c95",
+    "ez27:12": "c2c94baf010399c94a36f5d590e05d8c3727fe7ccc53eae92e8df98322580d62",
+    "ez27:25": "df2d445bef118a9c09d9bd41e9f0e53da6adea59dbc8f28865b3723227e8f7a2",
+    "ez27:26": "10589836c82669e174d5457a4511c3c7d74f7422b6281eebc06d7df711e0b351",
+    "ez27:34": "4ea6319acecf60d66ed4ee660e87a35cb93ad9cd7e83e57bcd1edabecb5c2aba",
+    "ez28:19": "b9d9718daf1409796338050f344b164ade7a6780539e459a876a716fc24d7e9e",
+    "jer28:42": "b7b0e252cf5eb53faa97203e1eeae94f58859b78afd85e1568c894d4c103f9e9"
+  },
+  "perseusHashes": {
+    "2.44.1": "bb79e416b9ce5dbd39a64be66317a4174c6726640a28bbed63a67e87800b3f04",
+    "2.44.2": "3c30d1363ea25cc8048ce91a4b0c88dbe369ab67ca1cbd30b25fb0ba4f884879",
+    "2.44.3": "3df772851a0428e8abbf1f49e2a995ada1e2cc2e8741205ccb6b1b795dec19a9",
+    "2.112.2": "545d701495c8bcf8037b7109c1fc7bb04ea582c6a39aff4d74189ff1c40f693f",
+    "7.98.1": "b264a9c0aa2381fcc4cf42b4294d58e11ff8ede7364a7f1c6918d939eb1868b7",
+    "8.67.2": "2ee7e99318549f031b014858ae72fe5b7dcf3871aafa26575db4ab191c6b8823",
+    "euripides:202": "f9a0b5df5ee90055aec53622614b9a8d17ba775befecb1dede25a84e5dcb4804",
+    "euripides:204": "3adc1efda55a725a442856cdefb9dc09e8014ab6f3b2fed04e96876120d899bf",
+    "euripides:638": "7fe4a145930746219932801ae2027dd3133b0c7935a0041f0ffd836dedbfd75e",
+    "euripides:639": "9b5b44b9d1e921507792b9a1150e352f793c2553c08f2e282dcb844b557a0cbd",
+    "isocrates:62": "7934da34e1568858c7dad9ac1e3b9c7a7c2ff1c7d668f0bb810630266003f0c5",
+    "timaeus:25b": "30217c52fd1e67d5c355b28d37c6ff3a48f032704e82bd1034bd8d06525d0a51",
+    "critias:108e": "388139d1635567309804cbd993d972acf34e9a9721a8578860e90d3518a50e2a",
+    "critias:114a": "381a2c4b94656ced408ec44ebe68d6708f8403fd05350fba469244f40be4712f",
+    "critias:121b": "1874e2b53b85b47e7d435199b0306596b75516108d0bcbbe59549ba2914ed297"
+  },
+  "episodeHashes": {
+    "P336126.iii15-17": "52d4f1a778b997588e37668714ba684f75b24c451ba9f7ed0c17b8478a4cfb64",
+    "P336126.iii18-21": "5e263693b4edf4f106f8c1b859563e513963183366ca0a0da1770a499d304a32",
+    "P336126.iv10-13": "6481d257e8344a122a3fca89749ec6f312300458210c11920501a944d79db5c3",
+    "P336126.iv14": "ac03eb83727325714b8053040aeaa0284f81d256b5d7d7c5cffeae1ea601db71",
+    "Q003702.ii38-62": "00fdd103b68959c647b4922b6932b95c854bdcc3956465ca94a236d57820d51f",
+    "Q003702.vi10-41": "bc211711f72be251ea569672991d65727bc92ccbb802323f50c68033c5d49854"
+  },
+  "laterWitnessHashes": {
+    "Muller50": "bd1a3abe4a9ce71c4a0850f43a8af68344e73e11dac8e4970342893f1f2da7cc",
+    "Dion11": "befa56be6448435bd6e9aa5e2c9005e404d20889a6791ee978835111036da6b7",
+    "Dion14": "4facc8b9cde563f0335d831aefa3e87951410297ee5bfd0f5d74acb9a6d88c6d"
+  },
+  "physical": {
+    "core": "TXXIV",
+    "unit": "B",
+    "datedMaterialLabels": 3,
+    "commonEnvelopeCalBCE": [
+      740,
+      410
+    ],
+    "coevalDepositionEstablished": false,
+    "cityLossDate": null
+  }
+}

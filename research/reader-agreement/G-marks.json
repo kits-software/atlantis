@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "title": "G   /   Santander Bay, Spain",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "G-first",
+    "provider": "Copernicus via Earth Search",
+    "product": "Sentinel-2 C1",
+    "sensor": "MSI",
+    "acquiredAt": "2025-04-25",
+    "resolution": "10 m",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250425T111809_L2A",
+    "publicLocator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250425T111809_L2A",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "Grid north",
+    "locationLabel": "Santander Bay, Spain · EPSG:32630",
+    "processing": [
+      "L2A RGB fixed stretch; grey = excluded. Median boxes show location agreement, not features."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "rectangle",
+      "points": [
+        [
+          134,
+          17
+        ],
+        [
+          275,
+          123
+        ]
+      ],
+      "label": "5 of 5 readers",
+      "observation": "One hairline runs remarkably straight across open water from a small bright fleck toward the opposite point.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#ffdd60"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "C-marks.json",
+    "sha256": "7a1674cffd2eb78c191bbe926638eb47e65b3c7439f1b39f9e45bf2614d8f4f1",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "C-pair.png",
+    "height": 744,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "e100213c743f59a88c9b48cb713a9ff0c33a64c589f07a3ba9503c2980c9a22d",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-05-25",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "C1.png",
+    "imageSha256": "bdb6581309f3b69d848a7dfb6f13a5db9222420f258839a4fba00f81c74b81ad",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "Sentinel-C",
+    "sourceRole": "analysis"
+  },
+  "title": "Window C   /   Loukkos \u00b7 Lixus"
+}

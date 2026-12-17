@@ -1,0 +1,47 @@
+{
+  "sourcePins": {
+    "santana-si.xlsx": "be8e8363fc9a894d9a1a9c6f735c9bdab7edf697f5e9639c957e728b2470c574",
+    "santana-si.pdf": "e101d1a0b3d465ab50aaaeea8fefc757b3c4c7e83d7791fcff1c6b292bb8c7bc",
+    "soares-2025.pdf": "91126c6f5a58cf4c910b20d74e2f8cdbaff9be57791f06a06855faa9ec277231",
+    "buena.pdf": "34a5a605059020e887074a4fb71778b571651b88087fc7fa57760905060d074c"
+  },
+  "sheet": "Dataset 1",
+  "columns": ["row", "B", "G", "H", "J", "Q", "R", "X", "Y"],
+  "key": "P, LabID with edge whitespace stripped",
+  "reported": {
+    "Beta-510610": [12, "Lobos", "P13.81", "Bone", "Caprine", 2980, 30, 3, "Outlier, potential paleontological sample"],
+    "Beta-251322": [13, "Buenavista", "D9 II 3base", "Charred wood", "n.d.", 2810, 40, 3, "Outlier, potential paleontological sample"],
+    "Beta-237341": [18, "Buenavista", "F4 II 3", "Sediment", "Sediment", 2450, 50, 3, "Sediment"],
+    "Beta-331838": [20, "Lobos", "M12 V", "Shell", "Patella sp.", 2380, 30, 2, null],
+    "Beta-331835": [21, "Lobos", "P11 V", "Shell", "Patella sp.", 2370, 30, 2, null],
+    "Beta-331834": [23, "Lobos", "P11 IV", "Shell", "Patella sp.", 2340, 30, 2, null],
+    "Beta-331837": [25, "Lobos", "M12 III", "Shell", "Patella sp.", 2320, 30, 2, null],
+    "Beta-230885": [26, "Buenavista", "B6 II 1", "Sediment", "Sediment", 2280, 40, 3, "Sediment"],
+    "Beta-237340": [31, "Buenavista", "E4 II 1", "Sediment", "Sediment", 2180, 40, 3, "Sediment"],
+    "Beta-445242": [32, "Buenavista", "X8 II 1", "Sediment", "Sediment", 2170, 30, 3, "Sediment"],
+    "Beta-251323": [34, "Buenavista", "H2 I 2base", "Sediment", "Sediment", 2140, 40, 3, "Sediment"],
+    "Beta-510608": [37, "Lobos", "O12.73", "Bone", "Caprine", 2030, 30, 1, null],
+    "Beta-251321": [38, "Buenavista", "D9 I 2", "Sediment", "Sediment", 2030, 40, 3, "Sediment"],
+    "Beta-275162": [54, "Buenavista", "LE-10", "Sediment", "Sediment", 1870, 40, 3, "Sediment"],
+    "Beta-275163": [56, "Buenavista", "LM-20", "Sediment", "Sediment", 1860, 50, 3, "Sediment"],
+    "Beta-445241": [61, "Buenavista", "SG-6", "Sediment", "Sediment", 1820, 30, 3, "Sediment"],
+    "Beta-251320": [70, "Buenavista", "Ind. 1", "Bone", "Caprine", 1780, 40, 2, null]
+  },
+  "lobosVsTable6": {
+    "Beta-331838": {"row": 20, "context": "M12-V", "tableBP": 2380, "datasetBP": 2380, "phaseModel": true},
+    "Beta-331835": {"row": 21, "context": "P11-V", "tableBP": 2370, "datasetBP": 2370, "phaseModel": true},
+    "Beta-331834": {"row": 23, "context": "P11-IV", "tableBP": 2340, "datasetBP": 2340, "phaseModel": true},
+    "Beta-331837": {"row": 25, "context": "M12-III", "tableBP": 2320, "datasetBP": 2320, "phaseModel": true},
+    "Beta-510608": {"row": 37, "context": "O12.73", "tableBP": 2030, "datasetBP": 2030, "phaseModel": true},
+    "Beta-510610": {"row": 12, "context": "P13.81", "tableBP": 1980, "datasetBP": 2980, "phaseModel": false}
+  },
+  "buenavistaVsTable2": {
+    "Beta-251322": {"row": 13, "age": 2810, "class": 3},
+    "Beta-237341": {"row": 18, "age": 2450, "class": 3},
+    "Beta-230885": {"row": 26, "age": 2280, "class": 3},
+    "Beta-237340": {"row": 31, "age": 2180, "class": 3},
+    "Beta-251320": {"row": 70, "age": 1780, "class": 2}
+  },
+  "newBuenavistaIdsOutsideWorkbook": ["Beta-473647", "Beta-473648", "Beta-473649", "Beta-565895"],
+  "limits": "Read-only. Published inputs checked, no change to class labels, ages or model. Table 6 and workbook transcriptions are not laboratory originals."
+}

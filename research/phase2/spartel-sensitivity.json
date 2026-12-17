@@ -1,0 +1,109 @@
+{
+  "title": "Spartel public-DTM palaeotopography sensitivity",
+  "generated": "2026-07-24",
+  "source": {
+    "dataset": "EMODnet Digital Bathymetry DTM 2024 mean depth",
+    "doi": "10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1",
+    "vertical_reference": "Lowest Astronomical Tide",
+    "nominal_resolution": "1/16 arc-minute, about 115 m",
+    "sha256": "0ee7d008930a243c4689ca6de53587b4e2dc0c28efaff9debe0127c5ab033374",
+    "prevailing_source_at_public_center": "IEO composite DTM 291711"
+  },
+  "aoi": {
+    "center": [
+      -5.966667,
+      35.916667
+    ],
+    "radius_km": 5.0,
+    "role": "public desk-study falsification AOI, not a site boundary"
+  },
+  "grid": {
+    "cell_area_km2_at_center": 0.010817,
+    "crop_wgs84": [
+      -6.04,
+      35.97,
+      -5.9,
+      35.86
+    ],
+    "shallowest_cell_in_aoi": {
+      "longitude": -5.96302083,
+      "latitude": 35.90364583,
+      "depth_m_lat": -71.817
+    }
+  },
+  "thresholds": [
+    {
+      "relative_sea_level_m": -55,
+      "emergent_cell_count": 0,
+      "emergent_area_km2": 0.0,
+      "largest_component_area_km2": 0.0
+    },
+    {
+      "relative_sea_level_m": -60,
+      "emergent_cell_count": 0,
+      "emergent_area_km2": 0.0,
+      "largest_component_area_km2": 0.0
+    },
+    {
+      "relative_sea_level_m": -65,
+      "emergent_cell_count": 0,
+      "emergent_area_km2": 0.0,
+      "largest_component_area_km2": 0.0
+    },
+    {
+      "relative_sea_level_m": -70,
+      "emergent_cell_count": 0,
+      "emergent_area_km2": 0.0,
+      "largest_component_area_km2": 0.0
+    },
+    {
+      "relative_sea_level_m": -72,
+      "emergent_cell_count": 1,
+      "emergent_area_km2": 0.0108,
+      "largest_component_area_km2": 0.0108
+    },
+    {
+      "relative_sea_level_m": -75,
+      "emergent_cell_count": 9,
+      "emergent_area_km2": 0.0974,
+      "largest_component_area_km2": 0.0974
+    },
+    {
+      "relative_sea_level_m": -80,
+      "emergent_cell_count": 106,
+      "emergent_area_km2": 1.1466,
+      "largest_component_area_km2": 0.9411
+    },
+    {
+      "relative_sea_level_m": -90,
+      "emergent_cell_count": 300,
+      "emergent_area_km2": 3.245,
+      "largest_component_area_km2": 2.834
+    },
+    {
+      "relative_sea_level_m": -100,
+      "emergent_cell_count": 557,
+      "emergent_area_km2": 6.025,
+      "largest_component_area_km2": 6.025
+    },
+    {
+      "relative_sea_level_m": -120,
+      "emergent_cell_count": 1067,
+      "emergent_area_km2": 11.5415,
+      "largest_component_area_km2": 11.5415
+    },
+    {
+      "relative_sea_level_m": -130,
+      "emergent_cell_count": 1278,
+      "emergent_area_km2": 13.8239,
+      "largest_component_area_km2": 13.8239
+    }
+  ],
+  "published_high_resolution_comparator": {
+    "source": "Gutscher 2005, DOI 10.1130/G21597.1",
+    "grid_spacing_m": 5,
+    "reported_summit_depth_m": 52,
+    "reported_eustatic_result_at_11_6_ka": "under-500 m wave-swept islets / uninhabitable"
+  },
+  "interpretation": "The open 2024 DTM yields no emergent cells at -55, -60, or -65 m inside the five-kilometre AOI. This does not supersede the published five-metre survey: the prevailing public source is a coarse composite with incomplete vertical-quality metadata. The disagreement is a data-recovery requirement, not a seabed-change signal."
+}

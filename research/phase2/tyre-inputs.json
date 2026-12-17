@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0",
+  "reviewed": "2026-12-12",
+  "design": "Exploratory; named texts and targets exposed. The source roles and episode divisions are human readings, not an automatic translation or a new frozen cohort.",
+  "attribution": "Open Scriptures Hebrew Bible Project: WLC text, public domain; lemma and morphology, CC BY 4.0. PerseusDL Greek texts per existing project freezes. Other sources remain with their providers; see tyre-control.md. Copies for inspection in ignored local cache only.",
+  "files": {
+    "philistus.html": {"sha256":"b69dc285c12d3fe14d9dc4dd78366b95b5784b117ca17a84bc64bf99a310e1d1","url":"https://www.dfhg-project.org/DFHG/digger.php?onoffswitch=on&what%5B%5D=author%7CPHILISTUS"},
+    "dion.html": {"sha256":"f69e82d0b9568c336dc747b94b0d3bf7c5c0f83691b4d66ab083d680f319f717","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Dion%2A.html"},
+    "bne-2025-exhibit.pdf": {
+      "sha256": "56cfc69c57141b535429cfd3208a58455208a70cfcdd17ddafb8491eca5bfc90",
+      "url": "https://cpage.mpr.gob.es/publicacion/papiro-ezequiel-2025-191250073-0000/"
+    },
+    "treaty.html": {
+      "sha256": "dbbd631b6b77eefefcac0acf42b46366d254a9da0a05ae4dfb295dfe30cfabd6",
+      "url": "https://oracc.museum.upenn.edu/saao/saa02/P336126/html"
+    },
+    "siege.html": {
+      "sha256": "462a7ebe136ee12950e7214a642696c93cd919411f0b09863ed4583b2ce03c3b",
+      "url": "https://oracc.museum.upenn.edu/rinap/rinap5/Q003702/html"
+    },
+    "ez26.html": {
+      "sha256": "f651259347eb204e716c0ca88baa8ccf3d85b82faed562183b5fd11184af5175",
+      "url": "https://www.thekoinebible.com/text/rahlfs/ezekiel/26.html"
+    },
+    "ez27.html": {
+      "sha256": "111ac6a3f737b553b9f479927637cd21c94a87ea1f31447a681dba6c768a3d79",
+      "url": "https://www.thekoinebible.com/text/rahlfs/ezekiel/27.html"
+    },
+    "ez28.html": {
+      "sha256": "42d24aacb0c7631e326b6ecd42e06a4b839f18d9da7d408f6f1b0460b64e9d79",
+      "url": "https://www.thekoinebible.com/text/rahlfs/ezekiel/28.html"
+    },
+    "jer28.html": {
+      "sha256": "cc7d33c28356563284ae41bddd66004a194287117c9eef2d9fdbc68db088802c",
+      "url": "https://www.thekoinebible.com/text/rahlfs/jeremiah/28.html"
+    },
+    "Ezek.xml": {
+      "sha256": "90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46",
+      "url": "https://github.com/openscriptures/morphhb/blob/21f5a75ca4369dc88f355f07716db901c05755f4/wlc/Ezek.xml"
+    },
+    "Isa.xml": {
+      "sha256": "0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2",
+      "url": "https://github.com/openscriptures/morphhb/blob/21f5a75ca4369dc88f355f07716db901c05755f4/wlc/Isa.xml"
+    },
+    "Jer.xml": {
+      "sha256": "1a7ad7bc26a2cae1d3964230e8eb73043bc1f32505cb86cd69a25261dc39f493",
+      "url": "https://github.com/openscriptures/morphhb/blob/21f5a75ca4369dc88f355f07716db901c05755f4/wlc/Jer.xml"
+    },
+    "marriner-synthesis-2008.pdf": {
+      "sha256": "cd2383c3f0bafbdbb2a6145bc4b53891b867e2420b2efad851443673040ec8e8",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Levant/Tyr/Tyr-Marriner2008.pdf"
+    },
+    "brocard-2024.pdf": {
+      "sha256": "9f7ec7adea73856b0dd03cb8e21a1b50f854876f48d1512b0ff3f5edd02f0039",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/AdG/TyreCauseway-Brocard2024.pdf"
+    },
+    "aubet-camp2018.pdf": {
+      "sha256": "c0f04b6ba336e798cc0d5e9f5e15d4188186e49b1ac188bed121d8a6024ee28e",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/752a7731-45c4-4090-9c12-778e93877d02/content"
+    },
+    "boschloos-tyre.pdf": {
+      "sha256": "6d58263938825a61647b5e6c77b77442921a73ac2ca501a93d7556989f69ae99",
+      "url": "https://backoffice.biblio.ugent.be/download/8501495/8764201"
+    },
+    "castellvi-2007.pdf": {
+      "sha256": "3016af011a97e618ae79f2d47b43d9a9cc37825aa2c3380e7f438c39aedf1edb",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Levant/Tyr/Tyr-Castellvi2007.pdf"
+    },
+    "aland-repertorium-preview.pdf": {
+      "sha256": "0d618efa8299c1d0057e199ef96c4120bc0fd2c098f884bdc553c266ce5931b8",
+      "url": "https://api.pageplace.de/preview/DT0400.9783110832235_A32373698/preview-9783110832235_A32373698.pdf"
+    },
+    "lee-mapping-judah.pdf": {
+      "sha256": "458c9a449b1dc80839c1ae719a768df8058a37af2cd3ecf46383e795f0926dd7",
+      "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/9780884141808_OA.pdf"
+    },
+    "tlg0016.tlg001.perseus-grc2.xml": {
+      "sha256": "03836a4c33ad93a72391bac4bb945137752fefd2a3ae2e954b631f1ee1f39ada",
+      "url": "https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+    },
+    "tlg0006.tlg015.perseus-grc2.xml": {
+      "sha256": "d23c1b0af509a3d68dc94763eb2ced1269c0f5e0cc9b14c8a0aa01514d76a3cf",
+      "url": "https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0006/tlg015/tlg0006.tlg015.perseus-grc2.xml"
+    },
+    "tlg0010.tlg015.perseus-grc2.xml": {
+      "sha256": "d79639171a2a348facbf66012e276049bf7240c3a5fada918e87e0c8c663fb26",
+      "url": "https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0010/tlg015/tlg0010.tlg015.perseus-grc2.xml"
+    }
+  },
+  "herodotus": {
+    "2.44.1": [
+      "Τύρον τῆς Φοινίκης"
+    ],
+    "2.44.2": [
+      "στῆλαι δύο",
+      "ἱρεῦσι"
+    ],
+    "2.44.3": [
+      "Τύρῳ",
+      "τριηκόσια καὶ δισχίλια"
+    ],
+    "2.112.2": [
+      "Φοίνικες Τύριοι",
+      "Τυρίων στρατόπεδον",
+      "συμβάλλομαι"
+    ],
+    "7.98.1": [
+      "Τύριος Ματτὴν Σιρώμου"
+    ],
+    "8.67.2": [
+      "Σιδώνιος βασιλεύς",
+      "μετὰ δὲ ὁ Τύριος"
+    ]
+  },
+  "tyreCore": {
+    "id": "TXXIV",
+    "unit": "B",
+    "source": "Marriner et al. 2008, Fig. 16, print 1299. Hand-read from top to bottom. No laboratory code inferred. Not a new calibration.",
+    "labelsBPandCalBCE": [
+      [
+        2390,
+        35,
+        740,
+        390
+      ],
+      [
+        2465,
+        30,
+        760,
+        410
+      ],
+      [
+        2440,
+        30,
+        760,
+        400
+      ]
+    ],
+    "eventAttribution": null
+  },
+  "sections": [
+    ["bne-2025-exhibit.pdf", 14, "P.Matr.Bibl. 1 (pp. 65-66)"],
+    [
+      "aubet-camp2018.pdf",
+      25,
+      "en torno al 600"
+    ],
+    [
+      "aubet-camp2018.pdf",
+      27,
+      "pithos enterrado"
+    ],
+    [
+      "boschloos-tyre.pdf",
+      4,
+      "short hiatus"
+    ],
+    [
+      "boschloos-tyre.pdf",
+      5,
+      "Persian basin and bin"
+    ],
+    [
+      "marriner-synthesis-2008.pdf",
+      19,
+      "dredged Iron Age material"
+    ],
+    [
+      "brocard-2024.pdf",
+      12,
+      "substantial part of this rise"
+    ],
+    [
+      "castellvi-2007.pdf",
+      15,
+      "(subsidence)"
+    ],
+    [
+      "aland-repertorium-preview.pdf",
+      44,
+      "26,18"
+    ],
+    [
+      "lee-mapping-judah.pdf",
+      124,
+      "insertion of a trade list"
+    ],
+    [
+      "lee-mapping-judah.pdf",
+      209,
+      "P967 has"
+    ]
+  ]
+}

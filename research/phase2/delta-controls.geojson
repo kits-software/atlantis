@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "route",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.54991667,
+          36.770081
+        ]
+      },
+      "properties": {
+        "name": "POS482 · closest published fix",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "sourceRecord": "https://maps.geomar.de/mapgen_ds/expeditions/POS482/track",
+        "observation": "Navigation only, not a ping.",
+        "precision": "Simplified route, no time stamp.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corner",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.41159166,
+          36.77406832
+        ]
+      },
+      "properties": {
+        "name": "Chart frame · southwest",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html",
+        "observation": "Corner of the analysis crop.",
+        "precision": "Historical fit, roughly 110 m withheld residual; not a bar position.",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cast",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.56918333,
+          36.70858333
+        ]
+      },
+      "properties": {
+        "name": "GeoB19520-3",
+        "featureRole": "control",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "sourceRecord": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf",
+        "observation": "Nearest listed deployment to frame, not a shore contact.",
+        "precision": "Table 3, 0.001 arcminute, assumed WGS84.",
+        "fieldwork_authorized": false
+      }
+    }
+  ]
+}

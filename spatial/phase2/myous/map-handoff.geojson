@@ -1,0 +1,191 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          27.4291,
+          37.5967
+        ],
+        "type": "Point"
+      },
+      "id": "myous",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.596700%2C27.429100",
+        "locationClass": "known-public",
+        "name": "Myus / Myous \u00b7 ToposText 376274PMyo, town reference; not any core or a harbour entrance",
+        "observation": "ToposText 376274PMyo, town reference; not any core or a harbour entrance",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 376274PMyo",
+        "sourceUrl": "https://topostext.org/place/376274PMyo"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          27.428856,
+          37.596642
+        ],
+        "type": "Point"
+      },
+      "id": "vici",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.596642%2C27.428856",
+        "locationClass": "known-public",
+        "name": "Aphrodite\u2019s Harbour label \u00b7 Vici 64599, rejected textual association; not evidence of a separate basin",
+        "observation": "Vici 64599, rejected textual association; not evidence of a separate basin",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "Vici 64599",
+        "sourceUrl": "https://vici.org/vici/64599/?lang=en"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.2421,
+          26.1567
+        ],
+        "type": "Point"
+      },
+      "id": "hormos",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=26.156700%2C34.242100",
+        "locationClass": "known-public",
+        "name": "Myos Hormos \u00b7 ToposText 262342UMyo, probable Red Sea site, medium confidence; not the Turkish place",
+        "observation": "ToposText 262342UMyo, probable Red Sea site, medium confidence; not the Turkish place",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 262342UMyo",
+        "sourceUrl": "https://topostext.org/place/262342UMyo"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          27.522716666666668,
+          37.49555
+        ],
+        "type": "Point"
+      },
+      "id": "bafa",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.495550%2C27.522717",
+        "locationClass": "known-public",
+        "name": "Lake Bafa BAFA09P02 \u00b7 Ak\u00e7er-\u00d6n et al., section 2, sample core at 4.9 m water depth; not the Azap barrier",
+        "observation": "Ak\u00e7er-\u00d6n et al., section 2, sample core at 4.9 m water depth; not the Azap barrier",
+        "precision": "Degrees and decimal minutes converted, not a point on the proposed ancient coast.",
+        "sensitivity": "public",
+        "sourceCredit": "Ak\u00e7er-\u00d6n et al.",
+        "sourceUrl": "https://livrepository.liverpool.ac.uk/3084332/1/Redating.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.726196,
+          37.972289
+        ],
+        "type": "Point"
+      },
+      "id": "well",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.972289%2C23.726196",
+        "locationClass": "known-public",
+        "name": "North Fountain \u00b7 ITIA 18, modern monument locator, not a spring vent or a findspot",
+        "observation": "ITIA 18, modern monument locator, not a spring vent or a findspot",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ITIA 18",
+        "sourceUrl": "https://www.itia.ntua.gr/ahw/work/18/"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.72512,
+          37.97207
+        ],
+        "type": "Point"
+      },
+      "id": "klepsydra",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.972070%2C23.725120",
+        "locationClass": "known-public",
+        "name": "Klepsydra \u00b7 ToposText 380237WKle, spring area, not a surveyed water-level benchmark",
+        "observation": "ToposText 380237WKle, spring area, not a surveyed water-level benchmark",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 380237WKle",
+        "sourceUrl": "https://topostext.org/place/380237WKle"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.7268,
+          37.9708
+        ],
+        "type": "Point"
+      },
+      "id": "ask",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.970800%2C23.726800",
+        "locationClass": "known-public",
+        "name": "Asklepieion \u00b7 ToposText 380237SAsk, sanctuary reference, not a spring vent",
+        "observation": "ToposText 380237SAsk, sanctuary reference, not a spring vent",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 380237SAsk",
+        "sourceUrl": "https://topostext.org/place/380237SAsk"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -4.1145,
+          36.7355
+        ],
+        "type": "Point"
+      },
+      "id": "toscanos",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.735500%2C-4.114500",
+        "locationClass": "known-public",
+        "name": "Toscanos \u00b7 Getty TGN 8723802, settlement reference, not the position of trench 44",
+        "observation": "Getty TGN 8723802, settlement reference, not the position of trench 44",
+        "precision": "Gazetteer reference only; printed digits do not establish positional accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "Getty TGN 8723802",
+        "sourceUrl": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=bern&nation=switzerland&place=&subjectid=8723802"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

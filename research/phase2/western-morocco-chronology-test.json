@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "1.0",
+  "createdAt": "2026-07-24",
+  "goalStatus": "active",
+  "claimTest": "Does a dated marine event at Lower Loukkos-Lixus or Tahaddart-Kouass synchronize with destruction of the documented ancient settlement?",
+  "chronologyConvention": {
+    "calBpReferenceYear": 1950,
+    "conversion": "For Tahaddart, BCE = cal BP - 1949 when BP >= 1950; CE = 1950 - cal BP otherwise. Lixus retains approximate screening labels.",
+    "limit": "Conversions are screening aids, not recalibrations of the authors' measurements."
+  },
+  "sources": [
+    {
+      "id": "belkhayat-2019",
+      "sourceUrl": "https://doi.org/10.83129/toubkal-14314",
+      "cachePath": "sources/cache/open-data/belkhayat-2019-loukkos-thesis.pdf",
+      "sha256": "f3cce244ebca8666ec4fcdcbafac34515d3255fb09b701de2a5cd1d66551d7f4",
+      "access": "public repository bitstream",
+      "role": "CARLA and LOUK core positions, logs, proxy results, and dating caveats"
+    },
+    {
+      "id": "carmona-ruiz-2009",
+      "sourceUrl": "https://doi.org/10.1002/gea.20289",
+      "access": "publisher abstract and publicly indexed table text",
+      "role": "Lixus palaeogeography and radiocarbon controls used by Belkhayat"
+    },
+    {
+      "id": "khalfaoui-2020",
+      "sourceUrl": "https://doi.org/10.1186/s40677-020-00169-5",
+      "cachePath": "sources/cache/open-data/khalfaoui-2020-tahaddart-tah17-1.pdf",
+      "sha256": "9b029c0861546a02d95913be40dd085e68d070d4a07eb5f316f0f1792e6c7347",
+      "access": "HAL open copy",
+      "role": "TAH17-1 event definitions, radiocarbon table, and source/process caveats"
+    },
+    {
+      "id": "khalfaoui-2023",
+      "sourceUrl": "https://doi.org/10.1016/j.csr.2023.104958",
+      "cachePath": "sources/cache/open-data/khalfaoui-2023-tahaddart-four-core.pdf",
+      "sha256": "291b0b205f10f14cf51f88142b0f1d75ee6300c6cc5a089269988cb296958a04",
+      "access": "HAL open copy, CC BY-NC 4.0",
+      "role": "four-core chronology and event correlation"
+    },
+    {
+      "id": "khalfaoui-2023-appendix-1",
+      "sourceUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S0278434323000353-mmc1.docx",
+      "cachePath": "sources/cache/open-data/khalfaoui-2023-tahaddart-appendices.docx",
+      "sha256": "12a21f8d912cd565e74d571bb3a36536f8c0eda3289b85d5a4d9fe405d5275d3",
+      "role": "core coordinates and complete radiocarbon tables"
+    },
+    {
+      "id": "khalfaoui-2023-appendices-2-to-8",
+      "sourceUrlPattern": "https://ars.els-cdn.com/content/image/1-s2.0-S0278434323000353-mmc{n}.xlsx",
+      "cachePaths": [
+        "sources/cache/open-data/khalfaoui-2023-tahaddart-appendix-2.xlsx",
+        "sources/cache/open-data/khalfaoui-2023-tahaddart-appendix-3.xlsx",
+        "sources/cache/open-data/khalfaoui-2023-tahaddart-appendix-4.xlsx",
+        "sources/cache/open-data/khalfaoui-2023-tahaddart-appendix-5.xlsx",
+        "sources/cache/open-data/khalfaoui-2023-tahaddart-appendix-6.xlsx",
+        "sources/cache/open-data/khalfaoui-2023-tahaddart-appendix-7.xlsx",
+        "sources/cache/open-data/khalfaoui-2023-tahaddart-appendix-8.xlsx"
+      ],
+      "sha256": [
+        "d4500aced2c201711724fd683a05d2ef803e16e708b456a89c0ed3eb08f9d59c",
+        "440d64062a08586175374514eac5f39838d1cfcbbb197d56cdc18dce7d675c5b",
+        "11fd6928f051c5b731c04240ca61fd45d122854f9047bf000c721f22c6f50821",
+        "435c1a95b6cdbe5b8ac6c135916ddc5d4640b91c2efd7bbf19f3c4f972b6183a",
+        "859e8ad8f8bd020c1b77370e659a5e15061b70cebf41cc4e8764693daea2f9e2",
+        "cce14138d5a162384a551a897070358e849bd187905097510d55e889b3037aab",
+        "3df703145c144b8af99c0c2ae9d17b0eaf200fce7f44f350cb60cb3e6af03354"
+      ],
+      "role": "foraminifera, surface-source chemistry, centimetre-scale four-core proxies, and radionuclides"
+    }
+  ],
+  "lowerLoukkosLixus": {
+    "documentedSettlement": {
+      "name": "Lixus",
+      "officialFoundation": "first third of the eighth century BCE",
+      "screeningWindowBce": [
+        800,
+        733
+      ],
+      "evidenceGrade": "E4 settlement"
+    },
+    "carla11": {
+      "publicPoint": {
+        "lat": 35.1801,
+        "lon": -6.09525,
+        "sourceCoordinate": "35 degrees 10.806 minutes N, 006 degrees 05.715 minutes W"
+      },
+      "coreLengthCm": 523,
+      "highEnergyLayerDepthCm": [
+        465,
+        482
+      ],
+      "directAbsoluteDate": false,
+      "assignedByCrossCoreDepthCorrelationCalBp": [
+        5000,
+        3000
+      ],
+      "approximateCalendarRangeBce": [
+        3050,
+        1050
+      ],
+      "youngestPossibleLimitBeforeEarliestLixusFoundationYearsApprox": 250,
+      "synchronizesWithDocumentedLixusOccupation": false,
+      "processAttribution": "tsunami proposed from sedimentology and distance inland; storm and estuarine-process alternatives are not eliminated by direct event dating",
+      "datingCaveat": "The thesis states that precise absolute dating was still in progress and that the event age was inferred from nearby cores and terraces."
+    },
+    "nearbyAgeControls": [
+      {
+        "core": "Carmona core 1",
+        "upperSample": {
+          "depthM": 1.94,
+          "labCode": "BETA 211343",
+          "conventionalC14Bp": "3080 +/- 40",
+          "calibratedCalBp": [
+            3380,
+            3210
+          ]
+        },
+        "lowerSample": {
+          "depthM": 3.24,
+          "labCode": "BETA 211344",
+          "conventionalC14Bp": "2830 +/- 40",
+          "calibratedCalBp": [
+            3050,
+            2850
+          ]
+        },
+        "monotonicWithDepth": false
+      },
+      {
+        "core": "Carmona core 5",
+        "upperSample": {
+          "depthM": 3.1,
+          "labCode": "BETA 178482",
+          "conventionalC14Bp": "3080 +/- 50",
+          "calibratedCalBp": [
+            3390,
+            3160
+          ]
+        },
+        "lowerSample": {
+          "depthM": 3.5,
+          "labCode": "BETA 178483",
+          "conventionalC14Bp": "2470 +/- 40",
+          "calibratedCalBp": [
+            2730,
+            2360
+          ]
+        },
+        "monotonicWithDepth": false
+      }
+    ],
+    "decision": "Reject a synchronized Lixus-destruction link on current chronology; retain Lixus as a western port, lagoon, and mythogeographic source-region candidate."
+  },
+  "tahaddartKouass": {
+    "dataset": {
+      "cores": [
+        {
+          "id": "TAH17-1",
+          "lat": 35.575261,
+          "lon": -5.985497,
+          "lengthM": 5
+        },
+        {
+          "id": "TAH17-3",
+          "lat": 35.567261,
+          "lon": -5.985666,
+          "lengthM": 5
+        },
+        {
+          "id": "TAH17-4",
+          "lat": 35.570596,
+          "lon": -5.976271,
+          "lengthM": 7
+        },
+        {
+          "id": "TAH17-5",
+          "lat": 35.574855,
+          "lon": -5.984493,
+          "lengthM": 3
+        }
+      ],
+      "surfaceSamples": 45,
+      "radiocarbonSamples": {
+        "shell": 33,
+        "wood": 1,
+        "shellAgeInversionsOrRemobilized": 9
+      },
+      "rawAppendicesRecovered": [
+        "foraminifera",
+        "surface-source pXRF",
+        "TAH17-1 centimetre proxies",
+        "TAH17-3 centimetre proxies",
+        "TAH17-4 centimetre proxies",
+        "TAH17-5 centimetre proxies",
+        "137Cs and 210Pbex"
+      ]
+    },
+    "documentedSettlement": {
+      "name": "Kouass",
+      "urbanPhase": "fifth century BCE",
+      "screeningWindowBce": [
+        500,
+        400
+      ],
+      "evidenceGrade": "E4 settlement"
+    },
+    "events": [
+      {
+        "id": "SM1",
+        "authorGrade": "probable",
+        "coreEvidence": [
+          "TAH17-1 1-E4: 4055-3706 cal BP",
+          "TAH17-5 5-E2: 3959-3444 cal BP"
+        ],
+        "shellEnvelopeBce": [
+          2106,
+          1495
+        ],
+        "synchronizesWithKouassUrbanism": null,
+        "caveat": "Event-shell ages are maximum possible ages; rip-up clasts may also form under tidal currents."
+      },
+      {
+        "id": "SM2",
+        "authorGrade": "probable",
+        "coreEvidence": [
+          "TAH17-1 1-E3: 3443-2933 cal BP",
+          "TAH17-1 1-E2: 2983-2554 cal BP"
+        ],
+        "shellEnvelopeBce": [
+          1494,
+          605
+        ],
+        "correction": "2026-12-13: no depositional deadline follows from reworked shell ages. See tahaddart.md.",
+        "synchronizesWithKouassUrbanism": null,
+        "caveat": "Both proposed inflow and backflow layers are in one core; event-shell ages are maximum possible ages."
+      },
+      {
+        "id": "SM3",
+        "authorGrade": "probable",
+        "coreEvidence": [
+          "TAH17-4 4-E1: 769-530 cal BP"
+        ],
+        "approximateCalendarRangeCe": [
+          1181,
+          1420
+        ],
+        "synchronizesWithKouassUrbanism": false,
+        "caveat": "Single-core deposit used to explain a nearshore hiatus; shell was collected within the event layer, so the age is a maximum."
+      },
+      {
+        "id": "SM4",
+        "authorGrade": "definite historical correlation",
+        "historicalEvent": "1755 CE Lisbon tsunami",
+        "coreEvidence": [
+          "TAH17-1 1-E1",
+          "TAH17-3 3-E1",
+          "TAH17-5 5-E1"
+        ],
+        "synchronizesWithKouassUrbanism": false
+      }
+    ],
+    "otherLimits": [
+      "The 2023 calibration used Marine20 without a local delta-R correction because none was available.",
+      "TAH17-1 and TAH17-5 contain an approximately 2700-to-625 cal BP hiatus attributed to erosion or inlet migration.",
+      "Storm, tsunami, tidal-current, barrier, inlet, and remobilization alternatives remain process controls for the prehistoric layers."
+    ],
+    "decision": "No synchronized destruction demonstrated at Kouass or El Brayech. Shell growth alone does not exclude later deposition. Retain the process control."
+  },
+  "jointDecision": {
+    "literalAtlantis": "not supported",
+    "singleWesternCatastropheCity": "not supported",
+    "westernSourceRegion": "retained as E2 for geography, exchange, lagoon history, and myth transmission; catastrophe synchronization is E0",
+    "goalComplete": false,
+    "nextTests": [
+      "Recover or generate defensible age-depth models for the CARLA cores with direct dates bracketing the high-energy layers.",
+      "Align Lixus and Kouass phase-resolved excavation records to dated environmental surfaces rather than broad regional event windows.",
+      "Test the Gades-Tartessos-Lixus motif bundle against pre-Platonic texts and matched western-port controls.",
+      "Acquire raw TV-GIB and SHOM soundings before refining the only precise literal-date AOI at Spartel."
+    ]
+  }
+}

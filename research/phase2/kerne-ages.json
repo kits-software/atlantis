@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "question": "Do the separate Mogador III E assays support upper-younger ordering if both date primary deposition?",
+  "source": {
+    "reference": "Reinder Neef, section IV in Marzoli and El Khayari, Vorbericht Mogador (Marokko) 2008, Madrider Mitteilungen 51 (2010), pp. 96–98",
+    "publisher_url": "https://doi.org/10.34780/1te1-211t",
+    "author_copy_url": "https://www.academia.edu/4098139/R%C3%A9sultats_des_fouilles_arch%C3%A9ologiques_r%C3%A9alis%C3%A9es_en_2008_dans_le_site_ph%C3%A9nicien_de_Mogador_Maroc_",
+    "access": "Public author-copy text, checked 2026-12-12. Neef reports results received from the Kiel laboratory in December 2008, not original lab sheets."
+  },
+  "published_assays": [
+    {
+      "lab_id": "KIA36976",
+      "layer": "III E – 7",
+      "locator": "pp. 96–98, Table 3 and discussion",
+      "material": "One wheat grain (Triticum sp.) and one grass seed (cf. Phalaris sp.) under one lab result.",
+      "age_c14_bp": 2520,
+      "lab_sigma_c14_years": 27,
+      "published_95_4_percent_components": [
+        {
+          "signed_years_old_young": [
+            -791,
+            -727
+          ],
+          "mass": 0.267
+        },
+        {
+          "signed_years_old_young": [
+            -693,
+            -658
+          ],
+          "mass": 0.181
+        },
+        {
+          "signed_years_old_young": [
+            -654,
+            -542
+          ],
+          "mass": 0.506
+        }
+      ]
+    },
+    {
+      "lab_id": "KIA36977",
+      "layer": "III E – 11",
+      "locator": "pp. 97–98, Table 4 and discussion",
+      "material": "One wheat grain (Triticum sp.) and one grass seed (cf. Phalaris sp.) under one lab result.",
+      "age_c14_bp": 2383,
+      "lab_sigma_c14_years": 31,
+      "published_95_4_percent_components": [
+        {
+          "signed_years_old_young": [
+            -722,
+            -694
+          ],
+          "mass": 0.038
+        },
+        {
+          "signed_years_old_young": [
+            -540,
+            -393
+          ],
+          "mass": 0.916
+        }
+      ]
+    },
+    {
+      "lab_id": "KIA36978",
+      "layer": "III E – 13",
+      "locator": "p. 98, assay and lower sand discussion",
+      "material": "One unidentified legume seed (Papilionaceae in the report).",
+      "age_c14_bp": 6793,
+      "lab_sigma_c14_years": 54,
+      "published_95_4_percent_components": [
+        {
+          "signed_years_old_young": [
+            -5786,
+            -5618
+          ],
+          "mass": 0.954
+        }
+      ]
+    }
+  ],
+  "source_context": {
+    "upper": "KIA36976",
+    "lower": "KIA36977",
+    "lower_sand_control_not_in_pair": "KIA36978",
+    "neef_interpretation": "Neef notes that the upper assay reads older; the calibration plateau broadens and divides the ranges. He favors around 540 BCE only assuming the deposits are close in time and the lower sample is not redeposited. He interprets the much older control as evidence that the sandy layer contains at least some reworked, windblown older material.",
+    "sample_resolution": "Each of the first two lab IDs reports a wheat grain and a grass seed but no separate constituent ages or evidence that the constituents themselves are age-mixed. Neither being short-lived nor recording a layer establishes that the seed ages date deposition. The lower sand control is not a Phoenician phase date."
+  },
+  "method": {
+    "primary_curve": "IntCal20",
+    "comparison_curve": "IntCal13",
+    "curve_index": "https://intcal.org/curves.html",
+    "curve_pin_register": "research/phase2/gades-inputs.json",
+    "step_years": 0.25,
+    "coarser_step_years": 1.0,
+    "hpd_target_mass": 0.954499736,
+    "calendar": "BP = 1950 minus astronomical year; signed BCE/CE labels have no year zero. Intervals run old to young. Printed bounds are inclusive year bins; recalibrated labels include every bin with positive overlap with the HPD component. Exact cal BP edges preserve gaps that integer labels may hide.",
+    "marginals": "Treat each reported assay as one short-lived terrestrial sample with a single age (assuming coeval constituents), representative of primary deposition for this test. Each curve uses a uniform calendar prior over its domain, interpolated curve means and sigmas, and Gaussian lab and curve variances added. Use midpoint densities in equal-width cells; HPD ranges include only contiguous selected cells. Mass in printed components integrates their union, not the envelope and not just the HPD cells.",
+    "pairwise": "Integrate the product of the full unconditioned marginal densities, uniform within each grid cell. For lag = lower minus upper in cal BP, positive lag means the upper assay is younger (expected); negative lag is reversed. Bounded results are joint masses for 0 < lag <= bound, not conditional on the expected order. Same-grid-cell mass is a diagnostic: those rectangles split equally across the two orders, so there is no separate tie mass for continuous time. Cells at the lag cutoff also split.",
+    "limits": "No stratigraphic prior, forced common age, reordering, mixing or outlier model, or phase estimate. Per-assay curve uncertainty is included, but the product does not model shared curve or lab systematics. Curve versions are sensitivity checks, not independent evidence. These are model-conditional fractions, not empirically calibrated historical probabilities or evidence of a named place or catastrophe."
+  },
+  "curves": {
+    "IntCal20": {
+      "source": {
+        "file": "ic20.14c",
+        "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e",
+        "domainCalBP": [
+          0,
+          55000
+        ],
+        "url": "https://intcal.org/curves/intcal20.14c"
+      },
+      "assays": {
+        "KIA36976": {
+          "hpd_signed_years_old_young": [
+            [
+              -788,
+              -731
+            ],
+            [
+              -726,
+              -726
+            ],
+            [
+              -705,
+              -703
+            ],
+            [
+              -698,
+              -663
+            ],
+            [
+              -651,
+              -545
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2737.0,
+              2679.75
+            ],
+            [
+              2675.25,
+              2674.75
+            ],
+            [
+              2654.25,
+              2651.75
+            ],
+            [
+              2646.75,
+              2611.5
+            ],
+            [
+              2600.0,
+              2493.5
+            ]
+          ],
+          "hpd_mass": 0.954574806,
+          "mass_in_published_components": 0.959116348,
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 4,
+            "hpd_symmetric_difference_years": 3.0,
+            "absolute_hpd_mass_delta": 0.00103418255,
+            "absolute_published_components_mass_delta": 5.41954925e-05
+          }
+        },
+        "KIA36977": {
+          "hpd_signed_years_old_young": [
+            [
+              -719,
+              -709
+            ],
+            [
+              -662,
+              -653
+            ],
+            [
+              -543,
+              -393
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2667.75,
+              2657.5
+            ],
+            [
+              2610.75,
+              2601.5
+            ],
+            [
+              2492.5,
+              2341.75
+            ]
+          ],
+          "hpd_mass": 0.954534414,
+          "mass_in_published_components": 0.945120911,
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 3,
+            "hpd_symmetric_difference_years": 2.25,
+            "absolute_hpd_mass_delta": 0.000741427456,
+            "absolute_published_components_mass_delta": 3.63283429e-05
+          }
+        },
+        "KIA36978": {
+          "hpd_signed_years_old_young": [
+            [
+              -5782,
+              -5620
+            ],
+            [
+              -5581,
+              -5570
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              7731.5,
+              7568.75
+            ],
+            [
+              7530.5,
+              7519.0
+            ]
+          ],
+          "hpd_mass": 0.954542157,
+          "mass_in_published_components": 0.945734271,
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 2,
+            "hpd_symmetric_difference_years": 1.25,
+            "absolute_hpd_mass_delta": 0.00070679151,
+            "absolute_published_components_mass_delta": 1.16022837e-07
+          }
+        }
+      },
+      "pairwise_mass": {
+        "upper_younger": 0.0486464812,
+        "upper_older": 0.951353519,
+        "same_grid_cell_before_split": 3.39503404e-05,
+        "upper_younger_within_25_years": 0.00550075795,
+        "upper_younger_within_50_years": 0.0148039143
+      },
+      "pairwise_mass_at_coarser_step": {
+        "upper_younger": 0.0486012857,
+        "upper_older": 0.951398714,
+        "same_grid_cell_before_split": 0.000135831774,
+        "upper_younger_within_25_years": 0.00549674784,
+        "upper_younger_within_50_years": 0.0147877371
+      },
+      "absolute_pairwise_mass_delta": {
+        "upper_younger": 4.51954584e-05,
+        "upper_older": 4.51954584e-05,
+        "same_grid_cell_before_split": 0.000101881434,
+        "upper_younger_within_25_years": 4.01010429e-06,
+        "upper_younger_within_50_years": 1.61772444e-05
+      }
+    },
+    "IntCal13": {
+      "source": {
+        "file": "ic13.14c",
+        "sha256": "0af281d2b559143ea9230c45e3c709137d868b8dbc09abf1ad16739fdb424cbd",
+        "domainCalBP": [
+          0,
+          50000
+        ],
+        "url": "https://intcal.org/curves/intcal13.14c"
+      },
+      "assays": {
+        "KIA36976": {
+          "hpd_signed_years_old_young": [
+            [
+              -793,
+              -730
+            ],
+            [
+              -692,
+              -659
+            ],
+            [
+              -651,
+              -543
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2741.75,
+              2678.75
+            ],
+            [
+              2640.75,
+              2607.75
+            ],
+            [
+              2600.5,
+              2492.0
+            ]
+          ],
+          "hpd_mass": 0.954579083,
+          "mass_in_published_components": 0.962351648,
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 3,
+            "hpd_symmetric_difference_years": 1.5,
+            "absolute_hpd_mass_delta": 0.000524700667,
+            "absolute_published_components_mass_delta": 0.00011436017
+          }
+        },
+        "KIA36977": {
+          "hpd_signed_years_old_young": [
+            [
+              -727,
+              -716
+            ],
+            [
+              -708,
+              -694
+            ],
+            [
+              -656,
+              -656
+            ],
+            [
+              -542,
+              -394
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              2676.5,
+              2664.5
+            ],
+            [
+              2656.75,
+              2643.0
+            ],
+            [
+              2605.25,
+              2604.75
+            ],
+            [
+              2490.75,
+              2342.75
+            ]
+          ],
+          "hpd_mass": 0.95473535,
+          "mass_in_published_components": 0.956000436,
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 3,
+            "hpd_symmetric_difference_years": 3.25,
+            "absolute_hpd_mass_delta": 0.00076567223,
+            "absolute_published_components_mass_delta": 2.96907799e-05
+          }
+        },
+        "KIA36978": {
+          "hpd_signed_years_old_young": [
+            [
+              -5785,
+              -5618
+            ]
+          ],
+          "hpd_cal_bp_edges_old_young": [
+            [
+              7734.5,
+              7567.0
+            ]
+          ],
+          "hpd_mass": 0.954636133,
+          "mass_in_published_components": 0.955727357,
+          "resolution_check": {
+            "hpd_components_at_coarser_step": 1,
+            "hpd_symmetric_difference_years": 0.5,
+            "absolute_hpd_mass_delta": 0.00037776668,
+            "absolute_published_components_mass_delta": 8.70781487e-06
+          }
+        }
+      },
+      "pairwise_mass": {
+        "upper_younger": 0.0440662262,
+        "upper_older": 0.955933774,
+        "same_grid_cell_before_split": 3.20998287e-05,
+        "upper_younger_within_25_years": 0.00480104029,
+        "upper_younger_within_50_years": 0.0116248446
+      },
+      "pairwise_mass_at_coarser_step": {
+        "upper_younger": 0.0440458151,
+        "upper_older": 0.955954185,
+        "same_grid_cell_before_split": 0.000128410929,
+        "upper_younger_within_25_years": 0.00479839048,
+        "upper_younger_within_50_years": 0.0116187196
+      },
+      "absolute_pairwise_mass_delta": {
+        "upper_younger": 2.04111601e-05,
+        "upper_older": 2.04111601e-05,
+        "same_grid_cell_before_split": 9.63111007e-05,
+        "upper_younger_within_25_years": 2.64980808e-06,
+        "upper_younger_within_50_years": 6.12502993e-06
+      }
+    }
+  }
+}

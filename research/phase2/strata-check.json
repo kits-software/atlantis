@@ -1,0 +1,53 @@
+{
+  "inputSha256": "8db7a965371aa71ea26f74ec70c3342d3b0501c705405b14359d44d01c565fdc",
+  "publishedLevelComparison": {
+    "impliedHeadsM": [3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6],
+    "otherHeadM": 4.2,
+    "differenceM": 0.6,
+    "commonDatumProven": false,
+    "distancesM_CentralLowHigh": {"39 to M7,8": [37.0, 31.4, 43.3], "M7,8 to M1": [100.8, 91.9, 110.8], "39 to M1": [137.0, 126.2, 149.1]},
+    "bounds": "Pixel sensitivity only, excluding map registration and station uncertainty."
+  },
+  "table": {
+    "countTransectB": 14,
+    "G2": {"pair": ["UBA29228", "UBA31182"], "spacingCm": 12.0, "difference14CBP": 4368, "printedSeparationYears": 5140},
+    "printedEndpointGapsYears": {"M7_to_M1": 1666, "G6_to_M1": 816, "M1_to_G2": 380, "M4_upper_charcoal_older_than_deeper_leaf": 469},
+    "adjacentRawAgeReversals": [
+      {"core": "G2", "upper": "UBA31182", "lower": "UBA29230", "printedCalendarOverlap": true, "sameCurve": true},
+      {"core": "M4", "upper": "UBA31187", "lower": "UBA31189", "printedCalendarOverlap": false, "sameCurve": false},
+      {"core": "M4", "upper": "UBA31189", "lower": "UBA31190", "printedCalendarOverlap": true, "sameCurve": false}
+    ]
+  },
+  "curves": {
+    "IntCal20": {"file": "ic20.14c", "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/intcal20.14c", "pin_register": "research/phase2/gades-inputs.json"},
+    "Marine20": {"file": "intcal-marine20.14c", "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/marine20.14c", "pin_register": "scripts/donana_calibration.py"}
+  },
+  "grid": "1 yr, signed years (BCE negative); separate from printed endpoint gaps",
+  "hpdTarget": 0.9544997361036416,
+  "ageOfMaterialOnly": {
+    "UBA29226": {"heightM": 1.26, "curve": "IntCal20", "HPD": [[1647, 1692], [1727, 1810], [1918, 1950]]},
+    "UBA29228": {"heightM": -3.43, "curve": "IntCal20", "HPD": [[-169, -23], [-22, -19], [-18, 7]]},
+    "UBA31182": {"heightM": -3.55, "curve": "IntCal20", "HPD": [[-5481, -5308]]},
+    "UBA29230": {"heightM": -4.55, "curve": "IntCal20", "HPD": [[-5374, -5215]]},
+    "UBA31239": {"heightM": -4.51, "curve": "IntCal20", "HPD": [[-2007, -2004], [-1958, -1625]]},
+    "UBA31240": {"heightM": -6.95, "curve": "IntCal20", "HPD": [[-6212, -6193], [-6164, -6147], [-6091, -5979], [-5944, -5922]]},
+    "UBA31242": {"heightM": -12.94, "curve": "IntCal20", "HPD": [[-6478, -6233]]},
+    "UBA31177": {"heightM": 0.53, "curve": "IntCal20", "HPD": [[-809, -746], [-690, -664], [-645, -548]]},
+    "UBA31183": {"heightM": -4.49, "curve": "IntCal20", "HPD": [[-5962, -5957], [-5895, -5723]]},
+    "UBA31184": {"heightM": -7.78, "curve": "IntCal20", "HPD": [[-6368, -6301], [-6267, -6010]]},
+    "UBA31185": {"heightM": -9.54, "curve": "IntCal20", "HPD": [[-6645, -6474]]},
+    "UBA31178": {"heightM": -1.02, "curve": "IntCal20", "HPD": [[-4339, -4222], [-4200, -4163], [-4129, -4107], [-4103, -4059]]},
+    "UBA31179": {"heightM": -3.84, "curve": "IntCal20", "HPD": [[-5965, -5955], [-5898, -5722]]},
+    "UBA31180": {"heightM": -5.34, "curve": "IntCal20", "HPD": [[-6377, -6211], [-6193, -6087]]},
+    "UBA31181": {"heightM": -6.15, "curve": "IntCal20", "HPD": [[-6426, -6327], [-6325, -6244]]},
+    "UBA31186": {"heightM": -0.07, "curve": "IntCal20", "HPD": [[1320, 1358], [1390, 1520], [1588, 1621]]},
+    "UBA31187": {"heightM": -5.41, "curve": "IntCal20", "HPD": [[-7052, -6767], [-6761, -6749], [-6723, -6701]]},
+    "UBA31189": {"heightM": -7.32, "curve": "Marine20", "HPD": [[-6048, -5741]]},
+    "UBA31190": {"heightM": -10.35, "curve": "IntCal20", "HPD": [[-6232, -6006], [-5998, -5996]]},
+    "UBA33451": {"heightM": -0.61, "curve": "IntCal20", "HPD": [[-2846, -2812], [-2743, -2731], [-2694, -2689], [-2675, -2486], [-2484, -2475]]},
+    "UBA33450": {"heightM": -1.08, "curve": "IntCal20", "HPD": [[-4482, -4480], [-4455, -4344]]}
+  },
+  "harbourProven": false,
+  "eventDated": false,
+  "transmissionProven": false
+}

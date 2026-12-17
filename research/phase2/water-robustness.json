@@ -1,0 +1,142 @@
+{
+  "question": "Does one hour of potential depth for the 1.50 m comparator persist across both curves and hypothetical nonnegative sill depths?",
+  "target": "1.50 m",
+  "testedCount": 3,
+  "classification": "model-sensitive",
+  "gate": "pass",
+  "declared": "model-sensitive",
+  "targetFitChanges": true,
+  "targetAloneChanges": false,
+  "runs": [
+    {
+      "id": "2200BP-0.00",
+      "targetFits": false,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "2200BP-0.25",
+      "targetFits": false,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "2200BP-0.50",
+      "targetFits": false,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "2200BP-0.75",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "2200BP-1.00",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "2200BP-1.50",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "2200BP-2.00",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "4000BP-0.00",
+      "targetFits": false,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "4000BP-0.25",
+      "targetFits": false,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "4000BP-0.50",
+      "targetFits": false,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "4000BP-0.75",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "4000BP-1.00",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "4000BP-1.50",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "4000BP-2.00",
+      "targetFits": true,
+      "rivalFits": [
+        "0.55 m",
+        "0.60 m"
+      ],
+      "noFit": false
+    }
+  ],
+  "limitations": "An exploratory necessary-depth screen with no safety margin. Excludes the -0.5 m emergent control (no draft fits). Grid cells are neither probabilities nor observations.",
+  "designSha256": "b73bdd9b7c62b9af90a4ddb75da827138ec1c1b1c2ffbcfda87ed83840748aae",
+  "resultSha256": "4cc33641c17f1963474c8f271f158f38c6453528e530b666c188251acd79f6fc",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

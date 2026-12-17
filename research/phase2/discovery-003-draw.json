@@ -1,0 +1,9 @@
+{
+  "id": "D003",
+  "seed": "eb30c3f5e8f73ee7",
+  "index": 7,
+  "selected": "Morocco: Thamusida and the Sebou",
+  "poolSha256": "30c68275079ecd6c96da08ef01d8fe452fa81205210574c54c130264888022d5",
+  "status": "drawn",
+  "method": "Save pool before a single openssl rand -hex 8 draw. Use the unsigned big-endian value modulo 8, zero based, record seed, SHA-256 and result; never redraw a miss."
+}

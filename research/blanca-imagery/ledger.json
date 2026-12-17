@@ -1,0 +1,509 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "blanca17",
+  "asOf": "2026-12-17",
+  "question": "Can a broad sinuous surface trace south of the settlement be distinguished from the current drainage grid?",
+  "sources": [
+    {
+      "id": "ams",
+      "originFamily": "AMS56",
+      "originKeys": [
+        "product:ams"
+      ],
+      "kind": "Aerial ortho",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "1956–1957",
+        "collection": "1 m ortho, 2 m display",
+        "completeness": "Survey year or range, exact date unknown. See inputs.json."
+      },
+      "limitations": [
+        "Surface only; parcel and soil contrast."
+      ]
+    },
+    {
+      "id": "inter",
+      "originFamily": "Inter",
+      "originKeys": [
+        "product:inter"
+      ],
+      "kind": "Aerial ortho",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Interministerial_1973-1986&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "1973–1986",
+        "collection": "0.50 m ortho, 2 m display; gaps",
+        "completeness": "Survey year or range, exact date unknown. See inputs.json."
+      },
+      "limitations": [
+        "Surface only; parcel and soil contrast."
+      ]
+    },
+    {
+      "id": "pn04",
+      "originFamily": "PNOA04",
+      "originKeys": [
+        "product:pn04"
+      ],
+      "kind": "Aerial ortho",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "2004",
+        "collection": "0.50 m ortho, 2 m display",
+        "completeness": "Survey year or range, exact date unknown. See inputs.json."
+      },
+      "limitations": [
+        "Surface only; parcel and soil contrast."
+      ]
+    },
+    {
+      "id": "pn22",
+      "originFamily": "PNOA22",
+      "originKeys": [
+        "product:pn22"
+      ],
+      "kind": "Aerial ortho",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "2022",
+        "collection": "0.22 m ortho, 2 m display",
+        "completeness": "Survey year or range, exact date unknown. See inputs.json."
+      },
+      "limitations": [
+        "Surface only; parcel and soil contrast."
+      ]
+    },
+    {
+      "id": "mtn",
+      "originFamily": "MTN",
+      "originKeys": [
+        "product:mtn"
+      ],
+      "kind": "Historic map",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "1917",
+        "collection": "1:50,000, sheet 1062",
+        "completeness": "Survey year or range, exact date unknown. See inputs.json."
+      },
+      "limitations": [
+        "Symbolic geometry, no assumed survey precision."
+      ]
+    },
+    {
+      "id": "draft",
+      "originFamily": "MTN",
+      "originKeys": [
+        "product:draft"
+      ],
+      "kind": "Historic map",
+      "capability": "direct",
+      "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=catastrones&STYLES=&CRS=EPSG:25830&BBOX=216000,4056600,219000,4059000&WIDTH=1500&HEIGHT=1200&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "unknown",
+        "collection": "Sheet 1062; date not returned",
+        "completeness": "Survey year or range, exact date unknown. See inputs.json."
+      },
+      "limitations": [
+        "Symbolic geometry, no assumed survey precision."
+      ]
+    },
+    {
+      "id": "dem",
+      "originFamily": "MDT05",
+      "originKeys": [
+        "product:dem"
+      ],
+      "kind": "MDT05",
+      "capability": "direct",
+      "locator": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(216000,219000)&SUBSET=y(4056600,4059000)&FORMAT=image/tiff",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "unknown",
+        "collection": "5 m, whole metre heights",
+        "completeness": "Survey year or range, exact date unknown. See inputs.json."
+      },
+      "limitations": [
+        "Rounded heights cannot date buried sediment."
+      ]
+    },
+    {
+      "id": "may",
+      "originFamily": "S2C",
+      "originKeys": [
+        "product:may",
+        "sensor:S2C-R137"
+      ],
+      "kind": "Sentinel-2C MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "2025-05-20",
+        "collection": "10 m, 20 m SCL",
+        "completeness": "Hash for local NIR window; all bands in inputs.json."
+      },
+      "limitations": [
+        "Seasonal response and mixed pixels."
+      ]
+    },
+    {
+      "id": "aug",
+      "originFamily": "S2C",
+      "originKeys": [
+        "product:aug",
+        "sensor:S2C-R137"
+      ],
+      "kind": "Sentinel-2C MSI",
+      "capability": "direct",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+      "accessedAt": "2026-12-17",
+      "coverage": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "2025-08-08",
+        "collection": "10 m, 20 m SCL",
+        "completeness": "Hash for local NIR window; all bands in inputs.json."
+      },
+      "limitations": [
+        "Seasonal response and mixed pixels."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "bend",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The hand-read 1956–57 edge and 2022 strip differ by a median 10.6 m north–south in the tested interval.",
+      "scope": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "Maps and flights to August 2025",
+        "population": "One purposive 7.2 km² window",
+        "source": [
+          "ams",
+          "pn22"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "ams",
+          "locator": "inputs.json guides; measures.json earlier",
+          "note": "The hand-read 1956–57 edge and 2022 strip differ by a median 10.6 m north–south in the tested interval.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "pn22",
+          "locator": "inputs.json guides; measures.json earlier",
+          "note": "The hand-read 1956–57 edge and 2022 strip differ by a median 10.6 m north–south in the tested interval.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Hand selection and image shifts, not survey accuracy."
+      ],
+      "alternatives": [
+        "Different boundaries controlled by one slope."
+      ],
+      "whatWouldChange": "Independent blind digitizations differing materially.",
+      "unsearched": [
+        "Buried surfaces, primary sediment chronology and subsurface profiles."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Rail alignment and offset guides. No precise historical co-registration."
+        ],
+        "stoppingRule": "Stop after testing the surface signal against photos, maps, relief and seasons."
+      }
+    },
+    {
+      "id": "fields",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Rectilinear parcels cut across the broader pattern of ground tones.",
+      "scope": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "Maps and flights to August 2025",
+        "population": "One purposive 7.2 km² window",
+        "source": [
+          "ams",
+          "inter",
+          "pn04",
+          "pn22"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "ams",
+          "locator": "Lower half of the 3 km window",
+          "note": "Rectilinear parcels cut across the broader pattern of ground tones.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "inter",
+          "locator": "Lower half of the 3 km window",
+          "note": "Rectilinear parcels cut across the broader pattern of ground tones.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "pn04",
+          "locator": "Lower half of the 3 km window",
+          "note": "Rectilinear parcels cut across the broader pattern of ground tones.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "pn22",
+          "locator": "Lower half of the 3 km window",
+          "note": "Rectilinear parcels cut across the broader pattern of ground tones.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Partial early mosaic gaps."
+      ],
+      "alternatives": [
+        "Seasonal tone affects individual parcels."
+      ],
+      "whatWouldChange": "Dated engineering record or earlier image showing matching parcels.",
+      "unsearched": [
+        "Buried surfaces, primary sediment chronology and subsurface profiles."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Rail alignment and offset guides. No precise historical co-registration."
+        ],
+        "stoppingRule": "Stop after testing the surface signal against photos, maps, relief and seasons."
+      }
+    },
+    {
+      "id": "rail",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A mapped railway crosses this area on the 1917 sheet.",
+      "scope": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "Maps and flights to August 2025",
+        "population": "One purposive 7.2 km² window",
+        "source": [
+          "mtn"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "mtn",
+          "locator": "MTN50, 1062, K117–119",
+          "note": "A mapped railway crosses this area on the 1917 sheet.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Map alignment is approximate."
+      ],
+      "alternatives": [
+        "The present corridor may have shifted."
+      ],
+      "whatWouldChange": "Sheet revision or georeferencing correction.",
+      "unsearched": [
+        "Buried surfaces, primary sediment chronology and subsurface profiles."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Rail alignment and offset guides. No precise historical co-registration."
+        ],
+        "stoppingRule": "Stop after testing the surface signal against photos, maps, relief and seasons."
+      }
+    },
+    {
+      "id": "season",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The guide is greener than its field-side comparison at 21/21 positions in May and 6/21 in August.",
+      "scope": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "Maps and flights to August 2025",
+        "population": "One purposive 7.2 km² window",
+        "source": [
+          "may",
+          "aug"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "may",
+          "locator": "measures.json, offsets 0 and 50",
+          "note": "The guide is greener than its field-side comparison at 21/21 positions in May and 6/21 in August.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "aug",
+          "locator": "measures.json, offsets 0 and 50",
+          "note": "The guide is greener than its field-side comparison at 21/21 positions in May and 6/21 in August.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Samples are correlated and the strip contains mixed pixels."
+      ],
+      "alternatives": [
+        "Crop growth changes the background."
+      ],
+      "whatWouldChange": "Different band calibration or reversal under plausible shifts.",
+      "unsearched": [
+        "Buried surfaces, primary sediment chronology and subsurface profiles."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Rail alignment and offset guides. No precise historical co-registration."
+        ],
+        "stoppingRule": "Stop after testing the surface signal against photos, maps, relief and seasons."
+      }
+    },
+    {
+      "id": "surface",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Only one of 21 guide samples is strictly lower than both flanks at 50 m.",
+      "scope": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "Maps and flights to August 2025",
+        "population": "One purposive 7.2 km² window",
+        "source": [
+          "dem"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "dem",
+          "locator": "measures.json elevations",
+          "note": "Only one of 21 guide samples is strictly lower than both flanks at 50 m.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "At 100 m the count is four."
+      ],
+      "alternatives": [
+        "Modern grading or quantization obscures relief."
+      ],
+      "whatWouldChange": "Finer terrain or a survey resolving sub-metre relief.",
+      "unsearched": [
+        "Buried surfaces, primary sediment chronology and subsurface profiles."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Rail alignment and offset guides. No precise historical co-registration."
+        ],
+        "stoppingRule": "Stop after testing the surface signal against photos, maps, relief and seasons."
+      }
+    },
+    {
+      "id": "channel",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The observed arc represents a navigable pre-Platonic waterway.",
+      "scope": {
+        "spatial": "Doña Blanca, 3.0 × 2.4 km",
+        "temporal": "Maps and flights to August 2025",
+        "population": "One purposive 7.2 km² window",
+        "source": [
+          "ams",
+          "pn22",
+          "dem",
+          "draft"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "ams",
+          "locator": "Bend at the foot of the slope",
+          "note": "The observed arc represents a navigable pre-Platonic waterway.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "pn22",
+          "locator": "Bend at the foot of the slope",
+          "note": "The observed arc represents a navigable pre-Platonic waterway.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "dem",
+          "locator": "Bend at the foot of the slope",
+          "note": "The observed arc represents a navigable pre-Platonic waterway.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "draft",
+          "locator": "Bend at the foot of the slope",
+          "note": "The observed arc represents a navigable pre-Platonic waterway.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The present strip is narrow and follows the field edge."
+      ],
+      "alternatives": [
+        "Managed drain along a slope or a natural stream."
+      ],
+      "whatWouldChange": "Dated sediment contacts, cross-channel geometry and route-wide water level.",
+      "unsearched": [
+        "Buried surfaces, primary sediment chronology and subsurface profiles."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Rail alignment and offset guides. No precise historical co-registration."
+        ],
+        "stoppingRule": "Stop after testing the surface signal against photos, maps, relief and seasons."
+      },
+      "referenceClass": "Estuarine channel-like traces",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "One targeted comparison.",
+        "implication": "No probability."
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Age of the broad band, nature of channel fill, ancient depth and connection to sea."
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "channel",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "channel"
+        ]
+      }
+    ]
+  }
+}

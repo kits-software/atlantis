@@ -1,0 +1,40 @@
+{
+  "question": "Does Gran Canaria fit the inhabited island’s 1,000 stades across the three shoreline resolutions at 185 m?",
+  "target": "Gran Canaria",
+  "testedCount": 41,
+  "classification": "model-sensitive",
+  "gate": "pass",
+  "declared": "model-sensitive",
+  "targetFitChanges": true,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "full@185",
+      "targetFits": false,
+      "rivalFits": [
+        "Lanzarote",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "high@185",
+      "targetFits": true,
+      "rivalFits": [
+        "Santiago",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "intermediate@185",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    }
+  ],
+  "limitations": "An illustrative 10% margin around the reported size, not calibrated error. Regional modern profiles only. The reported measure is not for Atlantis.",
+  "designSha256": "120aae1082b7cd8eaa176adee92fc1ff64ac67073398e80e967a56b048fd4841",
+  "resultSha256": "1043d58ecf4d642135d5caac44257d2f281791ef8f9cf45e1d0351e040400905",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

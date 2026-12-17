@@ -1,0 +1,700 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-15",
+  "goal": {
+    "status": "active",
+    "complete": false,
+    "reason": "No single site independently corroborates the diagnostic city, polity, chronology, and destruction package."
+  },
+  "current_finding": {
+    "type": "historical_literary_source_complex",
+    "geographic_center_of_gravity": [
+      "Gades-Tartessos",
+      "Lixus-Lower Loukkos"
+    ],
+    "confidence": "leading_inherited_material_model_literary_null_not_rejected",
+    "single_city_found": false
+  },
+  "repertoire": {"audit":"research/phase2/repertoire-audit.json","directBorrowing":"unknown","identity":"not-supported"}, "tagus": {"audit":"research/phase2/tagus-audit.json","historicalIsland":"unknown","identity":"not-supported"}, "olaia": {"northBeachDate":"unknown","profile":"research/phase2/olaia-profile.json","audit":"research/phase2/olaia-audit.json","ironAgePassage":"unknown","independentTransmission":"not-established","identity":"not-supported"}, "portugal": {"audit":"research/phase2/portugal-audit.json","coevalBlockage":"unknown","independentTransmission":"not-established","identity":"not-supported"}, "banasa": {"audit":"research/phase2/banasa-audit.json","silverUnit":21,"rimUnit":null,"portLoss":"unknown","independentTransmission":"not-established","identity":"not-supported"}, "motya": {"audit":"research/phase2/motya-audit.json","datedHarbourLoss":"unknown","independentTransmission":"not-established","draw":"D003","identity":"not-supported"}, "troad": {"audit":"research/phase2/troad-audit.json","borrowing":"unknown","independentAccount":"not-established","identity":"not-supported"}, "epistle": {"audit":"research/phase2/epistle-audit.json","contact":true,"saiganthe":"unresolved","namedLoss":"not-established","identity":"not-supported"}, "wells": {"audit":"research/phase2/wells-audit.json","wellAssociation":"unknown","harbourPassage":"unknown","identity":"not-supported"}, "villar": {"audit":"research/phase2/villar-audit.json","datedBedTie":"unknown","draw":"D002","identity":"not-supported"}, "attica": {"audit":"research/phase2/attica-audit.json","athensWesternContact":true,"cadizObjectOrigin":"unknown","passageLossDated":false,"identity":"not-supported"}, "guadalete": {"audit":"research/phase2/guadalete-audit.json","matched":16,"shifted":15,"closure":"unknown","identity":"not-supported"}, "velez": {"audit":"research/phase2/velez-audit.json","markFields":1,"listedRecords":72,"firstSeal":"unknown",
+    "entranceClosure":"unknown","localGreekWriting":"not-supported","identity":"not-supported"},
+  "myous": {
+    "audit": "research/phase2/myous-audit.json", "harbourText": "Red Sea, not Ionia",
+    "prePlatoClosure": "unknown", "groundwaterLoss": "not-supported", "identity": "not-supported"
+  },
+  "euboea": {
+    "audit": "research/phase2/euboea-audit.json", "landLoss": "Orobiai", "fortDamage": "Locrian Atalante",
+    "englishNameMatchesOnlineLatin": false, "laterUseReported": true, "dateOfTConfirmed": false,
+    "commonVerticalLog": false, "transmissionDemonstrated": false, "identity": "not-supported"
+  },
+  "tahaddart": {
+    "audit": "research/phase2/tahaddart-audit.json", "shellDeadlineWithdrawn": true,
+    "publishedEndpointDifferenceYears": 213, "laterBuildingAtElBrayech": true,
+    "pontion": "unknown", "inletClosureBeforePlato": "unknown", "identity": "not-supported"
+  },
+  "canal": {
+    "audit": "research/phase2/sybaris-audit.json", "persianWorksInLaws": "supported",
+    "specificBorrowing": "unknown", "sybarisDiversionBeforePlato": "unknown",
+    "directFloodDate": false, "independentTreatyPartner": false, "identity": "not-supported"
+  },
+  "strata": {
+    "audit": "research/phase2/strata-audit.json", "materialAges": 21,
+    "ue209bPrePlatoEstablished": false, "directEventDate": false,
+    "montillaRiverAccess": "unknown", "barbesulaTransfer": "not-supported",
+    "southernChannelUntested": true, "identity": "not-supported"
+  },
+  "prado": {
+    "audit": "research/phase2/prado-audit.json", "earlyRocadilloReported": true,
+    "s7Concordance": "unknown", "eventDirectAge": null, "identity": "not-supported"
+  },
+  "samian_followup": {
+    "audit": "research/phase2/samos-audit.json", "wellGCombKeys": ["E 89"],
+    "carrier": "unknown", "synchronousDeposit": "not-supported", "heritageOfBronze": "unknown",
+    "carteiaClosure": "not-supported", "S7ProfileVerified": false, "identity": "not-supported"
+  },
+  "samian_delta": {
+    "audit": "research/phase2/delta-audit.json", "comb": "A 590 = E 89", "donor": "not-supported",
+    "identifiedCarrier": false, "identifiedDisaster": false, "identity": "not-supported",
+    "publishedRouteToCropM": 12359.9, "acousticCoverage": "unknown"
+  },
+  "outer_bar": {
+    "audit": "research/phase2/bar-audit.json", "historicalOffsetM": [1024.2, 1085.4],
+    "surveyedApproachAge": "unknown", "identifiedAncientClosure": false, "identity": "not-supported"
+  },
+  "outlets": {
+    "audit": "research/phase2/sill-audit.json", "historicalWellIdentity": "unknown",
+    "easternNavigation": "unknown", "prePlatoBreachDated": false,
+    "reusedAssays": 5, "oldEndpointsReplayedWithinTwoYears": 9, "identity": "not-supported"
+  },
+  "water": {
+    "priority": "Reconstruct age-matched sea access, limiting depth, freshwater, springs, floods and closure separately.",
+    "audit": "research/phase2/water-audit.json", "depth_screen": "model-sensitive",
+    "contemporaneous_sill_known": false, "local_pair": "unknown", "identity": "not-supported"
+  },
+  "cartare": {
+    "audit": "research/phase2/cartare-audit.json", "cores_outside": ["A2","A3"],
+    "legacy_shells": 6, "identity": "not-supported", "nora": "not-supported",
+    "journal": "research/expedition-journal.md", "exploratory_draw": "D001"
+  },
+  "marcellus": {
+    "audit": "research/phase2/marcellus-audit.json", "coast": "model-sensitive",
+    "all": "inconclusive-empty-run", "identity": "not-supported"
+  },
+  "river_test": {
+    "audit": "research/phase2/river-audit.json", "caption_silence": "weak",
+    "alignment": "compatible-not-unique", "summit_km": 201.3, "rectangle_km": 165.2,
+    "identity": "not-supported"
+  },
+  "atlas_notice": {
+    "audit": "research/phase2/atlas-audit.json", "other_entries": 9, "coastal_runs": 160,
+    "coastal": "inconclusive-empty-run", "mandron_max": "compatible-not-unique",
+    "lobos_inputs": 5, "beta_510610_included": false, "identity": "not-supported"
+  },
+  "kerne_check": {
+    "audit": "research/phase2/kerne-audit.json",
+    "pliny_equates_islands": "contradicted", "diodorus_city_disappears_in_quake": "contradicted",
+    "nearest_distance": "model-sensitive", "runs": 24, "prior_text": "unknown", "identity": "not-supported"
+  },
+  "helike_check": {
+    "audit": "research/phase2/helike-audit.json",
+    "calibrated_samples": 8, "common_rate_373": "model-sensitive", "selects_373": false,
+    "bed_silence": "weak", "explicit_name_silence": "weak",
+    "single_wave": "not-supported", "source_for_plato": "not-supported"
+  },
+  "passage_change": {
+    "audit": "research/phase2/passage-audit.json",
+    "greek_files": 255, "few_of_many": ["1.110.1", "3.112.8", "7.87.6"],
+    "gadir_mud_pairs_50_100": [0, 6], "egypt_operations_direct_families": 2,
+    "planning_alias": "Arbolí 31", "bore_location": "unknown", "specific_source": "not-supported"
+  },
+  "cadiz_crossing": {
+    "audit": "research/phase2/cadiz-audit.json",
+    "cad_soundings": 19, "surface_checks": 10, "primary_radius_m": 20,
+    "terrain_mae_cm_AB": [141, 41], "posthoc_offset_mae_cm_AB": [71, 56],
+    "cad615_rock_cm_AB": [50, -20], "route_depth": "unknown", "event_source": "not-supported"
+  },
+  "gades_harbour": {
+    "audit": "research/phase2/gades-audit.json",
+    "seed_below_c_cm": 28, "pre_plato_c_if_intact": "contradicted", "core3_f_date": null,
+    "catalogue_overlap": 24, "dated_bone_lookup": "weak", "exclude_remote_sill": "not-testable",
+    "through_passage": "unknown", "common_event": "unknown", "identity": "not-supported"
+  },
+  "sicily_control": {
+    "audit": "research/phase2/sicily-audit.json",
+    "greek_files": 255,
+    "word_tokens": 2629309,
+    "distinct_full_pattern_works": ["Menexenus 243b–c", "Timaeus 25b"],
+    "pattern_independent_witnesses": false,
+    "hermocrates_as_teller": "contradicted",
+    "tyndaris_pre_dialogue_date": "unknown",
+    "western_fragment_silence": "weak",
+    "identified_polity": "not-supported"
+  },
+  "tyre_control": {
+    "audit": "research/phase2/tyre-audit.json",
+    "third_campaign": "Tyre",
+    "eighth_campaign": "Ša-pī-Bēl",
+    "permanent_sixth_century_loss": "contradicted",
+    "dated_bed_non_observation": "weak",
+    "earthquake_cause": "unknown",
+    "specific_transmission": "not-supported",
+    "identity": "not-supported"
+  },
+  "witness_route": {
+    "audit": "research/phase2/witness-audit.json",
+    "record": "CIG 13518", "published_identity": "supported", "museum": "A/DJ 8108/1",
+    "field": "P/04/II/121/2003", "original_field_inventory": null, "sealed_context": "unknown",
+    "selected_works": 62, "narrow_match": "Herodotus 7.6.3", "other_phrase": "Herodotus 7.235.2",
+    "known_miss": "Critias 108e–109a", "western_loss_identified": false, "direct_borrowing": "not-supported"
+  },
+  "estuary_checks": {
+    "regional": {
+      "audit": "research/phase2/estuary-links-audit.json",
+      "survey_alias": 86,
+      "other_record_same_name": 29,
+      "lebrija_IV": {"level": 28, "remains": 41, "volume_m3": 1.88, "wave_ended_occupation": "not-supported"},
+      "car21": {"measurement": "Beta-412221", "measurement_count": 1, "original_run_verified": false, "direct_site_date": false},
+      "pradillo": {"lab_rows": 46, "ages": 45, "adjacent": 41, "reversals": 22, "raw_overlap_1150_BCE": ["KIA-56959"], "synchronous_contact": "not-supported"},
+      "huelva": {"event_century_bce": null, "tsunami": "unknown", "transmission": "not-supported", "follow_up": {"audit":"research/phase2/huelva-audit.json","fig12_objects":1,"wall_contact":"unknown","vr3_lab_identity":"unknown","vr3_wall":"not-supported","carrier":"not-supported"}, "port_test": {"audit":"research/phase2/port-audit.json","palacio_phase":"abandonment","palacio_illustration":"P/04/II/121/2003","inventory_crosswalk":null,"foram_numeric_dependency":"supported","vr3_lab_identity":null,"same_urban_event":"not-supported","witness_delivery":"not-supported"}}
+    },
+    "ledger": "research/phase2/estuary-ledger.json",
+    "audit": "research/phase2/estuary-audit.json",
+    "cardales_matched": {"other_highs": 39, "pass": 19, "at_least_B": 10, "construction_and_date": "unknown"},
+    "flood_v2": {"drier_inside": 7, "ties": 4, "wetter_inside": 0, "independent_of_terrain": false},
+    "rajaldabas": {"MT2_in_2015_table_2": false, "direct_contact": "unknown", "wave_ended_occupation": "not-supported", "same_horizon_as_event_A": false}
+  },
+  "controlled_background_corpus": {
+    "repository_commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "eligible_works": 62,
+    "translation_words": 1346309,
+    "windows_with_at_least_three_modules": 303,
+    "maximum_modules_in_one_window": 5,
+    "maximum_window_count": 3,
+    "semantic_full_bundle_found": false,
+    "western_engineered_center_with_catastrophe_or_erasure_found": false,
+    "decision": "All maximum-scoring windows fail semantic review; the separated source-complex model advances, but direct dependence and formal rarity remain unproved.",
+    "greek_original_concordance": {
+      "greek_tokens": 891370,
+      "maximum_modules_in_one_window": 6,
+      "maximum_passage": "Thucydides 5.111-114",
+      "semantic_full_bundle_found": false,
+      "western_engineered_center_with_catastrophe_or_erasure_found": false,
+      "new_control": "Melian Dialogue as island-siege and imperial-Athens role reversal"
+    }
+  },
+  "formal_textual_discriminator": {
+    "unitary_western_source": "strongly_weakened",
+    "secure_western_witnesses": 9,
+    "count_unit": "passage groups across five author traditions, including five groups from Herodotus",
+    "western_name_audit": "research/phase2/western-name-audit.json",
+    "maximum_features_in_one_secure_western_witness": 3,
+    "maximum_high_specificity_features_in_one_secure_western_witness": 0,
+    "named_four_family_composite": {
+      "exact_union": 9,
+      "exact_or_structural_union": 10,
+      "weighted_union": 9.5
+    },
+    "distinct_source_family_comparison": {
+      "equal_or_better_exact_and_weighted_subsets": 3,
+      "eligible_subsets": 40,
+      "descriptive_tail_fraction": 0.075,
+      "is_confirmatory_p_value": false
+    },
+    "decision": "A unitary Gades-Tartessos-Lixus historical dossier is strongly demoted. The broader Greek composite remains the leading inherited-material model, but resemblance-selected manual controls do not reject Plato constructing the account from generally available material.",
+    "literary_null": "not_rejected",
+    "next_test": "The Plato target, exact candidate/control CTS units, origin-family map, seeded same-span controls, ten-group relation protocol, metadata-masked packet assembly, pass-specific response schemas, and NFC code-point span contract are frozen. The automatic leakage gate passes with zero fatal findings, but all 49 atomic passages remain recoverable from the frozen corpus because canonical Greek is preserved. Next complete two-reviewer Greek span, stable-lexeme, morphology, residue, and recognizability audits; issue disjoint hash-bound coder/pass deliveries; and only then run relation, coreference, and temporal-causal coding with qualified Greek-competent human or genuinely independent validation."
+  },
+  "epistemic_audit": {
+    "artifact": "research/phase2/epistemic-audit.json",
+    "ledger": "research/phase2/epistemic-ledger.json",
+    "gate": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "notes": 23,
+    "cabannas_radar": "weak_reported_non_observation_deep_absence_not_testable",
+    "gadeira_eumelos": "moderate_non_observation_in_62_works_only",
+    "s6_cv1_common_recovery_context": "unknown",
+    "unitary_identity_claim": "not_supported",
+    "composite_over_literary_null_claim": "not_supported",
+    "reviewed_corpus_non_observation_strength": "moderate_and_bounded_to_one_perseus_origin_family",
+    "hinojos_public_record_non_observation_strength": "moderate_and_bounded_to_declared_public_routes",
+    "spartel_high_resolution_distribution_non_observation_strength": "historical_moderate_non_observation_bounded_to_exact_2026_08_13_routes_and_superseded_for_present_access_by_ew0107",
+    "ew0107_raw_aoi_observation": "supported_partial_southern_transect_zero_beams_in_frozen_one_kilometre_published_summit_envelope_vertical_datum_unresolved_same_origin_family_as_gmrt",
+    "noaa_spartel_survey_non_observation_strength": "moderate_and_bounded_to_current_noaa_trackline_and_footprint_layers_with_denominator_and_controls_passing",
+    "so175_threshold_sensitivity": "minus_60m_singleton_fails_all_declared_shape_controls_minus_65m_survives_component_and_median_controls_but_not_complete_3x3_core_absolute_vertical_reference_unresolved",
+    "rinap_non_observation_strength": "moderate_and_bounded_to_989_english_indexed_texts_in_one_oracc_rinap_distribution_lineage",
+    "rinap_denominator": {"total": 1037, "searched": 989, "unsearchable": 48, "failed": 0, "accounted": true},
+    "rinap_controls": {"positive_recovered": "2/2", "negative_rejected": "1/1", "passed": true},
+    "hinojos_persistent_image_city_claim": "contradicted",
+    "decision": "Keep the goal active. The audit passes because claims are stated at their supported strength, not because Atlantis has been found. Plato's target, exact witness units, protocol, and first metadata-masked Greek packet assembly are hash-frozen. Automatic metadata checks pass, but the passages are intrinsically source-searchable; manual span review, recognizability testing, disjoint per-coder/pass delivery seals, and independent coding do not yet exist."
+  },
+  "oracc_rinap_relation_audit": {
+    "status": "complete_for_frozen_machine_scan_and_31_five_family_translation_reviews",
+    "projects": 5,
+    "catalogue_texts": 1037,
+    "english_indexed_texts": 989,
+    "catalogue_texts_without_english_index": 48,
+    "scheduled_source_pages_prepared": 168,
+    "five_family_document_unions": 31,
+    "strict_joined_dossiers": 0,
+    "source_language_review": "absent",
+    "decision": "No strict same-polity, same-event, natural-mechanism, correctly ordered Atlantis-like dossier was located in the frozen RINAP method. Deliberate maritime erasure of Sidon, hydraulic demolition and divine-flood reframing of Babylon, real Tebilti flood damage outside the campaign sequence, and engineered flooding at Dur-Yakin and Sa-pi-Bel are retained as historical false-positive and narrative-transformation controls.",
+    "model_effect": {
+      "unitary_near_eastern_dossier": "not_supported_in_frozen_rinap_method",
+      "inherited_composite": "not_distinguished_from_literary_construction",
+      "literary_construction_null": "modestly_strengthened_but_not_proved",
+      "historical_location": "unchanged_no_location_identified"
+    },
+    "silent_dog": "moderate only for the exact English-indexed RINAP method and weak for the wider pre-Platonic Near East",
+    "qualified_review_instrument": "Three hash-bound locks are prepared: source-only reading, published-translation comparison, then composition and physical-exemplar lineage. Two qualified independent reviewers and withheld positive and negative lineage controls are required; no review has occurred.",
+    "next_test": "Run the prepared three-lock qualified Akkadian review of the six TEI-verified comparators, followed by a separately sealed source-language relation protocol applied to the already frozen, origin-family-blocked RIBo, ETCSRI, AEMW, and literary expansion universe."
+  },
+  "western_ditched_settlement_controls": {
+    "single_site_bundle_found": false,
+    "valencina": {
+      "role": "western archaeological source and aggregation control",
+      "positive_features": [
+        "Lower Guadalquivir palaeoestuary setting",
+        "more than 460 ha",
+        "metallurgy and exotic wealth",
+        "multiple ditch enclosures",
+        "excavated cuts, recuts, and phase relationships"
+      ],
+      "latest_plan": "The 2025 synthesis revises the earlier provisional plan to enclosures 1-9, including intersecting, incomplete, and differently shaped circuits; these are not nine synchronous rings.",
+      "stratigraphic_result": "Ditch 10 cuts older features and ditches 11-12; ditch 1 has older V-section and later broad U-section phases; enclosure 9 is cut by enclosure 5.",
+      "origin_family": "OF-IB-VALENCINA-NORTH",
+      "limit": "No demonstrated synchronous concentric water-ring capital, water-filled navigable function, marine destruction horizon, or independent transmission."
+    },
+    "marroquies_bajos": {
+      "role": "concentric-ditch and hydraulic-function control",
+      "positive_features": [
+        "113 ha",
+        "at least six concentric ditches",
+        "large inner settlement",
+        "published water-supply or irrigation interpretation"
+      ],
+      "limit": "Inland, multi-phase, not submerged, and without independent transmission."
+    },
+    "decision": "The sites split western-maritime and concentric-engineering features rather than joining the diagnostic bundle; both remain controls, not Atlantis."
+  },
+  "valencina_donana_synchronization": {
+    "shell_sensitivity": "research/phase2/donana-calibration-sensitivity.json",
+    "shared_age_test": "research/phase2/event-a-dates.json",
+    "single_event_age_established": false,
+    "regional_temporal_overlap": "pass_calibration_sensitive",
+    "event": "Doñana core PLN TSU-1",
+    "calibration_versions": [
+      {
+        "publication_year": 2020,
+        "event_2sigma_cal_bp": [
+          4400,
+          4090
+        ],
+        "event_approximate_2sigma_cal_bce": [
+          2450,
+          2140
+        ]
+      },
+      {
+        "publication_year": 2025,
+        "event_2sigma_cal_bp": [
+          4256,
+          3845
+        ],
+        "event_approximate_2sigma_cal_bce": [
+          2306,
+          1895
+        ]
+      }
+    ],
+    "valencina_activity_endpoint_cal_bce": [
+      2300,
+      2200
+    ],
+    "regional_independent_event_evidence": {
+      "status": "partial",
+      "control": "Barbate-Zahara",
+      "selected_osl_ages_ka": [
+        "4.32 +/- 0.90",
+        "3.88 +/- 0.56"
+      ],
+      "same_event_as_donana": "unresolved"
+    },
+    "affected_archaeological_landscape": {
+      "aoi": "El Abalario-Carrizosa-Vetalarena",
+      "status": "priority_one_provenance_and_primary_context_test",
+      "event_correlation": "Hinojos-family Event A interpretation across S7, S9, S11, PN, and ML over approximately 10 km",
+      "archaeology": "CV1 Neolithic and Copper Age pottery is explicitly highly reworked and transported",
+      "authors_inference": "some settlements were destroyed and their remains redistributed",
+      "primary_site_found": false,
+      "site_level_destruction_found": false,
+      "limit": "Displaced pottery identifies an affected landscape, not an original settlement or destruction horizon."
+    },
+    "direct_site_destruction": "fail",
+    "physical_submergence": "fail",
+    "causal_link": "unresolved",
+    "decision": "Retain Valencina-Donana-Barbate as the highest-priority archaeological-geological substrate complex and elevate El Abalario-Carrizosa-Vetalarena as its priority-one provenance and primary-context test; the original imagery-city is rejected, and calibration sensitivity, displaced rather than primary archaeology, unresolved same-event correlation, and no transmission link prevent an Atlantis identification."
+  },
+  "spartel_public_data_refresh": {
+    "aoi": "Spartel-Majuan Bank, 5 km around 35.916667,-5.966667",
+    "public_grid_results": [
+      "EMODnet approximately 115 m grid: shallowest -71.817 m; zero emergent cells at -55/-60/-65 m",
+      "GMRT service-reported 61.15 m per node: shallowest -71.462 m; zero emergent cells at -55/-60/-65 m",
+      "GEBCO 2026 15 arc-second grid: shallowest -80 m; zero emergent cells at -55 through -75 m"
+    ],
+    "independence_limit": "The coarse products may share survey ancestry and cannot overrule the published TV-GIB 5 m surface reporting an approximately -52 m summit.",
+    "public_shom_coverage": "The downloaded S200801600 package contains no target-AOI soundings. Current SeaDataNet CDI 3342709 is the same survey-wide family and its official footprint also misses the AOI.",
+    "source_identity_correction": "Historical 540-S200801600-3 no longer resolves as a current target record; its old URL returns 404 and its 13,202-point description remains unresolved metadata rather than current AOI coverage.",
+    "published_summit_geometry": {
+      "status": "printed_figure_mark_digitized_not_author_supplied_coordinate",
+      "nominal": {"lon": -5.980576780639242, "lat": 35.907861113157566},
+      "reported_depth_m": 52,
+      "distance_from_prior_aoi_center_m": 1589.976,
+      "nominal_digitization_tolerance_m": 500,
+      "robust_coverage_envelope_m": 1000,
+      "prior_aoi_center_is_summit_proxy": false
+    },
+    "ew0107_raw_transect": {
+      "status": "public_raw_bytes_decoded_partial_southern_transect",
+      "survey_pings_with_positive_beams_inside": 355,
+      "positive_beam_centers_inside_geodesic_circle": 20373,
+      "boundary_sensitivity": "36 beam centres lie within 5 m of the AOI boundary; an independent projection counted 20,372, which does not change coverage or summit decisions.",
+      "nearest_valid_beam_to_center_m": 1417.098,
+      "nearest_valid_beam_to_published_high_m": 1365.983,
+      "beam_centers_inside_published_high_robust_envelope": 0,
+      "shallowest_raw_depth_m": 74,
+      "summit_sampled": false,
+      "vertical_datum": "unresolved",
+      "independent_of_tv_gib": true,
+      "independent_of_gmrt": false,
+      "claim_boundary": "The swath constrains only measured raw beams; it cannot establish summit absence, normalized palaeodepth, archaeology, or Atlantis."
+    },
+    "noaa_inventory": "EW0107 is the only survey origin family returned inside five kilometres; the one-kilometre summit track query returns none, while the generalized footprint is overinclusive and cannot substitute for raw coverage.",
+    "so175_independent_summit_test": {"status": "public_raw_and_processed_independent_summit_crossing_vertical_normalization_unresolved", "origin_family": "SO175-RV-Sonne-EM120-2003", "nearest_raw_position_to_published_high_m": 97.344, "finite_40m_grid_nodes_inside_500m": 291, "finite_40m_grid_nodes_inside_1000m": 712, "shallowest_grid_elevation_inside_1000m": -57.9375, "emergence_sensitivity": {"minus_55m": {"nodes": 0, "components": 0, "area_m2": 0}, "minus_60m": {"nodes": 1, "components": 1, "area_m2": 1603}, "minus_65m": {"nodes": 17, "components": 3, "area_m2": 27259}}, "vertical_morphology_sensitivity": {"raw_component_denominator": {"searched": 712, "unsearchable": 0}, "complete_3x3_denominator": {"searched": 621, "unsearchable": 91}, "minus_60m": {"two_cell_nodes": 0, "median_nodes": 0, "complete_3x3_core_nodes": 0}, "minus_65m": {"two_cell_nodes": 16, "median_nodes": 11, "complete_3x3_core_nodes": 0}, "uniform_offset_for_first_raw_minus_55m_cell": 2.9375, "target_day_hamsom_weather_residual_m": [-0.077671, -0.027643], "hamsom_is_total_tide_or_datum": false}, "independent_of_ew0107_gmrt": true, "independent_of_tv_gib": true, "processing_limits": "No tide, pitch, or heave correction, normalized vertical datum, or total propagated uncertainty is published; raw and processed SO175 products count as one vote. The grid header says MB-System 5.5.2334 while PANGAEA says 5.6.", "claim_boundary": "The survey resolves physical coverage. Shape controls demote the -60 m singleton and retain limited -65 m support, but no absolute palaeoshore, habitability, archaeology, or Atlantis is established."},
+    "so175_v2_vertical_reference_sensitivity": {"origin_family": "SO175-RV-Sonne-EM120-2003", "doi": "10.1594/PANGAEA.921872", "same_acquisition_vote_as_v1": true, "finite_40m_grid_nodes_inside_1000m": 496, "minus_55m_nodes": 0, "minus_60m_nodes": 1, "minus_60m_same_cell_as_v1": false, "minus_65m_nodes": 15, "minus_65m_complete_3x3_median_nodes": 5, "minus_65m_complete_3x3_core_nodes": 0, "modeled_otps_tide": true, "total_propagated_uncertainty": false, "absolute_vertical_class": "unknown", "artifact": "research/phase2/spartel-so175-vertical-reference-audit-2026-08-23.json"},
+    "rc2911_summit_catalogue_reversal": {"status": "current_ncei_catalogue_zero_points_in_enclosing_rectangle", "generalized_126_32m_crossing": "false_positive_display_geometry", "claimed_strength": "weak", "source_bytes_access": "email_order_or_terms_and_purpose_gated_not_used", "role": "wider_aoi_and_access_control_only", "artifact": "research/phase2/spartel-rc2911-summit-catalogue-audit-2026-08-23.json"},
+    "decision": "A habitable island at the literal date is strongly disfavored. SO175 independently measures the published-summit envelope; both published 40 m versions have zero -55 m cells, an unstable one-cell -60 m result, limited -65 m support, and no complete 3x3 core. Modeled tide in v2 does not resolve the absolute datum or TPU. The official point catalogue also rejects RC2911 as a summit crossing. Unresolved absolute vertical reference and absent archaeology prevent an Atlantis identification.",
+    "next_test": "Datum-resolve and uncertainty-quantify the public SO175 raw EM120 crossing with trustworthy vessel reference, observed or validated astronomical tide, installation offsets, and propagated uncertainty, then compare it with an author-supplied TV-GIB 5 m surface or raw EM300 on one vertical reference; retain EW0107 and RC2911 only as bounded controls."
+  },
+  "hinojos_lineage_result": {
+    "parent_origin_family": "OF-IB-HINOJOS",
+    "selection_prior": "Wickboldt-Kuhne Atlantis-Tartessos satellite-imagery hypothesis",
+    "independent_for_atlantis_corroboration": false,
+    "measurements_retained": true,
+    "original_imagery_city": "rejected",
+    "later_locator_review": {
+      "source": "research/phase2/hinojos-relief.md",
+      "plate": "plates/hinojos-locators.jpg",
+      "geometry": "spatial/phase2/hinojos-relief/map-handoff.geojson",
+      "pub_2004_half_width_arcsec_lat_lon": [6, 8],
+      "datum_in_original": null,
+      "2011_locator_as_wgs84_lon_lat": [-6.385, 36.9575],
+      "nominal_shift_grid_m": 207.44,
+      "feature": "recurrent surface patch and terrain high at 2011 WGS84 reading",
+      "construction_and_date": "unknown",
+      "control": "same-axis ellipse outperforms rectangle; equal-area comparison mixed; open ridge also passes relief screen",
+      "source_link": "No keyed association between original rectangles and named geophysical profiles. S2 is reported beside an unspecified outline."
+    },
+    "public_identifier_result": "same_assay_depth_and_physical_context_unresolved",
+    "identifier_limit": "Beta-287646 was submitted as S6 at 500 cm. Publications report S6 then CV1 at 50 cm. No individual sherd is dated.",
+    "records": "research/phase2/hinojos-csic-records.json",
+    "certificates": "research/phase2/hinojos-certificate-comparison.json",
+    "coordinate_limit": "The S6 DMS and later raw UTM representations differ by about 408 m under a provisional WGS84 conversion; the public point carries 500 m desk uncertainty.",
+    "independent_landscape_control": "The pre-Hinojos Campos survey supports wider prehistoric use but not Carrizosa, Event A destruction, polity, or transmission.",
+    "public_heritage_archive_result": {
+      "status": "no_public_prehistoric_hinojos_site_record_found",
+      "survey_genealogy": "The 1988-1992 coastal, Donana, El Asperillo, and inland reports are mostly one continuous Campos research family.",
+      "separate_catalogue_family": "The 1992-1993 protection project re-located and surface-delimited pre-existing Hinojos records but did not publish the entry list.",
+      "iaph_public_records": 13,
+      "iaph_archaeological_records": 1,
+      "iaph_archaeological_record": "La Alqueria, Middle Ages",
+      "limit": "The public negative does not prove that buried, protected, unindexed, or non-public records are absent.",
+      "restricted_reports_identified": [
+        "2010 Phase II preliminary report, EBD 18/2009; IDPH.CJ EXPTE. 07/PU/HU/07",
+        "2009 Phase I results report, 17/2005",
+        "2007 definitive activity report, IDPH.EN 11/05/PU/HU",
+        "2006 preliminary report, IDPH.EN 11/05/PU/HU"
+      ],
+      "dataset_registry_result": "No related object or exact-title dataset was exposed by the bounded Crossref, DataCite, or Zenodo checks; this is a public discovery gap, not proof of nonexistence.",
+      "next_gate": "Lawfully obtain the four exact restricted Hinojos reports, final protection catalogue, original site cards, authorized database lineage, original bag, core-picking and laboratory submission records, and item-level CV1 catalogue."
+    },
+    "independent_formation_control": "Official IGME geology and a 1998 historical drainage study show a shallow degraded aeolian-sheet and fixed-dune system plus major twentieth-century drainage, wetland, forestry, and microtopographic change.",
+    "historical_imagery_control": {
+      "origin_family": "OF-IB-PNOA-HIST",
+      "layers_tested": [
+        "AMS_1956-1957",
+        "Nacional_1981-1986",
+        "SIGPAC_2002",
+        "PNOA2004",
+        "PNOA2010",
+        "PNOA2022"
+      ],
+      "published_rectangle_center_wgs84": [
+        -6.382778,
+        36.956944
+      ],
+      "result": "Persistent landscape outlines with changing wetness and vegetation are reproduced, but stable 230 by 140 m and 280 by 240 m foundations and a centered engineered ring-capital are not.",
+      "limit": "WGS84 is conditional. The 2004 coordinate is nominal. Official orthophotos do not test deeply buried or spatially separate prehistoric occupation."
+    },
+    "surface_geometry_decision": "Present wetness and geometry cannot be projected unchanged into the Copper Age; the official historical time series independently rejects the visible ancient-city reading.",
+    "next_role": "separate measurement, transport, and evidence-independence graphs and test plural source areas after historical landform reconstruction and before any site inference"
+  },
+  "source_components": [
+    {
+      "component": "western names geography wealth and seafaring",
+      "sources": ["Homer", "Hesiod", "Stesichorus", "Pindar", "Herodotus", "Periplus of Hanno"],
+      "limit": "Hanno's date and redaction are disputed."
+    },
+    {
+      "component": "Poseidon-linked remote maritime society",
+      "sources": ["Homeric Phaeacia"],
+      "limit": "Phaeacia is not an imperial aggressor and is not submerged."
+    },
+    {
+      "component": "concentric royal architecture",
+      "sources": ["Herodotus' Ecbatana"],
+      "limit": "Ecbatana has nested walls, not alternating land and water."
+    },
+    {
+      "component": "imperial invasion defeated by Athens",
+      "sources": ["Aeschylus' Persians", "Herodotus' Persian Wars"],
+      "limit": "The Persian invader comes from the east."
+    },
+    {
+      "component": "island freedom encirclement and civic defeat with imperial roles reversed",
+      "sources": ["Thucydides' Melian Dialogue"],
+      "limit": "Athens is the aggressor and no marine disappearance occurs."
+    },
+    {
+      "component": "earthquake and marine inundation",
+      "sources": ["Thucydides' Orobiae-Atalante", "Helike event"],
+      "limit": "Helike's detailed surviving narratives are later and the inundation mechanism is disputed."
+    },
+    {
+      "component": "Egyptian antiquity and authority frame",
+      "sources": ["general Greek-Egyptian contact"],
+      "limit": "The Atlantis-specific Saite archive is not independently corroborated."
+    }
+  ],
+  "frontier": [
+    {
+      "rank": 1,
+      "id": "gades-tartessos-lixus-composite-zone",
+      "role": "leading_source_complex_geography",
+      "single_city_status": "not_found"
+    },
+    {
+      "rank": 2,
+      "id": "greek-structural-composite",
+      "role": "leading_narrative_formation_model",
+      "single_city_status": "not_applicable"
+    },
+    {
+      "rank": 3,
+      "id": "spartel-bank",
+      "role": "literal_date_falsification_aoi",
+      "single_city_status": "habitable_island_strongly_disfavored_published_high_not_independently_resampled_no_archaeology"
+    },
+    {
+      "rank": 4,
+      "id": "lower-loukkos-lixus",
+      "role": "western_transmission_and_process_archive",
+      "single_city_status": "destruction_link_rejected"
+    },
+    {
+      "rank": 5,
+      "id": "tahaddart-kouass",
+      "role": "multi_core_process_control",
+      "single_city_status": "synchronized_destruction_not_established"
+    },
+    {
+      "rank": 6,
+      "id": "helike",
+      "role": "catastrophe_analogue",
+      "single_city_status": "fails_geography_and_date"
+    },
+    {
+      "rank": 7,
+      "id": "thera-minoan",
+      "role": "maritime_catastrophe_analogue",
+      "single_city_status": "fails_location_date_and_literal_destruction"
+    },
+    {
+      "rank": 8,
+      "id": "natural-geometric-matches",
+      "role": "negative_control",
+      "single_city_status": "rejected_without_diagnostic_archaeology"
+    }
+  ],
+  "completion_gate": [
+    "A single site combines multiple high-specificity features in one securely dated context.",
+    "Or the composite source complex defeats matched alternative composites with reproducible tests."
+  ],
+  "matched_negative_control_result": {
+    "sample": "11 purposively matched controls",
+    "individual_motif_specificity": "low",
+    "densest_independent_plot_analogue": "Persian-War pattern",
+    "strongest_exact_catastrophe_mechanism": "Thucydides 3.89.2 Orobiai; separate damage at Atalante",
+    "effect": "Composite model retained but narrowed to conjunction and sequence; no historical city identified."
+  },
+  "next_tests": [
+    "Check PPN 006635687, the MT2 field log and original CAR21 calibration files; independently test Huelva M.N.E.A.U.H.98.I wall E.T. 311 and shell units for event ordering.",
+    "Verify the CIG 13518 published crosswalk against the original 2004 layer matrix and accession log; compare Vázquez López 8 UE59/105 and Berdigón 13 UE23; check Barcelona UBAR-404/405 and project PB93-1205.",
+    "Commission the prepared qualified Greek review handoff: complete two independent reviewer span, stable-lexeme, morphology, residue, and recognizability audits of the reviewer-only occurrence file; reconcile them; only on approval issue disjoint deliveries bound to the sealed response contract and run source-family-blocked relation, coreference, and temporal-causal coding",
+    "Treat EW0107 and RC2911 as bounded controls; datum-resolve and uncertainty-quantify the independent SO175 raw EM120 summit crossing with trustworthy vessel reference, observed or validated astronomical tide, installation offsets, and propagated uncertainty, then compare both published same-family processing branches with an author-supplied TV-GIB 5 m grid or raw EM300 on one vertical reference",
+    "Lawfully obtain the four precisely identified restricted Hinojos reports, the 1992-1993 protection catalogue, original site cards, original bag, core-picking and laboratory submission records, and the item-level CV1 pottery catalogue; constrain possible source areas, transport mechanisms, and mixing histories; then test whether any primary occupied context survives",
+    "Event-level correlation among Donana, Barbate-Zahara, an intact coastal occupied context, and Valencina's phase-resolved occupation horizons",
+    "Have two qualified Akkadian reviewers run the prepared source-only, published-translation comparison, and composition/exemplar-lineage locks for the six TEI-verified RINAP comparators; then seal a source-language relation protocol before searching the frozen origin-family-blocked RIBo, ETCSRI, AEMW, and literary ORACC universe, retaining Sennacherib 223 as a same-document motif-union false-positive control",
+    "Negative controls for natural rings, later dependence, and reworked coastal deposits"
+  ],
+  "artifacts": [
+    "research/phase2/estuary-links.md",
+    "research/phase2/huelva-transmission.md",
+    "research/phase2/huelva-records.md",
+    "research/phase2/huelva-inputs.json",
+    "research/phase2/huelva-check.json",
+    "research/phase2/huelva-ledger.json",
+    "research/phase2/huelva-audit.json",
+    "research/phase2/port-crosscheck.md",
+    "research/phase2/port-inputs.json",
+    "research/phase2/port-check.json",
+    "research/phase2/port-ledger.json",
+    "research/phase2/port-audit.json",
+    "research/phase2/sicily-route.md",
+    "research/phase2/sicily-inputs.json",
+    "research/phase2/sicily-check.json",
+    "research/phase2/sicily-screen.json",
+    "research/phase2/sicily-hits.json",
+    "research/phase2/sicily-sensitivity.json",
+    "research/phase2/sicily-expanded.json",
+    "research/phase2/athens-screen.json",
+    "research/phase2/athens-hits.json",
+    "research/phase2/sicily-ledger.json",
+    "research/phase2/sicily-audit.json",
+    "research/phase2/kane-control.geojson",
+    "research/phase2/tyre-control.md",
+    "research/phase2/tyre-inputs.json",
+    "research/phase2/tyre-check.json",
+    "research/phase2/tyre-ledger.json",
+    "research/phase2/tyre-audit.json",
+    "research/phase2/witness-route.md",
+    "research/phase2/witness-inputs.json",
+    "research/phase2/witness-check.json",
+    "research/phase2/shoals-screen.json",
+    "research/phase2/shoals-hits.json",
+    "research/phase2/disappearance-screen.json",
+    "research/phase2/disappearance-hits.json",
+    "research/phase2/witness-ledger.json",
+    "research/phase2/witness-audit.json",
+    "research/phase2/estuary-source-checks.json",
+    "research/phase2/estuary-context.json",
+    "research/phase2/estuary-links-ledger.json",
+    "research/phase2/estuary-links-audit.json",
+    "research/phase2/car21-dates.json",
+    "research/phase2/pradillo-inputs.json",
+    "research/phase2/pradillo-check.json",
+    "research/phase2/estuary-controls.geojson",
+    "spatial/phase2/estuary-controls/map-handoff.geojson",
+    "spatial/phase2/estuary-controls/map-handoff.kml",
+    "spatial/phase2/estuary-controls/map-handoff.manifest.json",
+    "plates/estuary-chronology.svg",
+    "plates/estuary-chronology.png",
+    "plates/estuary-chronology.manifest.json",
+    "research/phase2/cardales-controls.md",
+    "research/phase2/cardales-controls-protocol.json",
+    "research/phase2/cardales-inputs.json",
+    "research/phase2/cardales-matched.json",
+    "research/phase2/cardales-flood.json",
+    "research/phase2/cardales-coverage.geojson",
+    "spatial/phase2/cardales-controls/map-handoff.geojson",
+    "spatial/phase2/cardales-controls/map-handoff.kml",
+    "spatial/phase2/cardales-controls/map-handoff.manifest.json",
+    "research/phase2/rajaldabas.md",
+    "research/phase2/rajaldabas-chronology.json",
+    "research/phase2/estuary-ledger.json",
+    "research/phase2/estuary-audit.json",
+    "research/phase2/pre-platonic-transmission-matrix.md",
+    "research/phase2/western-name-audit.md",
+    "research/phase2/hinojos-csic-audit.md",
+    "research/phase2/event-a-dates.md",
+    "research/phase2/donana-calibration-sensitivity.md",
+    "research/phase2/egyptian-solon-transmission-test.md",
+    "research/phase2/matched-structural-controls.md",
+    "research/phase2/matched-negative-controls.md",
+    "research/phase2/background-corpus-review.md",
+    "research/phase2/background-corpus-scan.json",
+    "research/phase2/preplatonic-greek-concordance-review.md",
+    "research/phase2/preplatonic-greek-concordance.json",
+    "research/phase2/formal-textual-discriminator.md",
+    "research/phase2/formal-textual-discriminator.json",
+    "research/phase2/plato-target-freeze.md",
+    "research/phase2/plato-target-freeze.json",
+    "research/phase2/textual-witness-freeze.md",
+    "research/phase2/textual-witness-freeze.json",
+    "research/phase2/textual-relation-protocol.md",
+    "research/phase2/textual-relation-protocol.json",
+    "research/phase2/textual-masked-packets.md",
+    "research/phase2/textual-masked-packets.json",
+    "research/phase2/textual-coder-response-contract.json",
+    "research/phase2/textual-coder-handbook.md",
+    "research/phase2/textual-packet-instrument-review.md",
+    "research/phase2/textual-packet-instrument-review.json",
+    "research/phase2/near-eastern-adversarial-controls.md",
+    "research/phase2/near-eastern-adversarial-controls.json",
+    "research/phase2/oracc-rinap-relation-audit-preregistration.md",
+    "research/phase2/oracc-rinap-relation-audit-preregistration.json",
+    "research/phase2/oracc-rinap-relation-audit-preregistration-seal.json",
+    "research/phase2/oracc-rinap-corpus-freeze.json",
+    "research/phase2/oracc-rinap-relation-scan.json",
+    "research/phase2/oracc-rinap-review-packets.json",
+    "research/phase2/oracc-rinap-relation-audit.md",
+    "research/phase2/oracc-rinap-relation-audit.json",
+    "research/phase2/oracc-expansion-universe-freeze.md",
+    "research/phase2/oracc-expansion-universe-freeze.json",
+    "research/phase2/qualified-greek-review-handoff.md",
+    "research/phase2/qualified-greek-review-schema.json",
+    "research/phase2/qualified-greek-review-packets.json",
+    "research/phase2/qualified-akkadian-review-handoff.md",
+    "research/phase2/qualified-akkadian-review-schema.json",
+    "research/phase2/qualified-akkadian-source-packets.json",
+    "research/phase2/qualified-akkadian-translation-packets.json",
+    "research/phase2/qualified-akkadian-lineage-cards.json",
+    "research/phase2/qualified-akkadian-lineage-control-key.json",
+    "research/phase2/western-ditched-settlement-controls.md",
+    "research/phase2/western-ditched-settlement-controls.json",
+    "research/phase2/valencina-ditch-sequence-test.md",
+    "research/phase2/valencina-ditch-sequence-test.json",
+    "research/phase2/valencina-donana-synchronization-test.md",
+    "research/phase2/valencina-donana-synchronization-test.json",
+    "research/phase2/el-abalario-occupied-context-audit.md",
+    "research/phase2/el-abalario-occupied-context-audit.json",
+    "research/phase2/hinojos-source-lineage-audit.md",
+    "research/phase2/hinojos-source-lineage-audit.json",
+    "research/phase2/el-abalario-event-a-search-plan.md",
+    "research/phase2/el-abalario-event-a-search-plan.json",
+    "research/phase2/google-earth-el-abalario-observation.json",
+    "research/phase2/donana-public-heritage-archive-audit.md",
+    "research/phase2/donana-public-heritage-archive-audit.json",
+    "research/phase2/candidate-graph.json",
+    "research/phase2/western-morocco-chronology-test.md",
+    "research/phase2/literal-date-gate.md",
+    "research/phase2/spartel-sensitivity.json",
+    "research/phase2/spartel-public-data-refresh.md",
+    "research/phase2/spartel-public-data-refresh.json",
+    "research/phase2/spartel-high-resolution-source-lineage-audit.md",
+    "research/phase2/spartel-high-resolution-source-lineage-audit.json",
+    "research/phase2/spartel-ew0107-raw-aoi-audit.md",
+    "research/phase2/spartel-ew0107-raw-aoi-audit.json",
+    "research/phase2/spartel-so175-independent-summit-audit.md",
+    "research/phase2/spartel-so175-independent-summit-audit.json",
+    "research/phase2/spartel-so175-vertical-sensitivity.md",
+    "research/phase2/spartel-so175-vertical-sensitivity.json",
+    "research/phase2/spartel-independent-survey-access-audit-2026-08-23.md",
+    "research/phase2/spartel-independent-survey-access-audit-2026-08-23.json",
+    "research/phase2/lawful-public-access-refresh-2026-08-23.md",
+    "research/phase2/lawful-public-access-refresh-2026-08-23.json",
+    "spatial/phase2/ew0107-spartel-transect.geojson",
+    "spatial/phase2/so175-spartel-summit.geojson",
+    "research/phase2/epistemic-ledger.json",
+    "research/phase2/epistemic-audit.json"
+  ]
+}

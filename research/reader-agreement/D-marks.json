@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "title": "D   /   Barbate",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "D-first",
+    "provider": "Copernicus via Earth Search",
+    "product": "Sentinel-2 C1",
+    "sensor": "MSI",
+    "acquiredAt": "2025-05-20",
+    "resolution": "10 m",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+    "publicLocator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "Grid north",
+    "locationLabel": "Barbate · EPSG:32630",
+    "processing": [
+      "L2A RGB fixed stretch; grey = excluded. Median boxes show location agreement, not features."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "rectangle",
+      "points": [
+        [
+          325,
+          226
+        ],
+        [
+          380,
+          322
+        ]
+      ],
+      "label": "5 of 5 readers",
+      "observation": "Fine parallel strips fill an angular enclosure; they change direction in groups along an internal dividing line.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#ffdd60"
+    }
+  ]
+}

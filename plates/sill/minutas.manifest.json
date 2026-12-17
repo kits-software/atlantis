@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "minutas.json",
+    "sha256": "7e156a502439a49f916877c1396c6297cab706295bf59215cfb164e3fd7506c3",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "minutas.png",
+    "height": 2048,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "eebaa1ce7521d9ec29e357ee8d5d1b1c21a712315d1880a8c4854ebaf9c6e101",
+    "width": 3144
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "1874-01-15",
+    "attribution": "\u00a9 Instituto Geogr\u00e1fico Nacional de Espa\u00f1a \u00b7 ign.es",
+    "imageFileName": "minutas.png",
+    "imageSha256": "8772056d3e1d675935690895b2cce1ba9ad116cb390285a747f744ed0cb997bb",
+    "license": "IGN planimetry WMS attribution terms",
+    "locator": "https://www.ign.es/wms/minutas-cartograficas?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Minutas&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "product": "minutas",
+    "provider": "IGN Spain",
+    "resolution": "1:25,000 sheet; survey detail about 1:50,000",
+    "sensor": "Cartographic scan",
+    "sourceId": "sill-minutas",
+    "sourceRole": "analysis"
+  },
+  "title": "A named well before the agricultural colony"
+}

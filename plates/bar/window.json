@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Two marked approaches to Sanlúcar · not a navigational chart",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "bar-window",
+    "provider": "IGN Spain",
+    "product": "S1-35-N-28",
+    "sensor": "Nautical chart scan",
+    "acquiredAt": "Survey 1923 · chart 1925 · print 1942",
+    "resolution": "1:15,000 · displayed at half scan size",
+    "license": "CC BY 4.0",
+    "attribution": "Obra derivada de S1-35-N-28 1942 CC-BY 4.0 Instituto Geográfico Nacional de España · Comisión Hidrográfica",
+    "locator": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html",
+    "publicLocator": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "derived-visualization",
+    "orientation": "Chart north near top",
+    "locationLabel": "Outer bar · archival comparison · registration check about 110 m",
+    "processing": [
+      "Scan window (4520,1540), 2750 by 1620; 2:1 area average",
+      "Blue: approximate 2021 axis. Red: offsets from historical buoy-pair midpoints, not a reconstruction of past shorelines"
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "line",
+      "points": [
+        [
+          269,
+          646
+        ],
+        [
+          288,
+          696
+        ]
+      ],
+      "label": "Gate 1",
+      "observation": "About 160 m between chart midpoint and 2021 reference line.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#c53920"
+    },
+    {
+      "id": "2",
+      "kind": "line",
+      "points": [
+        [
+          486,
+          485
+        ],
+        [
+          531,
+          604
+        ]
+      ],
+      "label": "Gate 2",
+      "observation": "About 390 m between chart midpoint and 2021 reference line.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#c53920"
+    },
+    {
+      "id": "3",
+      "kind": "line",
+      "points": [
+        [
+          675,
+          343
+        ],
+        [
+          743,
+          525
+        ]
+      ],
+      "label": "Gate 3",
+      "observation": "About 590 m between chart midpoint and 2021 reference line.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#c53920"
+    },
+    {
+      "id": "4",
+      "kind": "line",
+      "points": [
+        [
+          904,
+          102
+        ],
+        [
+          1023,
+          420
+        ]
+      ],
+      "label": "Gate 4",
+      "observation": "About 1020 m between chart midpoint and 2021 reference line.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#c53920"
+    },
+    {
+      "id": "M",
+      "kind": "line",
+      "points": [
+        [
+          262,
+          705
+        ],
+        [
+          1374,
+          288
+        ]
+      ],
+      "label": "2021 comparison",
+      "observation": "2021 midpoint axis clipped at the right edge. Chipiona–Bonanza alignment.",
+      "status": "derived",
+      "sensitivity": "public",
+      "color": "#1262a1"
+    }
+  ]
+}

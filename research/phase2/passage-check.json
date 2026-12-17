@@ -1,0 +1,218 @@
+{
+  "inputSha256": "5a790d377423eb89f26e0e094268e63da00a4702445a2f5814a4ae22bc0abfa2",
+  "poem": {
+    "edition": "Schulten 1955 as displayed by MQDQ",
+    "lineSlots": 713,
+    "labelSequenceNearTransposition": [464, 469, 465, 466, 467, 468, 470],
+    "checkedLineHashes": {
+      "85": "7b3ba198825a66485ac4d9261bef1d0f0baf0ce24bcf465bd0b35d6f92fb0e22",
+      "117": "60c7e0885ed63c37370c4a9b1a47e70d50f8133eae29f9f9e5dbcccf84844499",
+      "124": "a28f65cf4ea8c5a0d0ee77a97099eea48f669293d36fd9f3894e5b63191fb0c9",
+      "192": "e337ab39fb130cb41932ed87bda7fca1c908205cad674ef22db66d51fd2db04e",
+      "210": "033a549df9c76e04253269322336ac1c87151e05fd67c161a35140916d39d1f1",
+      "267": "53b24ec34941ce7132a5a9be09bebbea84817a174652ee3fb065e835236f12e0",
+      "272": "2a952b44903fed71ed06446c914c89b472672232bb8eed3a6364869305c317c8",
+      "273": "42dff84523f552fadc6ce8cd82e49b834a8462bc3cc79aa539015f0d15059427",
+      "327": "4c65e7fa6a55a54c372314dfd3ff72060e8253a43e6e8aa6a4982dca43443bd9",
+      "337": "d6d5aea3509fb6d981880344ac8da6dc207f8a5075b3de4d84eea59f685c1e35",
+      "350": "a9ed83911785404100c32c7048f5edd91944d67270efc4cc8f669b2835d75f33",
+      "353": "c36616c47feaa77005d4dffb0ed9e7a5459d76d4cbbb6c327760f68f3248b858",
+      "355": "0016e16d37de430378bce5f55f2e05bcb6b8ee01d4d9654fa2484ea35c4581fd",
+      "363": "474d645255418b60079891ecbd697fb9c27ff96450f6f9d0afe99b1d3976dad0",
+      "364": "bdc40a1bd0b0368f67dafc820e2cc93d2db030b5a9a2444e516c4939e3c7d5cb",
+      "365": "e59ef849bb01937ec112ccda7895d460cece0cf6478ca08a5f62a5e7b20869b4",
+      "367": "bfff4e4592c713069de3cfc660fc0a24f89457df71eb0844f78706ae0d8e18c4",
+      "368": "4766e64178f395d5d5f5cac8673827f7a8a87ce4b017859be4ef91b973d69a3e",
+      "369": "d39546515b387d5b8c5fd67ee2f9a62dcb3e642489b5631edc74d1da94590e8d",
+      "372": "1112449f25150eb8a9c08dfdc25b4bc079ceeba269a16f2129772a97a9f932d3",
+      "378": "e7c4652f3c1e0237d4bbce0a9887ff9f17319548ca0270f9571e8e4c1d2f2568",
+      "383": "3318d783ab0753f02c4fcfa3e213130a21efcb9f04c7098d3df64309790bf125",
+      "385": "70c42211f5402c721d7948f93859dbc76bceecee5da2dc32ad2c9f502daae648",
+      "407": "9b64e1f9e65403545fff309c831796a7db0f4f3d626d8674b7a204999b1b0a9a",
+      "409": "c18e50256e551ba5bd3f6320ec94a007ffa9e1b32b29af4af3060d56941dca98",
+      "412": "fe437e7e414b1b2900a70a27d61ecb2fa66e08dbc6e5fb1c55e6e68196dcbbe8",
+      "414": "b3171521ddd684b0eff2d5e1b649fab7fc8f9d5494d88971c23dd11e01c72646",
+      "416": "c6bfc4e081c94169edfbc235238a9a6810bcbb379884f38cb7e00988acb4e67c",
+      "469": "d0e6b747bd6de5b73d5e811a282c2fb6e42ff026c93c5214368f80d6d0141902",
+      "465": "0c3d4f7f3c7f64563c0a971d86cdd0e8428a7158006e137cd579fcb7727269cd",
+      "476": "44f6204d2be5ba08949951295b9bb81b3d43989a104b47140cdc1b2f07ba5a81",
+      "478": "65af63150543b02043f3dc732366fb7e98efd92c551d3cd047027b0f0cdee4c2",
+      "529": "2c169335dc45aa59f85bd0338d01c7e4750ef54ed989ce432894a9190401de09",
+      "593": "108ac3be27ec2c3fa51367b623669eb044ac80e5c263ceaa9287b6292632ce69",
+      "704": "7df5f7a1e2b7f983bce5655316355aa6d2262cdbc07614b9f65ea3cc1d80bfff"
+    },
+    "hitsByLineNotCount": {
+      "himilco": [117, 383, 412],
+      "euctemon": [47, 337, 350],
+      "gadir": [85, 267, 269],
+      "lutum": [365],
+      "luto": [192, 210],
+      "uligine": [409],
+      "ruinarum": [272, 593],
+      "madet": [237, 478],
+      "nunc": [271, 272, 416, 441, 446, 465, 477, 510, 551, 592]
+    },
+    "mudLexemesOnly": [192, 210, 365, 409],
+    "lineToNearestMudDistance": {
+      "gadir": [
+        [85, 107],
+        [267, 57],
+        [269, 59]
+      ],
+      "ruinarum": [
+        [272, 62],
+        [593, 184]
+      ],
+      "himilco": [
+        [117, 75],
+        [383, 18],
+        [412, 3]
+      ],
+      "euctemon": [
+        [47, 145],
+        [337, 28],
+        [350, 15]
+      ]
+    },
+    "pairsByMaxLabelDifference": {
+      "10": {
+        "himilco": [
+          [412, 409]
+        ]
+      },
+      "25": {
+        "himilco": [
+          [383, 365],
+          [412, 409]
+        ],
+        "euctemon": [
+          [350, 365]
+        ]
+      },
+      "50": {
+        "himilco": [
+          [383, 365],
+          [383, 409],
+          [412, 365],
+          [412, 409]
+        ],
+        "euctemon": [
+          [337, 365],
+          [350, 365]
+        ]
+      },
+      "100": {
+        "gadir": [
+          [267, 192],
+          [267, 210],
+          [267, 365],
+          [269, 192],
+          [269, 210],
+          [269, 365]
+        ],
+        "ruinarum": [
+          [272, 192],
+          [272, 210],
+          [272, 365]
+        ],
+        "himilco": [
+          [117, 192],
+          [117, 210],
+          [383, 365],
+          [383, 409],
+          [412, 365],
+          [412, 409]
+        ],
+        "euctemon": [
+          [337, 365],
+          [337, 409],
+          [350, 365],
+          [350, 409]
+        ]
+      },
+      "150": {
+        "gadir": [
+          [85, 192],
+          [85, 210],
+          [267, 192],
+          [267, 210],
+          [267, 365],
+          [267, 409],
+          [269, 192],
+          [269, 210],
+          [269, 365],
+          [269, 409]
+        ],
+        "ruinarum": [
+          [272, 192],
+          [272, 210],
+          [272, 365],
+          [272, 409]
+        ],
+        "himilco": [
+          [117, 192],
+          [117, 210],
+          [383, 365],
+          [383, 409],
+          [412, 365],
+          [412, 409]
+        ],
+        "euctemon": [
+          [47, 192],
+          [337, 192],
+          [337, 210],
+          [337, 365],
+          [337, 409],
+          [350, 210],
+          [350, 365],
+          [350, 409]
+        ]
+      }
+    },
+    "limit": "Post-selection. Verse distances between explicit spellings do not establish attribution, geography or absence of paraphrase."
+  },
+  "verifiedPassages": {
+    "ig468Line1": "b1ec43bbb59352d26e3e478f91c365649bf6b2c886071aa630fbcdd526184837",
+    "scymnus139to151": "0f8b2c1cae97f0897527fd5580e2817245bb24b6eef8c352f0874c19c94fd383",
+    "pliny2.169": "518370503d9663912c4f365720127038282a49580c856acc4f35b37e978e2ed3",
+    "pliny4.53": "4de52d2a9e7d5d95f0a70755b60dc5adf0724c390c9ced48f854d1cc728f485b",
+    "diodorus4.18": "4a98a9bcb30f1ed40b7853deeb60767db81658544f5aec0b06e04fcb8c5534d7",
+    "diodorus11.77": "3cc3339f0f9811c26ede42d8061193d770fabf06c980400d32425fb74fe67130",
+    "ctesiasExcerpt": "ad20f6ab3d58cb999d80be914eb9101f479200c0300dea5ef734b48ee1a29b83",
+    "louvre": "d52423e6caf70ed1d0c63ef1c54b711dc66ecd8f5d7affe72eaf61535e837bc2",
+    "translation": "46eb5c301312babbab6dcb53d030bcac3462bdf3140dac1453740a35cca734d0"
+  },
+  "municipal": [
+    {
+      "stage": "initial",
+      "date": "9deagostode2002",
+      "point": "13a",
+      "notice": 9978,
+      "planningAddresses": [
+        "Desamparados 6",
+        "Desamparados 8",
+        "Arbolí 31"
+      ],
+      "boreholeId": null,
+      "ceramicAge": null
+    },
+    {
+      "stage": "final",
+      "date": "5dediciembrede2002",
+      "point": "10",
+      "notice": 115,
+      "planningAddresses": [
+        "Desamparados 6",
+        "Desamparados 8",
+        "Arbolí 31"
+      ],
+      "boreholeId": null,
+      "ceramicAge": null
+    }
+  ],
+  "samianLine1": {
+    "nameAndKingOutsideGap": true,
+    "egyptStemSupplied": true
+  },
+  "limits": "Planning identity does not establish a drilling or date. Text matches do not establish an event."
+}

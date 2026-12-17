@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-07-24",
+  "claim_boundary": "This accent-insensitive Greek stem concordance tests translation artifacts and locates review passages. It is not lemmatized semantic coding, an absence proof, or evidence of dependence.",
+  "corpus": {
+    "repository": "https://github.com/PerseusDL/canonical-greekLit",
+    "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "selected_author_ids": {
+      "tlg0003": "Thucydides",
+      "tlg0006": "Euripides",
+      "tlg0010": "Isocrates",
+      "tlg0011": "Sophocles",
+      "tlg0012": "Homer",
+      "tlg0016": "Herodotus",
+      "tlg0020": "Hesiod",
+      "tlg0033": "Pindar",
+      "tlg0085": "Aeschylus"
+    },
+    "work_allowlist": {
+      "tlg0010": [
+        "tlg001",
+        "tlg002",
+        "tlg003",
+        "tlg004",
+        "tlg005",
+        "tlg006",
+        "tlg007",
+        "tlg008",
+        "tlg009",
+        "tlg010",
+        "tlg011",
+        "tlg012",
+        "tlg013",
+        "tlg014",
+        "tlg015",
+        "tlg016"
+      ]
+    },
+    "edition_preference": [
+      "perseus-grc2",
+      "perseus-grc1",
+      "perseus-grc3"
+    ],
+    "work_count": 62,
+    "word_count": 891370,
+    "window_words": 250,
+    "window_stride": 125,
+    "joint_threshold": 3
+  },
+  "author_summary": {
+    "Aeschylus": {
+      "work_count": 7,
+      "word_count": 41887
+    },
+    "Euripides": {
+      "work_count": 19,
+      "word_count": 155159
+    },
+    "Herodotus": {
+      "work_count": 1,
+      "word_count": 184952
+    },
+    "Hesiod": {
+      "work_count": 3,
+      "word_count": 16197
+    },
+    "Homer": {
+      "work_count": 3,
+      "word_count": 199807
+    },
+    "Isocrates": {
+      "work_count": 16,
+      "word_count": 57106
+    },
+    "Pindar": {
+      "work_count": 4,
+      "word_count": 21396
+    },
+    "Sophocles": {
+      "work_count": 8,
+      "word_count": 64704
+    },
+    "Thucydides": {
+      "work_count": 1,
+      "word_count": 150162
+    }
+  },
+  "modules": {
+    "maritime_polity": [
+      "\\b(?:θαλασσ|θαλαττ|ποντ|ωκεαν|νησ|ναυ)\\w*\\b",
+      "\\b(?:βασιλ|ανακτορ|πλουτ|χρυσ|αργυρ|χαλκ|πολις|πολιν|πολεως|πολει|πολεις|πολεων|πολεσι|αστυ)\\w*\\b"
+    ],
+    "engineered_center": [
+      "\\b(?:κυκλ(?!ω[πψ]|αδ)|περιβολ|περιτειχ|περιρρ|αμφιτειχ)\\w*\\b",
+      "\\b(?:τειχ|ταφρ|διωρυχ|ανακτορ|πολις|πολιν|πολεως|πολει|πολεις|πολεων|πολεσι|αστυ)\\w*\\b"
+    ],
+    "imperial_war": [
+      "\\b(?:πολεμ|στρατευ|εισβα|επιτιθ|καταστρεφ|δουλ|χειροω)\\w*\\b",
+      "\\b(?:αθηναι|αθηνησι|ελλαδ|ελλην)\\w*\\b"
+    ],
+    "athens_saviour": [
+      "\\b(?:αθηναι|αθηνησι)\\w*\\b",
+      "\\b(?:σωζ|σωτηρ|ελευθερ|ρυο)\\w*\\b"
+    ],
+    "water_catastrophe": [
+      "\\b(?:θαλασσ|θαλαττ|ποντ|ωκεαν|υδατ|ποταμ|κυμα)\\w*\\b",
+      "\\b(?:σεισ|κατακλυσ|επικλυσ|καταποντιζ|βυθιζ|καταδυ|αναχωρ|καταπι)\\w*\\b"
+    ],
+    "erased_place": [
+      "\\b(?:νησ|γαι|χωρ|τειχ|πολις|πολιν|πολεως|πολει|πολεις|πολεων|πολεσι|αστυ)\\w*\\b",
+      "\\b(?:αφαν|καταποντιζ|βυθιζ|κατακλυζ|καταδυ|εξολ|διαφθειρ)\\w*\\b"
+    ],
+    "moral_judgment": [
+      "\\b(?:υβρ|αδικ|ασεβ|τιμωρ|κολαζ)\\w*\\b",
+      "\\b(?:θεο\\w*|ζευσ|ζηνα|ζηνοσ|διοσ|διι|ποσειδ\\w*)\\b"
+    ],
+    "western_geography": [
+      "\\b(?:ταρτησσ|γαδειρ|ατλαντ|ατλα|εσπεριδ|ωκεαν)\\w*\\b"
+    ],
+    "egypt_archive": [
+      "\\b(?:αιγυπτ|σαις|σολων|ιερε)\\w*\\b",
+      "\\b(?:γραμμ|γραφ|στηλ|αναγραφ|υπομνημ)\\w*\\b"
+    ]
+  },
+  "module_summary": {
+    "maritime_polity": {
+      "window_count": 1790,
+      "document_count": 55,
+      "author_count": 9
+    },
+    "engineered_center": {
+      "window_count": 195,
+      "document_count": 26,
+      "author_count": 8
+    },
+    "imperial_war": {
+      "window_count": 1463,
+      "document_count": 39,
+      "author_count": 9
+    },
+    "athens_saviour": {
+      "window_count": 281,
+      "document_count": 15,
+      "author_count": 6
+    },
+    "water_catastrophe": {
+      "window_count": 144,
+      "document_count": 15,
+      "author_count": 8
+    },
+    "erased_place": {
+      "window_count": 285,
+      "document_count": 31,
+      "author_count": 9
+    },
+    "moral_judgment": {
+      "window_count": 456,
+      "document_count": 50,
+      "author_count": 9
+    },
+    "western_geography": {
+      "window_count": 176,
+      "document_count": 17,
+      "author_count": 8
+    },
+    "egypt_archive": {
+      "window_count": 55,
+      "document_count": 3,
+      "author_count": 3
+    }
+  },
+  "joint_window_count": 254,
+  "joint_score_distribution": {
+    "3": 230,
+    "4": 22,
+    "5": 1,
+    "6": 1
+  },
+  "maximum_module_count": 6,
+  "diagnostic_join_summary": {
+    "ring_center_and_west": {
+      "required_modules": [
+        "engineered_center",
+        "western_geography"
+      ],
+      "window_count": 6
+    },
+    "ring_center_west_and_catastrophe": {
+      "required_modules": [
+        "engineered_center",
+        "water_catastrophe",
+        "western_geography"
+      ],
+      "window_count": 0
+    },
+    "ring_center_west_and_erasure": {
+      "required_modules": [
+        "engineered_center",
+        "erased_place",
+        "western_geography"
+      ],
+      "window_count": 0
+    },
+    "western_maritime_war_and_catastrophe": {
+      "required_modules": [
+        "imperial_war",
+        "maritime_polity",
+        "water_catastrophe",
+        "western_geography"
+      ],
+      "window_count": 0
+    },
+    "athens_war_and_catastrophe": {
+      "required_modules": [
+        "athens_saviour",
+        "imperial_war",
+        "water_catastrophe"
+      ],
+      "window_count": 4
+    },
+    "egypt_west_and_ring_center": {
+      "required_modules": [
+        "egypt_archive",
+        "engineered_center",
+        "western_geography"
+      ],
+      "window_count": 0
+    },
+    "full_nine_module_bundle": {
+      "required_modules": [
+        "athens_saviour",
+        "egypt_archive",
+        "engineered_center",
+        "erased_place",
+        "imperial_war",
+        "maritime_polity",
+        "moral_judgment",
+        "water_catastrophe",
+        "western_geography"
+      ],
+      "window_count": 0
+    }
+  },
+  "reported_joint_windows": [
+    {
+      "author": "Thucydides",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "word_offset": 96125,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "imperial_war",
+        "athens_saviour",
+        "water_catastrophe",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "θαλασσαν",
+          "πολεισ"
+        ],
+        "engineered_center": [
+          "κυκλω",
+          "πολεισ"
+        ],
+        "imperial_war": [
+          "πολεμιοι",
+          "αθηναιοι"
+        ],
+        "athens_saviour": [
+          "αθηναιοι",
+          "ελευθεριαν"
+        ],
+        "water_catastrophe": [
+          "θαλασσαν",
+          "αναχωρησαι"
+        ],
+        "erased_place": [
+          "πολεισ",
+          "αφανη"
+        ]
+      },
+      "normalized_excerpt": "ημιν η απερ και το πρωτον, ω αθηναιοι, ουτ’ εν ολιγω χρονω πολεωσ επτακοσια ετη ηδη οικουμενησ την ελευθεριαν αφαιρησομεθα, αλλα τη τε μεχρι τουδε σωζουση τυχη εκ του θειου αυτην και τη απο των ανθρωπων και λακεδαιμονιων τιμωρια πιστευοντεσ πειρασομεθα σωζεσθαι. προκαλουμεθα δε υμασ φιλοι μεν ειναι, πολεμιοι δε μηδετεροισ, και εκ τησ γησ ημων αναχωρησαι σπονδασ ποιησαμενουσ αιτινεσ δοκουσιν επιτηδειοι ειναι…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "word_offset": 43250,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "imperial_war",
+        "athens_saviour",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "θαλασσησ",
+          "αργυρολογουσ"
+        ],
+        "engineered_center": [
+          "περιτειχιζουσι",
+          "τειχει"
+        ],
+        "imperial_war": [
+          "πολεμιων",
+          "αθηναιοι"
+        ],
+        "athens_saviour": [
+          "αθηναιοι",
+          "σωτηρια"
+        ],
+        "erased_place": [
+          "τειχει",
+          "διαφθειρεται"
+        ]
+      },
+      "normalized_excerpt": "οι δε αυτερεται πλευσαντεσ των νεων αφικνουνται και περιτειχιζουσι μυτιληνην εν κυκλω απλω τειχει· φρουρια δ’ εστιν η επι των καρτερων εγκατωκοδομηται. και η μεν μυτιληνη κατα κρατοσ ηδη αμφοτερωθεν και εκ γησ και εκ θαλασσησ ειργετο, και ο χειμων ηρχετο γιγνεσθαι. προσδεομενοι δε οι αθηναιοι χρηματων εσ την πολιορκιαν, και αυτοι εσενεγκοντεσ τοτε πρωτον εσφοραν διακοσια ταλαντα, εξεπεμψαν και επι τουσ ξυμμαχουσ…"
+    },
+    {
+      "author": "Aeschylus",
+      "title": "Πέρσαι",
+      "source_file": "data/tlg0085/tlg002/tlg0085.tlg002.perseus-grc2.xml",
+      "word_offset": 2375,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "imperial_war",
+        "moral_judgment"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "νησον",
+          "πολεισ"
+        ],
+        "engineered_center": [
+          "κυκλουντο",
+          "πολεισ"
+        ],
+        "imperial_war": [
+          "στρατευματι",
+          "ελληνων"
+        ],
+        "moral_judgment": [
+          "τιμωριαν",
+          "θεοσ"
+        ]
+      },
+      "normalized_excerpt": "πεμπει τουσδʼ, οπωσ, οταν νεων φθαρεντεσ εχθροι νησον εκσωζοιατο, κτεινοιεν ευχειρωτον ελληνων στρατον, φιλουσ δʼ υπεκσωζοιεν εναλιων πορων, κακωσ το μελλον ιστορων. ωσ γαρ θεοσ ναων εδωκε κυδοσ ελλησιν μαχησ, αυθημερον φραξαντεσ ευχαλκοισ δεμασ οπλοισι ναων εξεθρωσκον· αμφι δε κυκλουντο πασαν νησον, ωστʼ αμηχανειν οποι τραποιντο. πολλα μεν γαρ εκ χερων πετροισιν ηρασσοντο, τοξικησ τʼ απο θωμιγγοσ ιοι προσπιτνοντεσ…"
+    },
+    {
+      "author": "Euripides",
+      "title": "Ὀρέστης",
+      "source_file": "data/tlg0006/tlg016/tlg0006.tlg016.perseus-grc2.xml",
+      "word_offset": 10250,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "athens_saviour",
+        "moral_judgment"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "ναυτιλοισ",
+          "πολιν"
+        ],
+        "engineered_center": [
+          "κυκλον",
+          "πολιν"
+        ],
+        "athens_saviour": [
+          "αθηναιων",
+          "σωτηριοσ"
+        ],
+        "moral_judgment": [
+          "υβρισμα",
+          "διοσ"
+        ]
+      },
+      "normalized_excerpt": "βιαζεται πολιν ζην, αιμα μητροσ μυσαρον εξειργασμενοσ. απολλων μενελαε, παυσαι λημʼ εχων τεθηγμενον· φοιβοσ σʼ ο λητουσ παισ οδʼ εγγυσ ων καλω· συ θʼ οσ ξιφηρησ τηδʼ εφεδρευεισ κορη, ορεσθʼ, ινʼ ειδησ ουσ φερων ηκω λογουσ. ελενην μεν ην συ διολεσαι προθυμοσ ων ημαρτεσ, οργην μενελεω ποιουμενοσ, ηδʼ εστιν, ην ορατʼ εν αιθεροσ πτυχαισ, σεσωσμενη τε κου θανουσα προσ σεθεν. εγω νιν εξεσωσα καπο φασγανου του σου…"
+    },
+    {
+      "author": "Herodotus",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+      "word_offset": 113625,
+      "modules": [
+        "maritime_polity",
+        "imperial_war",
+        "water_catastrophe",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "ναυμαχιη",
+          "πολιν"
+        ],
+        "imperial_war": [
+          "πολεμιων",
+          "ελληνων"
+        ],
+        "water_catastrophe": [
+          "θαλασσησ",
+          "καταδυσασ"
+        ],
+        "erased_place": [
+          "χωρην",
+          "καταδυσασ"
+        ]
+      },
+      "normalized_excerpt": "τησι γυναιξι αυτοθι θεσμοφοριων, ενθαυτα δη οι εφεσιοι, ουτε προακηκοοτεσ ωσ ειχε περι των χιων ιδοντεσ τε στρατον εσ την χωρην εσβεβληκοτα, παγχυ σφεασ καταδοξαντεσ ειναι κλωπασ και ιεναι επι τασ γυναικασ, εξεβοηθεον πανδημει και εκτεινον τουσ χιουσ. ουτοι μεν τοινυν τοιαυτησι περιεπιπτον τυχησι. διονυσιοσ δε ο φωκαευσ επειτε εμαθε των ιωνων τα πρηγματα διεφθαρμενα, νεασ ελων τρεισ των πολεμιων απεπλεε εσ μεν…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "word_offset": 9625,
+      "modules": [
+        "maritime_polity",
+        "imperial_war",
+        "athens_saviour",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "ναυτικον",
+          "πολιν"
+        ],
+        "imperial_war": [
+          "πολεμησονται",
+          "αθηναιων"
+        ],
+        "athens_saviour": [
+          "αθηναιων",
+          "ελευθεριασ"
+        ],
+        "erased_place": [
+          "χωριον",
+          "αφανεισ"
+        ]
+      },
+      "normalized_excerpt": "των εν τη αθηναιων αρχη και τησ αττικησ αγορασ παρα τασ σπονδασ. παρελθοντεσ δε τελευταιοι κορινθιοι και τουσ αλλουσ εασαντεσ πρωτον παροξυναι τουσ λακεδαιμονιουσ επειπον τοιαδε. ‘το πιστον υμασ, ω λακεδαιμονιοι, τησ καθ’ υμασ αυτουσ πολιτειασ και ομιλιασ απιστοτερουσ εσ τουσ αλλουσ ην τι λεγωμεν καθιστησιν· και απ᾽ αυτου σωφροσυνην μεν εχετε, αμαθια δε πλεονι προσ τα εξω πραγματα χρησθε. πολλακισ γαρ προαγορευοντων…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "word_offset": 9750,
+      "modules": [
+        "maritime_polity",
+        "imperial_war",
+        "athens_saviour",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "ναυτικον",
+          "πολιν"
+        ],
+        "imperial_war": [
+          "πολεμησονται",
+          "ελλαδα"
+        ],
+        "athens_saviour": [
+          "αθηναιοι",
+          "ελευθεριασ"
+        ],
+        "erased_place": [
+          "χωριον",
+          "αφανεισ"
+        ]
+      },
+      "normalized_excerpt": "‘και ει μεν αφανεισ που οντεσ ηδικουν την ελλαδα, διδασκαλιασ αν ωσ ουκ ειδοσι προσεδει· νυν δε τι δει μακρηγορειν, ων τουσ μεν δεδουλωμενουσ ορατε, τοισ δε επιβουλευοντασ αυτουσ, και ουχ ηκιστα τοισ ημετεροισ ξυμμαχοισ, και εκ πολλου προπαρεσκευασμενουσ, ει ποτε αρα πολεμησονται; ου γαρ αν κερκυραν τε υπολαβοντεσ βια ημων ειχον και ποτειδαιαν επολιορκουν, ων το μεν επικαιροτατον χωριον προσ τα επι θρακησ…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "word_offset": 15375,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "imperial_war",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "θαλασσαν",
+          "πολει"
+        ],
+        "engineered_center": [
+          "κυκλω",
+          "πολει"
+        ],
+        "imperial_war": [
+          "στρατευμα",
+          "αθηναιουσ"
+        ],
+        "erased_place": [
+          "πολει",
+          "διαφθειρουσι"
+        ]
+      },
+      "normalized_excerpt": "αιγιναν τριακοσιουσ οπλιτασ προτερον κορινθιων και επιδαυριων επικουρουσ διεβιβασαν, τα δε ακρα τησ γερανειασ κατελαβον και εσ την μεγαριδα κατεβησαν κορινθιοι μετα των ξυμμαχων, νομιζοντεσ αδυνατουσ εσεσθαι αθηναιουσ βοηθειν τοισ μεγαρευσιν εν τε αιγινη απουσησ στρατιασ πολλησ και εν αιγυπτω· ην δε και βοηθωσιν, απ’ αιγινησ αναστησεσθαι αυτουσ. οι δε αθηναιοι το μεν προσ αιγινη στρατευμα ουκ εκινησαν, των δ’ εκ τησ…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "word_offset": 15500,
+      "modules": [
+        "maritime_polity",
+        "engineered_center",
+        "imperial_war",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "maritime_polity": [
+          "θαλασσαν",
+          "βασιλεωσ"
+        ],
+        "engineered_center": [
+          "κυκλω",
+          "τειχη"
+        ],
+        "imperial_war": [
+          "στρατευσαντων",
+          "αθηναιοι"
+        ],
+        "erased_place": [
+          "χωριον",
+          "διαφθειρουσι"
+        ]
+      },
+      "normalized_excerpt": "ανθιστασαν τροπαιον και αυτοι ωσ νικησαντεσ. και οι αθηναιοι εκβοηθησαντεσ εκ των μεγαρων τουσ τε το τροπαιον ισταντασ διαφθειρουσι και τοισ αλλοισ ξυμβαλοντεσ εκρατησαν. οι δε νικωμενοι υπεχωρουν, και τι αυτων μεροσ ουκ ολιγον προσβιασθεν και διαμαρτον τησ οδου εσεπεσεν εσ του χωριον ιδιωτου, ω ετυχεν ορυγμα μεγα περιειργον και ουκ ην εξοδοσ. οι δε αθηναιοι γνοντεσ κατα προσωπον τε ειργον τοισ οπλιταισ και…"
+    },
+    {
+      "author": "Thucydides",
+      "title": "Ἱστορίαι",
+      "source_file": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "word_offset": 35250,
+      "modules": [
+        "engineered_center",
+        "imperial_war",
+        "athens_saviour",
+        "erased_place"
+      ],
+      "lexical_evidence": {
+        "engineered_center": [
+          "κυκλω",
+          "πολιν"
+        ],
+        "imperial_war": [
+          "δουλοσ",
+          "αθηναιων"
+        ],
+        "athens_saviour": [
+          "αθηναιων",
+          "ελευθεροσ"
+        ],
+        "erased_place": [
+          "χωριου",
+          "διαφθειραι"
+        ]
+      },
+      "normalized_excerpt": "αλλησ πολεωσ οσον εδυναντο απο του μετεωρου πλειστον επισχειν, εμβαλοντεσ δε πυρ ξυν θειω και πισση ηψαν την υλην. και εγενετο φλοξ τοσαυτη οσην ουδεισ πω εσ γε εκεινον τον χρονον χειροποιητον ειδεν· ηδη γαρ εν ορεσιν υλη τριφθεισα υπ’ ανεμων προσ αυτην απο ταυτοματου πυρ και φλογα απ᾽ αυτου ανηκεν. τουτο δε μεγα τε ην και τουσ πλαταιασ ταλλα διαφυγοντασ ελαχιστου εδεησε διαφθειραι· εντοσ γαρ πολλου χωριου τησ…"
+    }
+  ],
+  "reported_joint_window_limit": 10,
+  "goal_status": "active"
+}

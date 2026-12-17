@@ -1,0 +1,58 @@
+{
+  "sensitivity": "public",
+  "controlLinks": ["https://www.google.com/maps/search/?api=1&query=36.670181%2C-4.465245", "https://www.google.com/maps/search/?api=1&query=36.670036%2C-4.465121", "https://www.google.com/maps/search/?api=1&query=38.867008%2C1.334785"],
+  "inputSha256": "4b04c3edc1949a11e8f1d908c2162fa0d412e8d552fcf164afda8c9c4c57a324",
+  "placesSha256": "a32ef53e1951e4f4160408019ae1e20bad2954a3c2fb1d1b9b668f056d68d54f",
+  "draw": {
+    "id": "D002",
+    "seed": "e7dc0c120276d206",
+    "index": 6,
+    "selected": "Spain: Sa Caleta and its coastal approaches",
+    "poolSha256": "62b8285ad5661f887cd372bf78e0c0a823c062751c641eb747621d4957e9d067",
+    "status": "drawn",
+    "method": "After writing this file, draw exactly once with openssl rand -hex 8; unsigned big-endian value modulo eight. Save seed, digest and zero-based selection. No substitution."
+  },
+  "sourcePageChecks": 19,
+  "dates": {
+    "231710": {
+      "hole": "MAL-CV-2",
+      "cm": [162, 164],
+      "printedCalBP": [4075, 4150],
+      "runs": [
+        {"step": 0.25, "median": 4090.812, "hpdCalBP": [[3989.0, 4041.25], [4075.25, 4150.25]], "hpdMass": 0.954571, "printedMass": 0.60841, "extraComponentMass": 0.347973},
+        {"step": 1.0, "median": 4090.814, "hpdCalBP": [[3989.0, 4042.0], [4075.0, 4150.0]], "hpdMass": 0.956001, "printedMass": 0.608397, "extraComponentMass": 0.349305}
+      ]
+    },
+    "231711": {
+      "hole": "MAL-CV-2",
+      "cm": [426, 428],
+      "printedCalBP": [6274, 6301],
+      "runs": [
+        {"step": 0.25, "median": 6283.38, "hpdCalBP": [[6213.0, 6237.5], [6273.5, 6300.75]], "hpdMass": 0.954545, "printedMass": 0.675308, "extraComponentMass": 0.281827},
+        {"step": 1.0, "median": 6283.374, "hpdCalBP": [[6213.0, 6237.0], [6273.0, 6301.0]], "hpdMass": 0.955373, "printedMass": 0.675205, "extraComponentMass": 0.279768}
+      ]
+    }
+  },
+  "core": {
+    "intervalsCm": [[53, 58], [65, 102]],
+    "gapCm": 7,
+    "sandPackageCm": 42,
+    "objects": {"glass": {"depthCm": 55, "marginCm": 2, "insideOrOnBothBounds": [true, true, true, false]}, "brick": {"depthCm": 54, "marginCm": 1, "insideOrOnBothBounds": [true, true, false, false]}},
+    "association": "unknown",
+    "directDatesInE1": []
+  },
+  "geometry": {
+    "coreLatLon": [[36.67018083, -4.465245], [36.67003556, -4.46512111]],
+    "separationM": 19.57,
+    "vertexAreaM2": 130822.0,
+    "catalogueDistanceKm": [44.851, 44.852],
+    "gapPx": 51.9,
+    "minGapPxStress": 43.9,
+    "barThenCoreScale": [
+      {"mPerPixel": 0.3788, "profileMetres": [30.4, 16.1], "gapMetres": 19.7},
+      {"mPerPixel": 0.2928, "profileMetres": [23.5, 12.4], "gapMetres": 15.2}
+    ]
+  },
+  "datedBedTie": "unknown",
+  "identity": "not-supported"
+}

@@ -1,0 +1,227 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 8,
+  "features": [
+    {
+      "featureId": "massa",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -9.666693,
+          30.073841
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=30.073841%2C-9.666693",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Massa",
+      "observation": "Sidi R’bat estuary reference near the mouth.",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://explore-agadirsoussmassa.com/en/sidi-rbat-sidi-binzarne/"
+    },
+    {
+      "featureId": "noun",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -10.409161,
+          29.140194
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=29.140194%2C-10.409161",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Noun",
+      "observation": "Oued Assaka / Noun coastal stream point.",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://www.geonames.org/advanced-search.html?continentCode=AF&featureClass=H&q=stream&startRow=100"
+    },
+    {
+      "featureId": "draa",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          -11.117,
+          28.681
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=28.681000%2C-11.117000",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Drâa",
+      "observation": "Getty TGN 1111146 lower river reference.",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=rodi&nation=&place=island&subjectid=1111146"
+    },
+    {
+      "featureId": "fakoSummit",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          9.17,
+          4.203
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=4.203000%2C9.170000",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Fako",
+      "observation": "General Information, volcano 224010",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://volcano.si.edu/volcano.cfm?vn=224010"
+    },
+    {
+      "featureId": "marxRepresentative",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          10.5,
+          6.5
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=6.500000%2C10.500000",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Plateau",
+      "observation": "Table 3, item 29, printed p. 32 (PDF p. 6): modern representative 10°30′ E, 6°30′ N, not the ancient coordinates or a surveyed source. See §4.7, printed pp. 40–41, for the broadened interpretation.",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf"
+    },
+    {
+      "featureId": "menchum",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          10.0277,
+          6.2914
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=6.291400%2C10.027700",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Menchum",
+      "observation": "p. 23 and Fig. 8, published planned-dam vicinity near Menchum Falls. Inland positive control, not a headwater locator.",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://ub01.uni-tuebingen.de/xmlui/bitstream/handle/10900/171529/Dissertation_Pierre_Kamtsap_25.07.2025.pdf?isAllowed=y&sequence=3"
+    },
+    {
+      "featureId": "garoua",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          13.4028,
+          9.2931
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=9.293100%2C13.402800",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Garoua",
+      "observation": "PDF p. 193, hydrometric stations table, Bénoué station at Garoua",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://minepat.gov.cm/wp-content/uploads/2024/09/1.1.SRADDT-Nord-Diagnostic-Territorial-Integral.pdf"
+    },
+    {
+      "featureId": "lokoja",
+      "featureRole": "control",
+      "fieldwork_authorized": false,
+      "geometry": {
+        "coordinates": [
+          6.7667,
+          7.8
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=7.800000%2C6.766700",
+      "image": {
+        "imageCaption": "Derived modern reference map. No ancient shoreline or route inferred.",
+        "imagePath": "plates/river/comparison.png",
+        "imageSourceId": "river-comparison"
+      },
+      "locationClass": "ordinary",
+      "name": "Lokoja",
+      "observation": "PDF p. 42, Niger River station 1834101 at Lokoja",
+      "precision": "Modern reference at source precision; regional comparison only.",
+      "sensitivity": "public",
+      "sourceRecord": "https://grdc.bafg.de/downloads/GRDC_Report_36.pdf"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=30.073841%2C-9.666693",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=30.073841%2C-9.666693",
+    "https://www.google.com/maps/search/?api=1&query=29.140194%2C-10.409161",
+    "https://www.google.com/maps/search/?api=1&query=28.681000%2C-11.117000",
+    "https://www.google.com/maps/search/?api=1&query=4.203000%2C9.170000",
+    "https://www.google.com/maps/search/?api=1&query=6.500000%2C10.500000",
+    "https://www.google.com/maps/search/?api=1&query=6.291400%2C10.027700",
+    "https://www.google.com/maps/search/?api=1&query=9.293100%2C13.402800",
+    "https://www.google.com/maps/search/?api=1&query=7.800000%2C6.766700"
+  ],
+  "imageLinkedFeatureCount": 8,
+  "kml": "map-handoff.kml",
+  "pointCount": 8,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Western river comparisons · modern references only"
+}

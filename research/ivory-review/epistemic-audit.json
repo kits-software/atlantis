@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-12T08:58:42.578959+00:00",
+  "caseId": "ij_952aeeccb343",
+  "inputSha256": "daf08adc755bb8a56823059b899fd7aa0fda452cbc6e1d99120b77ee7160db5a",
+  "toolVersion": "1.0.0",
+  "toolSha256": "45dbb6755409c2fc35a3976ac6bc2be139166131b963519d0e67ba1bf589f4fe",
+  "toolFiles": {
+    "epistemic_audit.py": "e6add5c66c9ed425f6e8abcaab31bbc2715d84b62ff4c263d12f01ba97064bec",
+    "epistemic_silence.py": "f9cbc028f806ca582c54bafc40dbf117768ff976008f6ba94518701e56bf2901",
+    "epistemic_completion.py": "715a1deb4d2136199e1bb540da608d4d350583294a3dfdb1fb84a6c76da79b62"
+  },
+  "gate": "pass",
+  "summary": {
+    "error": 0,
+    "warning": 0,
+    "note": 5
+  },
+  "claimResults": [
+    {
+      "claimId": "counts",
+      "type": "derivation",
+      "declaredState": "supported",
+      "evidenceCount": 3,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "Iberian-ivory-2013"
+      ],
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "chips",
+      "type": "derivation",
+      "declaredState": "supported",
+      "evidenceCount": 1,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "Oxford-402"
+      ],
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "number",
+      "type": "inference",
+      "declaredState": "unknown",
+      "evidenceCount": 2,
+      "originFamilyCount": 2,
+      "originFamilies": [
+        "Bom-Jesus",
+        "Oxford-402"
+      ],
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "asian",
+      "type": "inference",
+      "declaredState": "unknown",
+      "evidenceCount": 6,
+      "originFamilyCount": 6,
+      "originFamilies": [
+        "Iberian-ivory-2013",
+        "La-Belena",
+        "Oxford-402",
+        "Palace-Museum",
+        "Valencina-objects",
+        "interpretive-review"
+      ],
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    }
+  ],
+  "findings": [
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[0].evidence",
+      "message": "3 evidence records collapse to 1 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[0].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[1].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[2].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[3].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    }
+  ],
+  "claimBoundary": "This deterministic audit detects unsupported epistemic promotions. It does not establish that a historical interpretation is true."
+}

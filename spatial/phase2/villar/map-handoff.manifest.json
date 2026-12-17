@@ -1,0 +1,79 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 3,
+  "features": [
+    {
+      "featureId": "MAL-CV-1",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.465245,
+          36.67018083
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.670181%2C-4.465245",
+      "image": {
+        "imageCaption": "Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator.",
+        "imagePath": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "imageSourceId": "villar-core-logs"
+      },
+      "locationClass": "ordinary",
+      "name": "MAL-CV-1 \u00b7 off-site geological core"
+    },
+    {
+      "featureId": "MAL-CV-2",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -4.46512111,
+          36.67003556
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.670036%2C-4.465121",
+      "image": {
+        "imageCaption": "Published core comparison, Fig. 8.8 (PDF p. 14). Not an excavation locator.",
+        "imagePath": "https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1",
+        "imageSourceId": "villar-core-logs"
+      },
+      "locationClass": "ordinary",
+      "name": "MAL-CV-2 \u00b7 off-site geological core"
+    },
+    {
+      "featureId": "sa-caleta",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          1.334785,
+          38.867008
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.867008%2C1.334785",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Sa Caleta \u00b7 public heritage locator"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.670181%2C-4.465245",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.670181%2C-4.465245",
+    "https://www.google.com/maps/search/?api=1&query=36.670036%2C-4.465121",
+    "https://www.google.com/maps/search/?api=1&query=38.867008%2C1.334785"
+  ],
+  "imageLinkedFeatureCount": 2,
+  "kml": "map-handoff.kml",
+  "pointCount": 3,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Cerro del Villar cores and Sa Caleta discovery control"
+}

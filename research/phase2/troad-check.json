@@ -1,0 +1,51 @@
+{
+  "inputSha256": "9c672c750a8a07e5bdce3a837f2f279e1c17982395cd338c93eef9b3880201cc",
+  "placesSha256": "49b5960369dc7fdd75b0b782c91b8a04e42817e0b334dcb8043dffd48e2ea719",
+  "greekSha256": "09079c5fcfa9ce76e8005aeea3cafd3f2981a9c1a767117b580824735069f3be",
+  "sourceAnchors": {
+    "degrees.pdf": ["10 février 1787", "thermomètre de Réaumur", "vingt-deuxième degré", "perdue dans les papiers"],
+    "clark.pdf": ["Kirk Geuse", "rose to 62", "rose as before, to 62"],
+    "field.pdf": ["17?4", "21°1 Lufttemperatur"],
+    "hot.pdf": ["63,1", "59,5", "69,5", "68,9"],
+    "spring.pdf": ["Kırkgöz Kaynakları 128 20"],
+    "model.pdf": ["150 meters", "300 meters", "13.7 meters", "dry slipway", "Homer, Ilias 14.32"]
+  },
+  "lateReadings": {
+    "eulo.html": {
+      "anchors": ["ὁ ἐν Φαίδωνι Σωκράτης καὶ ὅτι τῇ ἡμετέρᾳ", "ἐν τῇ ἔξω θαλάττῃ νῆσον καὶ ἤπειρον", "ἐν κοίλῳ φησὶν οἰκεῖν", "ἐπὶ τῶν Φαιάκων καὶ ἐπὶ τοῦ τείχους", "οὐ γὰρ πέπλασται", "πηλός οὗ καὶ ὁ ἐν τῷ Φαίδωνι μέμνηται Σωκράτης"],
+      "startTokens0": [48223, 48239, 48461, 50553, 50564, 50708],
+      "textSha256": "507af840990131ff7aa2191551988e0182d4240dc8e7791962e34f564c64f2f5"
+    },
+    "dam1.html": {
+      "anchors": ["ἡ γῆ δηλοῖ μὲν καὶ ὁ Τίμαιος", "Ἀτλαντίδα νῆσον μείζω γενέσθαι", "Λιβύης τε καὶ Εὐρώπης", "ἡ Ἀτλαντὶς νῆσος ἔξω τῆς οἰκουμένης"],
+      "startTokens0": [19885, 19922, 19928, 20737],
+      "textSha256": "99b405e1773edb23cf92ec078bfe473003af06175e15426bb525796101aae642"
+    },
+    "dam2.html": {"anchors": ["ἡ ἱστορία τῆς Ἀτλαντίδος νήσου", "τὴν καθʼ ἡμᾶς οἰκουμένην"], "startTokens0": [25822, 25827], "textSha256": "059007a544489f900bce741cb3564895db164f93d425132d36778849f8730eb3"}
+  },
+  "water": {
+    "pinarC": {"1787": [27.5, 10.0], "1801": [16.67, 16.67], "1879": [17.4, 16.8, 16.8, 17]},
+    "spreadsC": {"1787": 17.5, "1801": 0.0, "1879": 0.6},
+    "conditional1815SameAirDeltaC": [3.125, 7.5],
+    "absolute1815C": null,
+    "virchowAirDisagreementC": 0.4,
+    "ilion": {"April 1879": {"dry": 0, "envelopeC": [0, 0.7]}, "July 2001": {"dry": 1, "envelopeC": [0.3, 0.3]}, "August 2002": {"dry": 1, "envelopeC": [0.1, 0.5]}, "August 2003": {"dry": 1, "envelopeC": [1.2, 1.2]}},
+    "regionalPositiveC": [59.5, 69.5],
+    "ancientTemperatures": "unknown"
+  },
+  "ridge": {
+    "cut": {
+      "reportedRock": {"heightM": 13, "clearanceAboveWaterM": [15, 13, 11], "meanGradePercentIf150m": 8.67},
+      "reportedHigh": {"heightM": 13.7, "clearanceAboveWaterM": [15.7, 13.7, 11.7], "meanGradePercentIf150m": 9.13},
+      "lowerStressOnly": {"heightM": 11.2, "clearanceAboveWaterM": [13.2, 11.2, 9.2], "meanGradePercentIf150m": 7.47}
+    },
+    "depthDifferenceCm": 70,
+    "nominalDifferenceBP": 150,
+    "datedObstruction": false,
+    "haulwayDemonstrated": false
+  },
+  "modernReferenceDistanceKm": {"pinar": 8.15, "dumrek": 8.7, "yeni": 6.87, "ach": 8.75, "kestan": 24.28},
+  "borrowing": "unknown",
+  "independentAccount": "not-established",
+  "identity": "not-supported"
+}

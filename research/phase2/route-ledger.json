@@ -1,0 +1,523 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "route-language",
+  "question": "Does the western sailing limit describe the loss of a route through time?",
+  "asOf": "2026-12-15",
+  "sources": [
+    {"id":"h","originFamily":"author:Herodotus","originKeys":["author:Herodotus","Perseus:tlg0016.tlg001"],"kind":"research record","capability":"direct","locator":"https://lexundria.com/hdt/2.102/mcly","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"2.102.2, 4.21 and 4.28","completeness":"Named entries, dates or passages only."},"limitations":["Priestly report and geography. Not sailing logs."]},
+    {"id":"s","originFamily":"text:Skylax","originKeys":["text:Skylax","dependence:kerne-geography"],"kind":"research record","capability":"direct","locator":"https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0065/tlg001/tlg0065.tlg001.1st1K-grc1.xml","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Müller §§34, 68, 98, 110 and 112","completeness":"Named entries, dates or passages only."},"limitations":["Received wording not securely earlier than Plato."]},
+    {"id":"han","originFamily":"text:Hanno","originKeys":["text:Hanno","dependence:kerne-geography"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/247","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"§§10–11","completeness":"Named entries, dates or passages only."},"limitations":["Surviving account not a securely dated baseline."]},
+    {"id":"date","originFamily":"study:Shipley","originKeys":["study:Shipley","text:Skylax"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/pseudoskylax-and-the-natural-philosophers/E1184FCE5F28921075CABB56BFF977AB","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Proposed date of compilation","completeness":"Named entries, dates or passages only."},"limitations":["Dating debated, not a terminus for particular sailing information."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato","Plato:dialogues"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Narrative, not empirical measurement."]},
+    {"id":"ar","originFamily":"author:Aristotle","originKeys":["author:Aristotle"],"kind":"research record","capability":"direct","locator":"https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Meteorologica 353a, 354a","completeness":"Named entries, dates or passages only."},"limitations":["Not dated proof before the dialogues."]},
+    {"id":"po","originFamily":"author:Polybius","originKeys":["author:Polybius"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/4%2A.html","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"4.40.8","completeness":"Named entries, dates or passages only."},"limitations":["Later, reports pilotage, not a verified survey."]},
+    {"id":"tu","originFamily":"sample:LU-8428","originKeys":["sample:LU-8428","core:K4-53"],"kind":"research record","capability":"direct","locator":"https://wiredspace.wits.ac.za/bitstreams/e98c5f04-92f8-4026-be8b-b728112836c9/download","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Table 4, K4-53","completeness":"Named entries, dates or passages only."},"limitations":["Reported interval in a single bore; older radiocarbon data reused."]},
+    {"id":"th","originFamily":"author:Thucydides","originKeys":["author:Thucydides"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/52","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"3.81 and 4.8","completeness":"Named entries, dates or passages only."},"limitations":["Tactical movements not depths."]},
+    {"id":"st","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/10B%2A.html","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"10.2.8","completeness":"Named entries, dates or passages only."},"limitations":["Retrospective."]},
+    {"id":"rh","originFamily":"author:Strabo","originKeys":["author:Strabo","tradition:Marius"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4A%2A.html","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"4.1.8","completeness":"Named entries, dates or passages only."},"limitations":["No dated profile."]},
+    {"id":"pm","originFamily":"author:Plutarch","originKeys":["author:Plutarch","tradition:Marius"],"kind":"research record","capability":"direct","locator":"https://lexundria.com/plut_mar/15/prr","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Marius 15","completeness":"Named entries, dates or passages only."},"limitations":["Independence from other accounts unresolved."]},
+    {"id":"pr","originFamily":"author:Polybius","originKeys":["author:Polybius"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html","accessedAt":"2026-12-15","coverage":{"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"3.41.4–6","completeness":"Named entries, dates or passages only."},"limitations":["Anchorage off a mouth, not draft inside."]}
+  ],
+  "claims": [
+    {
+      "id": "word",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Kerne guide and the Sesostris passage pair a navigability expression with a negative adverb and shallows.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Target clauses","source":["h","s"]},
+      "evidence": [
+        {
+          "sourceId": "h",
+          "locator": "2.102.2",
+          "note": "Voyage reaching a limit.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "s",
+          "locator": "112",
+          "note": "Limit beyond an island.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Same construction can mark time."
+      ],
+      "alternatives": [
+        "Parallel navigation language rather than common event."
+      ],
+      "whatWouldChange": "Different reading in a critical edition.",
+      "unsearched": [
+        "Lost exemplars."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Compare 4.21 boundary and §98 temporal wording."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "limit",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The Kerne reports record the same track passing from navigable to physically shut.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Voyage accounts","source":["han","s","date"]},
+      "evidence": [
+        {
+          "sourceId": "han",
+          "locator": "10–11",
+          "note": "Returns to Kerne and sails south.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "s",
+          "locator": "112",
+          "note": "Hazard beyond and local small boats.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "date",
+          "locator": "abstract",
+          "note": "Late compilation proposed.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "No established sequence or matching track."
+      ],
+      "alternatives": [
+        "Different reports, vessel sizes or a spatial limit."
+      ],
+      "whatWouldChange": "Contemporary passage records on both sides of one dated bar change.",
+      "unsearched": [
+        "Earlier sailing directions."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Compare §110 tide and §34 cutting."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Voyage accounts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "plato",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Plato explicitly opposes past travel to present mud obstruction.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Narrative order","source":["tim"]},
+      "evidence": [
+        {
+          "sourceId": "tim",
+          "locator": "24e–25d",
+          "note": "Then versus now; settling island.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "No measured section."
+      ],
+      "alternatives": [
+        "Invented geography."
+      ],
+      "whatWouldChange": "A different Greek reading.",
+      "unsearched": [
+        "Antecedent accounts."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Kerne is spatially qualified."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "size",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Aristotle reports smaller ships trading into Maeotis than sixty years earlier.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Vessel comparisons","source":["ar"]},
+      "evidence": [
+        {
+          "sourceId": "ar",
+          "locator": "353a",
+          "note": "Smaller now; silt explanation.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Size does not uniquely measure permissible draught."
+      ],
+      "alternatives": [
+        "Fleet or trade changes."
+      ],
+      "whatWouldChange": "Contrary text or a size register.",
+      "unsearched": [
+        "Fleet composition."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "354a has western mud but no such comparison."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "pilot",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Polybius qualifies the problem for larger ships by the need for a pilot.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Reported access","source":["po"]},
+      "evidence": [
+        {
+          "sourceId": "po",
+          "locator": "4.40.8",
+          "note": "Without a pilot.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "A pilot cannot guarantee entry."
+      ],
+      "alternatives": [
+        "Variable safe lanes."
+      ],
+      "whatWouldChange": "Different reading.",
+      "unsearched": [
+        "Independent voyages."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Do not generalize to all ships."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "depth",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The main entrance into Maeotis crossed a specific ship-draft threshold in 450–300 BCE.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Marine and route comparison","source":["tu","ar","s","h"]},
+      "evidence": [
+        {
+          "sourceId": "tu",
+          "locator": "Table 4",
+          "note": "2590 ± 150 cal BP over a broad reported interval.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "ar",
+          "locator": "353a",
+          "note": "Smaller trading vessels.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "s",
+          "locator": "68",
+          "note": "Entry described.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "h",
+          "locator": "4.28",
+          "note": "Winter freezing.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Sample predates window; channel attribution unresolved."
+      ],
+      "alternatives": [
+        "Seasonality, local silt or different fleet."
+      ],
+      "whatWouldChange": "A paired sill transect, coeval water levels and ship drafts.",
+      "unsearched": [
+        "Minimum depth along each route."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Sediment depth differs from water depth."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Marine and route comparison",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "haul",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Thucydides twice reports ship movement across the Leucadian isthmus.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Peloponnesian ship movements","source":["th"]},
+      "evidence": [
+        {
+          "sourceId": "th",
+          "locator": "3.81.1, 4.8.2",
+          "note": "Portage and concealment.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Does not establish sailing depth."
+      ],
+      "alternatives": [
+        "Tactical bypass."
+      ],
+      "whatWouldChange": "New reading of the action.",
+      "unsearched": [
+        "Fleet logs."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Check cause of the detour."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "cut",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A navigable Leucas cut had physically closed by the reported portages.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Classical engineering","source":["th","st","s"]},
+      "evidence": [
+        {
+          "sourceId": "th",
+          "locator": "3.81.1, 4.8.2",
+          "note": "Avoidance.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "st",
+          "locator": "10.2.8",
+          "note": "Corinthian cut.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "s",
+          "locator": "34",
+          "note": "Present island.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "No matched through-voyage and barrier dating."
+      ],
+      "alternatives": [
+        "Selection of a concealed route."
+      ],
+      "whatWouldChange": "Linked voyage and dated sediment barrier.",
+      "unsearched": [
+        "Original canal depth."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Do not conflate island status and through-access."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Classical engineering",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "rhone",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Later writers associate the Rhône bypass with sediment hindering ship entry.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Roman reported access","source":["rh","pm"]},
+      "evidence": [
+        {
+          "sourceId": "rh",
+          "locator": "4.1.8",
+          "note": "Entrances silting.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "pm",
+          "locator": "15.2–3",
+          "note": "Supply difficulties and diversion.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "No measured section; the reports may share an origin."
+      ],
+      "alternatives": [
+        "Embellished public works narrative."
+      ],
+      "whatWouldChange": "Earlier account with a different cause.",
+      "unsearched": [
+        "Original bar and channel records."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Neither source is pre-Platonic."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "mouth",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The same bar crossed by an earlier fleet later forced the Rhône diversion.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Massaliotic mouth","source":["pr","rh"]},
+      "evidence": [
+        {
+          "sourceId": "pr",
+          "locator": "3.41.4–6",
+          "note": "Anchorage off mouth.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "rh",
+          "locator": "4.1.8",
+          "note": "Mouths in plural.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Anchoring offshore need not entail crossing."
+      ],
+      "alternatives": [
+        "Different distributaries."
+      ],
+      "whatWouldChange": "Named reach, earlier internal passage, dated deposit.",
+      "unsearched": [
+        "Original sailing logs."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Offshore versus through-passage."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Massaliotic mouth",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The Kerne hazard identifies a historical source for the loss in Plato.",
+      "scope": {"spatial":"Atlantic approaches and voyage comparisons","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Source attribution","source":["s","han","tim"]},
+      "evidence": [
+        {
+          "sourceId": "s",
+          "locator": "112",
+          "note": "Spatial limit.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "han",
+          "locator": "10–11",
+          "note": "Southbound trip.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "tim",
+          "locator": "24e–25d",
+          "note": "Then versus now.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "No linked calamity, route and date."
+      ],
+      "alternatives": [
+        "Common navigation lore, literary design or composite."
+      ],
+      "whatWouldChange": "Independent early naming of loss and a matching dated occupied shore.",
+      "unsearched": [
+        "Earlier source of either tradition."
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Do not transfer a change in vessel size at Maeotis to the Atlantic."
+        ],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Source attribution",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Tracks and chronology at Kerne.",
+    "Ship-specific clearance on each route.",
+    "Independent transmission to Plato."
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

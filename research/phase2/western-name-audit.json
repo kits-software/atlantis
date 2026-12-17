@@ -1,0 +1,321 @@
+{
+  "asOf": "2026-12-12",
+  "selection": "exploratory, after reading the target",
+  "papyrusAudit": {
+    "documents": [
+      {
+        "dclp": "59974",
+        "inventory": "Princeton, University Library AM 4096",
+        "copyCE": [
+          100,
+          199
+        ],
+        "bodyNameHits": [],
+        "column2SuppliedLineLabels": [
+          "0",
+          "18",
+          "19"
+        ]
+      },
+      {
+        "dclp": "60109",
+        "inventory": "Cambridge, University Library Add. Ms. 6354",
+        "copyCE": [
+          100,
+          299
+        ]
+      }
+    ],
+    "scholion": "urn:cts:greekLit:tlg5026.msA.hmt:18.167",
+    "folio": "248v",
+    "reference": "Iliad 18.486",
+    "creditedTitleForm": "Ἀτλαντικῶν",
+    "papyrusForm": "Λύκος",
+    "hmtForm": "Λύκων",
+    "attribution": "plausible through indirect testimony, direct copying unresolved",
+    "sources": {
+      "dclp-59974.xml": {
+        "url": "https://raw.githubusercontent.com/papyri/idp.data/d9387868bbe30de24f4674805b28ae1070029e1b/DCLP/59/59974.xml",
+        "sha256": "260c4dd06a9da34214d42fdc6b8aa8620ecd24c7986e092cf56c83bd12af8b8b"
+      },
+      "dclp-60109.xml": {
+        "url": "https://raw.githubusercontent.com/papyri/idp.data/d9387868bbe30de24f4674805b28ae1070029e1b/DCLP/60/60109.xml",
+        "sha256": "67d152b6be5b795086882bd7cab319368c6e5e7d58c3cfa209ec3a29cf63f1a6"
+      },
+      "hmt-venetus18.xml": {
+        "url": "https://raw.githubusercontent.com/homermultitext/hmt-archive/847a854ca323d346a2609eb6c39ad545f76b11ef/archive/tei-editions/scholia/VenetusA-Scholia-18.xml",
+        "sha256": "bf114fb367c45df613c804e6eceb8b3d96473cacbccc82bcbac2b7bf1b8f9e8a"
+      },
+      "hmt-venetus18.cex": {
+        "url": "https://raw.githubusercontent.com/homermultitext/hmt-archive/847a854ca323d346a2609eb6c39ad545f76b11ef/archive/dse-data/dse-va-scholia18.cex",
+        "sha256": "cf260af241908ab3a8b007b063352460cfebce8a0c52968edc4faea60224edff"
+      }
+    }
+  },
+  "nameScan": {
+    "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "workCount": 62,
+    "tokenCount": 891370,
+    "patterns": {
+      "atlas": "ατλασ|ατλαν\\w*|ατλαγεν\\w*",
+      "gadeira": "γαδ(?:ει|η|ι)ρ\\w*",
+      "eumelos": "ευμηλ\\w*"
+    },
+    "inventorySha256": "620285ac6f073e2d5b1c9a8766ce1e66ed66bae6f00a53ed6597f02dd011b326",
+    "hitSchema": [
+      "zero-based whitespace token",
+      "query family",
+      "normalized form"
+    ],
+    "totals": {
+      "atlas": 21,
+      "eumelos": 12,
+      "gadeira": 2
+    },
+    "hits": {
+      "tlg0006.tlg005.perseus-grc2.xml": [
+        [
+          18,
+          "atlas",
+          "ατλαντικων"
+        ],
+        [
+          4382,
+          "atlas",
+          "ατλασ"
+        ],
+        [
+          6215,
+          "atlas",
+          "ατλαντικων"
+        ]
+      ],
+      "tlg0006.tlg009.perseus-grc2.xml": [
+        [
+          1396,
+          "atlas",
+          "ατλαντικων"
+        ],
+        [
+          2328,
+          "atlas",
+          "ατλαντοσ"
+        ]
+      ],
+      "tlg0006.tlg010.perseus-grc2.xml": [
+        [
+          1,
+          "atlas",
+          "ατλασ"
+        ]
+      ],
+      "tlg0006.tlg018.perseus-grc2.xml": [
+        [
+          1060,
+          "eumelos",
+          "ευμηλοσ"
+        ]
+      ],
+      "tlg0011.tlg008.perseus-grc2.xml": [
+        [
+          1399,
+          "atlas",
+          "ατλαντιδοσ"
+        ]
+      ],
+      "tlg0012.tlg001.perseus-grc2.xml": [
+        [
+          9451,
+          "eumelos",
+          "ευμηλοσ"
+        ],
+        [
+          9792,
+          "eumelos",
+          "ευμηλοσ"
+        ],
+        [
+          101578,
+          "eumelos",
+          "ευμηλοσ"
+        ],
+        [
+          102060,
+          "eumelos",
+          "ευμηλοσ"
+        ],
+        [
+          102237,
+          "eumelos",
+          "ευμηλοιο"
+        ],
+        [
+          102937,
+          "eumelos",
+          "ευμηλου"
+        ],
+        [
+          103491,
+          "eumelos",
+          "ευμηλω"
+        ],
+        [
+          103532,
+          "eumelos",
+          "ευμηλω"
+        ]
+      ],
+      "tlg0012.tlg002.perseus-grc2.xml": [
+        [
+          361,
+          "atlas",
+          "ατλαντοσ"
+        ],
+        [
+          15690,
+          "eumelos",
+          "ευμηλοσ"
+        ],
+        [
+          23809,
+          "atlas",
+          "ατλαντοσ"
+        ],
+        [
+          54662,
+          "eumelos",
+          "ευμηλοσ"
+        ]
+      ],
+      "tlg0016.tlg001.perseus-grc2.xml": [
+        [
+          27334,
+          "atlas",
+          "ατλαντισ"
+        ],
+        [
+          75672,
+          "gadeira",
+          "γαδειροισι"
+        ],
+        [
+          80283,
+          "atlas",
+          "ατλασ"
+        ],
+        [
+          95088,
+          "atlas",
+          "ατλασ"
+        ],
+        [
+          95140,
+          "atlas",
+          "ατλαντεσ"
+        ],
+        [
+          95154,
+          "atlas",
+          "ατλαντων"
+        ]
+      ],
+      "tlg0020.tlg001.perseus-grc2.xml": [
+        [
+          3494,
+          "atlas",
+          "ατλαντα"
+        ],
+        [
+          3541,
+          "atlas",
+          "ατλασ"
+        ],
+        [
+          6533,
+          "atlas",
+          "ατλαντισ"
+        ]
+      ],
+      "tlg0020.tlg002.perseus-grc2.xml": [
+        [
+          2773,
+          "atlas",
+          "ατλαγενεων"
+        ]
+      ],
+      "tlg0033.tlg001.perseus-grc2.xml": [
+        [
+          2625,
+          "eumelos",
+          "ευμηλοιο"
+        ]
+      ],
+      "tlg0033.tlg002.perseus-grc2.xml": [
+        [
+          4193,
+          "atlas",
+          "ατλασ"
+        ]
+      ],
+      "tlg0033.tlg003.perseus-grc2.xml": [
+        [
+          1494,
+          "gadeira",
+          "γαδειρων"
+        ]
+      ],
+      "tlg0085.tlg003.perseus-grc2.xml": [
+        [
+          1969,
+          "atlas",
+          "ατλαντοσ"
+        ],
+        [
+          2358,
+          "atlas",
+          "ατλαντοσ"
+        ]
+      ]
+    },
+    "worksContainingGadeira": {
+      "tlg0016.tlg001.perseus-grc2.xml": {
+        "atlasGadeiraSpan": 4612,
+        "eumelosGadeiraSpan": null,
+        "threeWaySpan": null
+      },
+      "tlg0033.tlg003.perseus-grc2.xml": {
+        "atlasGadeiraSpan": null,
+        "eumelosGadeiraSpan": null,
+        "threeWaySpan": null
+      }
+    },
+    "positiveControl": {
+      "passage": "Critias 114b",
+      "sha256": "381a66b13e409af620225f86f57c04b919cdd5856c6d931243522dc30911291e",
+      "hits": [
+        [
+          1,
+          "atlas",
+          "ατλασ"
+        ],
+        [
+          21,
+          "gadeira",
+          "γαδειρικησ"
+        ],
+        [
+          31,
+          "eumelos",
+          "ευμηλον"
+        ],
+        [
+          35,
+          "gadeira",
+          "γαδειρον"
+        ]
+      ],
+      "threeWaySpan": 31
+    }
+  },
+  "limit": "Stem hits include homonyms and adjectives. The control demonstrates retrieval only. No lost source, borrowing or historical identity is inferred."
+}

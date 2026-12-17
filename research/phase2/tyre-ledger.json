@@ -1,0 +1,559 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlantis-tyre-control",
+  "question": "Do Tyrian accounts and island contexts identify a western maritime loss or a demonstrable source for Plato?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"treaty","originFamily":"SAA:P336126","originKeys":["SAA:P336126"],"kind":"ORACC edited treaty","capability":"direct","locator":"https://oracc.museum.upenn.edu/saao/saa02/P336126/html","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Esarhaddon, seventh century BCE","collection":"SAA 02 005 rev. iii 15–30; iv 10–15","completeness":"Specified text, edition or trenches only."},"limitations":["Ship clause is a curse, not a narrated loss."]},
+    {"id":"siege","originFamily":"RINAP:Q003702","originKeys":["RINAP:Q003702"],"kind":"ORACC royal account","capability":"direct","locator":"https://oracc.museum.upenn.edu/rinap/rinap5/Q003702/html","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and Gambulu","temporal":"Seventh century BCE","collection":"Ashurbanipal 3 ii 38–62 and vi 10–41","completeness":"Specified text, edition or trenches only."},"limitations":["Repeated editions do not confirm a victory. Distinct from the Babylonian episode."]},
+    {"id":"ez","originFamily":"OSHB","originKeys":["OSHB:WLC","Ezek:tradition"],"kind":"Open Scriptures Hebrew Bible","capability":"direct","locator":"https://github.com/openscriptures/morphhb/blob/21f5a75ca4369dc88f355f07716db901c05755f4/wlc/Ezek.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"Ezek whole-book direct words plus alternate-word check; commit db6c5c9","completeness":"Specified text, edition or trenches only."},"limitations":["Annotations are readings, not geographic assignments."]},
+    {"id":"is","originFamily":"OSHB","originKeys":["OSHB:WLC","Isa:tradition"],"kind":"Open Scriptures Hebrew Bible","capability":"direct","locator":"https://github.com/openscriptures/morphhb/blob/21f5a75ca4369dc88f355f07716db901c05755f4/wlc/Isa.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"Isa whole-book direct words plus alternate-word check; commit db6c5c9","completeness":"Specified text, edition or trenches only."},"limitations":["Annotations are readings, not geographic assignments."]},
+    {"id":"je","originFamily":"OSHB","originKeys":["OSHB:WLC","Jer:tradition"],"kind":"Open Scriptures Hebrew Bible","capability":"direct","locator":"https://github.com/openscriptures/morphhb/blob/21f5a75ca4369dc88f355f07716db901c05755f4/wlc/Jer.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"Jer whole-book direct words plus alternate-word check; commit db6c5c9","completeness":"Specified text, edition or trenches only."},"limitations":["Annotations are readings, not geographic assignments."]},
+    {"id":"gr26","originFamily":"Greek edition","originKeys":["Koine:Rahlfs","Ezek:tradition"],"kind":"Rahlfs online reading text","capability":"direct","locator":"https://www.thekoinebible.com/text/rahlfs/ezekiel/26.html","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"ez26 selected verses","completeness":"Specified text, edition or trenches only."},"limitations":["Not a transcript of P967, nor necessarily Plato's wording."]},
+    {"id":"gr27","originFamily":"Greek edition","originKeys":["Koine:Rahlfs","Ezek:tradition"],"kind":"Rahlfs online reading text","capability":"direct","locator":"https://www.thekoinebible.com/text/rahlfs/ezekiel/27.html","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"ez27 selected verses","completeness":"Specified text, edition or trenches only."},"limitations":["Not a transcript of P967, nor necessarily Plato's wording."]},
+    {"id":"gr28","originFamily":"Greek edition","originKeys":["Koine:Rahlfs","Ezek:tradition"],"kind":"Rahlfs online reading text","capability":"direct","locator":"https://www.thekoinebible.com/text/rahlfs/ezekiel/28.html","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"ez28 selected verses","completeness":"Specified text, edition or trenches only."},"limitations":["Not a transcript of P967, nor necessarily Plato's wording."]},
+    {"id":"grj","originFamily":"Greek edition","originKeys":["Koine:Rahlfs","Jer:tradition"],"kind":"Rahlfs online reading text","capability":"direct","locator":"https://www.thekoinebible.com/text/rahlfs/jeremiah/28.html","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"jer28 selected verses","completeness":"Specified text, edition or trenches only."},"limitations":["Not a transcript of P967, nor necessarily Plato's wording."]},
+    {"id":"aland","originFamily":"P967","originKeys":["codex:P967","Ezek:tradition"],"kind":"Manuscript inventory","capability":"direct","locator":"https://api.pageplace.de/preview/DT0400.9783110832235_A32373698/preview-9783110832235_A32373698.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Princeton and Madrid","temporal":"Codex c. 200 CE","collection":"Aland I 010 p.30, PDF 44","completeness":"Specified text, edition or trenches only."},"limitations":["Ranges, not legibility of every letter."]},
+    {"id":"bne","originFamily":"P967","originKeys":["codex:P967","Ezek:tradition"],"kind":"Exhibition image","capability":"direct","locator":"https://cpage.mpr.gob.es/publicacion/papiro-ezequiel-2025-191250073-0000/","accessedAt":"2026-12-12","coverage":{"spatial":"Madrid","temporal":"Codex c. 200 CE","collection":"Fig. 1 p.13, PDF 14, P.Matr.Bibl. 1","completeness":"Specified text, edition or trenches only."},"limitations":["Two sides of a single leaf."]},
+    {"id":"lee","originFamily":"Ezekiel commentary","originKeys":["Ezek:tradition","codex:P967"],"kind":"Critical study","capability":"direct","locator":"https://www.sbl-site.org/wp-content/uploads/2024/12/9780884141808_OA.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","collection":"Lee pp.105–107 and 190 n.30","completeness":"Specified text, edition or trenches only."},"limitations":["Layering is an interpretation, not a date of origin."]},
+    {"id":"hdt","originFamily":"Perseus","originKeys":["Perseus:91595f89","work:hdt"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Selected pre-Platonic and later Greek accounts","collection":"Histories 2.44, 2.112, 7.98, 8.67","completeness":"Specified text, edition or trenches only."},"limitations":["Literary evidence for Greek representation only."]},
+    {"id":"eur","originFamily":"Perseus","originKeys":["Perseus:91595f89","work:eur"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0006/tlg015/tlg0006.tlg015.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Selected pre-Platonic and later Greek accounts","collection":"Phoenissae 202–216, 638–657","completeness":"Specified text, edition or trenches only."},"limitations":["Literary evidence for Greek representation only."]},
+    {"id":"iso","originFamily":"Perseus","originKeys":["Perseus:91595f89","work:iso"],"kind":"Greek edition","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0010/tlg015/tlg0010.tlg015.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and the eastern Mediterranean","temporal":"Selected pre-Platonic and later Greek accounts","collection":"Evagoras 62","completeness":"Specified text, edition or trenches only."},"limitations":["Literary evidence for Greek representation only."]},
+    {"id":"founders","originFamily":"Eusebius:Philistus","originKeys":["Eusebius:Philistus"],"kind":"Indirect fragment","capability":"direct","locator":"https://www.dfhg-project.org/DFHG/digger.php?onoffswitch=on&what%5B%5D=author%7CPHILISTUS","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre and Carthage","temporal":"Selected pre-Platonic and later Greek accounts","collection":"FHG Philistus 50 p.190","completeness":"Specified text, edition or trenches only."},"limitations":["Neither original text nor recorded audience."]},
+    {"id":"court","originFamily":"Plutarch:Dion","originKeys":["Plutarch:Dion"],"kind":"Biography","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Dion%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Syracuse and Carthage","temporal":"Selected pre-Platonic and later Greek accounts","collection":"Dion 11–14","completeness":"Specified text, edition or trenches only."},"limitations":["Later narrative, not minutes or a transcript."]},
+    {"id":"attic","originFamily":"Straton:RO21","originKeys":["Straton:RO21"],"kind":"Inscription edition","capability":"direct","locator":"https://www.atticinscriptions.com/inscription/RO/21","accessedAt":"2026-12-12","coverage":{"spatial":"Athens and Sidon","temporal":"Fourth century BCE","collection":"AIO RO 21, decree for Straton","completeness":"Specified text, edition or trenches only."},"limitations":["Aid and privileges concern Sidon, and the dating has changed."]},
+    {"id":"sector2","originFamily":"Acropolis:sector2","originKeys":["Acropolis:sector2"],"kind":"Excavation report","capability":"direct","locator":"https://diposit.ub.edu/server/api/core/bitstreams/752a7731-45c4-4090-9c12-778e93877d02/content","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE and later reuse","collection":"Aubet and Núñez pp.130–132","completeness":"Specified text, edition or trenches only."},"limitations":["Ceramic dating; later dismantling."]},
+    {"id":"unit15","originFamily":"Sector7A:15","originKeys":["Sector7A:15"],"kind":"Excavation overview","capability":"direct","locator":"https://backoffice.biblio.ugent.be/download/8501495/8764201","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE and later reuse","collection":"Boschloos pp.3–5","completeness":"Specified text, edition or trenches only."},"limitations":["No precise duration or cause for hiatus."]},
+    {"id":"mud","originFamily":"Marriner:TXXIV","originKeys":["Marriner:TXXIV"],"kind":"Cores and interpretation","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Levant/Tyr/Tyr-Marriner2008.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE and later reuse","collection":"Figs. 14–17, pp.1297–99","completeness":"Specified text, edition or trenches only."},"limitations":["Material may have been moved. No date of final drowning."]},
+    {"id":"east","originFamily":"Brocard:TYR","originKeys":["Brocard:TYR","Marriner:TXXIV"],"kind":"Geomorphic synthesis","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/AdG/TyreCauseway-Brocard2024.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre island and adjoining harbours","temporal":"Antiquity and later","collection":"Brocard et al. §§4.4–4.6 and p.12","completeness":"Specified text, edition or trenches only."},"limitations":["Uses earlier data too; timing of rise debated."]},
+    {"id":"mole","originFamily":"ARESMAR:S1","originKeys":["ARESMAR:S1"],"kind":"Underwater survey","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Levant/Tyr/Tyr-Castellvi2007.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE and later reuse","collection":"S1 pp.59,66,69","completeness":"Specified text, edition or trenches only."},"limitations":["Mixed fill, unknown date of displacement."]},
+    {"id":"tim","originFamily":"Plato","originKeys":["Plato:dialogues"],"kind":"ancient text","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Timaeus 21e–25d; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["Internal Platonic control, not independent testimony."]},
+    {"id":"cri","originFamily":"Plato","originKeys":["Plato:dialogues"],"kind":"ancient text","capability":"direct","locator":"https://topostext.org/work/553","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Critias 108e–109a; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["Internal Platonic control, not independent testimony."]}
+  ],
+  "claims": [
+    {
+      "id": "ships-not-city",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The treaty regulates shipwreck and trade, invokes waves against ships, then separately invokes ruin of land and deportation.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Seventh century BCE","population":"Treaty clauses","source":["treaty"]},
+      "evidence": [
+        {"sourceId":"treaty","locator":"iii 15–22 and iv 10–15","note":"Ship, people and land have different predicates.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both clauses address one ruler."
+      ],
+      "alternatives": [
+        "Connected maritime and terrestrial threats, not a single inundation."
+      ],
+      "whatWouldChange": "A different object of the weather curse in a better collation.",
+      "unsearched": [
+        "New joins and primary collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read the following land clause."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "campaign-swap",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "The city dissolved with water in Ashurbanipal 3 vi 36 is the island Tyre of ii 38.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Seventh century BCE","population":"Same-text water losses","source":["siege"]},
+      "evidence": [
+        {"sourceId":"siege","locator":"ii 38–62 versus vi 10–41","note":"Third campaign ends with reopening Tyrian routes; eighth names river-bounded Ša-pī-Bēl.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "Whole-inscription word counts unite all five motif families."
+      ],
+      "alternatives": [
+        "Two different campaigns."
+      ],
+      "whatWouldChange": "A collation reassigning the antecedent in column vi.",
+      "unsearched": [
+        "Unedited joins and variants."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep city, campaign, verb and actor together."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Same-text water losses",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "fourteen-forms",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Fourteen forms in three files split by OSHB annotation into eleven proper-name uses and three stone uses; all three stone uses occur in Ezekiel.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","population":"WLC main word nodes and nested checks","source":["ez","is","je"]},
+      "evidence": [
+        {"sourceId":"ez","locator":"1:16; 10:9; 27:12,25; 28:13; 38:13","note":"Three of each; compare wheels, traders and jewels.","relation":"supports"},
+        {"sourceId":"is","locator":"2:16; 23:1,6,10,14; 60:9; 66:19","note":"Seven proper names.","relation":"supports"},
+        {"sourceId":"je","locator":"10:9","note":"One source of silver.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A metal or precious material can circulate with a geographic name."
+      ],
+      "alternatives": [
+        "Stone labels may have geographic associations."
+      ],
+      "whatWouldChange": "Other spellings or a corrected annotation in these files.",
+      "unsearched": [
+        "Other books, homophones and reconstructed readings."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare consonants with both labels and check the stone list."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "target-switch",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "In Ezekiel 27 the city being mourned and wrecked is the polity named Tarshish rather than Tyre.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","population":"Bearer of the lament","source":["ez","gr27"]},
+      "evidence": [
+        {"sourceId":"ez","locator":"27:2–3,12,25–27,32,34","note":"Tyre named as lament subject; supplier and carrier are not the addressee.","relation":"contradicts"},
+        {"sourceId":"gr27","locator":"12,25–26","note":"Carthaginians; your merchants, not the ship's identity.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Tarshish vessels appear immediately before the wreck."
+      ],
+      "alternatives": [
+        "Tyre personified as a loaded vessel."
+      ],
+      "whatWouldChange": "An explicit ancient reading naming the lost polity as Tarshish.",
+      "unsearched": [
+        "Lost witnesses and prehistory."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Hold Tarshish = Tartessos provisionally and retest the subject."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Bearer of the lament",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "formula",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Ezekiel 27:36 and 28:19 repeat the same five closing words in the consonantal text for the city-ship and king; 26:21 varies the formula.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","population":"Verse endings","source":["ez","gr28"]},
+      "evidence": [
+        {"sourceId":"ez","locator":"26:21; 27:2,36; 28:12,18–19","note":"The second lament ends after fire and ashes.","relation":"supports"},
+        {"sourceId":"gr28","locator":"28:19","note":"Greek wording not counted as another identical Hebrew formula.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "There is genuinely a water-covered city image in 26:19."
+      ],
+      "alternatives": [
+        "Shared finality can express judgment by different means."
+      ],
+      "whatWouldChange": "Revised word divisions or addressees.",
+      "unsearched": [
+        "Full ancient reception."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep the royal fire context."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "inland-check",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A different oracle describes the sea rising over Babylon and waves covering it.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","population":"City-coverage language","source":["je","grj"]},
+      "evidence": [
+        {"sourceId":"je","locator":"51:42,63–64","note":"Sea language and a separate action involving the Euphrates.","relation":"supports"},
+        {"sourceId":"grj","locator":"28:42","note":"Different chapter numbering; same narrative tradition.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Comparable language does not fix a shared author or direction."
+      ],
+      "alternatives": [
+        "A siege, river imagery or theological destruction can supply the image."
+      ],
+      "whatWouldChange": "A different city referent in these verses.",
+      "unsearched": [
+        "Other ancient descriptions of Babylonian water works."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare an inland city."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "versions",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Greek reading uses Carthaginians, adds gold and gives a south wind where the Hebrew has Tarshish, four metals and an east wind.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Hebrew prophets and ancient Greek versions","population":"Named edition readings","source":["ez","gr27","gr26"]},
+      "evidence": [
+        {"sourceId":"ez","locator":"27:12,25–26","note":"Two Tarshish forms; east wind.","relation":"supports"},
+        {"sourceId":"gr27","locator":"12,25–26","note":"Both merchant readings and the wind checked.","relation":"supports"},
+        {"sourceId":"gr26","locator":"19–20","note":"Water and pit remain in the different chapter.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both versions retain the wreck of a laden vessel."
+      ],
+      "alternatives": [
+        "Different Vorlage, cultural substitution or translation choice."
+      ],
+      "whatWouldChange": "Collation of the exact printed editions or manuscripts.",
+      "unsearched": [
+        "All critical variants."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not backdate the Greek to Plato."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "leaf-scope",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "P967 covers the pertinent stretches across more than one holding; the transition to 28:19 falls on the Madrid part.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Codex c. 200 CE","population":"Codex coverage, not exact letters","source":["aland","bne","lee"]},
+      "evidence": [
+        {"sourceId":"aland","locator":"010 p.30, 60r–67v","note":"B and E divisions.","relation":"supports"},
+        {"sourceId":"bne","locator":"Fig.1 p.13","note":"Madrid P.Matr.Bibl. 1 pp.65–66.","relation":"supports"},
+        {"sourceId":"lee","locator":"190 n.30","note":"26:1 date variants preclude a single exact chronological label.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A much older tradition can survive on later papyrus."
+      ],
+      "alternatives": [
+        "A later copy of a composite text."
+      ],
+      "whatWouldChange": "Direct recollation or revised foliation.",
+      "unsearched": [
+        "Full Princeton collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Two holdings do not equal two witnesses."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "island-return",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "The entire island city of Tyre disappeared permanently in the early sixth century BCE.",
+      "scope": {"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE and later reuse","population":"Post-event island activity","source":["unit15","sector2","hdt"]},
+      "evidence": [
+        {"sourceId":"unit15","locator":"Sector 7A, Unit 15, Fig.4","note":"Persian basin/bin and Hellenistic overbuild.","relation":"contradicts"},
+        {"sourceId":"sector2","locator":"Campaign 2018 pp.130–132","note":"Later occupation of the acropolis and partial reuse.","relation":"contradicts"},
+        {"sourceId":"hdt","locator":"2.44.1–3","note":"Fifth-century author describes a functioning cult and priestly discussion.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Sections are local; the later city need not be unchanged."
+      ],
+      "alternatives": [
+        "Occupation survived or resumed; shoreline retreat and temporary damage remain possible."
+      ],
+      "whatWouldChange": "Redating or relocating all later island contexts.",
+      "unsearched": [
+        "Intermediate citywide sequence and sealed sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate permanent loss from interruption."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Post-event island activity",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "material-age",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The outer ranges printed in TXXIV Fig.16 overlap from 740 to 410 cal BCE. They do not measure the timing of submergence.",
+      "scope": {"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE and later reuse","population":"Three labels in one core","source":["mud","east"]},
+      "evidence": [
+        {"sourceId":"mud","locator":"1299 Fig.16 and §4.3.3.3","note":"Use Fig.16 labels, not the rounded textual envelope.","relation":"supports"},
+        {"sourceId":"east","locator":"§4.6 and conclusion","note":"Alternative later sea-level history; not three additional dates.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Older harbour sediment might be in situ or reworked."
+      ],
+      "alternatives": [
+        "These labels can survive transport or a change in function."
+      ],
+      "whatWouldChange": "Primary laboratory metadata and a new secure event interface.",
+      "unsearched": [
+        "Original sample contexts and event-bracketing material."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check the plotted ranges against the prose."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "event-check",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The inspected sections do not identify a single securely dated 650–350 BCE marine-destruction horizon tied across occupied island contexts.",
+      "scope": {"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE","population":"Specified reports only","source":["sector2","unit15","mud","east","mole"]},
+      "evidence": [
+        {"sourceId":"sector2","locator":"pp.130–132","note":"Pottery and floors.","relation":"fails-to-find"},
+        {"sourceId":"unit15","locator":"pp.3–5","note":"Hiatus is local.","relation":"fails-to-find"},
+        {"sourceId":"mud","locator":"pp.1297–99","note":"Material may be redeposited.","relation":"fails-to-find"},
+        {"sourceId":"east","locator":"§§4.4–4.6","note":"Long-term reconstruction.","relation":"fails-to-find"},
+        {"sourceId":"mole","locator":"pp.59,66,69","note":"Damage timing unresolved.","relation":"fails-to-find"}
+      ],
+      "counterEvidence": [
+        "The displaced masonry and submerged district are genuine leads."
+      ],
+      "alternatives": [
+        "Removal, local damage, slow relative rise or later destruction."
+      ],
+      "whatWouldChange": "Correlated sealed marine bed and terminal surfaces in separate contexts.",
+      "unsearched": [
+        "Unsampled sectors, lab records and full field documentation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Look for reused older marine sediment and mixed fill."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A dated marine-damage contact across more than one occupied sector.",
+        "expectationBasis": "A rapid widespread event can truncate surfaces or leave a synchronous marine layer, but need not leave one in these exposures.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "Removal by dredging",
+          "Selective excavation",
+          "Reuse of the surface"
+        ],
+        "contrast": {
+          "target": "Citywide marine attack in this interval",
+          "rival": "Later relative rise and harbour reuse",
+          "ifTarget": "Possibly a synchronous bed if intersected and preserved",
+          "ifRival": "Separate local changes without a common terminal bed",
+          "opportunity": "Local floors, port cores and a disturbed breakwater, not a joined section",
+          "basis": "Neither model reliably predicts preservation in this selection.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "attempts": [
+          {
+            "sourceId": "sector2",
+            "date": "2026-12-12",
+            "operation": "Floor and pithos dates: check for explicit cross-sector marine event correlation",
+            "coverage": "130–132",
+            "result": "no-match",
+            "limitations": "Only described sections, not an independent analysis of original sediments."
+          },
+          {
+            "sourceId": "unit15",
+            "date": "2026-12-12",
+            "operation": "Basin sequence: check for explicit cross-sector marine event correlation",
+            "coverage": "3–5",
+            "result": "no-match",
+            "limitations": "Only described sections, not an independent analysis of original sediments."
+          },
+          {
+            "sourceId": "mud",
+            "date": "2026-12-12",
+            "operation": "Sediment placement: check for explicit cross-sector marine event correlation",
+            "coverage": "1297–99",
+            "result": "no-match",
+            "limitations": "Only described sections, not an independent analysis of original sediments."
+          },
+          {
+            "sourceId": "east",
+            "date": "2026-12-12",
+            "operation": "Shore evolution: check for explicit cross-sector marine event correlation",
+            "coverage": "4.4–4.6",
+            "result": "no-match",
+            "limitations": "Only described sections, not an independent analysis of original sediments."
+          },
+          {
+            "sourceId": "mole",
+            "date": "2026-12-12",
+            "operation": "Displacement chronology: check for explicit cross-sector marine event correlation",
+            "coverage": "59,66,69",
+            "result": "no-match",
+            "limitations": "Only described sections, not an independent analysis of original sediments."
+          }
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "marine-cause",
+      "type": "causal",
+      "state": "unknown",
+      "proposition": "A sixth-century earthquake caused the inferred local harbour damage at Tyre.",
+      "scope": {"spatial":"Tyre island and adjoining harbours","temporal":"650–350 BCE and later reuse","population":"Independently dated event and structural damage","source":["mole","mud","east"]},
+      "evidence": [
+        {"sourceId":"mole","locator":"S1 p.69","note":"Two mechanisms explicitly left open.","relation":"context"},
+        {"sourceId":"mud","locator":"1299","note":"Marine contacts not an earthquake date.","relation":"context"},
+        {"sourceId":"east","locator":"4.6","note":"Later change remains viable.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Disturbed courses are compatible with abrupt movement."
+      ],
+      "alternatives": [
+        "Differential settling, later seismicity or reuse."
+      ],
+      "whatWouldChange": "Date the displacement itself and correlate it with sealed damage.",
+      "unsearched": [
+        "Original engineering and geoarchaeological samples."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not date the crack with the fill."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Independently dated event and structural damage",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "causal": {
+        "cause": "Sixth-century earthquake",
+        "effect": "Breakwater displacement",
+        "temporalOrderEvidence": "Construction at that date unconfirmed.",
+        "mechanismEvidence": "Displacement does not distinguish an impulse from settling.",
+        "sameEventEvidence": "No common horizon established.",
+        "testableConsequence": "Synchronous offset across securely dated stratigraphic contacts.",
+        "consequenceEvidence": "Not documented here.",
+        "alternatives": [
+          "Subsidence",
+          "Later failure"
+        ]
+      }
+    },
+    {
+      "id": "greek-contact",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Greek works name island Tyre, report temple traditions and tell of a capture. The Sidonian decree concerns a different city.",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Selected pre-Platonic and later Greek accounts","population":"Named Greek accounts","source":["hdt","eur","iso","attic"]},
+      "evidence": [
+        {"sourceId":"hdt","locator":"2.44, 2.112, 7.98, 8.67","note":"Tyrian priestly and military material.","relation":"supports"},
+        {"sourceId":"eur","locator":"202–216,638–657","note":"Tyrian chorus and Cadmus.","relation":"supports"},
+        {"sourceId":"iso","locator":"62","note":"Claim of military capture.","relation":"supports"},
+        {"sourceId":"attic","locator":"RO 21","note":"Sidon, not Tyre.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Stories about Tyre need not have Tyrian informants."
+      ],
+      "alternatives": [
+        "Greek narrative elaboration."
+      ],
+      "whatWouldChange": "Changed city or attribution in the original.",
+      "unsearched": [
+        "Full Greek and Phoenician corpus."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check civic attribution and genre."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "court",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "A fragment assigns Philistus a Tyrian foundation story about Carthage; a separate later narrative connects him with the Syracusan court and a diplomatic letter.",
+      "scope": {"spatial":"Transfer to a Greek audience","temporal":"Selected pre-Platonic and later Greek accounts","population":"Attributed content and court opportunity","source":["founders","court"]},
+      "evidence": [
+        {"sourceId":"founders","locator":"Müller fr.50 p.190","note":"Two Tyrian founders.","relation":"supports"},
+        {"sourceId":"court","locator":"Dion 11–14","note":"Counterweight to Plato and reader of a political letter with Dionysius.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both are mediated texts."
+      ],
+      "alternatives": [
+        "No transmission might have occurred even in the same court."
+      ],
+      "whatWouldChange": "Different author or political setting in a better witness.",
+      "unsearched": [
+        "Underlying oral testimony and lost documents"
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check what the letter concerned."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "story-route",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The checked records establish that Plato received a specific Tyrian destruction narrative.",
+      "scope": {"spatial":"Transfer to a Greek audience","temporal":"Selected pre-Platonic and later Greek accounts","population":"Story contents, direction and recipient","source":["founders","court","hdt","lee","tim"]},
+      "evidence": [
+        {"sourceId":"founders","locator":"Müller 50","note":"Founding, not catastrophe.","relation":"context"},
+        {"sourceId":"court","locator":"Dion 11–14","note":"Politics and diplomacy.","relation":"context"},
+        {"sourceId":"hdt","locator":"2.44","note":"Greek route for another story.","relation":"context"},
+        {"sourceId":"lee","locator":"105–107,190","note":"Transmission history uncertain.","relation":"context"},
+        {"sourceId":"tim","locator":"24e–25d","note":"Comparand, not a second source.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "There is a specific social opportunity as well as a shared maritime repertoire."
+      ],
+      "alternatives": [
+        "Independent reuse of conventional imagery; Phoenician material via another route."
+      ],
+      "whatWouldChange": "A dated pre-dialogue bridge that carries the unusual relations to a named Greek recipient.",
+      "unsearched": [
+        "Underlying oral testimony and lost documents"
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use different content from the same route as a control."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Story contents, direction and recipient",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Tyre as the source for Plato's Atlantis",
+      "scope": {"spatial":"Tyre and the eastern Mediterranean","temporal":"Plato and independent precursors","population":"Literal location or specific transmitted source","source":["cri","tim","ez","siege","unit15"]},
+      "evidence": [
+        {"sourceId":"cri","locator":"108e–109a,114a–b,121b–c","note":"External island, Gadeiric orientation and incomplete divine speech.","relation":"context"},
+        {"sourceId":"tim","locator":"25b–d","note":"Different roles and sequence.","relation":"context"},
+        {"sourceId":"ez","locator":"26–29","note":"City attacked, port lament and royal judgment.","relation":"context"},
+        {"sourceId":"siege","locator":"ii and vi","note":"Separate campaigns.","relation":"context"},
+        {"sourceId":"unit15","locator":"Fig.4","note":"Later island activity.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A rich island and threat of marine destruction make this a useful comparator."
+      ],
+      "alternatives": [
+        "Shared Mediterranean imagery, a composite or Greek invention."
+      ],
+      "whatWouldChange": "A securely dated same-polity sequence and a demonstrable independent textual link.",
+      "unsearched": [
+        "Unknown transmission history and uncorrelated strata."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate military erasure, wind and geological loss."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Literal location or specific transmitted source",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "outer-west",
+          "state": "not-supported"
+        },
+        {
+          "id": "same-loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "story-transfer",
+          "state": "unknown"
+        },
+        {
+          "id": "rivals-distinguished",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "When the textual layers combined",
+    "Chronology of local structural damage",
+    "Whether a specific earlier story reached Plato"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "tyre-link",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity",
+          "story-route"
+        ]
+      },
+      {
+        "id": "damage-date",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "marine-cause"
+        ]
+      }
+    ]
+  }
+}

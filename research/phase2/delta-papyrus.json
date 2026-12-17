@@ -1,0 +1,21 @@
+{
+  "edition": "Moore and Lepper, Berlin P. 13446, TEI 306611, CC BY-SA 3.0. Line counts are calculated.",
+  "fileSha256": "12a517b167c3cd0e371a160fe6103ebe4c5ac487a9d18f840349b090db944f6d",
+  "transcription": [
+    {"label": "Recto", "lines": 221, "distinctLabels": 221, "alphabeticLines": 219, "labelsSha256": "eaceb2eb874cd307079ab92f16f36e218fedc89efa2d30867d0f558fe7852e2f"},
+    {"label": "Verso", "lines": 2, "distinctLabels": 2, "alphabeticLines": 2, "labelsSha256": "fd1c669a11d3bdd3a2fa3e72049ddb3ee52cc5342b4955c23cd8f8a3c729bb09"},
+    {"label": "Recto Palimpsest", "lines": 640, "distinctLabels": 640, "alphabeticLines": 491, "labelsSha256": "3f9a8b632d3658e61bc848c9f2698e429e9172fa059cbd86cb93b7716d85ddfe"},
+    {"label": "Verso Palimpsest", "lines": 429, "distinctLabels": 429, "alphabeticLines": 296, "labelsSha256": "4c0f8b2204cfc30a11bcab78b60006a48362afd41fe58e81468e5c10aa2df085"}
+  ],
+  "translation": [
+    {"label": "Recto", "lines": 221, "distinctLabels": 221, "alphabeticLines": 215, "labelsSha256": "eaceb2eb874cd307079ab92f16f36e218fedc89efa2d30867d0f558fe7852e2f"},
+    {"label": "Verso", "lines": 2, "distinctLabels": 2, "alphabeticLines": 2, "labelsSha256": "fd1c669a11d3bdd3a2fa3e72049ddb3ee52cc5342b4955c23cd8f8a3c729bb09"},
+    {"label": "Verso", "lines": 631, "distinctLabels": 631, "alphabeticLines": 258, "labelsSha256": "41e3461684e2b3a9311470ec18828421c5b6765e8374a3265d1085eff139e53d"}
+  ],
+  "labelOverlapMultiset": {"lastTranslationWithRectoPal": 604, "lastTranslationWithVersoPal": 347, "rectoPalWithVersoPal": 347},
+  "literalLineProbes": {
+    "rectoPal": {"includingSquareBrackets": {"למצרינ": 22, "לימא": 0, "נתרא": 0, "יוני": 17}, "squareContentMasked": {"למצרינ": 10, "לימא": 0, "נתרא": 0, "יוני": 4}, "excludingBracketBearingLines": {"למצרינ": 4, "לימא": 0, "נתרא": 0, "יוני": 0}},
+    "versoPal": {"includingSquareBrackets": {"למצרינ": 2, "לימא": 65, "נתרא": 29, "יוני": 22}, "squareContentMasked": {"למצרינ": 1, "לימא": 31, "נתרא": 13, "יוני": 6}, "excludingBracketBearingLines": {"למצרינ": 0, "לימא": 0, "נתרא": 0, "יוני": 0}}
+  },
+  "qualifications": "Literal words after removing damage corners and combining marks. Brackets may supply signs. Blank and duplicate lines retained. No side assignment by label alone; not a vessel count."
+}

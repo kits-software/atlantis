@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:atlantis:qualified-akkadian-review:1.0.0",
+  "title": "Qualified Akkadian three-lock review response",
+  "oneOf": [
+    {"$ref": "#/$defs/sourceResponse"},
+    {"$ref": "#/$defs/translationResponse"},
+    {"$ref": "#/$defs/lineageResponse"}
+  ],
+  "$defs": {
+    "qualification": {
+      "type": "object", "additionalProperties": false,
+      "required": ["training", "akkadianCompetence", "neoAssyrianExperience", "textualCriticismExperience", "editorialConflicts"],
+      "properties": {
+        "training": {"type": "string", "minLength": 20},
+        "akkadianCompetence": {"type": "string", "minLength": 20},
+        "neoAssyrianExperience": {"type": "string", "minLength": 20},
+        "textualCriticismExperience": {"type": "string", "minLength": 20},
+        "editorialConflicts": {"type": "string", "minLength": 1}
+      }
+    },
+    "independence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["laterFilesSeen", "expectedAnswersSeen", "priorAuditInterpretationSeen", "repositorySearched", "qidOrExcerptSearched", "willRunLaterRelationSearch", "externalResourcesConsulted"],
+      "properties": {
+        "laterFilesSeen": {"const": false},
+        "expectedAnswersSeen": {"const": false},
+        "priorAuditInterpretationSeen": {"const": false},
+        "repositorySearched": {"const": false},
+        "qidOrExcerptSearched": {"const": false},
+        "willRunLaterRelationSearch": {"const": false},
+        "externalResourcesConsulted": {"type": "array", "items": {"type": "string", "minLength": 3}}
+      }
+    },
+    "qualificationEnvelope": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "stage", "reviewerId", "qualification", "completedAt", "attestation"],
+      "properties": {
+        "schemaVersion": {"const": "1.0.0"},
+        "stage": {"enum": ["source_linguistic", "translation_comparison", "lineage"]},
+        "reviewerId": {"type": "string", "pattern": "^[A-Za-z0-9_-]{3,64}$"},
+        "qualification": {"$ref": "#/$defs/qualification"},
+        "completedAt": {"type": "string", "format": "date-time"},
+        "attestation": {"type": "string", "minLength": 30}
+      }
+    },
+    "recognition": {
+      "type": "object", "additionalProperties": false,
+      "required": ["level", "firstRecognitionPoint", "basis"],
+      "properties": {
+        "level": {"enum": ["not_recognized", "suspected", "certain", "previously_studied"]},
+        "firstRecognitionPoint": {"type": "string", "minLength": 1},
+        "basis": {"type": "string", "minLength": 1}
+      }
+    },
+    "clause": {
+      "type": "object", "additionalProperties": false,
+      "required": ["clauseId", "evidenceLineIds", "sourceQuote", "translation", "materialLemmataAndMorphology", "restorationMaterial", "notes"],
+      "properties": {
+        "clauseId": {"type": "string", "pattern": "^C[0-9]{2}$"},
+        "evidenceLineIds": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^L[0-9]{3}$"}},
+        "sourceQuote": {"type": "string", "minLength": 1},
+        "translation": {"type": "string", "minLength": 1},
+        "materialLemmataAndMorphology": {"type": "array", "items": {"type": "string", "minLength": 2}},
+        "restorationMaterial": {"enum": ["no", "yes", "uncertain"]},
+        "notes": {"type": "string"}
+      }
+    },
+    "linguisticAnalysis": {
+      "type": "object", "additionalProperties": false,
+      "required": ["grammaticalAgents", "patients", "places", "proximateMechanisms", "intentionality", "physicality", "divineCausalFrame", "waterRole", "historicalRealityStatus", "eventSequence", "confidence", "basis"],
+      "properties": {
+        "grammaticalAgents": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "patients": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "places": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "proximateMechanisms": {"type": "array", "items": {"enum": ["river_flood", "storm_flood", "deluge_simile", "canal_diversion", "moat_inundation", "hydraulic_demolition", "erosion", "drainage_or_reclamation", "construction", "other", "indeterminate", "absent"]}},
+        "intentionality": {"enum": ["intentional", "unintentional", "mixed", "not_applicable", "indeterminate"]},
+        "physicality": {"enum": ["literal_physical", "simile_or_metaphor", "mixed", "absent", "indeterminate"]},
+        "divineCausalFrame": {"enum": ["explicit", "implicit", "absent", "indeterminate"]},
+        "waterRole": {"enum": ["cause", "instrument", "defense", "damage", "repair_or_control", "simile", "mixed", "absent", "indeterminate"]},
+        "historicalRealityStatus": {"enum": ["not_adjudicable_from_rhetoric", "philologically_contested", "external_evidence_required"]},
+        "eventSequence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "confidence": {"enum": ["low", "moderate", "high"]},
+        "basis": {"type": "string", "minLength": 20}
+      }
+    },
+    "sourcePacketReview": {
+      "type": "object", "additionalProperties": false,
+      "required": ["packetId", "decision", "recognition", "abstentionReason", "clauses", "linguisticAnalysis", "sourceState", "compositeEditionRisk", "notes"],
+      "properties": {
+        "packetId": {"type": "string", "pattern": "^AKK-[0-9a-f]{24}$"},
+        "decision": {"enum": ["reviewed", "abstain"]},
+        "recognition": {"$ref": "#/$defs/recognition"},
+        "abstentionReason": {"type": "string"},
+        "clauses": {"type": "array", "items": {"$ref": "#/$defs/clause"}},
+        "linguisticAnalysis": {"$ref": "#/$defs/linguisticAnalysis"},
+        "sourceState": {"enum": ["substantially_preserved", "partly_restored", "heavily_broken", "composite_uncertain", "indeterminate"]},
+        "compositeEditionRisk": {"enum": ["low", "moderate", "high", "indeterminate"]},
+        "notes": {"type": "string"}
+      }
+    },
+    "sourceResponse": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "stage", "reviewerId", "qualification", "independence", "inputs", "packetReviews", "completedAt", "attestation"],
+      "properties": {
+        "schemaVersion": {"const": "1.0.0"}, "stage": {"const": "source_linguistic"},
+        "reviewerId": {"type": "string", "pattern": "^[A-Za-z0-9_-]{3,64}$"},
+        "qualification": {"$ref": "#/$defs/qualification"}, "independence": {"$ref": "#/$defs/independence"},
+        "inputs": {"type": "object", "additionalProperties": false, "required": ["sourceOnlyPacketFileSha256"], "properties": {"sourceOnlyPacketFileSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}},
+        "packetReviews": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"$ref": "#/$defs/sourcePacketReview"}},
+        "completedAt": {"type": "string", "format": "date-time"}, "attestation": {"type": "string", "minLength": 30}
+      }
+    },
+    "difference": {
+      "type": "object", "additionalProperties": false,
+      "required": ["blockIds", "evidenceLineIds", "type", "sourceJudgment", "publishedEnglishJudgment", "materiality", "basis"],
+      "properties": {
+        "blockIds": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^T[0-9]{3}$"}},
+        "evidenceLineIds": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^L[0-9]{3}$"}},
+        "type": {"enum": ["added_agency", "omitted_agency", "changed_mechanism", "changed_intentionality", "changed_physicality", "changed_sequence", "changed_certainty", "restoration_hidden", "other"]},
+        "sourceJudgment": {"type": "string", "minLength": 3}, "publishedEnglishJudgment": {"type": "string", "minLength": 3},
+        "materiality": {"enum": ["immaterial", "material", "decisive", "uncertain"]}, "basis": {"type": "string", "minLength": 20}
+      }
+    },
+    "translationPacketReview": {
+      "type": "object", "additionalProperties": false,
+      "required": ["packetId", "recognition", "fidelity", "differences", "revisesLockedSourceJudgment", "revisionExplanation", "notes"],
+      "properties": {
+        "packetId": {"type": "string", "pattern": "^AKK-[0-9a-f]{24}$"}, "recognition": {"$ref": "#/$defs/recognition"},
+        "fidelity": {"enum": ["preserves", "overstates", "understates", "mixed", "indeterminate"]},
+        "differences": {"type": "array", "items": {"$ref": "#/$defs/difference"}},
+        "revisesLockedSourceJudgment": {"type": "boolean"}, "revisionExplanation": {"type": "string"}, "notes": {"type": "string"}
+      }
+    },
+    "lockRecord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["responseSha256s", "lockedAt", "nextFileReleasedAt"],
+      "properties": {
+        "responseSha256s": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+        "lockedAt": {"type": "string", "format": "date-time"}, "nextFileReleasedAt": {"type": "string", "format": "date-time"}
+      }
+    },
+    "translationResponse": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "stage", "reviewerId", "qualification", "inputs", "sourceLockRecord", "packetReviews", "completedAt", "attestation"],
+      "properties": {
+        "schemaVersion": {"const": "1.0.0"}, "stage": {"const": "translation_comparison"},
+        "reviewerId": {"type": "string", "pattern": "^[A-Za-z0-9_-]{3,64}$"}, "qualification": {"$ref": "#/$defs/qualification"},
+        "inputs": {"type": "object", "additionalProperties": false, "required": ["translationPacketFileSha256", "ownSourceResponseSha256"], "properties": {"translationPacketFileSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "ownSourceResponseSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}},
+        "sourceLockRecord": {"$ref": "#/$defs/lockRecord"},
+        "packetReviews": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"$ref": "#/$defs/translationPacketReview"}},
+        "completedAt": {"type": "string", "format": "date-time"}, "attestation": {"type": "string", "minLength": 30}
+      }
+    },
+    "lineageReview": {
+      "type": "object", "additionalProperties": false,
+      "required": ["packetId", "editedUnit", "physicalExemplarAssessment", "compositionDateAssessment", "objectDateAssessment", "eventDateAssessment", "readingsDependentOnReconstruction", "modernEditorialLineage", "independenceRisks", "confidence", "basis"],
+      "properties": {
+        "packetId": {"type": "string", "pattern": "^AKK-[0-9a-f]{24}$"}, "editedUnit": {"enum": ["single_physical_witness", "edited_composite", "recension", "indeterminate"]},
+        "physicalExemplarAssessment": {"type": "string", "minLength": 1}, "compositionDateAssessment": {"type": "string", "minLength": 1},
+        "objectDateAssessment": {"type": "string", "minLength": 1}, "eventDateAssessment": {"type": "string", "minLength": 1},
+        "readingsDependentOnReconstruction": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "modernEditorialLineage": {"type": "string", "minLength": 1}, "independenceRisks": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "confidence": {"enum": ["low", "moderate", "high"]}, "basis": {"type": "string", "minLength": 20}
+      }
+    },
+    "pairwiseReview": {
+      "type": "object", "additionalProperties": false,
+      "required": ["packetIdA", "packetIdB", "samePolityPlace", "chronology", "actors", "eventSequence", "physicalMechanism", "compositionHistory", "exemplarRelation", "historicalEventRelation", "literaryRelation", "directionality", "independentOriginStatus", "evidence", "alternatives"],
+      "properties": {
+        "packetIdA": {"type": "string", "pattern": "^(AKK-[0-9a-f]{24}|Q[0-9]{6})$"}, "packetIdB": {"type": "string", "pattern": "^(AKK-[0-9a-f]{24}|Q[0-9]{6})$"},
+        "samePolityPlace": {"enum": ["pass", "fail", "uncertain"]}, "chronology": {"enum": ["pass", "fail", "uncertain"]},
+        "actors": {"enum": ["pass", "fail", "uncertain"]}, "eventSequence": {"enum": ["pass", "fail", "uncertain"]},
+        "physicalMechanism": {"enum": ["pass", "fail", "uncertain"]}, "compositionHistory": {"enum": ["pass", "fail", "uncertain"]},
+        "exemplarRelation": {"enum": ["pass", "fail", "uncertain"]},
+        "historicalEventRelation": {"enum": ["same", "different", "possibly_same", "indeterminate"]},
+        "literaryRelation": {"enum": ["direct_dependence", "indirect_dependence", "shared_formula_or_program", "independent", "none_detectable", "indeterminate"]},
+        "directionality": {"enum": ["a_to_b", "b_to_a", "shared_ancestor", "none", "indeterminate"]},
+        "independentOriginStatus": {"enum": ["independent", "not_independent", "indeterminate"]},
+        "evidence": {"type": "string", "minLength": 20}, "alternatives": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 3}}
+      }
+    },
+    "lineageResponse": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "stage", "reviewerId", "qualification", "inputs", "translationLockRecord", "lineageReviews", "pairwiseReviews", "controlReviews", "overallAssessment", "completedAt", "attestation"],
+      "properties": {
+        "schemaVersion": {"const": "1.0.0"}, "stage": {"const": "lineage"},
+        "reviewerId": {"type": "string", "pattern": "^[A-Za-z0-9_-]{3,64}$"}, "qualification": {"$ref": "#/$defs/qualification"},
+        "inputs": {"type": "object", "additionalProperties": false, "required": ["lineageCardFileSha256", "ownTranslationResponseSha256"], "properties": {"lineageCardFileSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "ownTranslationResponseSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}},
+        "translationLockRecord": {"$ref": "#/$defs/lockRecord"},
+        "lineageReviews": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"$ref": "#/$defs/lineageReview"}},
+        "pairwiseReviews": {"type": "array", "minItems": 15, "maxItems": 15, "items": {"$ref": "#/$defs/pairwiseReview"}},
+        "controlReviews": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "object", "additionalProperties": false, "required": ["controlId", "assessment"], "properties": {"controlId": {"type": "string", "pattern": "^LC-[0-9a-f]{20}$"}, "assessment": {"$ref": "#/$defs/pairwiseReview"}}}},
+        "overallAssessment": {"type": "object", "additionalProperties": false, "required": ["safeClaims", "unsafeClaims", "unresolvedDisagreements"], "properties": {"safeClaims": {"type": "array", "items": {"type": "string", "minLength": 3}}, "unsafeClaims": {"type": "array", "items": {"type": "string", "minLength": 3}}, "unresolvedDisagreements": {"type": "array", "items": {"type": "string", "minLength": 3}}}},
+        "completedAt": {"type": "string", "format": "date-time"}, "attestation": {"type": "string", "minLength": 30}
+      }
+    }
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.41188305,
+              36.79609443
+            ],
+            [
+              -6.36539192,
+              36.79648298
+            ],
+            [
+              -6.36511387,
+              36.77445729
+            ],
+            [
+              -6.41159166,
+              36.77406832
+            ],
+            [
+              -6.41188305,
+              36.79609443
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "chart",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.785276,-6.388498,16z",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "S1-35-N-28 \u00b7 cropped comparison",
+        "observation": "Frame of the chart derivative.",
+        "precision": "Chipiona to Bonanza similarity fit; check residual 110 m.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.39131819,
+              36.78007265
+            ],
+            [
+              -6.36892819,
+              36.77957921
+            ],
+            [
+              -6.36831188,
+              36.79758965
+            ],
+            [
+              -6.39070711,
+              36.79808341
+            ],
+            [
+              -6.39131819,
+              36.78007265
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "ortho",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.788831,-6.379815,16z",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/PNOA2022.png",
+        "imageSourceId": "bar-PNOA2022",
+        "locationClass": "ordinary",
+        "name": "Malandar \u00b7 all three aerial frames",
+        "observation": "Same 2 km window in 1956\u20131957, 2004 and 2022.",
+        "precision": "ETRS89 / UTM 29N, 2 m display sampling.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.519791666666663,
+              36.7
+            ],
+            [
+              -6.2895833333333,
+              36.7
+            ],
+            [
+              -6.2895833333333,
+              36.85
+            ],
+            [
+              -6.519791666666663,
+              36.85
+            ],
+            [
+              -6.519791666666663,
+              36.7
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "grid",
+      "properties": {
+        "featureRole": "image-footprint",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/@36.775000,-6.404687,16z",
+        "locationClass": "ordinary",
+        "name": "Bathymetric model window",
+        "observation": "Model comparison only.",
+        "precision": "WGS84, 221 by 144 cells.",
+        "sensitivity": "public",
+        "sourceRecord": "https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean&subset=Lat(36.70,36.85)&subset=Long(-6.52,-6.29)&format=image/tiff"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.44218333,
+          36.73791667
+        ],
+        "type": "Point"
+      },
+      "id": "chip",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.737917%2C-6.442183",
+        "locationClass": "ordinary",
+        "name": "Registration anchor chip",
+        "observation": "Reference only; old chart coordinates not treated as WGS84.",
+        "precision": "Port 2021 position, WGS84 assumed.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.33603333,
+          36.80278333
+        ],
+        "type": "Point"
+      },
+      "id": "bon",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.802783%2C-6.336033",
+        "locationClass": "ordinary",
+        "name": "Registration anchor bon",
+        "observation": "Reference only; old chart coordinates not treated as WGS84.",
+        "precision": "Port 2021 position, WGS84 assumed.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.32716573,
+          36.80598103
+        ],
+        "type": "Point"
+      },
+      "id": "jer",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.805981%2C-6.327166",
+        "locationClass": "ordinary",
+        "name": "Registration anchor jer",
+        "observation": "Reference only; old chart coordinates not treated as WGS84.",
+        "precision": "Secondary locator",
+        "sensitivity": "public",
+        "sourceRecord": "https://es.wikipedia.org/wiki/Faro_de_San_Jer%C3%B3nimo"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.40255726,
+          36.77859865
+        ],
+        "type": "Point"
+      },
+      "id": "G1",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.778599%2C-6.402557",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G1 \u00b7 former marker midpoint",
+        "observation": "Hand-picked symbols, not a sounding.",
+        "precision": "Approximate, order 100 m.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.40191453,
+          36.77726201
+        ],
+        "type": "Point"
+      },
+      "id": "P1",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.777262%2C-6.401915",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G1 \u00b7 comparison normal",
+        "observation": "Model projection, not a surveyed channel location.",
+        "precision": "Perpendicular from approximate marker.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.39527894,
+          36.78305227
+        ],
+        "type": "Point"
+      },
+      "id": "G2",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.783052%2C-6.395279",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G2 \u00b7 former marker midpoint",
+        "observation": "Hand-picked symbols, not a sounding.",
+        "precision": "Approximate, order 100 m.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.39372077,
+          36.77981121
+        ],
+        "type": "Point"
+      },
+      "id": "P2",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.779811%2C-6.393721",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G2 \u00b7 comparison normal",
+        "observation": "Model projection, not a surveyed channel location.",
+        "precision": "Perpendicular from approximate marker.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.38893963,
+          36.78697403
+        ],
+        "type": "Point"
+      },
+      "id": "G3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.786974%2C-6.388940",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G3 \u00b7 former marker midpoint",
+        "observation": "Hand-picked symbols, not a sounding.",
+        "precision": "Approximate, order 100 m.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.38656628,
+          36.78203646
+        ],
+        "type": "Point"
+      },
+      "id": "P3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.782036%2C-6.386566",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G3 \u00b7 comparison normal",
+        "observation": "Model projection, not a surveyed channel location.",
+        "precision": "Perpendicular from approximate marker.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.38128151,
+          36.79357152
+        ],
+        "type": "Point"
+      },
+      "id": "G4",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.793572%2C-6.381282",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G4 \u00b7 former marker midpoint",
+        "observation": "Hand-picked symbols, not a sounding.",
+        "precision": "Approximate, order 100 m.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.37714578,
+          36.78496565
+        ],
+        "type": "Point"
+      },
+      "id": "P4",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.784966%2C-6.377146",
+        "imageCaption": "IGN source derivative, historical comparison only; not navigation data.",
+        "imagePath": "plates/bar/window.png",
+        "imageSourceId": "bar-window",
+        "locationClass": "ordinary",
+        "name": "G4 \u00b7 comparison normal",
+        "observation": "Model projection, not a surveyed channel location.",
+        "precision": "Perpendicular from approximate marker.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.63351667,
+          36.56603333
+        ],
+        "type": "Point"
+      },
+      "id": "GeoB19518-3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.566033%2C-6.633517",
+        "locationClass": "ordinary",
+        "name": "GeoB19518-3",
+        "observation": "Offshore core, not a mapped breach.",
+        "precision": "Printed station coordinates, WGS84 assumed.",
+        "sensitivity": "public",
+        "sourceRecord": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.53893333,
+          36.6103
+        ],
+        "type": "Point"
+      },
+      "id": "GeoB19519-3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.610300%2C-6.538933",
+        "locationClass": "ordinary",
+        "name": "GeoB19519-3",
+        "observation": "Offshore core, not a mapped breach.",
+        "precision": "Printed station coordinates, WGS84 assumed.",
+        "sensitivity": "public",
+        "sourceRecord": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -6.56918333,
+          36.70858333
+        ],
+        "type": "Point"
+      },
+      "id": "GeoB19520-3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.708583%2C-6.569183",
+        "locationClass": "ordinary",
+        "name": "GeoB19520-3",
+        "observation": "Offshore core, not a mapped breach.",
+        "precision": "Printed station coordinates, WGS84 assumed.",
+        "sensitivity": "public",
+        "sourceRecord": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -7.27966667,
+          37.14133333
+        ],
+        "type": "Point"
+      },
+      "id": "GeoB19522-3",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.141333%2C-7.279667",
+        "locationClass": "ordinary",
+        "name": "GeoB19522-3",
+        "observation": "Offshore core, not a mapped breach.",
+        "precision": "Printed station coordinates, WGS84 assumed.",
+        "sensitivity": "public",
+        "sourceRecord": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

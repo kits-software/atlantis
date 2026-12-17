@@ -1,0 +1,488 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "villar",
+  "question": "Do Málaga or Sa Caleta tie a lost port to a dated marine event and Greek testimony?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"chapter","originFamily":"campaign:Villar2019","originKeys":["campaign:Villar2019"],"kind":"research record","capability":"direct","locator":"https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"Holocene","collection":"Álvarez-Martí-Aguilar et al. 2022, pp. 190–199","completeness":"Named entries, dates or passages only."},"limitations":["Proof, no common elevation log."]},
+    {"id":"poster","originFamily":"campaign:Villar2019","originKeys":["campaign:Villar2019"],"kind":"research record","capability":"direct","locator":"https://presentations.copernicus.org/EGU21/EGU21-12185_presentation.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"Holocene","collection":"Feist et al. 2021, Figs. 2 and 3","completeness":"Named entries, dates or passages only."},"limitations":["Same profiles and cores."]},
+    {"id":"trench","originFamily":"campaign:Corte5","originKeys":["campaign:Corte5"],"kind":"research record","capability":"direct","locator":"https://riuma.uma.es/xmlui/bitstream/handle/10630/30780/A%CC%81lvarez-Marti%CC%81-Aguilar%20et%20al.%202022%20-%20Cerro%20del%20Villar.pdf?sequence=1","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"2022 chapter, pp. 184–190, Figs. 8.4–8.7","completeness":"Named entries, dates or passages only."},"limitations":["Reinterpretation of past work, not new dates."]},
+    {"id":"curve","originFamily":"curve:IntCal20","originKeys":["curve:IntCal20"],"kind":"research record","capability":"direct","locator":"https://intcal.org/curves/intcal20.14c","accessedAt":"2026-12-13","coverage":{"spatial":"Northern Hemisphere","temporal":"Holocene","collection":"Northern atmospheric calibration","completeness":"Named entries, dates or passages only."},"limitations":["Not marine shell, not evidence for a flood."]},
+    {"id":"house","originFamily":"excavation:Corte2","originKeys":["excavation:Corte2"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8246/1/AAA_1991_050_aubetsemmler_malaga.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"1991 campaign, pp. 346–348","completeness":"Named entries, dates or passages only."},"limitations":["The excavator interprets the water access."]},
+    {"id":"cig","originFamily":"object:Malaga7674","originKeys":["object:Malaga7674"],"kind":"research record","capability":"direct","locator":"https://bd.iberiagraeca.net/pdf/211","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"CIG 211","completeness":"Named entries, dates or passages only."},"limitations":["Catalogue chronology and stamp attribution conditional."]},
+    {"id":"museum","originFamily":"object:Malaga7674","originKeys":["object:Malaga7674"],"kind":"research record","capability":"direct","locator":"https://ceres.mcu.es/pages/Main?idt=121954&museum=MMA&table=FMUS","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"MMA A/DJ07674","completeness":"Named entries, dates or passages only."},"limitations":["Public index, not direct examination."]},
+    {"id":"site","originFamily":"catalogue:CIG23","originKeys":["catalogue:CIG23"],"kind":"research record","capability":"direct","locator":"https://bd.iberiagraeca.net/yacimientos/23/reportPDF","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"Site report and chronology","completeness":"Named entries, dates or passages only."},"limitations":["Coordinate suspect."]},
+    {"id":"city","originFamily":"inventory:Malaga019","originKeys":["inventory:Malaga019"],"kind":"research record","capability":"direct","locator":"https://urbanismo.malaga.eu/pgouai/catalogos/arq/Ficha%20019%20Yacimiento%20Cerro%20del%20Villar.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"Modern planning","collection":"Municipal catalogue, sheet 019","completeness":"Named entries, dates or passages only."},"limitations":["No explicit datum on coordinate list."]},
+    {"id":"first","originFamily":"campaign:Villar2022","originKeys":["campaign:Villar2022"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36785/1/AAA_2023_460_suarezpadilla_cerrovillar_malaga.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"Holocene","collection":"Phase I p. 5","completeness":"Named entries, dates or passages only."},"limitations":["Progress report; two sealed core recoveries."]},
+    {"id":"object","originFamily":"excavation:Sector11","originKeys":["excavation:Sector11"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/36785/1/AAA_2023_460_suarezpadilla_cerrovillar_malaga.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"Phase I pp. 9–10","completeness":"Named entries, dates or passages only."},"limitations":["Fragment, not a sounding."]},
+    {"id":"floor","originFamily":"excavation:Sector11","originKeys":["excavation:Sector11"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"Phase II pp. 8 and 19","completeness":"Named entries, dates or passages only."},"limitations":["Possible ritual attribution, not proved."]},
+    {"id":"second","originFamily":"campaign:Sector13","originKeys":["campaign:Sector13"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"Phase II pp. 4–5 and 19","completeness":"Named entries, dates or passages only."},"limitations":["Provisional cross-sector attribution."]},
+    {"id":"later","originFamily":"campaign:Sector13","originKeys":["campaign:Sector13"],"kind":"research record","capability":"direct","locator":"https://www.um.edu.mt/media/um/docs/events/xippc2026/XIPPCCongressprogrammeandabstractsbook_FINAL_reduced.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"Wright 2026 abstract 257","completeness":"Named entries, dates or passages only."},"limitations":["Sector 13 and 8; destruction mechanism unresolved."]},
+    {"id":"spal","originFamily":"campaign:Corte52021","originKeys":["campaign:Corte52021"],"kind":"research record","capability":"direct","locator":"https://idus.us.es/server/api/core/bitstreams/eac32cb4-9328-4843-a998-a8432d33f6a9/content","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"Caro et al. pp. 50–52, 60 and 69","completeness":"Named entries, dates or passages only."},"limitations":["Same two samples, different stratum labels."]},
+    {"id":"fire","originFamily":"campaign:Villar2026","originKeys":["campaign:Villar2026"],"kind":"research record","capability":"direct","locator":"https://www.uma.es/sala-de-prensa/noticias/la-v-campana-del-cerro-del-villar-finaliza-esta-semana-con-hallazgos-ineditos-y-tan-solo-un-10-de-la-superficie-desenterrada/","accessedAt":"2026-12-13","coverage":{"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","collection":"University campaign release, northern store and landing discussion","completeness":"Named entries, dates or passages only."},"limitations":["Not a context report."]},
+    {"id":"shell","originFamily":"excavation:CaletaEdc","originKeys":["excavation:CaletaEdc"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/1572341/EVID%C3%88NCIES_D_ELABORACI%C3%93_DE_PORPRA_I_FABRICACI%C3%93DE_TEIXITS_A_SA_CALETA_EIVISSA_","accessedAt":"2026-12-13","coverage":{"spatial":"Sa Caleta, Ibiza","temporal":"7th century BCE to Roman","collection":"Ramon Torres 2004 pp. 169–173","completeness":"Named entries, dates or passages only."},"limitations":["Indexed text; shell was exposed in 1989, trench in 1994."]},
+    {"id":"coast","originFamily":"survey:Schulz1989","originKeys":["survey:Schulz1989","excavation:CaletaEdc"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Sa Caleta, Ibiza","temporal":"Holocene","collection":"Carayon 2008, 149.1–2, following Schulz and Ramon","completeness":"Named entries, dates or passages only."},"limitations":["Synthesis, no event date."]},
+    {"id":"ibiza","originFamily":"assemblage:AE2000","originKeys":["assemblage:AE2000"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/125730170/%C3%81nforas_griegas_de_los_siglos_vi_iv_a_C_en_Ibiza","accessedAt":"2026-12-13","coverage":{"spatial":"Ibiza town","temporal":"6th to 5th centuries BCE","collection":"Ramon Torres 2024, §§2–4","completeness":"Named entries, dates or passages only."},"limitations":["Indexed text, no matching Sa Caleta object."]}
+  ],
+  "claims": [
+    {
+      "id": "house",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1991 report places alternating marine and river deposits against the house and records later added support walls.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","population":"Sector 2","source":["house"]},
+      "evidence": [
+        {"sourceId":"house","locator":"347, plate 3","note":"Sediment over two metres and superposed buttresses.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The excavator also describes gradual infill."
+      ],
+      "alternatives": [
+        "Repeated floods and repairs."
+      ],
+      "whatWouldChange": "Original notebooks showing imported fill.",
+      "unsearched": [
+        "Chronology of each wall."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate laid paving from rolled stones."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "object",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The excavators record a perforated sandstone fragment against a wall and shell paving nearby.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","population":"Sector 11","source":["object","floor"]},
+      "evidence": [
+        {"sourceId":"object","locator":"9–10, fig. 7","note":"Identified as part of a stone anchor.","relation":"supports"},
+        {"sourceId":"floor","locator":"8, 19, fig. 5","note":"Aligned shells with pottery above.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The position is compatible with deposition on land."
+      ],
+      "alternatives": [
+        "Offering or reuse."
+      ],
+      "whatWouldChange": "New section separating the contexts.",
+      "unsearched": [
+        "Waterline relative to wall."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate food waste 11.UE22."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "port",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The find marks a contemporary berth at the wall.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","population":"Reported anchor contexts","source":["object","floor","fire"]},
+      "evidence": [
+        {"sourceId":"object","locator":"9","note":"Perimeter position.","relation":"context"},
+        {"sourceId":"floor","locator":"19","note":"Ritual reading.","relation":"context"},
+        {"sourceId":"fire","locator":"Pujanza económica","note":"Landing suggested.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The wall does not provide navigable depth."
+      ],
+      "alternatives": [
+        "Ritual deposition, secondary reuse or landward storage."
+      ],
+      "whatWouldChange": "Dated exterior water access at navigable depth.",
+      "unsearched": [
+        "Scour, mooring wear and bed levels."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the retaining stair in Sector 2."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Reported anchor contexts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "jar",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Both catalogues associate Málaga 7674 with V in Corte 5.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","population":"SOS amphora","source":["cig","museum"]},
+      "evidence": [
+        {"sourceId":"cig","locator":"211","note":"Handle and context.","relation":"supports"},
+        {"sourceId":"museum","locator":"121954","note":"Corte 5 / V.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Different date and stamp fields."
+      ],
+      "alternatives": [
+        "One catalogue depends on the other."
+      ],
+      "whatWouldChange": "Corrected inventory and excavator label.",
+      "unsearched": [
+        "Underlying bag and find level."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check stratum against Fig. 8.6."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "map",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The site catalogue coordinates place the listed site more than 44 km from either published drilling location.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"Modern","population":"CIG site 23","source":["site","city","chapter"]},
+      "evidence": [
+        {"sourceId":"site","locator":"page 1","note":"Site coordinates.","relation":"supports"},
+        {"sourceId":"city","locator":"1, point 1","note":"Suspicious digit correspondence.","relation":"supports"},
+        {"sourceId":"chapter","locator":"8.1","note":"GPS station anchors.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The cores are outside the excavation."
+      ],
+      "alternatives": [
+        "Transcription or field conversion error."
+      ],
+      "whatWouldChange": "Amended coordinates and datum.",
+      "unsearched": [
+        "Catalogue import trail."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test both core positions and UTM area."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "tags",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Upper Ez and E1 describe the same proposed horizon in the two presentations of the 2019 work.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"Holocene","population":"Two figures","source":["poster","chapter"]},
+      "evidence": [
+        {"sourceId":"poster","locator":"Fig. 2","note":"Ey lower, Ez upper.","relation":"supports"},
+        {"sourceId":"chapter","locator":"8.8 and p. 193","note":"Same log, ID and order.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Labels are not a formal concordance."
+      ],
+      "alternatives": [
+        "A revised grouping of subunits."
+      ],
+      "whatWouldChange": "Published revised log.",
+      "unsearched": [
+        "Native log versions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare lower Ey to E2."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "contacts",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Both reported fragment depths fall within the printed upper sand interval.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"Holocene","population":"MAL-CV-1","source":["chapter"]},
+      "evidence": [
+        {"sourceId":"chapter","locator":"193 lines 688–719","note":"54, 55 cm versus 53–58.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Unit C description and photo do not resolve association."
+      ],
+      "alternatives": [
+        "Movement or uncorrected depths."
+      ],
+      "whatWouldChange": "Revised depth log.",
+      "unsearched": [
+        "Recovery offsets and original bags."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Move each point one to three centimetres."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "radar",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The two highlighted profiles have disjoint footprints in the published plan.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"2019","population":"AAA081 and AAA085","source":["chapter","poster"]},
+      "evidence": [
+        {"sourceId":"chapter","locator":"8.9a","note":"Manual centreline test.","relation":"supports"},
+        {"sourceId":"poster","locator":"Fig. 3","note":"Same profiles.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The authors propose tracing E1 into disturbed fill."
+      ],
+      "alternatives": [
+        "Other lines or bedding geometry could support correlation."
+      ],
+      "whatWouldChange": "Raw common-datum tie sections.",
+      "unsearched": [
+        "Six unplotted radargrams."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare bar and core separation; perturb endpoints."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "dating",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Each printed core window omits a second component of this IntCal20 95.45 percent replay.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"Holocene","population":"UCI 231710 and 231711","source":["chapter","curve"]},
+      "evidence": [
+        {"sourceId":"chapter","locator":"Table 8.2","note":"Both dates in MAL-CV-2.","relation":"supports"},
+        {"sourceId":"curve","locator":"IntCal20","note":"Numerical input.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Original calculation options unavailable."
+      ],
+      "alternatives": [
+        "A deliberate reporting choice of dominant component."
+      ],
+      "whatWouldChange": "Replicate archived CALIB printout.",
+      "unsearched": [
+        "Full CALIB worksheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Quarter-year and annual grids."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "strata",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The same Beta codes are assigned to different occupation labels in one paper.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","population":"Corte 5","source":["spal"]},
+      "evidence": [
+        {"sourceId":"spal","locator":"pp. 51, 60 and 69","note":"VIIa versus VIII versus VIIa/VIIb.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Redrawn section does not fix sampling elevation."
+      ],
+      "alternatives": [
+        "Editorial mismatch or alternative grouping."
+      ],
+      "whatWouldChange": "Primary sample register.",
+      "unsearched": [
+        "Sample sheets and coordinates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Table 8 reuses the Table 6 codes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "comparison",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The tentative comparison for the Sector 13 floor concerns the event reinterpreted as fluvial.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","population":"Earlier destruction","source":["second","trench"]},
+      "evidence": [
+        {"sourceId":"second","locator":"p. 19 n. 10","note":"Tentative link.","relation":"supports"},
+        {"sourceId":"trench","locator":"189","note":"Fluvial V, not IV.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The newer abstract mentions both hazards."
+      ],
+      "alternatives": [
+        "A distinct destructive process."
+      ],
+      "whatWouldChange": "Context concordance and sedimentation record.",
+      "unsearched": [
+        "UE-level attribution."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check later activity and burnt store."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "tie",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The sand described as E1 and the marine layer IV record a single event.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"First millennium BCE","population":"MAL-CV-1 and Corte 5","source":["chapter","trench","house","later"]},
+      "evidence": [
+        {"sourceId":"chapter","locator":"pp. 193–198","note":"Proposed link.","relation":"context"},
+        {"sourceId":"trench","locator":"189–190","note":"Reworked debris and scours.","relation":"context"},
+        {"sourceId":"house","locator":"347","note":"Repeated exposure.","relation":"context"},
+        {"sourceId":"later","locator":"abstract 257","note":"Flood adaptation, not a bed match.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No assay tied directly to both deposits; repeated flooding."
+      ],
+      "alternatives": [
+        "Separate storms or redeposition."
+      ],
+      "whatWouldChange": "Common dated marker in surveyed sections.",
+      "unsearched": [
+        "Original connecting profiles."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test lower E2 and V separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "MAL-CV-1 and Corte 5",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The inspected Phase I summary and Phase II conclusions do not publish a dated crosswalk from the new drill holes to IV.",
+      "scope": {"spatial":"Cerro del Villar, Málaga","temporal":"2022–2023 work","population":"Two reports","source":["first","second"]},
+      "evidence": [
+        {"sourceId":"first","locator":"5, Fig. 2","note":"Cores and planned tests.","relation":"fails-to-find"},
+        {"sourceId":"second","locator":"19","note":"Earlier destruction comparison.","relation":"fails-to-find"}
+      ],
+      "counterEvidence": [
+        "The programme acquired additional cores."
+      ],
+      "alternatives": [
+        "Results exist elsewhere."
+      ],
+      "whatWouldChange": "A matched sample and bed log.",
+      "unsearched": [
+        "Full laboratory annex."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check that the authors report actual borings and a named comparison."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A named hole and age if a dated tie was included in this summary.",
+        "expectationBasis": "Authors discuss drilling and horizon comparisons.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Analysis pending",
+          "Separate report",
+          "Abridgement"
+        ],
+        "attempts": [
+          {
+            "sourceId": "first",
+            "date": "2026-12-13",
+            "operation": "Inspect Phase I drilling summary and figure",
+            "coverage": "p. 5",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Work ongoing."
+          },
+          {
+            "sourceId": "second",
+            "date": "2026-12-13",
+            "operation": "Trace floor comparison",
+            "coverage": "p. 19 including note 10",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Not a laboratory appendix."
+          }
+        ],
+        "contrast": {
+          "target": "One event",
+          "rival": "Different events",
+          "ifTarget": "Still may not be reported.",
+          "ifRival": "May likewise not be reported.",
+          "opportunity": "Progress notes, no systematic denominator.",
+          "basis": "A report omission does not diagnose deposition.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "shell",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The shell concentration lies above late-Punic material and the earlier settlement deposit.",
+      "scope": {"spatial":"Sa Caleta, Ibiza","temporal":"7th century BCE to Roman","population":"E.dc","source":["shell"]},
+      "evidence": [
+        {"sourceId":"shell","locator":"169–173","note":"UE.3 over UE.4 over UE.5.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The shell date and associated pottery differ."
+      ],
+      "alternatives": [
+        "Industrial debris reworked at the edge."
+      ],
+      "whatWouldChange": "Revised section.",
+      "unsearched": [
+        "Sample designation and reservoir history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use UE.5 amphorae and UE.4 separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "island",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Seawater forced evacuation at Sa Caleta.",
+      "scope": {"spatial":"Sa Caleta, Ibiza","temporal":"Around 600 BCE","population":"Settlement ending","source":["shell","coast","ibiza"]},
+      "evidence": [
+        {"sourceId":"shell","locator":"169–173","note":"Cliff-edge occupation.","relation":"context"},
+        {"sourceId":"coast","locator":"149.1–2","note":"Shore change, no assigned age.","relation":"context"},
+        {"sourceId":"ibiza","locator":"§2","note":"Later city contact only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The shell deposit postdates the early occupation."
+      ],
+      "alternatives": [
+        "Relocation for shelter, erosion over centuries."
+      ],
+      "whatWouldChange": "Dated inundation directly sealing occupied rooms.",
+      "unsearched": [
+        "Schulz sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate Ibiza town pottery from cove evidence."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Settlement ending",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "These ports identify a historical source of Plato’s lost island.",
+      "scope": {"spatial":"Cerro del Villar, Málaga and Sa Caleta, Ibiza","temporal":"First millennium BCE","population":"Western Mediterranean port comparisons","source":["chapter","house","cig","shell","ibiza"]},
+      "evidence": [
+        {"sourceId":"chapter","locator":"198","note":"Hypothesis, no direct age.","relation":"context"},
+        {"sourceId":"house","locator":"347","note":"Adaptation.","relation":"context"},
+        {"sourceId":"cig","locator":"211","note":"Object movement.","relation":"context"},
+        {"sourceId":"shell","locator":"170","note":"Port quarter.","relation":"context"},
+        {"sourceId":"ibiza","locator":"§2","note":"Greek pottery.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No matched event, western ocean setting or dated testimony."
+      ],
+      "alternatives": [
+        "Independent local changes or a literary construction."
+      ],
+      "whatWouldChange": "A dated loss tied to pre-Platonic testimony with discriminating detail.",
+      "unsearched": [
+        "Transmission witness."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require common chronology and physical passage loss."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Western Mediterranean port comparisons",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Bed equivalence",
+    "Anchor deposition",
+    "Shoreline timing",
+    "Transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          26.2389,
+          39.9575
+        ],
+        "type": "Point"
+      },
+      "id": "troy",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.957500%2C26.238900",
+        "locationClass": "known-public",
+        "name": "Troy \u00b7 Ilion",
+        "observation": "Public archaeological site; not the Achaean camp.",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 400262UIli",
+        "sourceUrl": "https://topostext.org/place/400262UIli"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.2725,
+          39.8889
+        ],
+        "type": "Point"
+      },
+      "id": "pinar",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.888900%2C26.272500",
+        "locationClass": "known-public",
+        "name": "P\u0131narba\u015f\u0131",
+        "observation": "Village reference for the K\u0131rk G\u00f6z observations; not an individual outlet.",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "K\u00f6y\u00fcm\u00fcz",
+        "sourceUrl": "https://koyumuz.com.tr/koy/canakkale/pinarbasi-ezine"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.3382,
+          39.9758
+        ],
+        "type": "Point"
+      },
+      "id": "dumrek",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.975800%2C26.338200",
+        "locationClass": "known-public",
+        "name": "D\u00fcmrek",
+        "observation": "Village reference; QWK is east of the village.",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "K\u00f6y\u00fcm\u00fcz",
+        "sourceUrl": "https://koyumuz.com.tr/koy/canakkale/dumrek-merkez"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.1642,
+          39.9342
+        ],
+        "type": "Point"
+      },
+      "id": "yeni",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.934200%2C26.164200",
+        "locationClass": "known-public",
+        "name": "Yenik\u00f6y",
+        "observation": "Village for the ridge comparison, not the Kesik cut, basin or cores.",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "K\u00f6y\u00fcm\u00fcz",
+        "sourceUrl": "https://koyumuz.com.tr/koy/canakkale/yenikoy-ezine"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.1525,
+          39.915
+        ],
+        "type": "Point"
+      },
+      "id": "ach",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.915000%2C26.152500",
+        "locationClass": "known-public",
+        "name": "Achilleion",
+        "observation": "Be\u015fik area comparison, not evidence for the anchorage or a heroic burial.",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "ToposText 399262UAch",
+        "sourceUrl": "https://topostext.org/place/399262UAch"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.18891,
+          39.74252
+        ],
+        "type": "Point"
+      },
+      "id": "kestan",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.742520%2C26.188910",
+        "locationClass": "known-public",
+        "name": "Kestanbol",
+        "observation": "Regional hot spring comparison, not individual sampling points.",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "Mapcarta",
+        "sourceUrl": "https://mapcarta.com/27352446"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

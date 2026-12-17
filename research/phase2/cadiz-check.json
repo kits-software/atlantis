@@ -1,0 +1,613 @@
+{
+  "designSha256": "6a295b5394b6e9454ec18baa604a9a3a8ff31d5490eb3f9b51ea38bb4c38625e",
+  "inputSha256": "950af02bcfa81e82ff5726678f6afd7079a4439e7b5a3e28cb2c323820b702eb",
+  "terrainSha256": "6fd29d46ec89843b8cfc1e3b255c7c82af633f4a6bf06f40693423a30b8f0052",
+  "gdal": "3.13.1",
+  "primaryRadiusM": 20,
+  "scope": "Present whole-metre surface near labelled landmarks only; no spot surveys or independent site population.",
+  "order": "Mean absolute errors A then B. Wins A, B, ties. Exclusion pairs fixed in design.",
+  "summary": {
+    "10": {
+      "all": {
+        "n": 10,
+        "maeCm": [
+          141.0,
+          41.0
+        ],
+        "closerABtie": [
+          1,
+          9,
+          0
+        ]
+      },
+      "no616": {
+        "n": 9,
+        "maeCm": [
+          128.89,
+          30.0
+        ],
+        "closerABtie": [
+          1,
+          8,
+          0
+        ]
+      },
+      "noMarket": {
+        "n": 8,
+        "maeCm": [
+          163.75,
+          43.75
+        ],
+        "closerABtie": [
+          0,
+          8,
+          0
+        ]
+      },
+      "postHocLeaveOneOut": {
+        "A": {
+          "medianBiasCm": 150.0,
+          "heldOutMaeCm": 71.0
+        },
+        "B": {
+          "medianBiasCm": 15.0,
+          "heldOutMaeCm": 56.0
+        }
+      },
+      "overlapExtraCells": 0
+    },
+    "20": {
+      "all": {
+        "n": 10,
+        "maeCm": [
+          141.0,
+          41.0
+        ],
+        "closerABtie": [
+          1,
+          9,
+          0
+        ]
+      },
+      "no616": {
+        "n": 9,
+        "maeCm": [
+          128.89,
+          30.0
+        ],
+        "closerABtie": [
+          1,
+          8,
+          0
+        ]
+      },
+      "noMarket": {
+        "n": 8,
+        "maeCm": [
+          163.75,
+          43.75
+        ],
+        "closerABtie": [
+          0,
+          8,
+          0
+        ]
+      },
+      "postHocLeaveOneOut": {
+        "A": {
+          "medianBiasCm": 150.0,
+          "heldOutMaeCm": 71.0
+        },
+        "B": {
+          "medianBiasCm": 15.0,
+          "heldOutMaeCm": 56.0
+        }
+      },
+      "overlapExtraCells": 0
+    },
+    "40": {
+      "all": {
+        "n": 10,
+        "maeCm": [
+          131.0,
+          31.0
+        ],
+        "closerABtie": [
+          1,
+          9,
+          0
+        ]
+      },
+      "no616": {
+        "n": 9,
+        "maeCm": [
+          128.89,
+          30.0
+        ],
+        "closerABtie": [
+          1,
+          8,
+          0
+        ]
+      },
+      "noMarket": {
+        "n": 8,
+        "maeCm": [
+          151.25,
+          31.25
+        ],
+        "closerABtie": [
+          0,
+          8,
+          0
+        ]
+      },
+      "postHocLeaveOneOut": {
+        "A": {
+          "medianBiasCm": 145.0,
+          "heldOutMaeCm": 56.0
+        },
+        "B": {
+          "medianBiasCm": 15.0,
+          "heldOutMaeCm": 46.0
+        }
+      },
+      "overlapExtraCells": 113
+    }
+  },
+  "limits": {
+    "columns": [
+      "CAD",
+      "status",
+      "last A",
+      "last B",
+      "contact A",
+      "contact B"
+    ],
+    "unit": "nominal signed cm; last logged depth is not necessarily a rock contact",
+    "rows": [
+      [
+        601,
+        "open",
+        50,
+        -130,
+        null,
+        null
+      ],
+      [
+        602,
+        "open",
+        160,
+        0,
+        null,
+        null
+      ],
+      [
+        603,
+        "open",
+        -320,
+        -450,
+        null,
+        null
+      ],
+      [
+        604,
+        "near?",
+        -20,
+        -100,
+        null,
+        null
+      ],
+      [
+        605,
+        "open",
+        -140,
+        -300,
+        null,
+        null
+      ],
+      [
+        606,
+        "trace",
+        -20,
+        -50,
+        -20,
+        -50
+      ],
+      [
+        607,
+        "resistance?",
+        20,
+        -120,
+        null,
+        null
+      ],
+      [
+        608,
+        "reported",
+        60,
+        -100,
+        60,
+        -100
+      ],
+      [
+        609,
+        "rock?",
+        130,
+        -30,
+        null,
+        null
+      ],
+      [
+        610,
+        "reported",
+        130,
+        20,
+        130,
+        20
+      ],
+      [
+        611,
+        "open",
+        -70,
+        -220,
+        null,
+        null
+      ],
+      [
+        612,
+        "hard",
+        null,
+        500,
+        null,
+        520
+      ],
+      [
+        613,
+        "resistance?",
+        -210,
+        -310,
+        null,
+        null
+      ],
+      [
+        614,
+        "hard",
+        550,
+        450,
+        570,
+        470
+      ],
+      [
+        615,
+        "hard",
+        40,
+        -30,
+        50,
+        -20
+      ],
+      [
+        616,
+        "open",
+        50,
+        -60,
+        null,
+        null
+      ],
+      [
+        617,
+        "beyond",
+        180,
+        80,
+        null,
+        null
+      ],
+      [
+        618,
+        "open",
+        50,
+        -120,
+        null,
+        null
+      ],
+      [
+        619,
+        "open",
+        40,
+        -130,
+        null,
+        null
+      ]
+    ],
+    "paired": 18,
+    "AminusBCm": [
+      30,
+      135.0,
+      180
+    ],
+    "hypotheticalWaterMinusContactCmAB": {
+      "606": {
+        "-50": [
+          -30,
+          0
+        ],
+        "0": [
+          20,
+          50
+        ],
+        "217": [
+          237,
+          267
+        ]
+      },
+      "615": {
+        "-50": [
+          -100,
+          -30
+        ],
+        "0": [
+          -50,
+          20
+        ],
+        "217": [
+          167,
+          237
+        ]
+      }
+    },
+    "assumptions": "At each exact column only. No sediment, no ground change, common zero and a valid contact; CAD 606 is traces only. A negative sign puts this surface above water. Not inferred depths, route or tidal windows.",
+    "modernMeanMinusAlicanteMm": 264,
+    "modernMeanMinusChartMm": 1927,
+    "transferToCAD": false,
+    "contemporaryBottom": null,
+    "continuousBarrier": null
+  },
+  "samplesByRadiusM": {
+    "10": {
+      "601": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 400,
+        "cells": 12,
+        "AminusGridCm": 180,
+        "BminusGridCm": 0
+      },
+      "604": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 400,
+        "cells": 13,
+        "AminusGridCm": 60,
+        "BminusGridCm": -20
+      },
+      "605": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 400,
+        "cells": 12,
+        "AminusGridCm": 160,
+        "BminusGridCm": 0
+      },
+      "606": {
+        "medianCm": 600,
+        "minCm": 500,
+        "maxCm": 600,
+        "cells": 13,
+        "AminusGridCm": 0,
+        "BminusGridCm": -30
+      },
+      "613": {
+        "medianCm": 500,
+        "minCm": 500,
+        "maxCm": 500,
+        "cells": 11,
+        "AminusGridCm": 140,
+        "BminusGridCm": 40
+      },
+      "614": {
+        "medianCm": 600,
+        "minCm": 500,
+        "maxCm": 600,
+        "cells": 13,
+        "AminusGridCm": 100,
+        "BminusGridCm": 0
+      },
+      "615": {
+        "medianCm": 500,
+        "minCm": 500,
+        "maxCm": 500,
+        "cells": 14,
+        "AminusGridCm": 100,
+        "BminusGridCm": 30
+      },
+      "616": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 500,
+        "cells": 12,
+        "AminusGridCm": 250,
+        "BminusGridCm": 140
+      },
+      "617": {
+        "medianCm": 300,
+        "minCm": 300,
+        "maxCm": 300,
+        "cells": 13,
+        "AminusGridCm": 180,
+        "BminusGridCm": 80
+      },
+      "619": {
+        "medianCm": 300,
+        "minCm": 300,
+        "maxCm": 300,
+        "cells": 14,
+        "AminusGridCm": 240,
+        "BminusGridCm": 70
+      }
+    },
+    "20": {
+      "601": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 400,
+        "cells": 52,
+        "AminusGridCm": 180,
+        "BminusGridCm": 0
+      },
+      "604": {
+        "medianCm": 400,
+        "minCm": 300,
+        "maxCm": 400,
+        "cells": 50,
+        "AminusGridCm": 60,
+        "BminusGridCm": -20
+      },
+      "605": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 400,
+        "cells": 48,
+        "AminusGridCm": 160,
+        "BminusGridCm": 0
+      },
+      "606": {
+        "medianCm": 600,
+        "minCm": 500,
+        "maxCm": 600,
+        "cells": 51,
+        "AminusGridCm": 0,
+        "BminusGridCm": -30
+      },
+      "613": {
+        "medianCm": 500,
+        "minCm": 500,
+        "maxCm": 600,
+        "cells": 50,
+        "AminusGridCm": 140,
+        "BminusGridCm": 40
+      },
+      "614": {
+        "medianCm": 600,
+        "minCm": 500,
+        "maxCm": 600,
+        "cells": 51,
+        "AminusGridCm": 100,
+        "BminusGridCm": 0
+      },
+      "615": {
+        "medianCm": 500,
+        "minCm": 500,
+        "maxCm": 500,
+        "cells": 50,
+        "AminusGridCm": 100,
+        "BminusGridCm": 30
+      },
+      "616": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 600,
+        "cells": 48,
+        "AminusGridCm": 250,
+        "BminusGridCm": 140
+      },
+      "617": {
+        "medianCm": 300,
+        "minCm": 300,
+        "maxCm": 400,
+        "cells": 52,
+        "AminusGridCm": 180,
+        "BminusGridCm": 80
+      },
+      "619": {
+        "medianCm": 300,
+        "minCm": 300,
+        "maxCm": 300,
+        "cells": 50,
+        "AminusGridCm": 240,
+        "BminusGridCm": 70
+      }
+    },
+    "40": {
+      "601": {
+        "medianCm": 400,
+        "minCm": 300,
+        "maxCm": 400,
+        "cells": 208,
+        "AminusGridCm": 180,
+        "BminusGridCm": 0
+      },
+      "604": {
+        "medianCm": 400,
+        "minCm": 300,
+        "maxCm": 400,
+        "cells": 201,
+        "AminusGridCm": 60,
+        "BminusGridCm": -20
+      },
+      "605": {
+        "medianCm": 400,
+        "minCm": 400,
+        "maxCm": 400,
+        "cells": 196,
+        "AminusGridCm": 160,
+        "BminusGridCm": 0
+      },
+      "606": {
+        "medianCm": 600,
+        "minCm": 500,
+        "maxCm": 700,
+        "cells": 202,
+        "AminusGridCm": 0,
+        "BminusGridCm": -30
+      },
+      "613": {
+        "medianCm": 500,
+        "minCm": 500,
+        "maxCm": 800,
+        "cells": 200,
+        "AminusGridCm": 140,
+        "BminusGridCm": 40
+      },
+      "614": {
+        "medianCm": 600,
+        "minCm": 500,
+        "maxCm": 700,
+        "cells": 202,
+        "AminusGridCm": 100,
+        "BminusGridCm": 0
+      },
+      "615": {
+        "medianCm": 500,
+        "minCm": 400,
+        "maxCm": 500,
+        "cells": 202,
+        "AminusGridCm": 100,
+        "BminusGridCm": 30
+      },
+      "616": {
+        "medianCm": 500,
+        "minCm": 300,
+        "maxCm": 900,
+        "cells": 196,
+        "AminusGridCm": 150,
+        "BminusGridCm": 40
+      },
+      "617": {
+        "medianCm": 300,
+        "minCm": 200,
+        "maxCm": 500,
+        "cells": 204,
+        "AminusGridCm": 180,
+        "BminusGridCm": 80
+      },
+      "619": {
+        "medianCm": 300,
+        "minCm": 300,
+        "maxCm": 300,
+        "cells": 202,
+        "AminusGridCm": 240,
+        "BminusGridCm": 70
+      }
+    }
+  }
+}

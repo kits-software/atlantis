@@ -1,0 +1,39 @@
+{
+  "question": "Does the proposed Nuios–Nias and Massa–Masitholos pairing alone match two river–cape–river triples?",
+  "target": "L8/L20",
+  "testedCount": 3,
+  "classification": "compatible-not-unique",
+  "gate": "pass",
+  "declared": "compatible-not-unique",
+  "targetFitChanges": false,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "x0y30",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "x30y30",
+      "targetFits": true,
+      "rivalFits": [
+        "L4/L8"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "x30y50",
+      "targetFits": true,
+      "rivalFits": [
+        "L4/L20",
+        "L4/L8"
+      ],
+      "noFit": false
+    }
+  ],
+  "limitations": "Exploratory thresholds selected after reading this one grid. A match does not establish copying, common geography or an island location.",
+  "designSha256": "64f669b2273f620b73373372a633ccbb92cd80b375f6744a519f1955ffa1ebc3",
+  "resultSha256": "9a3ab0b799c83606b6a42af9db333e340c9c465240b3e0a24d76c81a1dd8972d",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

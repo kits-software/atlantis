@@ -1,0 +1,50 @@
+{
+  "question": "Does the Marine98 −440 ±85 intersection replay uniquely reproduce the 2004 table across tolerances and missing-endpoint allowances?",
+  "target": "marine98.neg.band",
+  "testedCount": 24,
+  "classification": "inconclusive-empty-run",
+  "gate": "pass",
+  "declared": "inconclusive-empty-run",
+  "targetFitChanges": true,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "within2on9",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "within10on9",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "within20on9",
+      "targetFits": true,
+      "rivalFits": [
+        "marine98.neg.hpd"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "within2on10",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "within65on10",
+      "targetFits": true,
+      "rivalFits": [
+        "marine98.neg.hpd"
+      ],
+      "noFit": false
+    }
+  ],
+  "limitations": "Exploratory tolerance and convention search; two endpoints of one assay are related. Includes counterfactual signs and curves, not a local reservoir estimate. One empty run is preserved.",
+  "designSha256": "0f8a9d64be09a191bef68684f657097316c4504a32877c2a5f2297bb9febed6b",
+  "resultSha256": "90e7facfdff3b0f05ab9c1c5283afc0b17569d659e7dcc4ea8c051ecde6d6fbb",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

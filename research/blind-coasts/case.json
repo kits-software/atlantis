@@ -1,0 +1,529 @@
+{
+  "authorization": {
+    "authenticatedPlatforms": [],
+    "fieldActions": false,
+    "publicWeb": true,
+    "writeActions": false
+  },
+  "candidates": [
+    {
+      "candidateId": "A1",
+      "observations": [
+        "Pale wedge"
+      ],
+      "alternatives": [
+        "Sharp lower-right corner bounded by tracks? Expect corner fixed, tone variable."
+      ],
+      "interpretations": [
+        "A pale triangle keeps its lower corner where two straight lines meet, even in 2018. A clearing between tracks is sufficient."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "A1",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.439431%2C-8.667530"
+      }
+    },
+    {
+      "candidateId": "A2",
+      "observations": [
+        "Curved streak in water"
+      ],
+      "alternatives": [
+        "Suspended sediment? Expect shift or disappearance. A fixed bend would prompt a bed check."
+      ],
+      "interpretations": [
+        "Dark bands reappear in the estuary, but the distinct narrow bend is not fixed in place. Water movement is a better lead than a mapped structure."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "A2",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.423899%2C-8.688795"
+      }
+    },
+    {
+      "candidateId": "B1",
+      "observations": [
+        "Dark scalloped band"
+      ],
+      "alternatives": [
+        "Bends west and south of tan field, not a closed ring. Drainage vegetation? Same curves, changing width or tone."
+      ],
+      "interpretations": [
+        "The dark margin borders a high cultivated tableland. In 1956–57 tree rows covered much of the interior; in 2022 strips of trees follow the edge. That is a land-use change, not a closed ring."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "B1",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.788301%2C-6.177539"
+      }
+    },
+    {
+      "candidateId": "B2",
+      "observations": [
+        "Pale north–south strip"
+      ],
+      "alternatives": [
+        "Nearly parallel edges. Worked soil? Expect a fixed southern tip and changing brightness."
+      ],
+      "interpretations": [
+        "The tip stays in place. The earlier aerial shows regular planting in the long strip. Brightness alone is a poor clock."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "B2",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.795514%2C-6.170103"
+      }
+    },
+    {
+      "candidateId": "C1",
+      "observations": [
+        "Pale grid in upper bend"
+      ],
+      "alternatives": [
+        "Several crossings, fields or ditches? Expect intersections to stay fixed even if tone changes. Drop if they shift."
+      ],
+      "interpretations": [
+        "The grid repeats on the same meander in 2018 and 2025. A regional map puts saltworks here. Shifted controls also pass the junction test: use the mapped setting, not a claim of exact alignment."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "C1",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.202850%2C-6.117879"
+      }
+    },
+    {
+      "candidateId": "D1",
+      "observations": [
+        "Pale fork"
+      ],
+      "alternatives": [
+        "Two pale arms around a dark tongue. Stable side channel or exposed bar? Check both bends for a shift."
+      ],
+      "interpretations": [
+        "The fork around a dark tongue recurs in the older marsh. Both water width and nearby banks change. This supports an inherited channel pattern, not a fixed depth."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "D1",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.193088%2C-5.904109"
+      }
+    },
+    {
+      "candidateId": "D2",
+      "observations": [
+        "Striped enclosure"
+      ],
+      "alternatives": [
+        "Tapering block. Internal junctions should persist for banks; perimeter only would suggest crop rows."
+      ],
+      "interpretations": [
+        "Branching creek ground in the two early flights gives way to divided basins by 2004. The partitions change again by 2022. Look southwest for older cells already present in the first photograph."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "D2",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.198522%2C-5.899306"
+      }
+    },
+    {
+      "candidateId": "E1",
+      "observations": [
+        "Narrow hooked curve"
+      ],
+      "alternatives": [
+        "West turn, then east and northeast. Creek or vegetation boundary? Check shape and width independently of stepped mask."
+      ],
+      "interpretations": [
+        "The hooked line follows a visible creek in both aerials. The bend persists despite large changes nearby. Grey steps are pixels excluded by the satellite mask, not a bank."
+      ],
+      "sensitivity": "public",
+      "nextAction": "Reference the verdict and reversal test in the expedition notebook.",
+      "publicLocation": {
+        "label": "E1",
+        "precision": "Approximate reader window, see places.geojson",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.197666%2C-6.900465"
+      }
+    }
+  ],
+  "caseId": "ij_85de10a56dcb",
+  "claims": [],
+  "createdAt": "2026-12-17T11:37:03Z",
+  "decisionLog": [
+    {
+      "stage": "framing",
+      "choice": "Fixed regions and one draw, reader picks frozen before other views.",
+      "rationale": "Separate first impressions from later testing.",
+      "alternativesConsidered": [
+        "Labelled comparison"
+      ],
+      "targetLabelsState": "withheld",
+      "affectedArtifacts": [
+        "sha256:fac20d29742545b2e070177ac5256a6d9ff86b5fe6052c0d636ce0d9d792dc34"
+      ]
+    }
+  ],
+  "derivedArtifacts": [],
+  "missingEvidence": [
+    "No pre-Platonic chronology from these images."
+  ],
+  "question": "Which unprompted picks survive a second date and an ordinary rival?",
+  "rejectedExplanations": [],
+  "researchFrame": {
+    "alternativeExplanations": [
+      "Natural geometry, land management or imaging artifact."
+    ],
+    "decisionRule": "Keep original predictions; compare blind read with second dates and held-out context.",
+    "expectedProxy": "Discernible surface pattern whose location or behaviour can be checked.",
+    "falsifier": "Predicted shape changes, or a later feature fits the same trace.",
+    "interpretivePrior": "Coordinator knew setting. Separate image readers given no place names, preferred shape or explanation. Administrative case assembled after observations.",
+    "targetScale": "Landscape marks, not individual objects.",
+    "visibilityConditions": [
+      "Usable 10 m masked RGB in two seasons."
+    ]
+  },
+  "schemaVersion": "1.1",
+  "scope": {
+    "disclosure": "public",
+    "intent": "candidate survey",
+    "publicPrecision": "case-defined",
+    "studyArea": "Five 5.2 by 4.2 km registered windows in windows.json; see prior design.json."
+  },
+  "sources": [
+    {
+      "sourceId": "sA1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-05-25T11:31:00.730000Z",
+      "sha256": "b5f48ef282420cfae003622adb9eb59d8093ca1f94028596bf7c17ffd8fd5eae",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sA2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250803T112951_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-08-03T11:31:00.640000Z",
+      "sha256": "fe936dc769ed86ffd2c522de8c811f1899895b9f6c4e0b9abe8ca2bbfee9153d",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sA3",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20180808T112558_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2018-08-08T11:30:43.548000Z",
+      "sha256": "92f414715ebfedac5cf340ece416e7b31ba42db70a58025f236fa1a69783c27f",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sB1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-05-22T11:21:26.493000Z",
+      "sha256": "33cf2c78d99d46cfeca83c012cbeb385283b247ed492f67b4357d53f8eb27a5a",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sB2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250830T112018_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-08-30T11:21:24.605000Z",
+      "sha256": "268ddbc956d9382e2393d7c06d86bd3865ff8522bd126a2c833a7e4ca1c50431",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sC1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-05-25T11:21:25.874000Z",
+      "sha256": "bdb6581309f3b69d848a7dfb6f13a5db9222420f258839a4fba00f81c74b81ad",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sC2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250902T111924_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-09-02T11:21:24.499000Z",
+      "sha256": "09606c7b0d1e331ee4a615fb5920e58a1e91fe9980e7b8591d00fe3bc789ff46",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sC3",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQV_20180805T111514_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2018-08-05T11:21:24.536000Z",
+      "sha256": "fc9dbbf9a2f011a45d2c9ed71826fc4a70fc5975a947ce9879215806a751673e",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sD1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-05-20T11:21:26.688000Z",
+      "sha256": "c8cf6783f4cf51657b8fe884b5df290b9f5b14559ac1c7b1460ffe6e50727d61",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sD2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-08-08T11:21:27.021000Z",
+      "sha256": "2eb47b87df3a1e877cabd5c848d4fa9d8ed1c393a143097abd7f098cd9f15ffd",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sE1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250525T111321_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-05-25T11:20:59.958000Z",
+      "sha256": "f3bdf8b66324d73a35649a338674835fef1a6252ffe92cac0a98fdec9aac58a4",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "sE2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250803T111812_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2025-08-03T11:20:59.305000Z",
+      "sha256": "8058437a36e702fa0b6e3d68ff26113c4d9cb22fae5b1d267188e4c69fb0b9eb",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "sensor": "Sentinel-2 MSI",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "RGB rendered PNG hash. 10 m mixed pixels; repeated observations grouped conservatively."
+    },
+    {
+      "sourceId": "B1956",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=749220,4072980,754420,4077180&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "1956–57",
+      "sha256": "e26f6c84834b79c8e8c7ffe26112a865389d92c7e2a38a6031917817d941dd62",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25829",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "B2022",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=749220,4072980,754420,4077180&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2022",
+      "sha256": "5ed05c001e5d873a2394d5bd4e5edc8b6004f88a3f59305b54a38199e66199d1",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25829",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "D2004",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2004",
+      "sha256": "7b64a4819caed837e33bae18b2aec39ec7503a3b9733eaa9b5857d34d884d285",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25830",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "D1956",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "1956–57",
+      "sha256": "41cdcdbefd0a94a559ca5365cf66de129f8a022243339cd7905fb6f296c0d18f",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25830",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "D2022",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2022",
+      "sha256": "39adb34ea0ce09c3b080e81eafa6b3ce312729aec0aca1aa6e62c11d84b3db40",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25830",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "E1956",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=682800,4117000,688000,4121200&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "1956–57",
+      "sha256": "9f20a9c30540554ecc5cf7648c901e8f4828465c8496e0715290066626641776",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25829",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "E2022",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=682800,4117000,688000,4121200&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2022",
+      "sha256": "664f4e8e4d411d3a702db721b662efdbe3c0e0547151aa292ba16c4aee8e9a7f",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25829",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "D1973",
+      "kind": "primary-measurement",
+      "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Interministerial_1973-1986&STYLES=&CRS=EPSG:25830&BBOX=235780,4008400,240980,4012600&WIDTH=1300&HEIGHT=1050&FORMAT=image/jpeg&TRANSPARENT=FALSE",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "1973–86",
+      "sha256": "0853eedb5b544c19d5d30e1031bce6274b73385d8f6ab1d629382908676b676c",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN aerial",
+      "crs": "EPSG:25830",
+      "resolution": "4 m output",
+      "notes": "Display grid; exact day and water stage unknown."
+    },
+    {
+      "sourceId": "dem",
+      "kind": "primary-measurement",
+      "locator": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(215300,217600)&SUBSET=y(4075100,4077950)&FORMAT=image/tiff",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "unknown",
+      "sha256": "c7014af71f6153059b8b73d19430e40c5ecad6af833efc002f2c9ba6c1f4e279",
+      "license": "CC BY 4.0 scne.es",
+      "sensor": "IGN WCS",
+      "crs": "EPSG:25830",
+      "resolution": "5 m",
+      "notes": "Whole metre heights."
+    },
+    {
+      "sourceId": "plan",
+      "kind": "authoritative-record",
+      "locator": "https://ddd.uab.cat/pub/geoact/geoact_a2020v18/geoact_a2020v18a12.pdf",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2020",
+      "license": "Reference only",
+      "sensor": "Ajanaf et al. fig. 1B",
+      "crs": "unknown",
+      "resolution": "unknown",
+      "notes": "Generalised geology map after Haddane, not a surveyed layout."
+    },
+    {
+      "sourceId": "gre",
+      "kind": "authoritative-record",
+      "locator": "https://www.grepom.org/salines-lixus-oiseaux/",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "acquiredAt": "2020",
+      "license": "Reference only",
+      "sensor": "Saltworks manager report",
+      "crs": "unknown",
+      "resolution": "unknown",
+      "notes": "Not a cell plan."
+    }
+  ],
+  "status": "research-active",
+  "title": "Five independent coastal readings"
+}

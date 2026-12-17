@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Athens: deposition and measured workshop comparisons</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="g">
+      <name>G 6:3 · The published upper fill, not a rim elevation.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.975852%2C23.721801">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: The published upper fill, not a rim elevation.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72180100,37.97585200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="n">
+      <name>N 7:3 · P 21992 and the different P 21937 share the well.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.975671%2C23.723583">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: P 21992 and the different P 21937 share the well.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72358300,37.97567100,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="h">
+      <name>H 4:5 · P 31689. Pit below later building.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.976167%2C23.722148">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: P 31689. Pit below later building.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.72214800,37.97616700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="piraeus">
+      <name>Piraeus · Separate port and web-coverage control.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.939400%2C23.644800">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Separate port and web-coverage control.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>23.64480000,37.93940000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="kommos">
+      <name>Kommos · Positive GREPURE publication control only.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=35.013000%2C24.761000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Positive GREPURE publication control only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>24.76100000,35.01300000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="naupaktos">
+      <name>Naupaktos · City reference, not a measured patrol limit.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.399700%2C21.831300">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: City reference, not a measured patrol limit.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>21.83130000,38.39970000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="delos">
+      <name>Delos · City reference, not an ancient berth.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.398000%2C25.267000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: City reference, not an ancient berth.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>25.26700000,37.39800000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="samos">
+      <name>Samos · Island reference, not the Greek fleet's position.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.724986%2C26.819560">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Island reference, not the Greek fleet&#x27;s position.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.81956000,37.72498600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="gadir">
+      <name>Gadeira · City reference, not a workshop.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.499000%2C-6.266000">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: City reference, not a workshop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.26600000,36.49900000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="pab">
+      <name>Corinth · Punic Amphora Building · Published building point, not jar-level coordinates.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.904694%2C22.879222">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Published building point, not jar-level coordinates.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>22.87922200,37.90469400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref1">
+      <name>Camposoto · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.450028%2C-6.212306">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.21230600,36.45002800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref2">
+      <name>Villa Maruja - Janer · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.454972%2C-6.216333">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.21633300,36.45497200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref3">
+      <name>Campo de Hockey · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.445611%2C-6.210194">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.21019400,36.44561100,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref4">
+      <name>Retamarillo · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.446056%2C-6.211333">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.21133300,36.44605600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref5">
+      <name>Torre Alta · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.461167%2C-6.205861">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20586100,36.46116700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref6">
+      <name>Pery Junquera · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.461056%2C-6.209972">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20997200,36.46105600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref7">
+      <name>Calle Real · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.457194%2C-6.206417">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.20641700,36.45719400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref8">
+      <name>Gallineras · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.438417%2C-6.212028">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.21202800,36.43841700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref9">
+      <name>Eucaliptos · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.443944%2C-6.226139">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.22613900,36.44394400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref10">
+      <name>Res. La Ermita · Bay of Cádiz kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.441944%2C-6.210694">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Bay of Cádiz kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.21069400,36.44194400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref11">
+      <name>Císter-San Agustín · Málaga kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.720889%2C-4.418806">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Málaga kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.41880600,36.72088900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref12">
+      <name>Martiricos · Málaga kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.729056%2C-4.427500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Málaga kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.42750000,36.72905600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ref13">
+      <name>Juan XXIII · Málaga kiln reference, not a known source of any Attic find.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.711444%2C-4.445222">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Málaga kiln reference, not a known source of any Attic find.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.44522200,36.71144400,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

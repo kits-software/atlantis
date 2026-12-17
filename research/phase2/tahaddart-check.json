@@ -1,0 +1,70 @@
+{
+  "inputSha256": "a853f7853dda05273b58b5dea7f1962bd1ca0b889189a664248c4f9526927a6a",
+  "samplesSha256": "7ad41f6439b6350035167847d5bee05f02ccc3d0badd1f827d7d832305e90805",
+  "core5": {"tableCm": 160, "figuresCm": 117, "delta": 43, "missingSandCm": [157, 199], "missingN": 43},
+  "reversedPrintedLimits": ["SacA 54457"],
+  "selectedCm": [214, 225, 251, 264],
+  "profiles": [
+    {"cm": [140, 159], "missingSand": 0, "measuredSand": 20, "above70": 2, "medianPct": 26.18, "ratios": 20, "medianZrOverRb": 5.044, "maxRatioAndCm": [21.555, 149]},
+    {"cm": [160, 220], "missingSand": 25, "measuredSand": 36, "above70": 14, "medianPct": 61.52, "ratios": 36, "medianZrOverRb": 34.223, "maxRatioAndCm": [73.077, 206]},
+    {"cm": [160, 174], "missingSand": 0, "measuredSand": 15, "above70": 5, "medianPct": 56.35, "ratios": 15, "medianZrOverRb": 9.312, "maxRatioAndCm": [40.402, 170]},
+    {"cm": [175, 199], "missingSand": 25, "measuredSand": 0, "above70": 0, "medianPct": null, "ratios": 0, "medianZrOverRb": null, "maxRatioAndCm": null},
+    {"cm": [200, 220], "missingSand": 0, "measuredSand": 21, "above70": 9, "medianPct": 67.51, "ratios": 21, "medianZrOverRb": 40.033, "maxRatioAndCm": [73.077, 206]},
+    {"cm": [221, 244], "missingSand": 0, "measuredSand": 24, "above70": 9, "medianPct": 59.79, "ratios": 24, "medianZrOverRb": 13.358, "maxRatioAndCm": [27.642, 232]},
+    {"cm": [245, 270], "missingSand": 0, "measuredSand": 26, "above70": 22, "medianPct": 94.0, "ratios": 26, "medianZrOverRb": 50.148, "maxRatioAndCm": [208.526, 259]},
+    {"cm": [205, 215], "missingSand": 0, "measuredSand": 11, "above70": 2, "medianPct": 37.85, "ratios": 11, "medianZrOverRb": 51.593, "maxRatioAndCm": [73.077, 206]},
+    {"cm": [246, 248], "missingSand": 0, "measuredSand": 3, "above70": 0, "medianPct": 9.67, "ratios": 3, "medianZrOverRb": 3.756, "maxRatioAndCm": [4.126, 246]},
+    {"cm": [271, 300], "missingSand": 1, "measuredSand": 29, "above70": 29, "medianPct": 93.5, "ratios": 30, "medianZrOverRb": 113.403, "maxRatioAndCm": [196.022, 285]}
+  ],
+  "lags": {
+    "Zr": [
+      {"depth_cm": [4, 87], "best": {"lag_cm": 0, "r": 0.9624805665653523, "n_pairs": 84}, "zero_shift": {"lag_cm": 0, "r": 0.9624805665653523, "n_pairs": 84}, "runner_up": {"lag_cm": -1, "r": 0.9252302263360649, "n_pairs": 84}},
+      {"depth_cm": [126, 192], "best": {"lag_cm": -25, "r": 0.8220462582124312, "n_pairs": 67}, "zero_shift": {"lag_cm": 0, "r": null, "n_pairs": 49}, "runner_up": {"lag_cm": -24, "r": 0.4919080637784166, "n_pairs": 67}},
+      {"depth_cm": [200, 228], "best": {"lag_cm": 0, "r": 0.8451782386410001, "n_pairs": 29}, "zero_shift": {"lag_cm": 0, "r": 0.8451782386410001, "n_pairs": 29}, "runner_up": {"lag_cm": 9, "r": 0.817788270962484, "n_pairs": 29}},
+      {"depth_cm": [230, 269], "best": {"lag_cm": 0, "r": 0.7867697087305412, "n_pairs": 40}, "zero_shift": {"lag_cm": 0, "r": 0.7867697087305412, "n_pairs": 40}, "runner_up": {"lag_cm": 1, "r": 0.639906391087967, "n_pairs": 40}}
+    ],
+    "Rb": [
+      {"depth_cm": [4, 87], "best": {"lag_cm": 0, "r": 0.9722747832082234, "n_pairs": 84}, "zero_shift": {"lag_cm": 0, "r": 0.9722747832082234, "n_pairs": 84}, "runner_up": {"lag_cm": -1, "r": 0.9410797651384696, "n_pairs": 84}},
+      {"depth_cm": [126, 192], "best": {"lag_cm": -25, "r": 0.821638366040686, "n_pairs": 67}, "zero_shift": {"lag_cm": 0, "r": null, "n_pairs": 49}, "runner_up": {"lag_cm": -24, "r": 0.6966628983097167, "n_pairs": 67}},
+      {"depth_cm": [200, 228], "best": {"lag_cm": 1, "r": 0.8490271429610474, "n_pairs": 29}, "zero_shift": {"lag_cm": 0, "r": 0.5514143836016304, "n_pairs": 29}, "runner_up": {"lag_cm": 20, "r": 0.6893743889394683, "n_pairs": 29}},
+      {"depth_cm": [230, 269], "best": {"lag_cm": 1, "r": 0.9841744692582117, "n_pairs": 40}, "zero_shift": {"lag_cm": 0, "r": 0.786032039502284, "n_pairs": 40}, "runner_up": {"lag_cm": 0, "r": 0.786032039502284, "n_pairs": 40}}
+    ]
+  },
+  "fauna": {
+    "positiveBenthicAndPlanktonic": {"1": [21, 22], "4": [30, 27], "5": [7, 7]},
+    "byCmColumns": ["row", "benthic", "split", "dry_g", "publishedAQ", "calculatedPerG", "fiveTaxa", "withMilliammina"],
+    "core1": {
+      "1": [5, 0, 1, 9.4426, 0, 0.0, 0, 0],
+      "50": [6, 0, 1, 9.441, 0, 0.0, 0, 0],
+      "92": [7, 0, 0.25, 10.14, 0, 0.0, 0, 0],
+      "106": [8, 122, 0.125, 9.807, 976, 99.521, 9, 9],
+      "109": [9, 46, 0.25, 11.93, 184, 15.423, 0, 0],
+      "119": [10, 42, 0.625, 9.83, 67.2, 6.836, 7, 8],
+      "125": [11, 160, 0.375, 8.934, 426.6666666666667, 47.758, 21, 22],
+      "134": [12, 39, 0.125, 10.42, 312, 29.942, 1, 1],
+      "143": [13, 115, 1, 7.82, 115, 14.706, 27, 27],
+      "148": [14, 76, 0.125, 10.22, 608, 59.491, 24, 24],
+      "155": [15, 28, 0.125, 9.37, 224, 23.906, 6, 6],
+      "164": [16, 63, 0.125, 10.2, 504, 49.412, 24, 24],
+      "173": [17, 165, 0.125, 11.742, 1320, 112.417, 86, 87],
+      "210": [18, 58, 0.125, 8.38, 464, 55.37, 32, 32],
+      "234": [19, 106, 0.0625, 12.98, 1696, 130.663, 11, 11],
+      "255": [20, 313, 0.125, 11.702, 2504, 213.981, 14, 14],
+      "277": [21, 226, 0.0625, 12.23, 3616, 295.666, 11, 11],
+      "297": [22, 175, 0.0625, 7.710000000000001, 2800, 363.165, 0, 3],
+      "317": [23, 287, 0.0625, 13.85, 4592, 331.552, 0, 0],
+      "324": [24, 257, 0.0625, 15.342, 4112, 268.022, 11, 16],
+      "333": [25, 224, 0.0625, 15.302000000000001, 3584, 234.218, 0, 0],
+      "369": [26, 189, 0.0625, 11.73, 3024, 257.801, 1, 5],
+      "439": [27, 165, 0.0625, 13.879, 2640, 190.215, 6, 10],
+      "483": [28, 147, 0.0625, 11.103, 2352, 211.835, 3, 6]
+    },
+    "absPixelErrorCorrected": [[210, 0.47], [234, 0.13], [255, 0.34], [277, 0.04], [297, 0.96], [317, 0.36], [324, 0.26], [333, 0.32], [369, 0.3], [439, 0.41], [483, 0.02]],
+    "minAbsPixelErrorAQ": 122.04
+  },
+  "periplus112": {
+    "anchors": ["Ποντίων τόπος καὶ πόλις", "περὶ δὲ τὴν πόλιν λίμνη", "νῆσοι πολλαί", "Κηφησιὰς", "Κώτης", "ἕρματα", "Ἀνίδης", "εἰς λίμνην μεγάλην", "Λίξος", "Κέρνη", "οὐκέτι ἐστὶ πλωτὰ", "πηλὸν"],
+    "startTokens0": [32, 36, 49, 82, 86, 102, 146, 150, 161, 256, 305, 312],
+    "textSha256": "2da969688d495bba8a2b61cb2c42fceae6bd6bf69dc9ffdee51b37c70a6bb7d6"
+  }
+}

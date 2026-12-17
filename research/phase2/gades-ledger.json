@@ -1,0 +1,531 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "gades-harbour-test",
+  "question": "Does the Cádiz evidence link a destroyed polity to an abrupt obstruction before Plato?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"sd","originFamily":"campaign:val18","originKeys":["campaign:val18"],"kind":"Corings and interpretation","capability":"direct","locator":"https://sd.copernicus.org/articles/27/35/2020/sd-27-35-2020.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","collection":"2018 logs and assay metadata","completeness":"Named readings only."},"limitations":["One column, no automatic section correlation."]},
+    {"id":"short","originFamily":"campaign:val18","originKeys":["campaign:val18"],"kind":"Corings and interpretation","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2020.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","collection":"Selected catalogue and illustrations","completeness":"Named readings only."},"limitations":["One column, no automatic section correlation."]},
+    {"id":"full","originFamily":"campaign:val18","originKeys":["campaign:val18"],"kind":"Corings and interpretation","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/25695/2021_653.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","collection":"Expanded catalogue and sections","completeness":"Named readings only."},"limitations":["One column, no automatic section correlation."]},
+    {"id":"rate","originFamily":"campaign:val18","originKeys":["campaign:val18"],"kind":"Corings and interpretation","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2023.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","collection":"Recalibration and rates","completeness":"Named readings only."},"limitations":["One column, no automatic section correlation."]},
+    {"id":"revision","originFamily":"campaign:val18","originKeys":["campaign:val18"],"kind":"Corings and interpretation","capability":"direct","locator":"https://cadizromana.es/wp-content/uploads/GADES_LR_AFWeb.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","collection":"Redrawn Core 3 and discussion of substrate","completeness":"Named readings only."},"limitations":["One column, no automatic section correlation."]},
+    {"id":"new","originFamily":"campaign:val22","originKeys":["campaign:val22"],"kind":"2022 corings","capability":"direct","locator":"https://cadizromana.es/wp-content/uploads/GADES_LR_AFWeb.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","collection":"Cores 4–6","completeness":"Named readings only."},"limitations":["Only superposition constrains the rock unit, not direct dating."]},
+    {"id":"old","originFamily":"campaign:cad01","originKeys":["campaign:cad01"],"kind":"Campaign report","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor","temporal":"Iron Age to Roman and later fill","collection":"CAD 602–613","completeness":"Named readings only."},"limitations":["Shallow and partial with two map references."]},
+    {"id":"survey","originFamily":"campaign:cad01","originKeys":["campaign:cad01"],"kind":"Second campaign publication","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/7731","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor","temporal":"Iron Age to Roman and later fill","collection":"Same CAD soundings","completeness":"Named readings only."},"limitations":["Not new dating of the bar."]},
+    {"id":"strabo","originFamily":"text:strabo","originKeys":["text:strabo"],"kind":"Greek and translation","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-eng4%3A3.5/","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor","temporal":"Classical geography and later transmission","collection":"Geography 3.5.9","completeness":"Named readings only."},"limitations":["Tidal observation not a site plan."]},
+    {"id":"theatre","originFamily":"site:comico","originKeys":["site:comico"],"kind":"Excavation report","capability":"direct","locator":"https://www.academia.edu/108207921/Yacimiento_Arqueol%C3%B3gico_Teatro_C%C3%B3mico_Memoria_Final_de_la_intervenci%C3%B3n_arqueol%C3%B3gica_puntual_en_el_solar_del_antiguo_Teatro_C%C3%B3mico_C%C3%A1diz_2006_210_","accessedAt":"2026-12-12","coverage":{"spatial":"Teatro Cómico block","temporal":"Archaic Cádiz","collection":"Periods II–IV","completeness":"Named readings only."},"limitations":["Earlier and later contexts are not one disaster."]},
+    {"id":"later","originFamily":"site:comico","originKeys":["site:comico"],"kind":"Excavators’ synthesis","capability":"direct","locator":"https://cadizromana.es/wp-content/uploads/GADES_LR_AFWeb.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Teatro Cómico block","temporal":"Archaic Cádiz","collection":"Revised Period IV dating","completeness":"Named readings only."},"limitations":["Earlier and later contexts are not one disaster."]},
+    {"id":"cat","originFamily":"synthesis:comparison","originKeys":["site:comico","review:catastrophe"],"kind":"Review","capability":"direct","locator":"https://riuma.uma.es/xmlui/bitstream/handle/10630/28332/A%CC%81lvarez-Marti%CC%81-Aguilar%20-%20El%20retorno%20del%20cataclismo.pdf?sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"SW Iberia","temporal":"Archaic Cádiz","collection":"Cádiz vs Huelva","completeness":"Named readings only."},"limitations":["No independent dated bed."]},
+    {"id":"beach","originFamily":"site:andalucia","originKeys":["site:andalucia"],"kind":"Excavation report","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7519/1/AAA_1995_088_cobosrodriguez_cadiz.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Teatro Andalucía","temporal":"Archaic Cádiz","collection":"Beach surface","completeness":"Named readings only."},"limitations":["Local vertical zero."]},
+    {"id":"level","originFamily":"site:andalucia","originKeys":["site:andalucia"],"kind":"Reassessment","capability":"direct","locator":"https://repositorio.iaph.es/bitstream/11532/380592/3/Templo%20Melaqr.%20Lucentum_44_%20SaezRam.2025.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Theatre area","temporal":"Archaic Cádiz","collection":"Elevations near theatres","completeness":"Named readings only."},"limitations":["No common palaeowater level."]},
+    {"id":"floor","originFamily":"site:sagasta","originKeys":["site:sagasta"],"kind":"Excavation report","capability":"direct","locator":"https://www.mdpi.com/2673-9461/6/3/33","accessedAt":"2026-12-12","coverage":{"spatial":"Sagasta–Tinte","temporal":"Archaic Cádiz","collection":"Three pavement-related samples","completeness":"Named readings only."},"limitations":["No raw lab output."]},
+    {"id":"first","originFamily":"site:sagasta","originKeys":["site:sagasta"],"kind":"Proceedings","capability":"direct","locator":"https://www.researchgate.net/publication/397942107_2024_Nuevos_datos_sobre_Gadir_en_epoca_fenicia_arcaica_Avance_al_estudio_del_sector_periurbano_de_c_Sagasta_e_Callejon_del_Tinte_En_B_COSTA_J_RAMON_M_BOFILL_A_MEZQUIDA_H_JIMENEZ_Eds_Actas_del_X_Congre","accessedAt":"2026-12-12","coverage":{"spatial":"Sagasta–Tinte","temporal":"Archaic Cádiz","collection":"Earlier account by context","completeness":"Named readings only."},"limitations":["Do not count as another assay."]},
+    {"id":"curve","originFamily":"curve:intcal20","originKeys":["curve:intcal20"],"kind":"Atmospheric calibration","capability":"direct","locator":"https://intcal.org/curves/intcal20.14c","accessedAt":"2026-12-12","coverage":{"spatial":"Northern Hemisphere","temporal":"Iron Age to Roman and later fill","collection":"Unmodelled likelihood test","completeness":"Named readings only."},"limitations":["Diet and stratigraphy not constrained."]},
+    {"id":"tim","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg031.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Narrative western geography","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Timaeus 24e–25d","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]},
+    {"id":"cri","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg032.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Narrative western geography","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Critias 108e–109a and 114a–b","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]}
+  ],
+  "claims": [
+    {
+      "id": "inventory",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "All 24 selected object rows agree on number, depth and material with the later 61; these are not 85 finds.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 2","source":["short","full"]},
+      "evidence": [
+        {"sourceId":"short","locator":"p.12","note":"24 selected entries.","relation":"supports"},
+        {"sourceId":"full","locator":"pp.16–19; p.22","note":"61 entries; further material for dating.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The later list adds other objects."
+      ],
+      "alternatives": [
+        "Additional collection from the same campaign."
+      ],
+      "whatWouldChange": "One conflicting row or distinct campaign log.",
+      "unsearched": [
+        "Original inventory sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check rows 15 and 57 and same-depth row 12."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "bone-link",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "Neither printed depth for the dated bone matches a bone entry in the expanded catalogue.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 2","source":["full","sd","short"]},
+      "evidence": [
+        {"sourceId":"full","locator":"pp.16–19","note":"Only rows 12 and 33 code as bone.","relation":"fails-to-find"},
+        {"sourceId":"sd","locator":"Table 1","note":"40.44 m.","relation":"context"},
+        {"sourceId":"short","locator":"Dating discussion","note":"40.85 m.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The report explicitly describes additional samples."
+      ],
+      "alternatives": [
+        "The specimen was sampled separately."
+      ],
+      "whatWouldChange": "A matched material, depth and specimen crosswalk.",
+      "unsearched": [
+        "Submission sheets and other recovered material."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Recover all 24 earlier rows; preserve pottery and bone at 35.8 m."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A listed bone at 40.44 or 40.85 m.",
+        "expectationBasis": "A catalogue crosswalk by material and exact depth requires matching columns.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Separate sample book",
+          "Rounded or conflicting depths",
+          "Selective publication"
+        ],
+        "attempts": [
+          {
+            "sourceId": "full",
+            "date": "2026-12-12",
+            "operation": "Parse 61 numbered rows; compare Hueso depths with both reports.",
+            "coverage": "Published object rows 1–61 only",
+            "result": "no-match",
+            "limitations": "Not a sample register."
+          }
+        ],
+        "contrast": {
+          "target": "A dated bone was recovered",
+          "rival": "Assay misassigned to this core",
+          "ifTarget": "Additional material need not appear",
+          "ifRival": "No matching catalogue record needed either",
+          "opportunity": "Selected objects only",
+          "basis": "The authors separate AMS material from the object catalogue.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "order",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The reported seed lies 28 cm below the base of C in the same column.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 2","source":["sd","full"]},
+      "evidence": [
+        {"sourceId":"sd","locator":"§4.1 and Table 1","note":"24.28 minus 24.00 m below grade.","relation":"supports"},
+        {"sourceId":"full","locator":"Fig.8A","note":"Seed at upper B.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A schematic plot has limited resolution."
+      ],
+      "alternatives": [
+        "Boundary or sampling disturbance."
+      ],
+      "whatWouldChange": "Corrected sample log or shifted contact.",
+      "unsearched": [
+        "Raw run sheets and recovery gaps."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use a single vertical datum."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "early-c",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "With intact order and a non-intrusive dated seed, the overlying Core 2 Unit C formed before Plato.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 2","source":["sd","rate"]},
+      "evidence": [
+        {"sourceId":"sd","locator":"§4.1 and Table 1","note":"Seed under C dated in the Roman period.","relation":"contradicts"},
+        {"sourceId":"rate","locator":"Fig.6 and text","note":"Updated Roman range.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Young contamination or intrusion breaks the premise."
+      ],
+      "alternatives": [
+        "Younger sand accumulated over earlier port deposits."
+      ],
+      "whatWouldChange": "A secure reversal of the age or assignment.",
+      "unsearched": [
+        "Pretreatment details and disturbance log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not transfer the result to Core 3."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Core 2",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "sign",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The printed top rate uses a negative starting year; changing only that sign gives 45.44 rather than 64.90 mm per year.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 2","source":["rate"]},
+      "evidence": [
+        {"sourceId":"rate","locator":"pp.762–763, figs.6–7","note":"11,520 mm and two incompatible seed lower bounds.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Date calibration is not uniform between endpoints."
+      ],
+      "alternatives": [
+        "Calendar sign propagated into the table."
+      ],
+      "whatWouldChange": "Original worksheet with a different calculation.",
+      "unsearched": [
+        "Publisher corrections or lab sheet."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Reproduce all four rounded rows before changing one number."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "speed",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The figurine establishes a precisely dated pulse of accelerated infill.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 2","source":["short","rate"]},
+      "evidence": [
+        {"sourceId":"short","locator":"pp.11–13","note":"Wide typological limits.","relation":"context"},
+        {"sourceId":"rate","locator":"Fig.7","note":"One selected midpoint.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Published central estimates imply a faster upper interval."
+      ],
+      "alternatives": [
+        "Steady accumulation can pass through the same wide type interval."
+      ],
+      "whatWouldChange": "Several primary growth ages bracketing the break.",
+      "unsearched": [
+        "Sediment compaction and hiatus checks."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Omit the figurine and vary its assigned date."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Core 2",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "core3",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The coarse bed in 2018 Core 3 is a pre-Platonic tsunami deposit.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 3, 15–18 m below modern sea","source":["sd","full","revision"]},
+      "evidence": [
+        {"sourceId":"sd","locator":"§4.2","note":"Gravelly coarse sand in F.","relation":"context"},
+        {"sourceId":"full","locator":"Fig.9 and p.15","note":"Storm or tsunami.","relation":"context"},
+        {"sourceId":"revision","locator":"pp.250–251 Fig.8","note":"Lettering changed.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Coarse sediment is compatible with high energy."
+      ],
+      "alternatives": [
+        "Storm or other reworking."
+      ],
+      "whatWouldChange": "Direct dates and replicated diagnostic event facies.",
+      "unsearched": [
+        "New sample register or lateral tie."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare texture and depth rather than letters."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Core 3, 15–18 m below modern sea",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "bar",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "CAD 602 directly intercepted and dated the proposed channel barrier.",
+      "scope": {"spatial":"Bahía–Caleta corridor","temporal":"Iron Age to Roman and later fill","population":"2001 soundings","source":["old","survey"]},
+      "evidence": [
+        {"sourceId":"old","locator":"pp.356–358 and 378","note":"Sandy facies, proposed bar farther west.","relation":"context"},
+        {"sourceId":"survey","locator":"pp.29,35–37","note":"Same campaign.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Protected conditions may indicate restricted circulation."
+      ],
+      "alternatives": [
+        "A quiet margin beside an open connection."
+      ],
+      "whatWouldChange": "A dated section across the actual high point.",
+      "unsearched": [
+        "Raw elevations and intermediate logs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Carry both map start heights."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "2001 soundings",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "passage",
+      "type": "absence",
+      "state": "unknown",
+      "proposition": "No contemporaneous shallow sill interrupted the entire route to the bay.",
+      "scope": {"spatial":"Bahía–Caleta corridor","temporal":"Archaic Cádiz","population":"Route controlling minimum depth","source":["sd","old"]},
+      "evidence": [
+        {"sourceId":"sd","locator":"Fig.4 and §§4–6","note":"Local logs cannot reach the rest of the route.","relation":"fails-to-find"},
+        {"sourceId":"old","locator":"CAD 602 and 613","note":"Other partial soundings.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Deep sediment at the entrance is a real observation."
+      ],
+      "alternatives": [
+        "Sheltered deep inlet with a shallow divide farther east."
+      ],
+      "whatWouldChange": "A coeval longitudinal section and tidal reference.",
+      "unsearched": [
+        "Unmeasured narrows and channel branches."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check whether the same western sounding is possible under both models."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A shallow sill across the controlling reach.",
+        "expectationBasis": "A barrier to through traffic must interrupt the route, not necessarily its mouth.",
+        "preservation": "variable",
+        "detectability": "outside-capability",
+        "coverage": "none",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "Wrong cross section",
+          "Erosion or later dredging",
+          "Uncertain contemporary surface"
+        ],
+        "attempts": [
+          {
+            "sourceId": "sd",
+            "date": "2026-12-12",
+            "operation": "Compare footprint of Valcárcel soundings with longitudinal reach required for clearance.",
+            "coverage": "Local western cross section only; no coverage of an interior sill with this test.",
+            "result": "unsearchable",
+            "limitations": "Cannot observe a remote interruption."
+          }
+        ],
+        "contrast": {
+          "target": "A sill farther inland",
+          "rival": "Navigable route throughout",
+          "ifTarget": "Deep western fill possible",
+          "ifRival": "Same western fill possible",
+          "opportunity": "One entrance profile",
+          "basis": "The controlling section could be elsewhere.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "unresolved",
+        "claimedStrength": "not-testable"
+      }
+    },
+    {
+      "id": "mole",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The rocks in 2022 Core 5 B are the mole described by Strabo.",
+      "scope": {"spatial":"Valcárcel, western Cádiz","temporal":"Iron Age to Roman and later fill","population":"Core 5 basal material","source":["new","strabo"]},
+      "evidence": [
+        {"sourceId":"new","locator":"pp.250–255 Fig.8","note":"Rocks under dated D and E; authors consider mole.","relation":"context"},
+        {"sourceId":"strabo","locator":"3.5.9","note":"A mole in tidal context, no core identification.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Independent textual evidence for harbour works."
+      ],
+      "alternatives": [
+        "Natural coarse material or another structure."
+      ],
+      "whatWouldChange": "Constructed fabric, plan, primary date and location converging with text.",
+      "unsearched": [
+        "Continuous architectural exposure."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Apply relative ordering to D versus B, not an absolute date transfer."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Core 5 basal material",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "rebuild",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The Period III destruction ended occupation permanently on the excavated street.",
+      "scope": {"spatial":"Teatro Cómico block","temporal":"Archaic Cádiz","population":"Excavated street phases","source":["theatre","later"]},
+      "evidence": [
+        {"sourceId":"theatre","locator":"pp.79–81, 464–466","note":"Period IV street UE 246.","relation":"contradicts"},
+        {"sourceId":"later","locator":"p.156","note":"Revised dating of renewed occupation.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Period III ended abruptly."
+      ],
+      "alternatives": [
+        "Local destruction and subsequent return."
+      ],
+      "whatWouldChange": "Revised context showing no later street.",
+      "unsearched": [
+        "Areas removed by later cuts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate earlier II and later IV."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "level",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 6.09 m comparison is between a beach and a higher foundation, not a measured water column.",
+      "scope": {"spatial":"Theatre area","temporal":"Archaic Cádiz","population":"Two separate sites","source":["beach","level"]},
+      "evidence": [
+        {"sourceId":"beach","locator":"pp.20,24","note":"Beach at 5.32 m below local zero.","relation":"supports"},
+        {"sourceId":"level","locator":"p.103","note":"Reported +0.38 vs +6.47 m.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both sites are close."
+      ],
+      "alternatives": [
+        "Relief rather than sea rise."
+      ],
+      "whatWouldChange": "A surveyed coeval high-water marker at the foundation.",
+      "unsearched": [
+        "Survey benchmarks and compaction."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not subtract a local zero from a sea reference."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "floor-check",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The printed SU24 range does not reproduce as 95.4% of a standalone atmospheric IntCal20 calibration.",
+      "scope": {"spatial":"Sagasta–Tinte","temporal":"Archaic Cádiz","population":"Beta-630842","source":["floor","curve","first"]},
+      "evidence": [
+        {"sourceId":"floor","locator":"Table 1","note":"2570±30 BP, 808–794 BCE.","relation":"supports"},
+        {"sourceId":"curve","locator":"ic20.14c","note":"Annual and quarter-year calculations.","relation":"supports"},
+        {"sourceId":"first","locator":"pp.489–490","note":"Different reported span.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Unreported modelling or lab convention could change the result."
+      ],
+      "alternatives": [
+        "Selected mode or different reporting convention."
+      ],
+      "whatWouldChange": "Reproducible matching laboratory output.",
+      "unsearched": [
+        "Original lab report and model."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Process adjacent pavement dates identically."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "event",
+      "type": "causal",
+      "state": "unknown",
+      "proposition": "A single marine catastrophe caused the Period III destruction and obstructed the crossing.",
+      "scope": {"spatial":"Bahía–Caleta corridor","temporal":"Archaic Cádiz","population":"Cádiz street and channel","source":["theatre","cat","sd"]},
+      "evidence": [
+        {"sourceId":"theatre","locator":"Period III","note":"Destruction evidence.","relation":"context"},
+        {"sourceId":"cat","locator":"p.124","note":"Huelva marine matter is not Cádiz.","relation":"context"},
+        {"sourceId":"sd","locator":"§§4.1–2","note":"Different or undated candidate beds.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A damaging wave remains possible."
+      ],
+      "alternatives": [
+        "Local fire plus separate marine processes."
+      ],
+      "whatWouldChange": "Primary dated marine layer touching the destruction floor and a matched barrier pulse.",
+      "unsearched": [
+        "Untested contacts and intervening channel."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require same event at both ends."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Cádiz street and channel",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "causal": {
+        "cause": "Destructive marine event",
+        "effect": "Street destruction and route blockage",
+        "temporalOrderEvidence": "Common date unresolved",
+        "mechanismEvidence": "Neither local ash nor sand alone diagnoses a wave",
+        "sameEventEvidence": "No secured correlation",
+        "testableConsequence": "Synchronous in situ marine contact and obstruction",
+        "consequenceEvidence": "Not established by these logs",
+        "alternatives": [
+          "Storm reworking",
+          "Local fire",
+          "Gradual infill"
+        ]
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "Gades is identifiable as the lost polity or specific disaster source behind Plato.",
+      "scope": {"spatial":"Bahía–Caleta corridor","temporal":"Before the dialogues","population":"Distinctive city, loss and transmission","source":["tim","cri","theatre","sd"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"24e–25d","note":"Narrative obstruction after loss.","relation":"context"},
+        {"sourceId":"cri","locator":"108e–109a, 114a–b","note":"Gadeira orients one extremity.","relation":"context"},
+        {"sourceId":"theatre","locator":"Period IV","note":"Occupation resumed.","relation":"context"},
+        {"sourceId":"sd","locator":"§§4–6","note":"Local harbour context.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Western maritime setting is appropriate."
+      ],
+      "alternatives": [
+        "Composite or literary construction using familiar geography."
+      ],
+      "whatWouldChange": "An independent pre-dialogue carrier of a diagnostic local event and dated loss.",
+      "unsearched": [
+        "Lost witnesses and intervening deposits."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require city, route, chronology and transmission jointly."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Distinctive city, loss and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "polity",
+          "state": "not-supported"
+        },
+        {
+          "id": "loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "carrier",
+          "state": "unknown"
+        },
+        {
+          "id": "alternatives",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Sample crosswalk",
+    "Core 3 date",
+    "Longitudinal sill",
+    "Transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "specific-source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      },
+      {
+        "id": "same-loss",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "event"
+        ]
+      }
+    ]
+  }
+}

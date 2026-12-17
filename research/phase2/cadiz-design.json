@@ -1,0 +1,107 @@
+{
+  "caseId": "cadiz-inner-crossing",
+  "date": "2026-12-12",
+  "status": "Exploratory; both A/B heights, original excavation reports and labels seen. Local comparison positions and rule fixed before retrieving the elevation grid. Not a blinded trial or a borehole survey.",
+  "question": "Which printed starting elevations better approximate present terrain around ten identifiable localities? Does changing the water reference alter any necessary local constraints?",
+  "sources": {
+    "street": "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/png",
+    "ortho": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/jpeg",
+    "historic": "https://www.ign.es/web/BibliotecaIGN/31-B-19_01.jpg",
+    "catalogue": "https://contenido.ign.es/web/catalogo-cartoteca/resources/html/016361.html",
+    "terrain": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(203850,205350)&SUBSET=y(4047470,4048170)&FORMAT=image/tiff",
+    "reference": "https://www.marum.de/Binaries/Binary3361/arteaga-et-al-MM-2004.pdf",
+    "logs": "https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1"
+  },
+  "sha256BeforeTerrain": {
+    "cadiz.jpg": "1be6547824bc44203dc2b6e6f53eb2b6ec10463c95fc1270052496e3be783a1f",
+    "cadizbase.png": "ae4c58bb64c071774c9244eb73a2e49b6ce30f33133af25579f2c28016dcb1cd",
+    "cadiz1911.jpg": "d18fd2c2c0f564b82abedef124a59c85289be3b55c2b3fa4dfeef18983525cc0",
+    "mdt.xml": "30c95575991611cd15924369d2a3ad5066aa9a81ff68f8e549c71bdc6c638d3f",
+    "pnoa.xml": "907f75b17d07c1ddc6f2dfcf2a04efa7c66de4b1ea7e46e0c2524a9dfdebad52",
+    "base.xml": "0d224bacf638301cac2cea89346a40334bff63dab79a848a1aa23ac41ce85c8a",
+    "mdt5.xml": "da3b2638ecceb52eeb837fc5d020e6573489fdfb2ce0435872e34e1f5876421a"
+  },
+  "credit": "IGN Base, PNOA MA and MDT05 CC BY 4.0 scne.es; Plano de Cádiz 1911 IGE, IGN Cartoteca 31-B-19. Native maps are modern locators and a historical source, not validation of past surfaces. Flight date unverified.",
+  "extent25830": [
+    203850,
+    4047470,
+    205350,
+    4048170
+  ],
+  "mapPixels": [
+    3000,
+    1400
+  ],
+  "locationMethod": "Selected modern ground references from mapped named streets and plazas cross-checked against the PNOA view and Arteaga et al. 2004 fig. 2. Upper-left corner origin, x right y down, distances in map pixels; nominal half metre per pixel does not measure positional accuracy. No ancient shoreline extraction.",
+  "sites": [
+    [
+      601,
+      2220,
+      500,
+      "Plaza de la Candelaria"
+    ],
+    [
+      604,
+      908,
+      778,
+      "Virgen de la Palma / Cristo de la Misericordia"
+    ],
+    [
+      605,
+      1460,
+      685,
+      "Cruz Verde, triangular meeting of streets"
+    ],
+    [
+      606,
+      1792,
+      571,
+      "Mercado NE corner"
+    ],
+    [
+      613,
+      2294,
+      877,
+      "Cathedral NE near Pelota"
+    ],
+    [
+      614,
+      1868,
+      533,
+      "Plaza de las Flores, east / Topete"
+    ],
+    [
+      615,
+      1747,
+      671,
+      "Mercado, middle of east side"
+    ],
+    [
+      616,
+      1780,
+      885,
+      "Arbolí / San Juan"
+    ],
+    [
+      617,
+      699,
+      769,
+      "Virgen de la Palma / San Félix"
+    ],
+    [
+      619,
+      2517,
+      479,
+      "Plaza Mendizábal"
+    ]
+  ],
+  "exclusions": "Other nine omitted: position or translation of map symbol uncertain, modified harbour frontage, construction-pit origin or missing A. Do not extend results to them.",
+  "radiiM": [
+    10,
+    20,
+    40
+  ],
+  "primaryM": 20,
+  "decision": "Compare medians of cell centres for each radius with both printed heights. Report mean absolute error, signed differences, ties and per-site ranges, remove the questionable A at CAD 616 and exclude the two Mercado points together as sensitivities. Retain all enrolled sites regardless of result. Prefer neither family as an ancient datum. Check integer quantization, mask, overlap, interpolation and ground change.",
+  "change": "Surveyed collars and common benchmark would supersede these proxies."
+}

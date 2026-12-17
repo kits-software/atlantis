@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "E-marks.json",
+    "sha256": "80452349ea0aea1284b59d2704fc09194b61ac936921eb3e5377f5ea736d37fb",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "E-pair.png",
+    "height": 744,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "2aca6f2b39805e6e06790e2690daaad61d7a971c4e114c6d5949add08be57cce",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-05-25",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "E1.png",
+    "imageSha256": "f3bdf8b66324d73a35649a338674835fef1a6252ffe92cac0a98fdec9aac58a4",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250525T111321_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "Sentinel-E",
+    "sourceRole": "analysis"
+  },
+  "title": "Window E   /   Tinto \u00b7 Domingo Rubio"
+}

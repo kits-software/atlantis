@@ -1,0 +1,32 @@
+{
+  "description": "Post-Sentinel sensitivity test specified before viewing Landsat cell values; native resolution occurrence tiles (metadata and byte sizes of local clips known). Independent sensor but same current drainage works. JRC 1984–2024 V1.5. Treat unknown as excluded, not dry.",
+  "frozenUTC": "2026-12-13 06:45:53 UTC",
+  "extent": {
+    "ola": [
+      -9,
+      40.06,
+      -8.65,
+      40.25
+    ],
+    "abu": [
+      -9.075,
+      38.35,
+      -8.615,
+      38.57
+    ],
+    "roc": [
+      -8.8,
+      37.05,
+      -8.25,
+      37.25
+    ],
+    "cas": [
+      -7.55,
+      37.1,
+      -7.3,
+      37.3
+    ]
+  },
+  "seed": "Nearest grid centre to the offshore probe for each mouth, fixed by the prior EMODnet check. For Salgados use sea directly south at 37.06, for Monte Molião south at 37.06. Tributary cores use Arade seed. If a seed fails do not replace it.",
+  "test": "Connect thresholded occurrence cells to sea at 20, 50, 80 and 95 percent with four and eight neighbours. Record minimum projected point-to-centre offset and nearest qualifying water of any kind separately. Test whether any mapped path reaches the 250, 500 and 1000 m neighbourhoods, not just whether the nearest pixel classifies as water. Multiple decades combined, no simultaneity, no depth or vessel inference. Identify edge effects and obvious artificial controls."
+}

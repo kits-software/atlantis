@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "asOf": "2026-08-23",
+  "status": "one_independent_summit_measurement_public_rc2911_summit_lead_rejected",
+  "claimBoundary": "Catalogue tracks and attribution metadata establish discovery coverage, access state, and candidate acquisition families. Only decoded measurement bytes establish a sounding; none establishes archaeology or Atlantis.",
+  "frozenGeometry": {
+    "nominalPublishedHigh": {"lon": -5.980576780639242, "lat": 35.907861113157566},
+    "robustEnvelopeM": 1000,
+    "source": "research/phase2/spartel-published-summit-geometry.json",
+    "sha256": "73ab974616844a7cc6424ed9c7322ed109e922514296e57115983d79927fbf83"
+  },
+  "originFamilies": [
+    {
+      "id": "OF-SPARTEL-SO175-EM120-2003",
+      "survey": "SO175",
+      "platform": "R/V Sonne",
+      "acquired": "2003-12-15",
+      "instrument": "Simrad EM120 multibeam",
+      "identity": {"rawDoi": "10.1594/PANGAEA.905699", "processedDoi": "10.1594/PANGAEA.905700", "processedV2Doi": "10.1594/PANGAEA.921872", "seaDataNetCdi": "3768492"},
+      "access": "anonymous direct raw and processed bytes",
+      "rights": "CC BY 4.0",
+      "summitEvidence": {"state": "measurement_supported", "nearestValidatedRawPositionM": 97.344, "finiteProcessed40MNodesInside1000M": 712, "shallowestProcessedGridElevationM": -57.9375, "audit": "research/phase2/spartel-so175-independent-summit-audit.json"},
+      "independence": {"fromEW0107GMRT": true, "fromTVGIB": true, "interpretivelyBlindFromPublishedSpartelWork": false, "note": "Gutscher is listed among SO175 report authors; acquisition is independent but interpretation is not blind."},
+      "limits": ["raw and processed products are one observation family", "v1 reports no tide while v2 reports modeled OTPS tide", "no trustworthy absolute vertical datum is stated", "no total propagated uncertainty", "processing branches move the -60 m singleton and differ by up to 6.217 m at shared cells", "processed grids are manually cleaned"]
+    },
+    {
+      "id": "OF-SPARTEL-RC2911-SEABEAM-1988",
+      "survey": "RC2911",
+      "platform": "R/V Robert D. Conrad",
+      "acquired": "1988",
+      "instrument": "SeaBeam Classic with MGD77 singlebeam, gravity, and magnetics product",
+      "identity": {"doi": "10.1594/IEDA/315259", "dataSetUid": 15259, "file": "RC2911.a77", "dataUid": 364864},
+      "access": "metadata and generalized file geometry anonymous; NCEI source bytes require an email-backed order and MGDS bytes require terms-and-purpose acceptance; neither route was used",
+      "rights": "CC BY-NC-SA 3.0",
+      "summitEvidence": {"state": "catalogue_summit_non_observation", "nceiCataloguedPointsInsideEnclosingRectangle": 0, "generalizedTrackDistanceToPublishedHighM": 126.32, "generalizedTrackDistanceStatus": "false_positive_display_geometry", "generalizedTrackDistanceToAoiCenterM": 593.94, "decodedNonNullDepthInsideEnvelope": "not_tested", "audit": "research/phase2/spartel-rc2911-summit-catalogue-audit-2026-08-23.json"},
+      "independence": {"fromEW0107GMRT": true, "fromTVGIB": true, "fromSO175": true},
+      "limits": ["the current NCEI catalogue has zero RC2911 points in the rectangle enclosing the summit circle", "source bytes remain gated and were not downloaded", "catalogue silence does not prove source-file absence or completeness", "generalized line geometry is not measurement geometry"]
+    }
+  ],
+  "catalogueAndAttributionControls": {
+    "noaaFiveKilometre": {"result": ["EW0107"], "limit": "NOAA-only catalogue"},
+    "gmrtFiveKilometre": {"result": ["EW0107 uid16819"], "url": "https://www.gmrt.org/services/GridServer/attribution?north=35.961729147&west=-6.022063469&east=-5.911270531&south=35.871604514&format=netcdf&resolution=1024"},
+    "gmrtSummitBox": {"result": [], "url": "https://www.gmrt.org/services/GridServer/attribution?north=35.916872470&west=-5.991658067&east=-5.969501933&south=35.898847517&format=netcdf&resolution=1024", "interpretation": "No explicitly attributed GMRT source at the summit in the current response; catalogue-bounded non-observation, not proof of no historical ingestion."},
+    "seaDataNet": {"result": ["SO175 CDI 3768492"], "interpretation": "Independent European catalogue recovery outside NOAA."}
+  },
+  "negativeAndNearMissControls": [
+    {"id": "RC2910", "distanceToAoiCenterM": 281.07, "distanceToPublishedHighM": 1238.86, "decision": "AOI control outside the frozen summit circle", "url": "https://www.marine-geo.org/tools/search/Files.php?data_set_uid=15258"},
+    {"id": "RC0912", "distanceToAoiCenterM": 1908.70, "distanceToPublishedHighM": 3247.65, "decision": "independent AOI control outside summit", "url": "https://www.marine-geo.org/tools/search/Files.php?data_set_uid=15028"},
+    {"id": "OXR20220912", "distanceToAoiCenterM": 4626.63, "distanceToPublishedHighM": 5630.5, "decision": "independent AOI-edge control; instrument metadata conflict retained", "url": "https://www.marine-geo.org/tools/files/31445"},
+    {"id": "V1416", "decision": "navigation-only entry; not promoted to a sounding family", "url": "https://www.marine-geo.org/tools/search/entry.php?id=V1416"},
+    {"id": "SeaDataNet-931666", "decision": "summit intersection excluded as same TV-GIB family"},
+    {"id": "SeaDataNet-2610109", "decision": "TOPOMED/GASSIS nearby; negotiated access and no anonymous byte route"},
+    {"id": "SeaDataNet-2511056", "decision": "MVSEIS index and metadata geometry conflict"},
+    {"id": "SeaDataNet-931750", "decision": "NORESTLANTE nearby; negotiated access"},
+    {"id": "SEANOE-109440-109442", "decision": "anonymous CC BY data, but more than 11.9 km south of the marked point"}
+  ],
+  "officialLocators": {
+    "so175Raw": "https://doi.org/10.1594/PANGAEA.905699",
+    "so175Processed": "https://doi.org/10.1594/PANGAEA.905700",
+    "so175ProcessedV2": "https://doi.org/10.1594/PANGAEA.921872",
+    "rc2911Record": "https://www.marine-geo.org/tools/search/Files.php?data_set_uid=15259",
+    "rc2911Xml": "https://www.marine-geo.org/services/xml/datafileservice.php?data_set_uid=15259",
+    "rc2911Geometry": "https://www.marine-geo.org/services/geojson/data_files_json.php?data_set_uids=15259",
+    "rc2911SummitCatalogueAudit": "research/phase2/spartel-rc2911-summit-catalogue-audit-2026-08-23.json"
+  },
+  "decision": "SO175 is a qualifying independent public summit-crossing measurement. RC2911 does not corroborate the summit: the official NCEI catalogue contains zero points in the enclosing rectangle, and the earlier 126.32-m generalized-line crossing is rejected as a display-geometry false positive. RC2911 remains only a wider-AOI acquisition and access control. Neither family is archaeological evidence."
+}

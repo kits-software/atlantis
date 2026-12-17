@@ -1,0 +1,498 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlantis-lower-estuary-controls",
+  "asOf": "2026-12-12",
+  "question": "Do the visible rise and buried section distinguish construction and event termination from the strongest rivals?",
+  "sources": [
+    {
+      "id": "mdt",
+      "originFamily": "IGN-MDT05-1",
+      "capability": "primary-measurement",
+      "kind": "terrain",
+      "locator": "cardales-matched.json",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Pacil de Cardales, published 2011 coordinate under WGS84",
+        "temporal": "first coverage, local date unknown",
+        "collection": "terrain",
+        "completeness": "81 square km; all cells valid, edge components excluded"
+      },
+      "limitations": [
+        "Whole-metre elevations. Same input family as the earlier local test."
+      ]
+    },
+    {
+      "id": "mask",
+      "originFamily": "Marsh-2017-Landsat",
+      "capability": "context",
+      "kind": "polygon union",
+      "locator": "cardales-inputs.json",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Pacil de Cardales, published 2011 coordinate under WGS84",
+        "temporal": "2017",
+        "collection": "polygon union",
+        "completeness": "Seven supplied classes merged; outer outline only"
+      },
+      "limitations": [
+        "Raster-derived mask; not an archaeological label."
+      ]
+    },
+    {
+      "id": "v1",
+      "originFamily": "LAST-Landsat",
+      "capability": "authoritative-record",
+      "kind": "annual model",
+      "locator": "cardales-flood.json#series/v1",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Pacil de Cardales, published 2011 coordinate under WGS84",
+        "temporal": "1984–85 to 2019–20",
+        "collection": "annual model",
+        "completeness": "Ten prescribed seasons"
+      },
+      "limitations": [
+        "Shares imagery with v2. Modeled, not observed daily."
+      ]
+    },
+    {
+      "id": "v2",
+      "originFamily": "LAST-Landsat",
+      "capability": "authoritative-record",
+      "kind": "annual model",
+      "locator": "cardales-flood.json#series/v2",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Pacil de Cardales, published 2011 coordinate under WGS84",
+        "temporal": "1984–85 to 2024–25",
+        "collection": "annual model",
+        "completeness": "Eleven prescribed seasons"
+      },
+      "limitations": [
+        "Terrain masks possible; processing version not independently verified."
+      ]
+    },
+    {
+      "id": "first",
+      "originFamily": "Menanteau-1975",
+      "capability": "direct",
+      "kind": "field account",
+      "locator": "https://www.persee.fr/doc/casa_0076-230x_1978_num_14_1_2263?pageId=T1_55",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "1975 exposure, 1978 publication",
+        "collection": "field account",
+        "completeness": "Published section and interpretation, pp. 55–58"
+      },
+      "limitations": [
+        "No registered contact with MT2. Spoil and section differ."
+      ]
+    },
+    {
+      "id": "cores",
+      "originFamily": "OF-IB-HINOJOS",
+      "capability": "authoritative-record",
+      "kind": "primary field paper",
+      "locator": "https://doi.org/10.1016/j.yqres.2014.08.005",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "2015, late Holocene",
+        "collection": "primary field paper",
+        "completeness": "Tables 2–3, figures and discussion of Event C"
+      },
+      "limitations": [
+        "Transported material. No directly dated occupation at issue."
+      ]
+    },
+    {
+      "id": "summary",
+      "originFamily": "OF-IB-HINOJOS",
+      "capability": "secondary-summary",
+      "kind": "event synthesis",
+      "locator": "https://doi.org/10.3389/fmars.2024.1379920",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "2024",
+        "collection": "event synthesis",
+        "completeness": "Fig. 5B, n. 143 and fig. 9"
+      },
+      "limitations": [
+        "Cites earlier thesis for occupation history, not an independent date."
+      ]
+    },
+    {
+      "id": "certificate",
+      "originFamily": "Beta-2010-submission",
+      "capability": "direct",
+      "kind": "laboratory certificate",
+      "locator": "hinojos-certificate-comparison.json",
+      "accessedAt": "2026-12-12",
+      "coverage": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "October 2010",
+        "collection": "laboratory certificate",
+        "completeness": "B-285000 label and age"
+      },
+      "limitations": [
+        "Submission depth does not establish sample-to-bed connection."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cardales-reference",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "19 of 39 size-matched marsh highs clear the relief screen; 10 equal or beat B on angle count.",
+      "scope": {
+        "spatial": "Pacil de Cardales, published 2011 coordinate under WGS84",
+        "temporal": "Modern mapped landscape",
+        "population": "Other eligible four-connected components at 8425–33700 square metres",
+        "source": [
+          "mdt",
+          "mask"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "mdt",
+          "relation": "supports",
+          "locator": "sensitivity.4.primary.marsh and marshRows",
+          "note": "Centroid placements, all rotations; 31 are external."
+        },
+        {
+          "sourceId": "mask",
+          "relation": "context",
+          "locator": "marsh",
+          "note": "Union coverage only."
+        }
+      ],
+      "counterEvidence": [
+        "Only three equal or beat the rectangle overlap, a different statistic."
+      ],
+      "alternatives": [
+        "Selection on height and size enriches passes relative to fixed offsets."
+      ],
+      "whatWouldChange": "A replay with corrected bounds or inputs changes membership or contrasts.",
+      "unsearched": [
+        "Independent raw ground returns and land-use labels"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "24 offsets separately; 8-connectivity, external window and wider size band"
+        ],
+        "stoppingRule": "Bounded to the named inputs, years and printed sections; no stopping on agreement."
+      }
+    },
+    {
+      "id": "cardales-inundation",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "In v2 the exterior has higher median mapped hydroperiod in seven selected seasons and ties in four.",
+      "scope": {
+        "spatial": "Pacil de Cardales, published 2011 coordinate under WGS84",
+        "temporal": "Modern mapped landscape",
+        "population": "11 annual maps and 10 paired v1 reprocessings",
+        "source": [
+          "v2",
+          "v1",
+          "mdt"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "v2",
+          "relation": "supports",
+          "locator": "byShift.center",
+          "note": "Seven positive contrasts and four ties; nominal days."
+        },
+        {
+          "sourceId": "v1",
+          "relation": "context",
+          "locator": "1984–85 and paired signs",
+          "note": "One discordance in ten pairs. Same Landsat family."
+        },
+        {
+          "sourceId": "mdt",
+          "relation": "context",
+          "locator": "B component",
+          "note": "Defines the elevation groups, not independent validation."
+        }
+      ],
+      "counterEvidence": [
+        "1984–85 differs by 149 nominal days across processing."
+      ],
+      "alternatives": [
+        "Vegetation or terrain-dependent classification can produce a drier high without measured water differences."
+      ],
+      "whatWouldChange": "Independent water records or revised classifications change eligibility or the sign.",
+      "unsearched": [
+        "Direct water-level series across the patch"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Half-cell shifts, pairing and zero retention"
+        ],
+        "stoppingRule": "Bounded to the named inputs, years and printed sections; no stopping on agreement."
+      }
+    },
+    {
+      "id": "rajaldabas-section",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The original investigator reports a continuous stone level below 0.60–0.80 m of alluvium.",
+      "scope": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "Bronze Age claim in 1975–2024 record",
+        "population": "1975 cleaned section only",
+        "source": [
+          "first"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "first",
+          "relation": "supports",
+          "locator": "pp. 55–58, fig. 7",
+          "note": "Limestone level on plastic clay distinguished from spoil."
+        }
+      ],
+      "counterEvidence": [
+        "Lower sherds described as reworked and no sealed final-use floor identified."
+      ],
+      "alternatives": [
+        "A buried level need not be a destruction horizon."
+      ],
+      "whatWouldChange": "An original section log or correction contradicts the reported sequence.",
+      "unsearched": [
+        "Original 1981 thesis pages and field notes"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Disturbance and position in section"
+        ],
+        "stoppingRule": "Bounded to the named inputs, years and printed sections; no stopping on agreement."
+      }
+    },
+    {
+      "id": "event-c-shells",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Four printed marginal shell ranges intersect at 3203–3073 cal BP, also without S7.",
+      "scope": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "Bronze Age claim in 1975–2024 record",
+        "population": "S7, S11, MT1 and MT3 in the reviewed paper",
+        "source": [
+          "cores",
+          "certificate"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "cores",
+          "relation": "supports",
+          "locator": "Table 2, printed p. 29",
+          "note": "Endpoint arithmetic in rajaldabas-chronology.json."
+        },
+        {
+          "sourceId": "certificate",
+          "relation": "context",
+          "locator": "B-285000",
+          "note": "Depth differs despite agreement in age."
+        }
+      ],
+      "counterEvidence": [
+        "Conventional ages disagree under a common-offset lab-errors-only model."
+      ],
+      "alternatives": [
+        "Reworked shells or sample-specific offsets can produce discordance."
+      ],
+      "whatWouldChange": "Corrected date rows, field labels or changed selection.",
+      "unsearched": [
+        "Shell-specific reservoir corrections and original picking logs"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Omit S7; independent-scatter sensitivity"
+        ],
+        "stoppingRule": "Bounded to the named inputs, years and printed sections; no stopping on agreement."
+      }
+    },
+    {
+      "id": "mt2-table",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The reviewed Table 2 contains no dating row explicitly labelled MT2.",
+      "scope": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "Bronze Age claim in 1975–2024 record",
+        "population": "Printed Table 2 only",
+        "source": [
+          "cores"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "cores",
+          "relation": "fails-to-find",
+          "locator": "Table 2 p. 29",
+          "note": "Row inspection and text replay distinguish M2 and MT2."
+        }
+      ],
+      "counterEvidence": [
+        "The prose and Table 3 do discuss material from MT2."
+      ],
+      "alternatives": [
+        "A date may be omitted, elsewhere or under a different sample label."
+      ],
+      "whatWouldChange": "A row keyed to MT2 or an authoritative sample crosswalk.",
+      "unsearched": [
+        "Other studies and original laboratory archive"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Known MT1, MT3 rows; near-match M2"
+        ],
+        "stoppingRule": "Bounded to the named inputs, years and printed sections; no stopping on agreement."
+      },
+      "silence": {
+        "expectedObservation": "An MT2 row with depth, assay and age.",
+        "expectationBasis": "The dating table lists those fields for other MT cores.",
+        "preservation": "expected",
+        "detectability": "moderate",
+        "coverage": "complete",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Label change",
+          "Extraction loss",
+          "Excluded or unpublished determinations"
+        ],
+        "contrast": {
+          "target": "An explicitly labelled MT2 date appears in this table",
+          "rival": "The material is described without a labelled date row",
+          "ifTarget": "A row with MT2 and an assay",
+          "ifRival": "Other records, including M2, but no MT2 assay",
+          "opportunity": "Full printed dating table, plus layout-preserving text extraction",
+          "basis": "Other core codes and accession fields can be read in both views.",
+          "traceMoreLikelyUnder": "target"
+        },
+        "attempts": [
+          {
+            "sourceId": "cores",
+            "date": "2026-12-12",
+            "operation": "Inspect core labels in printed Table 2 and replay PDF page 7 with pdftotext -layout.",
+            "coverage": "Full Table 2 only",
+            "outcome": "no-match", "result": "No explicit MT2 date row; MT1 and MT3 recovered.",
+            "limitations": "No inference about analyses omitted or recorded under another name."
+          }
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "moderate"
+      }
+    },
+    {
+      "id": "rajaldabas-wave",
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "The regional wave ended occupation of the structure observed in the 1975 section.",
+      "scope": {
+        "spatial": "Lower Guadalquivir, Rajaldabas and regional comparison cores",
+        "temporal": "Bronze Age claim in 1975–2024 record",
+        "population": "One exposure and the proposed MT2 connection",
+        "source": [
+          "first",
+          "cores",
+          "summary"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "first",
+          "relation": "context",
+          "locator": "pp. 55–58",
+          "note": "Buried level, accumulation and canal disturbance."
+        },
+        {
+          "sourceId": "cores",
+          "relation": "context",
+          "locator": "pp. 31, 33 and 37",
+          "note": "Transported material and regional dating."
+        },
+        {
+          "sourceId": "summary",
+          "relation": "context",
+          "locator": "fig. 5B, note 143",
+          "note": "Later explicit claim; not an independent section."
+        }
+      ],
+      "counterEvidence": [
+        "No registered contact or independently dated last use in the reviewed sources."
+      ],
+      "alternatives": [
+        "A later wave moved previously abandoned building material."
+      ],
+      "whatWouldChange": "A dated occupation surface directly sealed by the identified bed, or an intervening weathering horizon.",
+      "unsearched": [
+        "Original thesis and numbered MT2 field log"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": [
+          "Compare in situ and transported contexts; do not join by event letter"
+        ],
+        "stoppingRule": "Bounded to the named inputs, years and printed sections; no stopping on agreement."
+      },
+      "referenceClass": "Low alluvial settlements near reworked marine beds",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "No representative series of linked final surfaces.",
+        "implication": "No probability of destruction inferred."
+      },
+      "causal": {
+        "cause": "Regional high-energy event",
+        "effect": "End of occupation",
+        "temporalOrderEvidence": "Unresolved: typological period is not last use.",
+        "mechanismEvidence": "Transport indicated, source structure unknown.",
+        "sameEventEvidence": "Unresolved: no direct bed-to-section tie.",
+        "testableConsequence": "Contact without a hiatus, with compatible short-lived dates.",
+        "consequenceEvidence": "Not established in the named records.",
+        "alternatives": [
+          "Abandonment followed by remobilization",
+          "Alluvial burial and later canal cutting"
+        ]
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Formation and age at B",
+    "Link from MT2 to the 1975 section",
+    "Continuity from either context to any narrative"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "establish-causal-contact",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "rajaldabas-wave"
+        ]
+      }
+    ]
+  }
+}

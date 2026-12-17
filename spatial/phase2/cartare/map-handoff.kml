@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>La Algaida borehole comparison · modern references only</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="A1">
+      <name>A1 · geological core</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.861903%2C-6.310686">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/cartare/landscape.png<br/>Image source: cartare-transect<br/>Image caption: IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.<br/>Observation: 2021 core; dates of shells only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.31068611,36.86190278,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A2">
+      <name>A2 · geological core</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.874167%2C-6.291111">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/cartare/landscape.png<br/>Image source: cartare-transect<br/>Image caption: IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.<br/>Observation: 2021 core; dates of shells only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.29111111,36.87416667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A3">
+      <name>A3 · geological core</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.882594%2C-6.282442">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/cartare/landscape.png<br/>Image source: cartare-transect<br/>Image caption: IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.<br/>Observation: Geotechnical control, no direct age in Table 1.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.28244167,36.88259444,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="A4">
+      <name>A4 · geological core</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.830847%2C-6.320156">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/cartare/landscape.png<br/>Image source: cartare-transect<br/>Image caption: IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.<br/>Observation: Geotechnical reference; west assumed for unsigned longitude.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32015556,36.83084722,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="T5">
+      <name>T5 · model reference</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.855500%2C-6.306833">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/cartare/landscape.png<br/>Image source: cartare-transect<br/>Image caption: IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.<br/>Observation: Map-constrained correction, not a confirmed solver location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.30683333,36.85550000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="old">
+      <name>Original comparison</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.855500,-6.306850,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/cartare/landscape.png<br/>Image source: cartare-transect<br/>Image caption: IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.<br/>Observation: Analyst box, not the whole sand barrier.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.32080000,36.81060000,0
+              -6.29290000,36.81060000,0
+              -6.29290000,36.90040000,0
+              -6.32080000,36.90040000,0
+              -6.32080000,36.81060000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="expanded">
+      <name>Borehole comparison</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.855500,-6.301500,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/cartare/landscape.png<br/>Image source: cartare-transect<br/>Image caption: IGN MDT05, CC BY 4.0 scne.es. Modern land surface only. Not a buried terrain model.<br/>Observation: Expanded east and west to include all four published geological references.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.32500000,36.81060000,0
+              -6.27800000,36.81060000,0
+              -6.27800000,36.90040000,0
+              -6.32500000,36.90040000,0
+              -6.32500000,36.81060000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

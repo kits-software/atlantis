@@ -1,0 +1,226 @@
+{
+  "caseId": "sybaris",
+  "asOf": "2026-12-13",
+  "files": {
+    "achaea.pdf": {
+      "bytes": 11938438,
+      "sha256": "d50eee83265e2a0895561d347d5e9983b283940dfb8fa49fef2cefcc3ea31d08",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/3182054.pdf"
+    },
+    "assays.pdf": {
+      "bytes": 159377,
+      "sha256": "54f7b3b2f006d58270e5141351c8197b1b1759330271d8c9f30f48734eca3e2a",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD3AA34D9F73F893912545B5AE2C7EE/S003382220000237Xa.pdf/div-class-title-lyon-natural-radiocarbon-measurements-vi-div.pdf"
+    },
+    "bellotti.pdf": {
+      "bytes": 553675,
+      "sha256": "983fd72f58cede42da4aaf5b04db4c691133497cc83c83daf544629bc001418b",
+      "url": "https://anticabibliotecacoriglianorossano.it/wp-content/uploads/2022/10/Ferrari-Kevin-La-Piana-di-Sibari-Cosenza.-Reciproche-influenze-tra-variazioni-morfologiche-e-popolamento.pdf"
+    },
+    "bugno.pdf": {
+      "bytes": 766895,
+      "sha256": "b86a784e6d87a9350ed23fba3f9d4d3cb40bae633bbe672ed38f1458c28868d8",
+      "url": "https://anticabibliotecacoriglianorossano.it/wp-content/uploads/2022/10/Bugno-Maurizio-La-fine-di-Sibari.pdf"
+    },
+    "collapse.pdf": {
+      "bytes": 82883,
+      "sha256": "4b0e577b40774e707d6ed3cd6c02a5b2aa60e2b3c6e55069b59337ab99512956",
+      "url": "https://acma-digitale.it/pub/index.php/QuACMA/article/download/37/34"
+    },
+    "cucci.pdf": {
+      "bytes": 6333495,
+      "sha256": "dc78390c2d52f4487e618c5007c98394afaead2e299dfed328b4254cbc6f5101",
+      "url": "https://pdfs.semanticscholar.org/29c5/2250e2671b4581cd5e3f9bc884b0f4351466.pdf"
+    },
+    "greco.pdf": {
+      "bytes": 2181913,
+      "sha256": "9c25fc6ace37cad953039aea8469d4ea7cc92ebe9265e2144c5cabce62eabdd0",
+      "url": "https://www.scuoladiatene.it/images/documents/Estratti%202014/GRECO.pdf"
+    },
+    "lyon.pdf": {
+      "bytes": 2647016,
+      "sha256": "a00435e1665c7db2b20f5112bb6c1b6d2669aa39dc1a6eeff1f83ac0df45492c",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD3AA34D9F73F893912545B5AE2C7EE/S003382220000237Xa.pdf/div-class-title-lyon-natural-radiocarbon-measurements-vi-div.pdf"
+    },
+    "parallel.pdf": {
+      "bytes": 148809,
+      "sha256": "13c72d12952d11a6d158f763d645dfbb395f43cbfd19acd08672739a25e8fe30",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/3182054.pdf"
+    },
+    "pots.pdf": {
+      "bytes": 5515509,
+      "sha256": "bae0b80fdc9a2ce650876d9f80ac53fc160bcb51a7153fd6b34395f98bf2b9dd",
+      "url": "https://publications.dainst.org/journals/rm/article/download/4983/9387"
+    },
+    "reference.pdf": {
+      "bytes": 53424,
+      "sha256": "a46cbd94e1ee3276bb183be40499828dea037bc3888287fc98b5a12ab750a04b",
+      "url": "https://publications.dainst.org/journals/rm/article/download/4983/9387"
+    },
+    "roof.pdf": {
+      "bytes": 4080445,
+      "sha256": "8e3aa7bc45dd158cb9c8d7b04fadb0092661d6caf1b4e131556938fc5d5d5e81",
+      "url": "https://acma-digitale.it/pub/index.php/QuACMA/article/download/37/34"
+    },
+    "stanley.pdf": {
+      "bytes": 1294703,
+      "sha256": "272e4495602e259c0106ce24f250a16c68a74c268f1fa0d73dfa040ac2a9b435",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/ItalyWest/CalabriaSubsidence-Stanley2012.pdf"
+    },
+    "subside.pdf": {
+      "bytes": 302480,
+      "sha256": "2e8f78d24727350263a80f57a37ad4f2df8ac463df60f1ec9b6ac27f75b770ba",
+      "url": "https://www.gfdq.glaciologia.it/index.php/GFDQ/article/download/359/378/1089"
+    },
+    "tamiolaki.pdf": {
+      "bytes": 297899,
+      "sha256": "f512e12bfc5e0a7bc868fc053f42105416f3b8cfe9ba462696a67e72d848e289",
+      "url": "https://ims.forth.gr/en/download?url=%2Fuploads%2Fpubs%2Fherodotus_and_cretan_neutrality.pdf"
+    },
+    "ig67.xml": {
+      "bytes": 4016,
+      "sha256": "a5a9182b80db321fde1bfb00e6cd25f2f7a0e1c9c63fbd7cc33e8d7131f99c8f",
+      "url": "https://telota.bbaw.de/ig/api/xml/IG%20I%C2%B3%2067"
+    },
+    "concord.html": {
+      "bytes": 13594,
+      "sha256": "a27a0035c9e86d4385e09b824c8edad44b3892c6694d6f7c35a2e6d47966c377",
+      "url": "https://telota.bbaw.de/ig/konkordanz/2599"
+    },
+    "treaty.html": {
+      "bytes": 39112,
+      "sha256": "d944e6f040c4dd1337d15dd5dd863e2d73deed4d5f6cdba5888ede2681d32926",
+      "url": "https://www.arcait.it/en/lista-documenti/sibari-sibariti-serdaioi-treaty-550-500-c/"
+    },
+    "athos.pdf": {
+      "bytes": 2091852,
+      "sha256": "d326b8743456339bf9660e1e7ef6631a2be82bd7dc219a617442d16d6a2de03e",
+      "url": "https://www.gein.noa.gr/services/vassilis/elsevier.pdf"
+    }
+  },
+  "readingCopies": {
+    "assays": "Lyon pp. 67–68",
+    "collapse": "Pallonetti p. 39",
+    "parallel": "Papadopoulos p. 377",
+    "reference": "Pace and Savaresi p. 133"
+  },
+  "ratesSource": "https://www.academia.edu/9519580/Punishment_for_the_Sinner_Holocene_episodic_subsidence_and_steady_tectonic_motion_at_ancient_Sybaris_Calabria_southern_Italy",
+  "rateBasis": "Ferranti et al., Quaternary International 232, p. 62 Table 2 as accessible in author-copy text extraction. All nine rows. Not a facsimile; verify against typeset table. Rows 24 and 29 use substituted model ages. BP here means published years before present, not named BCE years.",
+  "fields": ["sample","material","14C BP","1 sigma","published calibrated BP","published spread","model age if replaced","vertical displacement m","rate mm/yr"],
+  "rates": [
+    [22,"Stombi charcoal",2595,95,2736,57,null,-1.53,-0.56],
+    [23,"Parco Helix",1595,95,1475,96,null,-0.98,-0.67],
+    [24,"Casa Bianca Cerastoderma",860,120,620,88,1325,-1.86,-1.4],
+    [25,"Cardium",1415,23,952,32,null,-0.68,-0.72],
+    [26,"Bulk soil",1414,56,1323,36,null,-1.31,-0.99],
+    [27,"Shell in wall",2002,23,1560,38,null,-1.42,-0.91],
+    [28,"Donax",2676,22,2358,38,null,-1.24,-0.53],
+    [29,"Casa Bianca Tamarix",2330,120,2395,99,2670,-3.82,-1.8],
+    [30,"Wood",635,95,609,58,null,0.89,1.46]
+  ],
+  "lyon": [
+    ["Ly-878","Cerastoderma",860,120,1090],
+    ["Ly-879","Tamarix",2330,120,-380]
+  ],
+  "lyonBasis": "Evin et al. 1976 pp. 60, 67–68. Last field printed arithmetic on 1950 convention, not calibrated; statistical errors 1 sigma.",
+  "tests": "Exploratory; not a controlled search for all direct or indirect knowledge. Repeat named passages only, including displacement, maritime and name controls.",
+  "corpus": {
+    "inventory": "Same 255 Greek editions as helike-names, plus Strabo Greek edition separately. SHA256 of filename + space + file SHA256 + LF, sorted by filename.",
+    "panelSha256": "0744dc916228cb14d690bcd7770dc8ae2392144763522e77f2d5a7f504129a75",
+    "straboSha256": "9b3c53c9a6186f0d7e073796b04e39f96bee7fcc160df91d45101357d7d489c5",
+    "prefixes": ["συβαρ","κραθι","ιαπυγ","ιηπυγ","καμικ"],
+    "sections": {
+      "tlg0016.tlg001": {
+        "1.145.1": ["κραθισ ποταμοσ αειναοσ","ιταλιη","ελικη"],
+        "1.75.6": ["αποξηρανθηναι","ου προσιεμαι"],
+        "2.99.2": ["αποξηρηναι","οχετευσαι"],
+        "3.138.1": ["εκπιπτουσι","ιηπυγιην","απηγαγε"],
+        "5.44.2": ["συβαριται","κροτωνιηται","καλλιην"],
+        "5.45.1": ["παρα τον ξηρον κραθιν","δωριεα","κραθιη"],
+        "6.21.1": ["συβαριοσ","μιλησιοι","πενθοσ"],
+        "6.21.2": ["μιλητου αλωσιν","θεητρον"],
+        "6.45.1": ["μαρδονιω","μακεδονιη"],
+        "7.170.1": ["μινων","καμικον"],
+        "7.170.2": ["λιμω","χειμωνα μεγαν","συναραχθεντων","κομιδην","υριην","νησιωτασ ηπειρωτασ"],
+        "7.171.1": ["κρητην ερημωθεισαν"],
+        "1.174.3": ["νησον την χωρην ποιησαι"],
+        "1.174.5": ["μηδ ορυσσετε"],
+        "2.158.1": ["νεκωσ","δαρειοσ","τριηρεασ δυο πλεειν ομου ελαστρευμενασ"],
+        "6.49.1": ["ηπειρωτεων","νησιωται"],
+        "7.22.3": ["νησιωτιδασ αντι ηπειρωτιδων","διον ολοφυξοσ ακροθωον θυσσοσ κλεωναι"],
+        "7.23.3": ["στομα τησ διωρυχοσ"],
+        "7.24.1": ["δυο τριηρεασ πλεειν ομου ελαστρεομενασ"],
+        "6.95.2": ["ελλησποντου","περιπλοον του αθω"],
+        "7.37.1": ["στοματα τησ διωρυχοσ","μη πιμπληται τα στοματα"],
+        "7.122.1": ["διεξεπλωσε την διωρυχα"],
+        "7.139.5": ["σωτηρασ γενεσθαι τησ ελλαδοσ"],
+        "6.44.2": ["αθων","βορεησ ανεμοσ μεγασ"],
+        "6.45.2": ["ναυτικω μεγαλωσ περι αθων"],
+        "7.22.1": ["προσπταισαντων των πρωτων","αθων"],
+        "7.189.2": ["οι αθηναιοι","περι αθων"],
+        "2.159.1": ["παυσαμενοσ δε τησ διωρυχοσ"]
+      },
+      "tlg0003.tlg001": {
+        "7.33.4": ["μεσσαπιου","αρτα","παλαιαν φιλιαν"],
+        "7.33.5": ["θουριαν"],
+        "7.35.1": ["συβαρει ποταμω"],
+        "7.57.9": ["κρητεσ"],
+        "7.57.11": ["θουριοι","ιαπυγεσ","αθηναιων"],
+        "7.84.2": ["ασσιναρον ποταμον"],
+        "7.87.6": ["ολιγοι"],
+        "1.143.5": ["ει γαρ ημεν νησιωται"],
+        "4.109.2": ["βασιλεωσ διορυγματοσ"],
+        "4.109.3": ["διωρυχα","θυσσον και κλεωνασ και ακροθωουσ και ολοφυξον και διον"],
+        "5.99.1": ["ηπειρωται","νησιωτασ"]
+      },
+      "tlg0006.tlg011": {
+        "228": ["κραθισ","πηγαισι"]
+      },
+      "tlg0059.tlg011": {
+        "193a": ["αρκαδεσ υπο λακεδαιμονιων"]
+      },
+      "tlg0032.tlg001": {
+        "5.2.5": ["εμφραχθεισησ","υδωρ"],
+        "5.2.7": ["μαντινειασ"]
+      },
+      "tlg0059.tlg031": {
+        "25c": ["υστερω δε χρονω"],
+        "25d": ["εδυ κατα γησ","ατλαντισ νησοσ","πηλου"],
+        "22c": ["φθοραι","και υδατι"]
+      },
+      "tlg0059.tlg032": {
+        "108e": ["σεισμων δυσαν απορον πηλον"],
+        "109a": ["κωλυτην"],
+        "113e": ["νησον","θερμον ψυχρον"],
+        "115c": ["εγεφυρωσαν"],
+        "115d": ["διωρυχα","πεντηκοντα σταδιων","ναυσιν ταισ μεγισταισ"],
+        "115e": ["μια τριηρει διεκπλουν"],
+        "117d": ["τριηρων"],
+        "117e": ["διωρυχοσ"]
+      },
+      "tlg0099.tlg001": {
+        "6.1.12": ["αντιοχοσ","συβαριν ποταμω"],
+        "6.1.13": ["κραθιδοσ και συβαριδοσ","ελικευσ","ελοντεσ γαρ την πολιν επηγαγον τον ποταμον και κατεκλυσαν"],
+        "6.3.6": ["ηροδοτου","υριαν","μινω στολου"]
+      },
+      "tlg0010.tlg011": {
+        "89": ["ελλησποντον ζευξασ","αθω διορυξασ"],
+        "90": ["τριηρεισ"],
+        "132": ["νησιωτασ","ηπειρωτασ"]
+      },
+      "tlg0026.tlg003": {"132":["αθω διορυξασ ο τον ελλησποντον ζευξασ"]},
+      "tlg0540.tlg002": {
+        "29": ["ζευξασ μεν τον ελλησποντον διορυξασ δε τον αθω"]
+      },
+      "tlg0059.tlg034": {
+        "698e": ["μαραθωνι"],
+        "699a": ["αθων τε διορυττομενον και ελλησποντον ζευγνυμενον","βοηθησειν αυτοισ ουδενα"],
+        "699b": ["νεων χιλιων"],
+        "699c": ["φιλιαν"],
+        "677a": ["φθορασ γεγονεναι κατακλυσμοισ"],
+        "677b": ["ορειοι"],
+        "682b": ["πεδιον ιλιον","λοφον","ποταμουσ"]
+      }
+    }
+  }
+}

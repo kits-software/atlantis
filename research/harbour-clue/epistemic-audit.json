@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-12T08:58:42.781880+00:00",
+  "caseId": "ij_326df769b208",
+  "inputSha256": "a7a40d8e555021cbfdd53317557bb3855bfe5ddb28db14b707748d94ad7115e0",
+  "toolVersion": "1.0.0",
+  "toolSha256": "45dbb6755409c2fc35a3976ac6bc2be139166131b963519d0e67ba1bf589f4fe",
+  "toolFiles": {
+    "epistemic_audit.py": "e6add5c66c9ed425f6e8abcaab31bbc2715d84b62ff4c263d12f01ba97064bec",
+    "epistemic_silence.py": "f9cbc028f806ca582c54bafc40dbf117768ff976008f6ba94518701e56bf2901",
+    "epistemic_completion.py": "715a1deb4d2136199e1bb540da608d4d350583294a3dfdb1fb84a6c76da79b62"
+  },
+  "gate": "pass",
+  "summary": {
+    "error": 0,
+    "warning": 0,
+    "note": 4
+  },
+  "claimResults": [
+    {
+      "claimId": "depth",
+      "type": "observation",
+      "declaredState": "supported",
+      "evidenceCount": 3,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "2018-cores"
+      ],
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    },
+    {
+      "claimId": "match",
+      "type": "identity",
+      "declaredState": "unknown",
+      "evidenceCount": 2,
+      "originFamilyCount": 1,
+      "originFamilies": [
+        "2018-cores"
+      ],
+      "silenceStrength": "not-applicable",
+      "silenceDiagnostics": {}
+    }
+  ],
+  "findings": [
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[0].evidence",
+      "message": "3 evidence records collapse to 1 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[0].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    },
+    {
+      "severity": "note",
+      "code": "lineage-collapse",
+      "path": "$.claims[1].evidence",
+      "message": "2 evidence records collapse to 1 origin families",
+      "implication": "Report both counts and do not count publications as independent observations."
+    },
+    {
+      "severity": "note",
+      "code": "exploratory-claim",
+      "path": "$.claims[1].selection.predeclared",
+      "message": "claim or method was selected after inspecting relevant evidence",
+      "implication": "Treat scores and resemblance as exploratory leads."
+    }
+  ],
+  "claimBoundary": "This deterministic audit detects unsupported epistemic promotions. It does not establish that a historical interpretation is true."
+}

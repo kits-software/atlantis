@@ -1,0 +1,166 @@
+{
+  "question": "Does Gran Canaria fit the inhabited island’s 1,000 stades across all stated measures and units?",
+  "target": "Gran Canaria",
+  "testedCount": 41,
+  "classification": "inconclusive-empty-run",
+  "gate": "pass",
+  "declared": "inconclusive-empty-run",
+  "targetFitChanges": true,
+  "targetAloneChanges": true,
+  "runs": [
+    {
+      "id": "span@157.5",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "hull@157.5",
+      "targetFits": true,
+      "rivalFits": [
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "full@157.5",
+      "targetFits": false,
+      "rivalFits": [
+        "Madeira",
+        "São Nicolau"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "high@157.5",
+      "targetFits": false,
+      "rivalFits": [
+        "Lanzarote",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "intermediate@157.5",
+      "targetFits": true,
+      "rivalFits": [
+        "Lanzarote",
+        "Santiago",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "span@177",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "hull@177",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "full@177",
+      "targetFits": false,
+      "rivalFits": [
+        "Lanzarote",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "high@177",
+      "targetFits": false,
+      "rivalFits": [
+        "Lanzarote",
+        "Santiago",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "intermediate@177",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "span@185",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "hull@185",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "full@185",
+      "targetFits": false,
+      "rivalFits": [
+        "Lanzarote",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "high@185",
+      "targetFits": true,
+      "rivalFits": [
+        "Santiago",
+        "São Miguel"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "intermediate@185",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "span@210",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    },
+    {
+      "id": "hull@210",
+      "targetFits": false,
+      "rivalFits": [
+        "Fuerteventura",
+        "Tenerife"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "full@210",
+      "targetFits": true,
+      "rivalFits": [
+        "Santiago"
+      ],
+      "noFit": false
+    },
+    {
+      "id": "high@210",
+      "targetFits": true,
+      "rivalFits": [],
+      "noFit": false
+    },
+    {
+      "id": "intermediate@210",
+      "targetFits": false,
+      "rivalFits": [],
+      "noFit": true
+    }
+  ],
+  "limitations": "An illustrative 10% margin around the reported size, not calibrated error. Regional modern profiles only. The reported measure is not for Atlantis.",
+  "designSha256": "389bdec5418eabbbc0013aa5ce0dc1e39030453bc1ad2ece32aaa7052caddfa4",
+  "resultSha256": "1043d58ecf4d642135d5caac44257d2f281791ef8f9cf45e1d0351e040400905",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

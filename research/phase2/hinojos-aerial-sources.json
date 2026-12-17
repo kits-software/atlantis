@@ -1,0 +1,74 @@
+{
+  "asOf": "2026-12-12",
+  "label": "Exploratory shape sensitivity chosen after viewing orthophotos and terrain. Not part of the frozen terrain screen.",
+  "attribution": "Ortofotografías IGN, scne.es, CC BY 4.0. WMS exports and comparisons by this project.",
+  "basis": "https://www.ign.es/wms/pnoa-historico?REQUEST=GetCapabilities&SERVICE=WMS",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "footprintEPSG25830": [
+    198000,
+    4094800,
+    199200,
+    4096000
+  ],
+  "pixelSizeM": 1,
+  "orientation": "grid north up, output pixel centres",
+  "imageRole": "licensed analysis; each is a WMS orthorectified derivative, not an original IRS or DLR frame",
+  "layers": [
+    {
+      "layer": "AMS_1956-1957",
+      "sha256": "7fc6878884ac3f8b496351aa7a69f7f31d45a440221ca127ac7a1f31c78185bf",
+      "sourceYear": "1956–1957",
+      "nominalGsdM": 1,
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE",
+      "pointMetadata": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=AMS_1956-1957&I=600&J=485&INFO_FORMAT=text/plain"
+    },
+    {
+      "layer": "PNOA2004",
+      "sha256": "794acd14f922dd013a51d22dfd78370a31ed3dd1b39e2722fa7c373c1f5c0935",
+      "sourceYear": "2004",
+      "nominalGsdM": 0.5,
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE",
+      "pointMetadata": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2004&I=600&J=485&INFO_FORMAT=text/plain"
+    },
+    {
+      "layer": "PNOA2010",
+      "sha256": "61a578a9cd87aa220880c4f26397497749a3586f2ea579040c16af1c4d4a56ad",
+      "sourceYear": "2010",
+      "nominalGsdM": 0.5,
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2010&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE",
+      "pointMetadata": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2010&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2010&I=600&J=485&INFO_FORMAT=text/plain"
+    },
+    {
+      "layer": "PNOA2022",
+      "sha256": "a3370794d5e913e76acbf8992da24c5310cd95b8a2540fc137b5dc29eeca01e2",
+      "sourceYear": "2022",
+      "nominalGsdM": 0.22,
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE",
+      "pointMetadata": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=198000,4094800,199200,4096000&WIDTH=1200&HEIGHT=1200&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2022&I=600&J=485&INFO_FORMAT=text/plain"
+    }
+  ],
+  "blindRead": {
+    "scope": "Independent model reader, told this was an archaeological check in the central area but no locators, dimensions, relief scores or earlier conclusions. Not a blind landscape search or professional validation.",
+    "approxPixelTopLeft": [
+      610,
+      500
+    ],
+    "description": "Repeated broad patch, straight stretches on top and left, incurving lower edge and a hook down toward the right. No four consistently connected straight edges. Similar mottling on nearby finger-shaped patches.",
+    "limitations": "Same pixels as primary reading, no added acquisition. Comparison of surface shape only."
+  },
+  "design": {
+    "templates": [
+      "rectangle",
+      "ellipseSameAxes",
+      "ellipseSameArea"
+    ],
+    "angleStep": 10,
+    "bandWidthsFraction": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "test": "Use fixed centre and 230 × 140 m axes, plus equal-area ellipse scaled by sqrt(4/pi). Rotate each template from 0 to 170 degrees from grid east. Mean RGB intensity just inside vs just outside boundary, signed. For each template select greatest mean absolute step across dates at one common orientation. No thresholding or moving centre. Results descriptive only.",
+    "cautions": "The tests address boundaries at these scales, not the global optimum or the date, origin or composition of the feature. Rounded and rectangular models share pixels. Four dates are not independent physical features."
+  }
+}

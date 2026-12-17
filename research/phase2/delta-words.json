@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "sensitivity": "public",
+  "witnesses": {
+    "Herodotus": {
+      "edition": "A. D. Godley, Herodotus, 1920–1925",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+      "fileSha256": "03836a4c33ad93a72391bac4bb945137752fefd2a3ae2e954b631f1ee1f39ada",
+      "checks": {
+        "1.29": {
+          "reading": "Solon gave Athens laws and sailed away for ten years. Amasis is named in the next chapter, not here.",
+          "anchors": [
+            "Σόλων ἀνὴρ Ἀθηναῖος",
+            "νόμους κελεύσασι ποιήσας",
+            "ἀπεδήμησε ἔτεα δέκα",
+            "θεωρίης πρόφασιν ἐκπλώσας"
+          ],
+          "startTokens0": [
+            26,
+            31,
+            34,
+            38
+          ],
+          "textSha256": "782830fc935e6c95ac360555f747bb2aa0961b482249347cf91004bfe591aeda"
+        },
+        "1.30.1": {
+          "reading": "Herodotus puts Solon with Amasis in Egypt and with Croesus in Sardis. He names no Egyptian city or informant.",
+          "anchors": [
+            "ὁ Σόλων",
+            "ἐς Αἴγυπτον ἀπίκετο παρὰ Ἄμασιν",
+            "ἐς Σάρδις παρὰ Κροῖσον"
+          ],
+          "startTokens0": [
+            8,
+            11,
+            19
+          ],
+          "textSha256": "006caff6d5bb819df35c2ba2824f3c5ed5230e845e655ec1a9ee3b40bb103b2a"
+        },
+        "2.28": {
+          "reading": "The scribe of Athena's sacred funds at Sais claimed to know the Nile's sources. Herodotus says he seemed to be joking.",
+          "anchors": [
+            "τοῦ δὲ Νείλου τὰς πηγὰς",
+            "ἐν Σάι πόλι",
+            "ὁ γραμματιστὴς τῶν ἱρῶν χρημάτων τῆς Ἀθηναίης",
+            "ἔμοιγε παίζειν ἐδόκεε"
+          ],
+          "startTokens0": [
+            11,
+            34,
+            37,
+            46
+          ],
+          "textSha256": "1495c42e151708609d02a1e4c17e695bc16f096c55602de8cc74da8724685b2e"
+        },
+        "2.113": {
+          "reading": "Priests tell Herodotus that persistent winds carried Alexander (Paris) and Helen to Egypt's Canopic mouth. The guard of that mouth is a man named Thonis.",
+          "anchors": [
+            "ἔλεγον δέ μοι οἱ ἱρέες ἱστορέοντι",
+            "Ἀλέξανδρον ἁρπάσαντα Ἑλένην",
+            "οὐ γὰρ ἀνίει τὰ πνεύματα",
+            "Κανωβικὸν καλεύμενον στόμα τοῦ Νείλου",
+            "τὸν στόματος τούτου φύλακον",
+            "τῷ οὔνομα ἦν Θῶνις"
+          ],
+          "startTokens0": [
+            0,
+            11,
+            36,
+            49,
+            144,
+            148
+          ],
+          "textSha256": "76b4e55a1494f6b33e7ec62460b02865e71c4d1002036a4248b01d294c05eff8"
+        },
+        "2.114": {
+          "reading": "Thonis sends a message to Proteus in Memphis. Proteus replies with an order.",
+          "anchors": [
+            "ὁ Θῶνις πέμπει",
+            "ἐς Μέμφιν παρὰ Πρωτέα",
+            "ἀγγελίην λέγουσαν",
+            "ὁ Πρωτεὺς λέγοντα τάδε"
+          ],
+          "startTokens0": [
+            3,
+            8,
+            12,
+            63
+          ],
+          "textSha256": "75e04f2b17262d838a131353034c0910bfb0e2f65099ea165de04892041a6774"
+        },
+        "2.115": {
+          "reading": "Thonis seizes Alexander and detains his ships; he brings him, Helen and the goods to Memphis. Proteus keeps Helen and the goods.",
+          "anchors": [
+            "ὁ Θῶνις συλλαμβάνει τὸν Ἀλέξανδρον",
+            "τὰς νέας αὐτοῦ κατίσχει",
+            "ἀνήγαγε ἐς Μέμφιν",
+            "ὁ Πρωτεύς",
+            "γυναῖκα μὲν ταύτην καὶ τὰ χρήματα",
+            "τῷ Ἕλληνι ξείνῳ φυλάξω"
+          ],
+          "startTokens0": [
+            3,
+            9,
+            18,
+            39,
+            184,
+            197
+          ],
+          "textSha256": "3af3ee60560b4be134f8674116f493452337894664b71e9e1cb634fdda0835a8"
+        },
+        "2.118": {
+          "reading": "The priests claim knowledge from Menelaus himself. In their account the Trojans say Helen and the goods are in Egypt, and the Greeks later send Menelaus to Proteus.",
+          "anchors": [
+            "ἱστορίῃσι φάμενοι εἰδέναι παρʼ αὐτοῦ Μενέλεω",
+            "μὴ μὲν ἔχειν Ἑλένην",
+            "εἶναι αὐτὰ πάντα ἐν Αἰγύπτῳ",
+            "αὐτὸν Μενέλεων ἀποστέλλουσι παρὰ Πρωτέα"
+          ],
+          "startTokens0": [
+            29,
+            108,
+            117,
+            173
+          ],
+          "textSha256": "916ed56e7261ebb7cd6fb1a1e21d4bc18d69c2b3c46e9a012d7437b5b881707d"
+        },
+        "2.177": {
+          "reading": "Amasis institutes an annual declaration of livelihood. Herodotus says Solon took that law from Egypt for Athens.",
+          "anchors": [
+            "Ἄμασις ἐστὶ ὁ καταστήσας",
+            "ἀποδεικνύναι ἔτεος ἑκάστου",
+            "ὅθεν βιοῦται",
+            "Σόλων δὲ ὁ Ἀθηναῖος",
+            "λαβὼν ἐξ Αἰγύπτου τοῦτον τὸν νόμον Ἀθηναίοισι ἔθετο"
+          ],
+          "startTokens0": [
+            40,
+            44,
+            52,
+            64,
+            68
+          ],
+          "textSha256": "9bd51aaff681580de92dc2ab7aa214d5340f4a76f52f19f6b9f1d1be151ec796"
+        },
+        "2.178": {
+          "reading": "Amasis grants Naucratis to be settled by Greeks and grants places for altars and precincts to visiting traders.",
+          "anchors": [
+            "φιλέλλην δὲ γενόμενος ὁ Ἄμασις",
+            "ἔδωκε Ναύκρατιν πόλιν ἐνοικῆσαι",
+            "ναυτιλλομένοισι ἔδωκε χώρους",
+            "βωμοὺς καὶ τεμένεα θεοῖσι"
+          ],
+          "startTokens0": [
+            0,
+            18,
+            30,
+            34
+          ],
+          "textSha256": "94f30a6cc4f29dac021c672abc893774f8925a18e3ddaced0b275a7f09388b50"
+        },
+        "2.179": {
+          "reading": "Naucratis was formerly Egypt's only trading port in this account. Ships arriving at another Nile mouth had to swear it was unintentional and sail to the Canopic mouth; if contrary winds blocked them, they took the cargo by barge around the Delta.",
+          "anchors": [
+            "μούνη Ναύκρατις ἐμπόριον",
+            "χρῆν ὀμόσαι μὴ μὲν ἑκόντα ἐλθεῖν",
+            "τῇ νηὶ αὐτῇ πλέειν ἐς τὸ Κανωβικόν",
+            "πρὸς ἀνέμους ἀντίους πλέειν",
+            "τὰ φορτία ἔδεε περιάγειν ἐν βάρισι περὶ τὸ Δέλτα"
+          ],
+          "startTokens0": [
+            4,
+            22,
+            30,
+            44,
+            48
+          ],
+          "textSha256": "64153aae89a26cd450936c147c1921ca2524532523959b77a9fa84460107918c"
+        },
+        "4.152": {
+          "reading": "Kolaios is the captain of a Samian ship aiming for Egypt. On leaving the island, the Samians are driven by a persistent east wind through Heracles' Pillars to Tartessus. The account frames this as divine guidance.",
+          "anchors": [
+            "τῆς ναύκληρος ἦν Κωλαῖος",
+            "γλιχόμενοι Αἰγύπτου ἔπλεον",
+            "ἀπηλιώτῃ ἀνέμῳ",
+            "οὐ γὰρ ἀνίει τὸ πνεῦμα",
+            "Ἡρακλέας στήλας διεκπερήσαντες",
+            "ἀπίκοντο ἐς Ταρτησσόν",
+            "θείῃ πομπῇ χρεώμενοι"
+          ],
+          "startTokens0": [
+            17,
+            50,
+            54,
+            57,
+            62,
+            65,
+            68
+          ],
+          "textSha256": "fc839a0655d35f079d117ffa4754b1e8b10d033b10c44e748c7fad4ab7947b9e"
+        }
+      }
+    },
+    "Odyssey": {
+      "edition": "A. T. Murray, The Odyssey, 1919",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+      "fileSha256": "184fa4fc598f0cd9d2964b17eaabe36bd9c61d44c2eae264c4b016feacf28530",
+      "checks": {
+        "4.225–230": {
+          "reading": "The poem names Egyptian Polydamna, wife of Thon, as the source of Helen's drugs. The verses give Thon no office and do not identify him with the guard Thonis or name the Canopic mouth.",
+          "anchors": [
+            "Διὸς θυγάτηρ ἔχε φάρμακα",
+            "Πολύδαμνα πόρεν",
+            "Θῶνος παράκοιτις Αἰγυπτίη"
+          ],
+          "startTokens0": [
+            15,
+            23,
+            25
+          ],
+          "textSha256": "2959a1c9bbb7626358e2b26d69a2dc6c593f0f76ddcd665aedb4aab18d6b723a"
+        }
+      }
+    }
+  },
+  "search": {
+    "normalization": "Running-text tokens fold case, combining accents and final sigma. The extractor omits notes, deletions, bibliographies and running headers.",
+    "chapterUnit": "One TEI chapter division; lettered divisions are separate. No matches cross these boundaries.",
+    "numberingException": "There is no unsuffixed 8.140 in this edition; 8.140A and 8.140B are both included.",
+    "runningTextException": "6.122 has only text marked deleted. Its division counts toward coverage, but it supplies no running-text tokens.",
+    "exactPhrases": {
+      "plural": "οὐ γὰρ ἀνίει τὰ πνεύματα",
+      "singular": "οὐ γὰρ ἀνίει τὸ πνεῦμα"
+    },
+    "exactRule": "Match consecutive normalized tokens in the supplied order.",
+    "prefixes": {
+      "release": [
+        "ανιει",
+        "ανιησι",
+        "ανιεσ",
+        "ανιεμ"
+      ],
+      "wind": [
+        "πνευμ",
+        "ανεμ"
+      ]
+    },
+    "proximityRule": "Count every prefix-token pair within a division, in either order. Distance is the absolute difference of zero-based token indices; adjacent tokens have distance 1.",
+    "maximumDistanceByWindow": {
+      "within10": 10,
+      "within20": 20,
+      "wholeChapter": null
+    },
+    "letteredGroupingRule": "Join each numbered group with lettered divisions and test co-presence of both prefixes. Co-presence is required for any added match across a lettered boundary."
+  },
+  "coverage": {
+    "books": {
+      "1": {
+        "chapterDivisions": 216,
+        "numberedChapterGroups": 216,
+        "runningTextChapterDivisions": 216,
+        "tokens": 29027,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "within20": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "wholeChapter": {
+            "chapters": 0,
+            "pairs": 0
+          }
+        }
+      },
+      "2": {
+        "chapterDivisions": 188,
+        "numberedChapterGroups": 182,
+        "runningTextChapterDivisions": 188,
+        "tokens": 24637,
+        "exactOccurrences": {
+          "plural": 1,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 1,
+            "pairs": 2
+          },
+          "within20": {
+            "chapters": 1,
+            "pairs": 2
+          },
+          "wholeChapter": {
+            "chapters": 1,
+            "pairs": 2
+          }
+        }
+      },
+      "3": {
+        "chapterDivisions": 160,
+        "numberedChapterGroups": 160,
+        "runningTextChapterDivisions": 160,
+        "tokens": 21123,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "within20": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "wholeChapter": {
+            "chapters": 0,
+            "pairs": 0
+          }
+        }
+      },
+      "4": {
+        "chapterDivisions": 205,
+        "numberedChapterGroups": 205,
+        "runningTextChapterDivisions": 205,
+        "tokens": 22388,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 1
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 1,
+            "pairs": 2
+          },
+          "within20": {
+            "chapters": 1,
+            "pairs": 2
+          },
+          "wholeChapter": {
+            "chapters": 1,
+            "pairs": 2
+          }
+        }
+      },
+      "5": {
+        "chapterDivisions": 133,
+        "numberedChapterGroups": 126,
+        "runningTextChapterDivisions": 133,
+        "tokens": 14785,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "within20": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "wholeChapter": {
+            "chapters": 0,
+            "pairs": 0
+          }
+        }
+      },
+      "6": {
+        "chapterDivisions": 144,
+        "numberedChapterGroups": 140,
+        "runningTextChapterDivisions": 143,
+        "tokens": 15505,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "within20": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "wholeChapter": {
+            "chapters": 0,
+            "pairs": 0
+          }
+        }
+      },
+      "7": {
+        "chapterDivisions": 257,
+        "numberedChapterGroups": 239,
+        "runningTextChapterDivisions": 257,
+        "tokens": 26696,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "within20": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "wholeChapter": {
+            "chapters": 0,
+            "pairs": 0
+          }
+        }
+      },
+      "8": {
+        "chapterDivisions": 151,
+        "numberedChapterGroups": 144,
+        "runningTextChapterDivisions": 151,
+        "tokens": 15764,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "within20": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "wholeChapter": {
+            "chapters": 0,
+            "pairs": 0
+          }
+        }
+      },
+      "9": {
+        "chapterDivisions": 124,
+        "numberedChapterGroups": 122,
+        "runningTextChapterDivisions": 124,
+        "tokens": 14795,
+        "exactOccurrences": {
+          "plural": 0,
+          "singular": 0
+        },
+        "proximity": {
+          "within10": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "within20": {
+            "chapters": 0,
+            "pairs": 0
+          },
+          "wholeChapter": {
+            "chapters": 0,
+            "pairs": 0
+          }
+        }
+      }
+    },
+    "total": {
+      "chapterDivisions": 1578,
+      "numberedChapterGroups": 1534,
+      "runningTextChapterDivisions": 1577,
+      "tokens": 184720,
+      "exactOccurrences": {
+        "plural": 1,
+        "singular": 1
+      },
+      "proximity": {
+        "within10": {
+          "chapters": 2,
+          "pairs": 4
+        },
+        "within20": {
+          "chapters": 2,
+          "pairs": 4
+        },
+        "wholeChapter": {
+          "chapters": 2,
+          "pairs": 4
+        }
+      }
+    },
+    "exactHits": [
+      {
+        "chapter": "2.113",
+        "form": "plural",
+        "startToken0": 36
+      },
+      {
+        "chapter": "4.152",
+        "form": "singular",
+        "startToken0": 57
+      }
+    ],
+    "proximityHits": [
+      {
+        "chapter": "2.113",
+        "pairs": [
+          {
+            "releaseToken0": 38,
+            "releaseToken": "ανιει",
+            "windToken0": 28,
+            "windToken": "ανεμοι",
+            "distance": 10
+          },
+          {
+            "releaseToken0": 38,
+            "releaseToken": "ανιει",
+            "windToken0": 40,
+            "windToken": "πνευματα",
+            "distance": 2
+          }
+        ]
+      },
+      {
+        "chapter": "4.152",
+        "pairs": [
+          {
+            "releaseToken0": 59,
+            "releaseToken": "ανιει",
+            "windToken0": 55,
+            "windToken": "ανεμω",
+            "distance": 4
+          },
+          {
+            "releaseToken0": 59,
+            "releaseToken": "ανιει",
+            "windToken0": 61,
+            "windToken": "πνευμα",
+            "distance": 2
+          }
+        ]
+      }
+    ],
+    "letteredGroupingSensitivity": {
+      "groupsExamined": 11,
+      "groupsWithBothPrefixFamilies": []
+    }
+  },
+  "limits": [
+    "Two textual uses of nearly the same wind wording in one author do not provide two independent witnesses. The wording does not establish a common source, historical voyages, or a route to Atlantis.",
+    "Proximity is a literal prefix screen, not lemmatization or a census of wind and voyage language. These denominators refer only to this pinned Godley edition, not other editions or authors.",
+    "The Solon visit, the Sais scribe and the Thonis/Proteus story are separate passages. These checks do not establish a Sais meeting, a shared informant, or a place-name identification."
+  ]
+}

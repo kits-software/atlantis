@@ -1,0 +1,51 @@
+{
+  "samplesSha256": "7ad41f6439b6350035167847d5bee05f02ccc3d0badd1f827d7d832305e90805",
+  "spainSha256": "a1c819fcf9a791436c97f9cd4927e46a06f46995ed380586a99a8110872c00b5",
+  "curve": {"file": "intcal-marine20.14c", "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168", "domainCalBP": [0, 55000], "url": "https://intcal.org/curves/marine20.14c", "pin_register": "scripts/donana_calibration.py"},
+  "condition": "Uniform calendar grid. Mass for shell formation before cutoff; not a depositional posterior. Scenario parameters conditional, not a local reservoir history.",
+  "spanIntersectionAllFour": null,
+  "envelopes": [[2983, 2554], [3443, 2933]],
+  "intersectionOfEnvelopes": [2983, 2933],
+  "SpainPublishedOuterIntersection": [3203, 3073],
+  "oldest214MinusYoungestSpanishComparisonBP": -213,
+  "rawAgeDifferenceAndZ": [[105, 2.475], [155, 3.653], [480, 11.314]],
+  "meanCurveDeltaRNeededFor214": {"3073": -300.7, "3150": -352.0},
+  "scenarios": {
+    "paper": {
+      "basis": "2023 no local correction",
+      "offsetAndSD": [0, 0],
+      "byDepth": {
+        "214": {"yrStep": 0.25, "hpd95_45Signed": [[-912, -603]], "hpdEdgesCalBP": [[2552.25, 2860.75]], "olderThanCalBPMass": {"3150": 4.01988e-08, "3073": 3.078323e-06, "2700": 0.6407584, "2544.5": 0.9793505, "2360.5": 0.9999836, "2296.5": 1.0}},
+        "225": {"yrStep": 1, "hpd95_45Signed": [[-1035, -757]], "hpdEdgesCalBP": [[2706, 2984]], "olderThanCalBPMass": {"3150": 7.224209e-05, "3073": 0.001777864, "2700": 0.9866421, "2544.5": 0.9999313, "2360.5": 1.0, "2296.5": 1.0}},
+        "251": {"yrStep": 1, "hpd95_45Signed": [[-1330, -984]], "hpdEdgesCalBP": [[2933, 3279]], "olderThanCalBPMass": {"3150": 0.3058284, "3073": 0.6540736, "2700": 1.0, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}},
+        "264": {"yrStep": 1, "hpd95_45Signed": [[-1495, -1199]], "hpdEdgesCalBP": [[3148, 3444]], "olderThanCalBPMass": {"3150": 0.9715811, "3073": 0.9972563, "2700": 1.0, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}}
+      }
+    },
+    "modern": {
+      "basis": "1921 Mohammedia oyster, Soulet et al., S1 row 3; stress only",
+      "offsetAndSD": [-122, 66],
+      "byDepth": {
+        "214": {"yrStep": 0.25, "hpd95_45Signed": [[-1150, -723]], "hpdEdgesCalBP": [[2672.0, 3099.0]], "olderThanCalBPMass": {"3150": 0.006608509, "3073": 0.03443624, "2700": 0.9590583, "2544.5": 0.997582, "2360.5": 0.9999909, "2296.5": 0.9999999}},
+        "225": {"yrStep": 1, "hpd95_45Signed": [[-1258, -809]], "hpdEdgesCalBP": [[2758, 3207]], "olderThanCalBPMass": {"3150": 0.08077187, "3073": 0.2279709, "2700": 0.9982258, "2544.5": 0.999969, "2360.5": 1.0, "2296.5": 1.0}},
+        "251": {"yrStep": 1, "hpd95_45Signed": [[-1516, -1068]], "hpdEdgesCalBP": [[3017, 3465]], "olderThanCalBPMass": {"3150": 0.8240907, "3073": 0.9397818, "2700": 0.9999999, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}},
+        "264": {"yrStep": 1, "hpd95_45Signed": [[-1726, -1275]], "hpdEdgesCalBP": [[3224, 3675]], "olderThanCalBPMass": {"3150": 0.9959226, "3073": 0.9994261, "2700": 1.0, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}}
+      }
+    },
+    "stress": {
+      "basis": "Illustrative negative offset, not a local estimate",
+      "offsetAndSD": [-300, 0],
+      "byDepth": {
+        "214": {"yrStep": 0.25, "hpd95_45Signed": [[-1294, -954]], "hpdEdgesCalBP": [[2903.0, 3243.0]], "olderThanCalBPMass": {"3150": 0.1860992, "3073": 0.5081431, "2700": 0.9999998, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}},
+        "225": {"yrStep": 1, "hpd95_45Signed": [[-1415, -1099]], "hpdEdgesCalBP": [[3048, 3364]], "olderThanCalBPMass": {"3150": 0.7734963, "3073": 0.948078, "2700": 1.0, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}},
+        "251": {"yrStep": 1, "hpd95_45Signed": [[-1679, -1377]], "hpdEdgesCalBP": [[3326, 3628]], "olderThanCalBPMass": {"3150": 0.999985, "3073": 0.9999998, "2700": 1.0, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}},
+        "264": {"yrStep": 1, "hpd95_45Signed": [[-1877, -1543]], "hpdEdgesCalBP": [[3492, 3826]], "olderThanCalBPMass": {"3150": 1.0, "3073": 1.0, "2700": 1.0, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}}
+      }
+    }
+  },
+  "SpainMarine20ZeroSensitivity": {
+    "S7": {"yrStep": 1, "hpd95_45Signed": [[-1277, -915]], "hpdEdgesCalBP": [[2864, 3226]], "olderThanCalBPMass": {"3150": 0.1335047, "3073": 0.3975151, "2700": 0.9999964, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}},
+    "S11": {"yrStep": 1, "hpd95_45Signed": [[-1580, -1179]], "hpdEdgesCalBP": [[3128, 3529]], "olderThanCalBPMass": {"3150": 0.9613283, "3073": 0.9928471, "2700": 1.0, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}},
+    "MT1": {"yrStep": 1, "hpd95_45Signed": [[-1081, -789]], "hpdEdgesCalBP": [[2738, 3030]], "olderThanCalBPMass": {"3150": 0.000437136, "3073": 0.007966396, "2700": 0.9979455, "2544.5": 0.9999974, "2360.5": 1.0, "2296.5": 1.0}},
+    "MT3": {"yrStep": 1, "hpd95_45Signed": [[-1301, -967]], "hpdEdgesCalBP": [[2916, 3250]], "olderThanCalBPMass": {"3150": 0.2161339, "3073": 0.5572692, "2700": 0.9999999, "2544.5": 1.0, "2360.5": 1.0, "2296.5": 1.0}}
+  }
+}

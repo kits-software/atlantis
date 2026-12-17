@@ -1,0 +1,169 @@
+{
+  "question": "Does one hour of potential depth for the 1.50 m comparator persist across both curves and hypothetical nonnegative sill depths?",
+  "artifact": "water-tides.json",
+  "sha256": "4cc33641c17f1963474c8f271f158f38c6453528e530b666c188251acd79f6fc",
+  "target": "1.50 m",
+  "alternatives": [
+    "0.55 m",
+    "0.60 m",
+    "1.50 m"
+  ],
+  "runs": [
+    {
+      "id": "2200BP-0.00",
+      "basis": "2200BP curve, 0.00 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "2200BP-0.00"
+      ]
+    },
+    {
+      "id": "2200BP-0.25",
+      "basis": "2200BP curve, 0.25 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "2200BP-0.25"
+      ]
+    },
+    {
+      "id": "2200BP-0.50",
+      "basis": "2200BP curve, 0.50 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "2200BP-0.50"
+      ]
+    },
+    {
+      "id": "2200BP-0.75",
+      "basis": "2200BP curve, 0.75 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "2200BP-0.75"
+      ]
+    },
+    {
+      "id": "2200BP-1.00",
+      "basis": "2200BP curve, 1.00 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "2200BP-1.00"
+      ]
+    },
+    {
+      "id": "2200BP-1.50",
+      "basis": "2200BP curve, 1.50 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "2200BP-1.50"
+      ]
+    },
+    {
+      "id": "2200BP-2.00",
+      "basis": "2200BP curve, 2.00 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "2200BP-2.00"
+      ]
+    },
+    {
+      "id": "4000BP-0.00",
+      "basis": "4000BP curve, 0.00 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "4000BP-0.00"
+      ]
+    },
+    {
+      "id": "4000BP-0.25",
+      "basis": "4000BP curve, 0.25 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "4000BP-0.25"
+      ]
+    },
+    {
+      "id": "4000BP-0.50",
+      "basis": "4000BP curve, 0.50 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "4000BP-0.50"
+      ]
+    },
+    {
+      "id": "4000BP-0.75",
+      "basis": "4000BP curve, 0.75 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "4000BP-0.75"
+      ]
+    },
+    {
+      "id": "4000BP-1.00",
+      "basis": "4000BP curve, 1.00 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "4000BP-1.00"
+      ]
+    },
+    {
+      "id": "4000BP-1.50",
+      "basis": "4000BP curve, 1.50 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "4000BP-1.50"
+      ]
+    },
+    {
+      "id": "4000BP-2.00",
+      "basis": "4000BP curve, 2.00 m hypothetical depth below that plot zero. At least one continuous hour at or above draft.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "fits",
+        "4000BP-2.00"
+      ]
+    }
+  ],
+  "declared": "model-sensitive",
+  "limitations": "An exploratory necessary-depth screen with no safety margin. Excludes the -0.5 m emergent control (no draft fits). Grid cells are neither probabilities nor observations."
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "question": "Which components of Plato's Atlantis account are independently attested in a bounded pre-Platonic corpus?",
+  "bounded_absence_warning": "A means absent from the cited passage, not from every lost work or tradition.",
+  "codes": {
+    "P": "present",
+    "A": "absent from cited passage",
+    "U": "uncertain or disputed",
+    "-": "not responsibly testable"
+  },
+  "features": [
+    "atlas_or_atlantic_name",
+    "beyond_pillars_or_outer_ocean",
+    "western_island",
+    "gadeira_tartessos_lixus_geography",
+    "wealth_metals_elephants_or_plain",
+    "naval_polity_or_empire",
+    "concentric_capital",
+    "war_against_primordial_athens",
+    "nine_thousand_years_and_egyptian_chain",
+    "sudden_submergence"
+  ],
+  "witnesses": [
+    {
+      "id": "homer-odyssey-1-52-54",
+      "date_status": "late eighth to early seventh century BCE, conventional range",
+      "vector": ["P", "A", "A", "A", "A", "A", "A", "A", "A", "A"],
+      "note": "Atlas and cosmic pillars; no western state or destruction.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=1"
+    },
+    {
+      "id": "hesiod-theogony-270-294",
+      "date_status": "circa 700 BCE, conventional range",
+      "vector": ["A", "P", "P", "U", "P", "A", "A", "A", "A", "A"],
+      "note": "Hesperides, Gorgons, and sea-girt Erytheia beyond Ocean.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=270"
+    },
+    {
+      "id": "stesichorus-geryoneis-s7",
+      "date_status": "seventh to sixth century BCE poem, later quotation by Strabo",
+      "vector": ["A", "U", "P", "P", "P", "A", "A", "A", "A", "A"],
+      "note": "Erytheia associated with silver-rooted Tartessos in a later quotation; the fragment does not name the Pillars.",
+      "url": "https://bmcr.brynmawr.edu/2009/2009.06.20/"
+    },
+    {
+      "id": "pindar-olympian-3-43-45",
+      "date_status": "circa 476 BCE",
+      "vector": ["A", "P", "A", "A", "A", "A", "A", "A", "A", "A"],
+      "note": "Pillars as the furthest limit of travel.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0162%3Abook%3DO.%3Apoem%3D3"
+    },
+    {
+      "id": "herodotus-1-163-and-4-152",
+      "date_status": "fifth century BCE, before Plato's dialogues",
+      "vector": ["A", "P", "A", "P", "P", "A", "A", "A", "A", "A"],
+      "note": "Phocaeans reach Tartessos and king Arganthonios; Colaeus reaches Tartessos through the Pillars and returns with exceptional profit.",
+      "urls": [
+        "https://scaife.perseus.org/reader/urn%3Acts%3AgreekLit%3Atlg0016.tlg001.perseus-eng2%3A1.163/",
+        "https://scaife.perseus.org/reader/urn%3Acts%3AgreekLit%3Atlg0016.tlg001.perseus-eng2%3A4.152/"
+      ]
+    },
+    {
+      "id": "herodotus-1-202-203",
+      "date_status": "fifth century BCE, before Plato's dialogues",
+      "vector": ["P", "P", "A", "A", "A", "A", "A", "A", "A", "A"],
+      "note": "Atlantic is the geographic name for the sea outside the Pillars.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1"
+    },
+    {
+      "id": "herodotus-3-115",
+      "date_status": "fifth century BCE, before Plato's dialogues",
+      "vector": ["A", "A", "U", "A", "P", "A", "A", "A", "A", "A"],
+      "note": "Tin and amber from the extremities plus explicit skepticism about remote western stories.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=3"
+    },
+    {
+      "id": "herodotus-4-8",
+      "date_status": "fifth century BCE, before Plato's dialogues",
+      "vector": ["A", "P", "P", "P", "A", "A", "A", "A", "A", "A"],
+      "note": "Erytheia near Gadeira, outside the Pillars, on Ocean.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4"
+    },
+    {
+      "id": "herodotus-4-42-44",
+      "date_status": "fifth century BCE, before Plato's dialogues",
+      "vector": ["A", "P", "A", "U", "A", "U", "A", "A", "A", "A"],
+      "note": "State-sponsored Phoenician circumnavigation and Atlantic reconnaissance, not a described western naval empire.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4"
+    },
+    {
+      "id": "herodotus-4-184-and-4-191",
+      "date_status": "fifth century BCE, before Plato's dialogues",
+      "vector": ["P", "A", "A", "U", "P", "A", "A", "A", "A", "A"],
+      "note": "Atlas mountain, pillar of heaven, and people named Atlantes; elephants in the wider western Libyan geography.",
+      "urls": [
+        "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D4%3Achapter%3D184",
+        "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D4%3Achapter%3D191"
+      ]
+    },
+    {
+      "id": "hellanicus-atlantis-poxy-1084",
+      "date_status": "Work attributed to fifth-century BCE Hellanicus. Physical copy dated 100–199 CE by DCLP, 100–150 CE by Princeton APIS.",
+      "transmission_status": "attribution_only",
+      "vector": ["U", "A", "U", "A", "A", "A", "A", "A", "A", "A"],
+      "note": "The preserved column has Poseidon and Lycus in a genealogy. The Isles of the Blessed have no explicit western bearing here. The author and title come from comparison with later testimony. Codes cover only surviving text.",
+      "urls": ["https://papyri.info/current/59974", "https://www.homermultitext.org/facsimiles/venetus-a-2020/pages/urn_cite2_hmt_msA-v1_248v.html"]
+    },
+    {
+      "id": "periplus-of-hanno-1-8",
+      "date_status": "voyage and surviving Greek redaction dates disputed",
+      "vector": ["A", "P", "P", "P", "P", "P", "A", "A", "A", "A"],
+      "note": "Colonies, large plain, marsh elephants, Lixus, and Lixitae; not securely pre-Platonic.",
+      "url": "https://en.wikisource.org/wiki/Page:The_Periplus_of_Hanno.djvu/7"
+    },
+    {
+      "id": "plato-target",
+      "date_status": "circa 360s BCE",
+      "vector": ["P", "P", "P", "P", "P", "P", "P", "P", "P", "P"],
+      "note": "First reviewed witness assembling the full diagnostic package.",
+      "urls": [
+        "https://scaife-reader.perseus.tufts.edu/reader/urn:cts:greekLit:tlg0059.tlg031.perseus-eng2:22-26/",
+        "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0180:text=Criti.:section=108e",
+        "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0180:text=Criti.:page=113"
+      ]
+    }
+  ],
+  "comparanda": [
+    {
+      "id": "pindar-nemean-4-69-72",
+      "component": "Gadeira marks a limit of westward passage in a poetic turn back toward Europe.",
+      "diagnostic_limit": "Post-selection check outside the original pilot. No named royal twin or local destruction in these lines.",
+      "url": "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0033.tlg003.perseus-eng2%3A4.41-5.19/"
+    },
+    {
+      "id": "herodotus-1-98-ecbatana",
+      "component": "Seven concentric walls enclose a hill palace and treasuries in a plain.",
+      "diagnostic_limit": "Walls are not alternating rings of land and water.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D1"
+    },
+    {
+      "id": "herodotus-1-178-186-babylon",
+      "component": "An enormous regular city has a water-filled moat, river works, inner walls, and a central palace.",
+      "diagnostic_limit": "This is an eastern city comparandum, not a western island.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D1"
+    },
+    {
+      "id": "thucydides-3-89",
+      "component": "Earthquakes cause sea withdrawal, violent return, deaths, land loss, and damage to a fort on Atalanta.",
+      "diagnostic_limit": "This supplies a catastrophe process, not a name clue or historical Atlantis.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0247%3Abook%3D3"
+    }
+  ],
+  "result": {
+    "full_bundle_before_plato_found": false,
+    "independent_named_atlantis_before_plato_found": false,
+    "independent_egypt_solon_chain_found": false,
+    "alternating_water_ring_capital_before_plato_found": false,
+    "strongest_geographic_source_zone": "Atlantic approaches spanning Gades-Tartessos and Lixus-Lower Loukkos",
+    "model_effect": "composite-source model advances; literal single-city candidates do not",
+    "goal_status": "active"
+  }
+}

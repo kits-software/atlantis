@@ -1,0 +1,452 @@
+{
+  "source": "hinojos-aerial-sources.json",
+  "design": {
+    "templates": [
+      "rectangle",
+      "ellipseSameAxes",
+      "ellipseSameArea"
+    ],
+    "angleStep": 10,
+    "bandWidthsFraction": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "test": "Use fixed centre and 230 × 140 m axes, plus equal-area ellipse scaled by sqrt(4/pi). Rotate each template from 0 to 170 degrees from grid east. Mean RGB intensity just inside vs just outside boundary, signed. For each template select greatest mean absolute step across dates at one common orientation. No thresholding or moving centre. Results descriptive only.",
+    "cautions": "The tests address boundaries at these scales, not the global optimum or the date, origin or composition of the feature. Rounded and rectangular models share pixels. Four dates are not independent physical features."
+  },
+  "order": [
+    "AMS_1956-1957",
+    "PNOA2004",
+    "PNOA2010",
+    "PNOA2022"
+  ],
+  "schema": [
+    "mean abs step in 0–255 intensity",
+    "grid angle",
+    "signed interior minus exterior by year"
+  ],
+  "limits": "Exploratory repeated edges, no archaeological classification or calibrated probability.",
+  "placements": {
+    "WGS842004": {
+      "pixel": [
+        795.22,
+        554.54
+      ],
+      "offsetFromReaderMarkM": 193.1,
+      "edgeComparison": {
+        "0.05": {
+          "rectangle": [
+            7.99,
+            90,
+            [
+              8.86,
+              11.14,
+              8.24,
+              3.75
+            ]
+          ],
+          "ellipseSameAxes": [
+            3.89,
+            120,
+            [
+              1.99,
+              7.4,
+              1.87,
+              4.29
+            ]
+          ],
+          "ellipseSameArea": [
+            3.59,
+            80,
+            [
+              6.65,
+              3.77,
+              -2.37,
+              1.57
+            ]
+          ]
+        },
+        "0.1": {
+          "rectangle": [
+            4.94,
+            110,
+            [
+              8.4,
+              5.62,
+              -0.91,
+              4.84
+            ]
+          ],
+          "ellipseSameAxes": [
+            6.91,
+            120,
+            [
+              5.41,
+              11.86,
+              4.24,
+              6.13
+            ]
+          ],
+          "ellipseSameArea": [
+            5.41,
+            100,
+            [
+              2.54,
+              12.48,
+              3.48,
+              3.13
+            ]
+          ]
+        },
+        "0.2": {
+          "rectangle": [
+            8.35,
+            110,
+            [
+              11.42,
+              12.64,
+              1.36,
+              8.0
+            ]
+          ],
+          "ellipseSameAxes": [
+            9.12,
+            120,
+            [
+              7.0,
+              13.87,
+              8.1,
+              7.52
+            ]
+          ],
+          "ellipseSameArea": [
+            9.04,
+            110,
+            [
+              7.54,
+              14.24,
+              6.36,
+              8.02
+            ]
+          ]
+        }
+      }
+    },
+    "WGS842011": {
+      "pixel": [
+        599.48,
+        485.85
+      ],
+      "offsetFromReaderMarkM": 17.6,
+      "edgeComparison": {
+        "0.05": {
+          "rectangle": [
+            11.86,
+            40,
+            [
+              -6.53,
+              12.38,
+              16.47,
+              12.05
+            ]
+          ],
+          "ellipseSameAxes": [
+            15.96,
+            40,
+            [
+              -3.08,
+              16.35,
+              27.29,
+              17.12
+            ]
+          ],
+          "ellipseSameArea": [
+            11.29,
+            40,
+            [
+              -7.06,
+              11.99,
+              14.57,
+              11.55
+            ]
+          ]
+        },
+        "0.1": {
+          "rectangle": [
+            20.38,
+            30,
+            [
+              -12.04,
+              17.22,
+              31.42,
+              20.82
+            ]
+          ],
+          "ellipseSameAxes": [
+            23.55,
+            40,
+            [
+              -5.2,
+              23.31,
+              41.36,
+              24.33
+            ]
+          ],
+          "ellipseSameArea": [
+            19.11,
+            30,
+            [
+              -14.78,
+              19.25,
+              27.15,
+              15.27
+            ]
+          ]
+        },
+        "0.2": {
+          "rectangle": [
+            32.94,
+            40,
+            [
+              -23.86,
+              27.89,
+              49.48,
+              30.55
+            ]
+          ],
+          "ellipseSameAxes": [
+            36.52,
+            40,
+            [
+              -9.94,
+              35.88,
+              62.19,
+              38.08
+            ]
+          ],
+          "ellipseSameArea": [
+            36.26,
+            30,
+            [
+              -18.83,
+              33.87,
+              57.24,
+              35.12
+            ]
+          ]
+        }
+      }
+    },
+    "ED502004": {
+      "pixel": [
+        669.58,
+        690.64
+      ],
+      "offsetFromReaderMarkM": 199.7,
+      "edgeComparison": {
+        "0.05": {
+          "rectangle": [
+            7.54,
+            100,
+            [
+              6.82,
+              -2.2,
+              -12.66,
+              -8.5
+            ]
+          ],
+          "ellipseSameAxes": [
+            4.98,
+            70,
+            [
+              3.23,
+              -10.05,
+              -4.25,
+              -2.38
+            ]
+          ],
+          "ellipseSameArea": [
+            8.21,
+            80,
+            [
+              3.66,
+              -3.22,
+              -14.02,
+              -11.95
+            ]
+          ]
+        },
+        "0.1": {
+          "rectangle": [
+            12.62,
+            90,
+            [
+              3.61,
+              -10.17,
+              -22.91,
+              -13.8
+            ]
+          ],
+          "ellipseSameAxes": [
+            7.85,
+            90,
+            [
+              5.46,
+              -7.77,
+              -9.32,
+              -8.87
+            ]
+          ],
+          "ellipseSameArea": [
+            12.37,
+            80,
+            [
+              5.11,
+              -4.11,
+              -22.58,
+              -17.67
+            ]
+          ]
+        },
+        "0.2": {
+          "rectangle": [
+            20.06,
+            100,
+            [
+              14.52,
+              -11.91,
+              -32.78,
+              -21.04
+            ]
+          ],
+          "ellipseSameAxes": [
+            13.18,
+            80,
+            [
+              4.04,
+              -16.51,
+              -19.65,
+              -12.49
+            ]
+          ],
+          "ellipseSameArea": [
+            18.73,
+            80,
+            [
+              8.95,
+              -9.14,
+              -34.03,
+              -22.79
+            ]
+          ]
+        }
+      }
+    },
+    "ED502011": {
+      "pixel": [
+        473.83,
+        621.94
+      ],
+      "offsetFromReaderMarkM": 182.8,
+      "edgeComparison": {
+        "0.05": {
+          "rectangle": [
+            3.51,
+            0,
+            [
+              -1.93,
+              -3.62,
+              -4.59,
+              -3.9
+            ]
+          ],
+          "ellipseSameAxes": [
+            4.44,
+            20,
+            [
+              -10.25,
+              -4.62,
+              -1.86,
+              -1.02
+            ]
+          ],
+          "ellipseSameArea": [
+            3.72,
+            100,
+            [
+              -10.87,
+              -0.8,
+              0.08,
+              3.12
+            ]
+          ]
+        },
+        "0.1": {
+          "rectangle": [
+            4.19,
+            120,
+            [
+              5.31,
+              -7.63,
+              -3.39,
+              0.42
+            ]
+          ],
+          "ellipseSameAxes": [
+            6.2,
+            130,
+            [
+              12.24,
+              -2.69,
+              -6.39,
+              -3.5
+            ]
+          ],
+          "ellipseSameArea": [
+            5.34,
+            120,
+            [
+              19.06,
+              -0.06,
+              -1.83,
+              -0.39
+            ]
+          ]
+        },
+        "0.2": {
+          "rectangle": [
+            7.03,
+            120,
+            [
+              8.58,
+              -9.99,
+              -6.45,
+              -3.1
+            ]
+          ],
+          "ellipseSameAxes": [
+            8.29,
+            140,
+            [
+              14.83,
+              -4.13,
+              -8.72,
+              -5.48
+            ]
+          ],
+          "ellipseSameArea": [
+            9.34,
+            120,
+            [
+              22.51,
+              -4.17,
+              -6.28,
+              -4.41
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

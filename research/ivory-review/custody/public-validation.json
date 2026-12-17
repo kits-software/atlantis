@@ -1,0 +1,8 @@
+{
+  "artifactCount": 7,
+  "claimBoundary": "This bounded check validates artifact handling only. It does not replace review of applicable law, source terms, community protocols, personal privacy, or field-access permissions.",
+  "issues": [],
+  "schemaVersion": "2.0",
+  "spatialEvidencePolicy": "Declared coordinates, map links, points, AOIs, and image footprints are intentional report evidence and are not treated as leaks. Every declared point must expose a clickable Google Maps link.",
+  "status": "pass"
+}

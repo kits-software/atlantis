@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+  <title id="title">Rock levels vary near the Cádiz market</title>
+  <desc id="desc">Four independent drill records in metres relative to nominal map B zero. CAD 605 ends in sediment, CAD 606 ends in refusal with rock traces, and CAD 615 and 614 reach hard rock at different elevations. At CAD 615 the published map references place rock at +0.50 m or −0.20 m. Nominal zero and a raised water level are scenarios without sediment or tides, not actual water depths.</desc>
+  <rect x="0" y="0" width="1600" height="1040" fill="#f8f5ed" />
+  <text x="72" y="60" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2.2">GADES  /  CENTRAL CÁDIZ</text>
+  <text x="67" y="130" fill="#173e3b" font-family="Georgia, serif" font-size="65" font-weight="400">Rock levels vary near the Cádiz market</text>
+  <text x="72" y="172" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="24" font-weight="500">Four separate drill records and a water-level sensitivity test.</text>
+  <line x1="72" y1="193" x2="1528" y2="193" stroke="#b0b9ac" stroke-width="1.5" />
+  <g id="nominal-map-b-axis">
+    <text x="72" y="231" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.8">01  /  FOUR DRILL RECORDS</text>
+    <text x="930" y="231" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="end">Elevation (m) relative to nominal map B zero</text>
+    <line x1="144" y1="342.00" x2="144" y2="826.00" stroke="#48615a" stroke-width="1.5" />
+    <line x1="136" y1="342.00" x2="144" y2="342.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="349.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+7</text>
+    <line x1="136" y1="386.00" x2="144" y2="386.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="393.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+6</text>
+    <line x1="136" y1="430.00" x2="144" y2="430.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="437.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+5</text>
+    <line x1="136" y1="474.00" x2="144" y2="474.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="481.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+4</text>
+    <line x1="136" y1="518.00" x2="144" y2="518.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="525.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+3</text>
+    <line x1="136" y1="562.00" x2="144" y2="562.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="569.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+2</text>
+    <line x1="136" y1="606.00" x2="144" y2="606.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="613.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">+1</text>
+    <line x1="136" y1="650.00" x2="144" y2="650.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="657.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">0</text>
+    <line x1="136" y1="694.00" x2="144" y2="694.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="701.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−1</text>
+    <line x1="136" y1="738.00" x2="144" y2="738.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="745.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−2</text>
+    <line x1="136" y1="782.00" x2="144" y2="782.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="789.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−3</text>
+    <line x1="136" y1="826.00" x2="144" y2="826.00" stroke="#48615a" stroke-width="1.5" />
+    <text x="127" y="833.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="end">−4</text>
+    <line x1="144" y1="650.00" x2="930" y2="650.00" stroke="#91a99f" stroke-width="1.5" stroke-dasharray="4 6" />
+  </g>
+  <g id="cad-605" data-status="open">
+    <text x="221" y="273" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">CAD 605</text>
+    <text x="221" y="307" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="middle">Cruz Verde</text>
+    <rect x="198" y="474.00" width="46" height="308.00" fill="#dfe7dc" id="cad-605-interval" stroke="#7c9387" stroke-width="1.25" data-ground-cm="400" data-end-cm="-300" />
+    <line x1="192" y1="474.00" x2="253" y2="474.00" stroke="#173e3b" stroke-width="1.75" />
+    <text x="259" y="481.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">+4.00 m</text>
+    <line x1="195" y1="782.00" x2="244" y2="782.00" stroke="#48615a" stroke-width="2" />
+    <line x1="244" y1="782.00" x2="253" y2="782.00" stroke="#48615a" stroke-width="1.8" id="cad-605-mark" data-elevation-cm="-300" />
+    <text x="259" y="789.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">−3.00 m</text>
+    <text x="221" y="861" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Ends in sediment</text>
+    <text x="221" y="888" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">Rock not confirmed</text>
+    <text x="221" y="915" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">End 7.00 m down</text>
+  </g>
+  <g id="cad-606" data-status="trace">
+    <text x="411" y="273" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">CAD 606</text>
+    <text x="411" y="307" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="middle">NE market</text>
+    <rect x="388" y="399.20" width="46" height="272.80" fill="#dfe7dc" id="cad-606-interval" stroke="#7c9387" stroke-width="1.25" data-ground-cm="570" data-end-cm="-50" />
+    <line x1="382" y1="399.20" x2="443" y2="399.20" stroke="#173e3b" stroke-width="1.75" />
+    <text x="449" y="406.20" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">+5.70 m</text>
+    <line x1="386" y1="672.00" x2="434" y2="672.00" stroke="#825023" stroke-width="1.8" stroke-dasharray="4 4" />
+    <path d="M411 666.00l7 6-7 6-7-6z" fill="#f8f5ed" stroke="#825023" stroke-width="1.7" />
+    <line x1="434" y1="672.00" x2="443" y2="672.00" stroke="#825023" stroke-width="1.8" id="cad-606-mark" data-elevation-cm="-50" />
+    <text x="449" y="679.00" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">−0.50 m</text>
+    <text x="411" y="861" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Refusal</text>
+    <text x="411" y="888" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">Rock traces only</text>
+    <text x="411" y="915" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">End 6.20 m down</text>
+  </g>
+  <g id="cad-615" data-status="hard">
+    <text x="601" y="273" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">CAD 615</text>
+    <text x="601" y="307" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="middle">East market</text>
+    <rect x="578" y="416.80" width="46" height="246.40" fill="#dfe7dc" id="cad-615-interval" stroke="#7c9387" stroke-width="1.25" data-ground-cm="530" data-end-cm="-30" />
+    <line x1="572" y1="416.80" x2="633" y2="416.80" stroke="#173e3b" stroke-width="1.75" />
+    <text x="639" y="423.80" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">+5.30 m</text>
+    <rect x="578" y="658.80" width="46" height="4.40" fill="#be914b" />
+    <line x1="576" y1="658.80" x2="624" y2="658.80" stroke="#825023" stroke-width="2.25" />
+    <path d="M601 652.80l7 6-7 6-7-6z" fill="#825023" stroke="#825023" stroke-width="1.7" />
+    <line x1="624" y1="658.80" x2="633" y2="658.80" stroke="#825023" stroke-width="1.8" id="cad-615-mark" data-elevation-cm="-20" />
+    <text x="639" y="665.80" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">−0.20 m</text>
+    <text x="601" y="861" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Hard rock</text>
+    <text x="601" y="888" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">At 5.50 m down</text>
+    <text x="601" y="915" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">End 5.60 m down</text>
+  </g>
+  <g id="cad-614" data-status="hard">
+    <text x="791" y="273" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">CAD 614</text>
+    <text x="791" y="307" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="middle">Flores</text>
+    <rect x="768" y="386.00" width="46" height="66.00" fill="#dfe7dc" id="cad-614-interval" stroke="#7c9387" stroke-width="1.25" data-ground-cm="600" data-end-cm="450" />
+    <line x1="762" y1="386.00" x2="823" y2="386.00" stroke="#173e3b" stroke-width="1.75" />
+    <text x="829" y="393.00" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">+6.00 m</text>
+    <rect x="768" y="443.20" width="46" height="8.80" fill="#be914b" />
+    <line x1="766" y1="443.20" x2="814" y2="443.20" stroke="#825023" stroke-width="2.25" />
+    <path d="M791 437.20l7 6-7 6-7-6z" fill="#825023" stroke="#825023" stroke-width="1.7" />
+    <line x1="814" y1="443.20" x2="823" y2="443.20" stroke="#825023" stroke-width="1.8" id="cad-614-mark" data-elevation-cm="470" />
+    <text x="829" y="450.20" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">+4.70 m</text>
+    <text x="791" y="861" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Hard rock</text>
+    <text x="791" y="888" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">At 1.30 m down</text>
+    <text x="791" y="915" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">End 1.50 m down</text>
+  </g>
+  <g id="water-level-sensitivity">
+    <rect x="977" y="203" width="551" height="704" fill="#e9eee6" />
+    <text x="1013" y="247" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.65">02  /  WATER-LEVEL SENSITIVITY</text>
+    <text x="1011" y="309" fill="#173e3b" font-family="Georgia, serif" font-size="43" font-weight="400">Water over bare rock</text>
+    <text x="1013" y="350" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500">CAD 615 only · two map references</text>
+    <text x="1013" y="381" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="600">Water level minus rock elevation</text>
+    <line x1="1013" y1="411" x2="1492" y2="411" stroke="#b0b9ac" stroke-width="1.5" />
+    <text x="1013" y="451" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.4">WATER LEVEL</text>
+    <text x="1236" y="451" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.4" text-anchor="middle">MAP A ROCK</text>
+    <text x="1236" y="485" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">+0.50 m</text>
+    <text x="1412" y="451" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.4" text-anchor="middle">MAP B ROCK</text>
+    <text x="1412" y="485" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">−0.20 m</text>
+    <line x1="1013" y1="514" x2="1492" y2="514" stroke="#b0b9ac" stroke-width="1.5" />
+    <g id="nominal-water" data-water-cm="0">
+      <text x="1013" y="569" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="30" font-weight="700">0.00 m</text>
+      <text x="1013" y="603" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">Nominal zero</text>
+      <text x="1236" y="569" fill="#825023" font-family="Georgia, serif" font-size="32" font-weight="400" text-anchor="middle" data-head-cm="-50">−0.50 m</text>
+      <text x="1236" y="603" fill="#825023" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle">Dry at rock</text>
+      <text x="1412" y="569" fill="#173e3b" font-family="Georgia, serif" font-size="32" font-weight="400" text-anchor="middle" data-head-cm="20">0.20 m</text>
+    </g>
+    <line x1="1013" y1="638" x2="1492" y2="638" stroke="#b0b9ac" stroke-width="1.5" />
+    <g id="raised-water" data-water-cm="217">
+      <text x="1013" y="693" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="30" font-weight="700">+2.17 m</text>
+      <text x="1013" y="727" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="20" font-weight="500">Raised scenario</text>
+      <text x="1236" y="693" fill="#173e3b" font-family="Georgia, serif" font-size="32" font-weight="400" text-anchor="middle" data-head-cm="167">1.67 m</text>
+      <text x="1412" y="693" fill="#173e3b" font-family="Georgia, serif" font-size="32" font-weight="400" text-anchor="middle" data-head-cm="237">2.37 m</text>
+    </g>
+    <line x1="1013" y1="762" x2="1492" y2="762" stroke="#b0b9ac" stroke-width="1.5" />
+    <text x="1013" y="811" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="700">Neither scenario includes sediment or tides.</text>
+    <text x="1013" y="849" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="22" font-weight="500">These are not actual water depths.</text>
+  </g>
+  <line x1="72" y1="937" x2="1528" y2="937" stroke="#b0b9ac" stroke-width="1.5" />
+  <text x="72" y="973" fill="#48615a" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="500">Sources: Arteaga et al. (2001), pp. 361–362, 367–368; López-Sánchez &amp; Niveau (2024), p. 180.</text>
+  <text x="72" y="1004" fill="#173e3b" font-family="Avenir Next, Arial, sans-serif" font-size="21" font-weight="700">The columns show separate intervals, not a continuous section or continuous core recovery.</text>
+</svg>

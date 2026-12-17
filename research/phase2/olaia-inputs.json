@@ -1,0 +1,232 @@
+{
+  "caseId": "olaia",
+  "asOf": "2026-12-13",
+  "archiveReferences": ["portugal/ports.pdf","portugal/rocha.txt","portugal/cat.pdf","portugal/eia.pdf","portugal/silva.pdf"],
+  "design": {
+    "description": "Historical placement check, not a discovery screen. Figures, road-sensitive points and prior broad interpretation already known. Reads made before transforms, refined to stair elbow; alternative choices retained. A fixed fit is not a surveyed site.",
+    "crs": "ETRS89 / Portugal TM06",
+    "epsg": 3763,
+    "graphicUnits": "Top left positive down, pixels in pdftoppm crops [page,scale-to,x,y,width,height]. Angles in Cartesian coordinates after flipping raster y. Crossings held out of the transform; non-independent publication lineages.",
+    "maps": {
+      "rocha": {
+        "source": "early.pdf fig.2 p.313",
+        "crop": [357,2900,35,765,1570,1030],
+        "chapel": [852,640],
+        "stair": [1209,770],
+        "hillEnds": [
+          [280,598],
+          [1281,756]
+        ],
+        "textLengthM": 160,
+        "printedScale": 2000,
+        "documentPageHeightPoints": 1001,
+        "roadBuilding": [420,805],
+        "notation": "Santos Rocha vs the later drawings: approximate ramp/stair elbow, deliberately rotated by fitting the chapel and elbow, public road north. Printed scale sensitized separately.",
+        "press": "Scale 1:2,000 printed. The size of an electronic page need not preserve the original print dimensions."
+      },
+      "road": {
+        "source": "Silva et al. 2021 p.187 fig.3. 1969 engineering study, adapted from Guerra 1971.",
+        "crop": [9,5600,335,538,1685,721],
+        "chapel": [526,442],
+        "stair": [328,292],
+        "foot": [330,255],
+        "junction": [241,223],
+        "upper": [1070,406],
+        "lower": [1116,526],
+        "axis": [1083,322],
+        "lBuilding": [840,372],
+        "roadFork": [905,447],
+        "blueEdges": [
+          [1055,477],
+          [1132,477]
+        ],
+        "firstCurve": [
+          [1136,327],
+          [1584,400],
+          121.26,
+          1000
+        ],
+        "notes": "Dashed normals bounding first arc, D 121.26 R 1000. Second arc excluded; tangent points uncertain. Dark ink near 1083/322 is a design centreline, not a third historic bridge.",
+        "secondCurveNote": "Printed arc length 150.61 and R 600; tangent points not both clear here. Not used.",
+        "centreline": "First curve start and end inferred at dashed normals. Arc offsets for first curve 60.71/1.84 as additional check.",
+        "chapelAxis": [
+          [501,437],
+          [550,461]
+        ],
+        "placements": ["axis","upper","lower"]
+      },
+      "site": {
+        "source": "Martins and Cardoso 2023 p.218 fig.2 centre, plan after Pereira",
+        "crop": [6,3800,330,1165,2240,1050],
+        "chapel": [1085,643],
+        "stair": [729,481],
+        "scalePx": 89,
+        "scaleM": 15,
+        "foot": [723,434],
+        "junction": [582,406],
+        "roadFork": [1693,522],
+        "upper": [1901,312],
+        "lower": [1965,609],
+        "westernEdge": [640,418],
+        "riversideGroup": [817,286],
+        "remarks": "Right-edge faint curve only, cross-check whether the lines meet. Upper and lower RIMS of the passage shown on plan are not confirmed former bridges."
+      },
+      "other": {
+        "source": "Silva et al. 2021 p.188 fig.5 north indicated; same rescue team",
+        "crop": [10,4400,590,2925,911,595],
+        "chapel": [765,509],
+        "stair": [166,253],
+        "scalePx": 196,
+        "scaleM": 20,
+        "barCrop": [10,4400,556,3484,300,178],
+        "foot": [153,175]
+      }
+    },
+    "anchor": {
+      "source": "DGT 2025 RGB crop stairs.png",
+      "bounds": [-50140,55900,-49900,56060],
+      "gsd": 0.25,
+      "chapel": [436,404],
+      "westBend": [136,259],
+      "roofEnds": [
+        [416,401],
+        [465,416]
+      ],
+      "uncertainty": "Chapel roof inferred centre ±4 m stress. Alter both axes ±5° and both stationing and scale fits. The service record for 1995 says positional adjustment using 2010 cover; no independent orthorectification check."
+    },
+    "method": "Assess placements with the chapel centre and stair elbow; test 2 redrawn scales, alternative rotation by church axis, curvature dimensions, independent orthophoto western bend. North/south gap assignments are hypotheses, not surviving bridge identifications.",
+    "datumSurveyed": false,
+    "lossOfAccess": "Ages compared without same-event or ordering prior. Repeated observations of one tooth are a single measurement. No direct date for the channel. The north excavation, southeast anomaly, eastern gap and industrial shutdown require distinct evidence."
+  },
+  "stream": {
+    "description": "Compare only within the stated modern DGT frame. Corridor and national inventory are established anchors; historic plan figures schematic.",
+    "pts": [
+      [-49905,56025],
+      [-49865,55965]
+    ],
+    "old": [
+      [369,247],
+      [210,157],
+      [306,219]
+    ],
+    "now": [
+      [369,241],
+      [206,150],
+      [302,209]
+    ],
+    "picks": "Approximate visual correspondences: chapel, northern road crossing, western access bend. They may change. Not GCPs or an orthorectification."
+  },
+  "assays": [
+    ["Beta-174231","SO-02b",2290,40],
+    ["Beta-522537","S1",2230,30],
+    ["Beta-608209","S0 29 layer 3",2520,30]
+  ],
+  "inventory": {
+    "columns": "Ref, inventory, sector, square, layer, side, tooth wear, mesiodistal and vestibulolingual diameters in mm. Printed loose Bos lower m3 only. Cross-key 12 with 17; 20(6) with 25(1). Null means dash. Use all entries, including unknown F numbers.",
+    "sentForDating": [11],
+    "old": [
+      [10,"F136",1,24,4,"L","e",37,13],
+      [11,"F?",0,29,3,"L","g",35,14]
+    ],
+    "late": [
+      [151,"F139",1,17,3,"L","h",38,16],
+      [152,"F720",1,17,3,"L","g",null,12],
+      [153,"F1437",1,22,2,"L","e",34,12],
+      [154,"F1725",2,7,3,"L","e",33,12],
+      [155,"F2084",1,17,3,"L","c",30,12],
+      [156,"F1862",1,16,2,"L","c",31,11],
+      [157,"F1786",1,12,3,"L","j",34,15],
+      [158,"F1042",1,21,2,"R","e",32,12],
+      [159,"F1050",1,16,2,"R","f",35,15],
+      [160,"F1051",1,17,2,"R","g",null,12],
+      [161,"F1066",1,16,2,"R","b",27,11],
+      [162,"F1046",1,5,2,"R","k",null,17],
+      [163,"F1448",1,28,3,"R","k",38,16],
+      [164,"F1455",1,25,2,"R","l",33,14],
+      [165,"F1453",1,28,5,"R","b",27,11],
+      [166,"F?",1,21,4,"L","a",30,11]
+    ],
+    "grid": "Estampa 5: 4 m squares, sector 0 starts west of 1, each 6 columns by 6 rows. Left and right limits differ by row. Locations relative only."
+  },
+  "files": {
+    "a25.xml": {"bytes":12549,"sha256":"a1cbcdb87c46d2af7e7ded0874e0007540c3028d6034aa0388f1d6d05f4286f4","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2025?service=wms&request=getcapabilities"},
+    "aerial.html": {"bytes":96059,"sha256":"a01beb5f3ae167b3043162548ee97ae9c9044ecf201988030e0acae1b09b9ba8","url":"https://www.dgterritorio.gov.pt/atividades/cartografia/fotografia-aerea"},
+    "annex.pdf": {"bytes":25574,"sha256":"96cda293ab4d79b67c22fb1d62618bf6b4567f9c01db73307b1380f908c14e68","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Portugal-Wachsmann2009.pdf","extractOf":"portugal/ports.pdf","pdfPages":"33"},
+    "apa.html": {"bytes":7962,"sha256":"84eee9997980ee9f7096957ac2f2831987f48f7593dea95d83dac2784c4771fa","url":"https://siaia.apambiente.pt/ProcessoAIA/Detalhes/38"},
+    "archive.html": {"bytes":7719,"sha256":"97e19f359906c252d567486bd08e3c2d415434fa287a581d656c88845f103c18","url":"https://siaia.apambiente.pt/ListaDocumentos?pro_id=38"},
+    "atlas.7z": {"bytes":27236285,"sha256":"58bf623f8cea0f19327c43d4f02857e95317435cc654df84b335801400a20ab7","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/8eaa887b-1a15-4781-9a29-91e87c7c7d96/content"},
+    "bone.pdf": {"bytes":211349,"sha256":"8858c526d1fc7fbdcc9b39e921b22e8afba27ff802209e7fb83e1c149baa8d84","url":"https://zenodo.org/api/records/7920514/files/2023%20EAO%2032%20215-248%20A%20utiliza%C3%A7%C3%A3o%20dos%20mam%C3%ADferos%20no%20povoado%20da%201.%C2%AA%20e%20da%202.%C2%AA%20Idade%20do%20Ferro%20de%20Santa%20Olaia%20(Figueira%20da%20Foz).pdf/content","extractOf":"cattle.pdf","pdfPages":"5,6,7,8,36"},
+    "bordeira.pdf": {"bytes":7575222,"sha256":"e588d6f1f1623b81e41d5bfd7535564b7894de472a12515498dbdb08bcc0430d","url":"https://aquitania.u-bordeaux-montaigne.fr/_jumi/pdf/415.pdf"},
+    "bundles.json": {"bytes":3310,"sha256":"80708243f229c43fdbc69435156b75e4b7b6353982d15e54cccc4e3722e75097","url":"https://repositorioaberto.uab.pt/server/api/core/items/31eb18b7-c8f5-4836-9f76-52bad5093885/bundles"},
+    "cattle.pdf": {"bytes":2033980,"sha256":"5c8d104ea8e04b59ed6aad47de4681d8a6d939416877ae6c0fbaec9c4d5dedc0","url":"https://zenodo.org/api/records/7920514/files/2023%20EAO%2032%20215-248%20A%20utiliza%C3%A7%C3%A3o%20dos%20mam%C3%ADferos%20no%20povoado%20da%201.%C2%AA%20e%20da%202.%C2%AA%20Idade%20do%20Ferro%20de%20Santa%20Olaia%20(Figueira%20da%20Foz).pdf/content"},
+    "cons.html": {"bytes":21191,"sha256":"dc6f43f52efea6535fb8497760487a7d9b77cf423f65497320ab51fa03d6575a","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=2684510"},
+    "contract.pdf": {"bytes":126805,"sha256":"461c76a6e3d16100efba45dd3fb2f9853a7b3460a118c9a57d83a9c05160a885","url":"https://files.diariodarepublica.pt/gratuitos/3s/1992/01/1992d006s000.pdf","extractOf":"road92.pdf","pdfPages":"78"},
+    "craft.pdf": {"bytes":189142,"sha256":"6acd177a49f9f8e54c93825cdd808ee024b14103440b13984c8a3abd50915caf","url":"https://www.rap.udl.cat/export/sites/Arqueologia/ca/.galleries/Documents/RAP-31.3-Almeida.pdf","extractOf":"ma.pdf","pdfPages":"3,4,8"},
+    "culvert.html": {"bytes":176109,"sha256":"42c1618d8962a3fa1603ecaf9ffac777c23c3648bd4e7c942764e7c757e64e7a","url":"https://www.noticiasaominuto.com/pais/566019/tubagens-que-colapsaram-nao-sao-adequadas-e-foram-solucao-de-recurso"},
+    "cvin.pdf": {"bytes":373914,"sha256":"64196662deeefd2d0bb3419cde5ca7b05e9ebe9a696c30f8358f655f1b6a2e79","url":"https://nauticalarch.org/wp-content/uploads/2021/11/Wachsmann-CV.pdf"},
+    "dates.json": {"bytes":9520,"sha256":"ecced7aa97de3207eb0a24ff3c169e69bb7f47714fdcd53983257fdf60ba2b11","url":"https://dados.gov.pt/api/1/datasets/ortofotos-1-m-portugal-continental-1995/"},
+    "decision.pdf": {"bytes":169652,"sha256":"88ccd526114d2fb809d6437ab9be565355ab0f24cb658a77e7bca3144f3ec680","url":"https://siaia.apambiente.pt/AIADOC/AIA38/aia38_decis%C3%A3o20232895149.pdf"},
+    "dgt.html": {"bytes":115959,"sha256":"e8364732a321169ea4baaf8833ba3c3884a40ec427caa3013ec5ab663009fc12","url":"https://www.dgterritorio.gov.pt/atividades/cartografia/cartografia-topografica/ortofotos/ortofotos-digitais"},
+    "early.pdf": {"bytes":68796143,"sha256":"11e57cf230689b226184ba3cd3ee26a04ea811a3fd1a19d8ed2cdddace2be1e1","url":"https://archive.org/download/portugalia2190unse/portugalia2190unse.pdf"},
+    "east.html": {"bytes":21774,"sha256":"05658e03f9870d2fdfcc52ddfefa20d17dc5226d97c59dea856fee1821dc9b1d","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=124406"},
+    "emergency.html": {"bytes":20858,"sha256":"fa4d0f362c804e87859abd04e59d6035919e4cf43c89bdbaf6da5cc14a05c5e7","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=projetos&subsid=153460"},
+    "enlarge.png": {"bytes":1188574,"sha256":"97f788e0892769e6e620c3335154f3d550067a6fc2a44f1bcd293902f6efe512","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2025?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Ortos2025-RGB&STYLES=&CRS=EPSG:3763&BBOX=-50200,55800,-49800,56100&WIDTH=1600&HEIGHT=1200&FORMAT=image%2Fpng"},
+    "foja.pdf": {"bytes":746325,"sha256":"c86ee14ed8fbba86f9095005b42e372c1979d09bf93267dc480188768e0f1623","url":"https://www.cm-figfoz.pt/cmfigueiradafoz/uploads/document/file/1341/am_2016_04_29_003.pdf"},
+    "geo.pdf": {"bytes":466589,"sha256":"2faf81316c1ad7ffcc906ffff0b09e44fedc40ff3114939e417ebd7cc99b4c69","url":"https://spgeotecnia.pt/wp-content/uploads/2024/08/pdfJCIfZ5.pdf"},
+    "geo.xml": {"bytes":13020,"sha256":"a132a6f8b0faf27fab697c63f4c622d17b3cbe3f73aec32217b48d2f6a3fe145","url":"https://sig.lneg.pt/server/services/CGP50k/MapServer/WMSServer?request=GetCapabilities&service=WMS"},
+    "ia.json": {"bytes":148329,"sha256":"8c5cb01ecb8f0e3f0e00712cc4c7e957edf1a06b56a2f55978d3d0d100f8b918","url":"https://archive.org/metadata/portugalia2190unse"},
+    "ina.html": {"bytes":20366,"sha256":"2193ef6e9d5c5c71f17926bfa07da16e9f5ea8be4f6c06e1e162e9d2ef193509","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=3263677"},
+    "index.xml": {"bytes":849619,"sha256":"1fb47e9549b1a803357b39ceb47050158698f5b06d72060c0c83267df105053f","url":"https://archive.org/download/portugalia2190unse/portugalia2190unse_scandata.xml"},
+    "items.json": {"bytes":3674,"sha256":"8b5be1b7d72105e403c388bc928444da15a58fa55e6437e76d06496999d78f0f","url":"https://repositorioaberto.uab.pt/server/api/core/bundles/1bf8a740-c6ab-4d59-9b6c-b4b16eba6c93/bitstreams"},
+    "krater.pdf": {"bytes":228221,"sha256":"71d0983575b1bf569d3e346365355bf86cfb009c8312a03bbafeb353dd934fcc","url":"https://bd.iberiagraeca.net/pdf/7331"},
+    "landmarks.png": {"bytes":510422,"sha256":"8315f3c52777813a4bd54d9bf66f52b84eb0cfd9443f1cf9dca15a0fc81272b0","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2025?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Ortos2025-RGB&STYLES=&CRS=EPSG:3763&BBOX=-50200,55780,-49700,56140&WIDTH=1000&HEIGHT=720&FORMAT=image%2Fpng"},
+    "link.png": {"bytes":1578517,"sha256":"aa092e1972e54b0491c7db55e8a4e84d68882718281c70f17d769769c2ca46e5","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2025?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Ortos2025-RGB&STYLES=&CRS=EPSG:3763&BBOX=-57500,51400,-49500,57000&WIDTH=1600&HEIGHT=1120&FORMAT=image%2Fpng"},
+    "lneg.png": {"bytes":1803085,"sha256":"701717e9513ff93131ee96e7c0bf4b987e0570f789da12920148b9f1ca7a4c73","url":"https://sig.lneg.pt/server/services/CGP50k/MapServer/WMSServer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=2&STYLES=&CRS=EPSG:4326&BBOX=40.157,-8.746,40.186,-8.694&WIDTH=1240&HEIGHT=900&FORMAT=image%2Fpng"},
+    "logs.html": {"bytes":18479,"sha256":"4a2040f5172aab7ae708ecd620ee40370bbf65aaa2bf3ef686faaaa7344640ae","url":"https://geoportal.lneg.pt/pt/bds/sondabase"},
+    "lower.json": {"bytes":3088,"sha256":"03507c734efc33fe4b73f7e90c4ab54955dac0cf8efaed9b9fea96a931e8d3d1","url":"https://ogcapi.lneg.pt/collections/sondabase-sondagem/items?f=json&limit=500&bbox=-8.85,40.1,-8.6,40.25"},
+    "ma.pdf": {"bytes":4566473,"sha256":"c1079a19e7a59f12aa86e5ec4dc11734fed4fb14a287e2b533107a02614f33de","url":"https://www.rap.udl.cat/export/sites/Arqueologia/ca/.galleries/Documents/RAP-31.3-Almeida.pdf"},
+    "monitor.pdf": {"bytes":490784,"sha256":"df695e97e5ce19572c0bd95cb4ea3a4d3911bc4e5fe6d5b4d6d9d8afd7ed4411","url":"https://www.cm-figfoz.pt/cmfigueiradafoz/uploads/document/file/735/29__relatorio_de_gestao.pdf","extractOf":"town.pdf","pdfPages":"187"},
+    "mytra.pdf": {"bytes":167345547,"sha256":"f71de641c054026cc662b8d932f35a0272298c51185c38286c39e27db461f6cf","url":"https://digital.csic.es/bitstream/10261/241573/1/VOLUMEN4mytra.pdf"},
+    "near.json": {"bytes":1064,"sha256":"ec86c59eea3799b3ed48f9e3a73efcc287083998bbda88ed19581a917ee3b8a0","url":"https://ogcapi.lneg.pt/collections/sondabase-sondagem/items?f=json&limit=100&bbox=-8.732,40.160,-8.707,40.181"},
+    "new.png": {"bytes":295310,"sha256":"53a3486d4ef3d60adeb68b290491be2010908f87f0d7cf8611fb7cfc7e7ad1f9","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2025?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Ortos2025-RGB&STYLES=&CRS=EPSG:3763&BBOX=-50400,55700,-49600,56200&WIDTH=800&HEIGHT=500&FORMAT=image%2Fpng"},
+    "old.png": {"bytes":310745,"sha256":"75228535b2518a7db7e23380723191ada31bfaff3adcf2821731a4c6fd836f16","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos1995?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Ortos1995-FalsaCor&STYLES=&CRS=EPSG:3763&BBOX=-50400,55700,-49600,56200&WIDTH=800&HEIGHT=500&FORMAT=image%2Fpng"},
+    "order.pdf": {"bytes":116440,"sha256":"85d0f65690a5f7e9a17a5eb076d891419ce624f1e4e593c8c26bee9aacfdd8a2","url":"https://files.diariodarepublica.pt/gratuitos/2s/1990/03/2S061A0000S00.pdf","extractOf":"route.pdf","pdfPages":"15"},
+    "ox.json": {"bytes":6358,"sha256":"6fbf57e59fae1e1928ab667e16e2c8ccc8c7d6a848033ee1ab261d84e93cab58","url":"https://zenodo.org/api/records/7920514"},
+    "plans.pdf": {"bytes":263360,"sha256":"a1fbae8e47b0e2854f8d0d50bbb3c4c8b48ce64a72912b123a41ef9fdf360da4","url":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/87/73","extractOf":"portugal/silva.pdf","pdfPages":"7,9,10,11,28"},
+    "plates.pdf": {"bytes":993818,"sha256":"961ceb0c77c15266b65a02597e15456ecedf3a4df0e7f8ac7f02ac99452c1b62","url":"https://archive.org/download/portugalia2190unse/portugalia2190unse.pdf","extractOf":"early.pdf","pdfPages":"354,355,356,357"},
+    "portugal.pdf": {"bytes":71708,"sha256":"907d8c6c18b474ef513e4df8d45f51b1e8b87a8527b602d5346d9e1807b6ba3d","url":"https://imprensanacional.pt/wp-content/uploads/2022/03/MNA_OTempoResgatadoAoMar_integral.pdf","extractOf":"travel.pdf","pdfPages":"79"},
+    "precedent.pdf": {"bytes":136851,"sha256":"9f41d784aa10fddb1287045d91ce2110ba49145eca1b94ae11a1881d456a3263","url":"https://aquitania.u-bordeaux-montaigne.fr/_jumi/pdf/415.pdf","extractOf":"bordeira.pdf","pdfPages":"16,19"},
+    "project.html": {"bytes":20724,"sha256":"ecb7afb06b81241fe6f9cc732ce76072eb5096771a5454631fed2fa10a120cf3","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=projetos&subsid=3263664"},
+    "register.pdf": {"bytes":327987,"sha256":"37906e3e5cd158ba1d79b46cb57a6186bea7756d22771aeb653d499a8697beaf","url":"https://ienae.gr/wp-content/uploads/2022/04/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82-%CE%92%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7%CF%82_work-in-progress.pdf"},
+    "road90.pdf": {"bytes":9189771,"sha256":"65d6e13d35f25e3146fb643a0d4ac517ab5d63d6493bc482bf9c3f507e90fa5e","url":"https://files.diariodarepublica.pt/gratuitos/3s/1990/01/1990d021s000.pdf"},
+    "road92.pdf": {"bytes":9281510,"sha256":"bc897939ffa434dd1f328e5ffbe35ea50f46d2e5a7c8891c54f460791aece3e5","url":"https://files.diariodarepublica.pt/gratuitos/3s/1992/01/1992d006s000.pdf"},
+    "route.pdf": {"bytes":4377008,"sha256":"b172be4a6d5675cf95afd48ef19e6d5b86c119ecc4cd5553005ee77a2e66f396","url":"https://files.diariodarepublica.pt/gratuitos/2s/1990/03/2S061A0000S00.pdf"},
+    "row12.jpg": {"bytes":861878,"sha256":"0107f8de7186856bc02ae613223585297ddb370e42453e7c041880aec2d85868","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/8eaa887b-1a15-4781-9a29-91e87c7c7d96/content","archive":"atlas.7z","member":"Estampa 12.jpg"},
+    "row17.jpg": {"bytes":913975,"sha256":"83ca44a955ccc8a79116f3e59a34bd2d42acb0da48e627423e24431e4f126a9a","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/8eaa887b-1a15-4781-9a29-91e87c7c7d96/content","archive":"atlas.7z","member":"Estampa 17.jpg"},
+    "row20.jpg": {"bytes":869072,"sha256":"458084ebc14120ef5a27a620d445ad16a0116ff584a90e21aa14f7414c27e02a","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/8eaa887b-1a15-4781-9a29-91e87c7c7d96/content","archive":"atlas.7z","member":"Estampa 20 (6).jpg"},
+    "row25.jpg": {"bytes":899769,"sha256":"d0dc99feb92a1c9be8243fa3eb3997d8ed2d76d3b602047576bbdd5c9878c088","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/8eaa887b-1a15-4781-9a29-91e87c7c7d96/content","archive":"atlas.7z","member":"Estampa 25 (1).jpg"},
+    "row5.jpg": {"bytes":1441223,"sha256":"5e0f1ec19d1f9a2e50e4f93b714d202d720f508478e3d11e5e580e45c6e4d39a","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/8eaa887b-1a15-4781-9a29-91e87c7c7d96/content","archive":"atlas.7z","member":"Estampa 5.jpg"},
+    "season1987.html": {"bytes":20246,"sha256":"3e9fee2163e2637474e4ef95f7a4cd8ebcf3b8c052d4e622b112dc78826760d3","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=3210283"},
+    "season1989.html": {"bytes":20913,"sha256":"bda9a8bab749778fb9283f2263d29f84b66507ff8314a2d6630dc8a524310a9a","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=2138083"},
+    "season1992.html": {"bytes":21179,"sha256":"a8e1452658e398a69eab14f6650ba48574085cd730608dbf45c16ac6665f76e6","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=124359"},
+    "season1995.html": {"bytes":20904,"sha256":"f7175faa142f5e39ec1f7f25a46415bb1fce8bb1824009d40e18d6dcfef79fb9","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=123807"},
+    "season1997.html": {"bytes":20749,"sha256":"80d821d3aa8df5c0dd12f879ae88c081e419a214baf3bc7cd40518234b450cf4","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=123778"},
+    "season2001.html": {"bytes":20800,"sha256":"333a63177e76cab47bd2c666c629e649ab87dc5d2766c7dd9760e17e10a37155","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=2142924"},
+    "service.html": {"bytes":506079,"sha256":"15a3ac8137714729f0f490742725ea9f13f6d9094fd5e0814c4282d3b9aa1b66","url":"https://geoportal.lneg.pt/pt/dados_abertos/servicosdados/"},
+    "sheet.html": {"bytes":65202,"sha256":"6b08b4e106bc3024891db651130958b5ee4db7aeaa14b61aa1eb8befae2093c5","url":"https://geoportal.lneg.pt/pt/dados_abertos/cartografia_geologica/cgp50k/19-C"},
+    "site.html": {"bytes":51793,"sha256":"0794696979b2eb100680b56cce95960fc19dec3e81526cf6db0531f517ae97d6","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=sitios&subsid=55782"},
+    "sonda.json": {"bytes":3089,"sha256":"b3b4cadc7dddbe404264fd2ae9291320adc5a8f953cc29a20037075c261efc26","url":"https://ogcapi.lneg.pt/collections/sondabase-sondagem?f=json"},
+    "sonda.xml": {"bytes":13123,"sha256":"bf684ab1bbaf85a11332793add559a7e61426bb4005a7941283e8cd892330f4e","url":"https://sig.lneg.pt/server/services/Sondabase/MapServer/WFSServer?request=GetCapabilities&service=WFS"},
+    "sone.pdf": {"bytes":181912,"sha256":"2f98df2dc2c23f41b014a2f56edb4b1345af3f85b613895a22e48db4c502fa82","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/17017127-602a-4eca-8e86-f1f35839f9cd/content","extractOf":"thesis.pdf","pdfPages":"14,15,16"},
+    "stairs.png": {"bytes":434134,"sha256":"323c707ceb6b509a80723f629cb35d4ef207d56b2596c231424880f868596773","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2025?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Ortos2025-RGB&STYLES=&CRS=EPSG:3763&BBOX=-50140,55900,-49900,56060&WIDTH=960&HEIGHT=640&FORMAT=image%2Fpng"},
+    "study.pdf": {"bytes":432706,"sha256":"edd12079aa0cb8409eafb502d3e293e6160b2dc39e929374679e83856b20a72b","url":"https://digital.csic.es/bitstream/10261/241573/1/VOLUMEN4mytra.pdf","extractOf":"mytra.pdf","pdfPages":"25,26,27,29,30"},
+    "survey.html": {"bytes":22353,"sha256":"2ea193174c814e516247a47856e1ef8413a70202031e97cd9f2f35ac8c93bfed","url":"https://arqueologia.patrimoniocultural.pt/index.php?sid=trabalhos&subsid=3338017"},
+    "tender.pdf": {"bytes":104681,"sha256":"06c618ead7b5cef942d9745ea4a05138c7ae3c2a901631af821085d25a04057d","url":"https://files.diariodarepublica.pt/gratuitos/3s/1990/01/1990d021s000.pdf","extractOf":"road90.pdf","pdfPages":"2"},
+    "thesis.pdf": {"bytes":2275949,"sha256":"4e56a2b4d0662c6c98f13b12f65856ae068f766f8dfa6edcf7b4cd3d8f1db0f4","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/17017127-602a-4eca-8e86-f1f35839f9cd/content"},
+    "town.pdf": {"bytes":33294938,"sha256":"b6553e95394fb17a82418adcd5b5034b003343d59e5ba0bc9e99529e74b1becd","url":"https://www.cm-figfoz.pt/cmfigueiradafoz/uploads/document/file/735/29__relatorio_de_gestao.pdf"},
+    "travel.pdf": {"bytes":18351793,"sha256":"32e568fb2f5d2df92bff9cc8a1adbe55fe75910b5a8790cb5d74fc9947a70943","url":"https://imprensanacional.pt/wp-content/uploads/2022/03/MNA_OTempoResgatadoAoMar_integral.pdf"},
+    "w04.xml": {"bytes":13411,"sha256":"10100a47990f2bce5605b187d7798d5d5243a1642692235e3d85a1feeb33aa5f","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2004-2006?service=WMS&request=GetCapabilities"},
+    "w95.xml": {"bytes":11760,"sha256":"836de9452ad77d3176592bfd17d319efb6c4b60c1931f3b9657a7d44325fc5b0","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos1995?service=WMS&REQUEST=GetCapabilities"},
+    "west.png": {"bytes":1089137,"sha256":"c52628e1908357f2661e3391aea2edfbb4b700abe6dad34880264ff3fbe394b5","url":"https://cartografia.dgterritorio.gov.pt/wms/ortos2025?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Ortos2025-RGB&STYLES=&CRS=EPSG:3763&BBOX=-55100,52800,-48300,57400&WIDTH=1360&HEIGHT=920&FORMAT=image%2Fpng"}
+  }
+}

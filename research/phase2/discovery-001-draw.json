@@ -1,0 +1,9 @@
+{
+  "id": "D001",
+  "seed": "682e8c8860b59eee",
+  "index": 6,
+  "selected": "Sardinia: Nora and its coastal plain",
+  "poolSha256": "df18f77cb18bbae688b17c8fffe0eff01b0f480089346a705acaa7bc83b4e562",
+  "status": "drawn",
+  "method": "openssl rand -hex 8; int(seed,16) % 8. No redraw."
+}

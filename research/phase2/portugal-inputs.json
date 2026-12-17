@@ -1,0 +1,336 @@
+{
+  "caseId": "portugal",
+  "asOf": "2026-12-13",
+  "files": {
+    "roads.xml": {"bytes":346842,"sha256":"f16dc30a43139ca70cf06f674ac4121130a60651a21f78d16ebcb43faee34f11","url":"https://api.openstreetmap.org/api/0.6/map?bbox=-8.726,40.166,-8.712,40.176"},
+    "a.html": {"bytes":10173,"sha256":"74e33df3bafc26611cbbc02f5e0f2ed2f18ad99bc70b3c19153da65d9c520b23","url":"https://droitromain.univ-grenoble-alpes.fr/Varia/Foedus_Cartha1.gr.html"},
+    "abu-depth.tif": {"bytes":461184,"sha256":"c83c5aa86d458927c7af85d6101e77fffde99305e4a3389abc7940b19ca03be8","url":"https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean&subset=Lat(38.35,38.6)&subset=Long(-9.1,-8.6)&format=image%2Ftiff"},
+    "abu-neg.json": {"bytes":137,"sha256":"c3ce8afbc44ade1766e5556dc38a697efc316644b2d426c46374e4355abb312e","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-9.1,38.35,-8.6,38.6&WIDTH=480&HEIGHT=240&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=404&J=166&INFO_FORMAT=application%2Fjson"},
+    "abu-ocean.tif": {"bytes":239592,"sha256":"bc96e9613e6b4a57dc9d07ea6b4ff3a7111534ebea7708b8ad0d352274f42e44","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_40N_v1_5_2024.tif"},
+    "abu-rgb.tif": {"bytes":480757,"sha256":"0784368d189582fc0114c9520ad84be60ada09abe46c2b4ded0a5be1cf71926c","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NC/2025/8/S2C_29SNC_20250821_0_L2A/TCI.tif"},
+    "abu-scl.tif": {"bytes":5086,"sha256":"d621f6955352d6d0c90a06a2723723c41f0837b8682b343302b6f256fda6f801","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NC/2025/8/S2C_29SNC_20250821_0_L2A/SCL.tif"},
+    "abu-sea.json": {"bytes":1296,"sha256":"9e7cefb2bffc14064861f86adad9c5045e318703d6defe47b414ea565613aa3b","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-9.1,38.35,-8.6,38.6&WIDTH=480&HEIGHT=240&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=95&J=143&INFO_FORMAT=application%2Fjson"},
+    "abu-stac.json": {"bytes":209441,"sha256":"43fd0b14c498287a1138917bd2f53d72556a7c3574bd81ba8af6dcd85c036d6d","url":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-8.6838,38.4266,-8.6798,38.4306&datetime=2025-08-01T00:00:00Z/2025-08-31T23:59:59Z&limit=45"},
+    "abu.png": {"bytes":355922,"sha256":"8e1971bac6e370c8dafe9fa0cc2c9ffda27f04a288fbc29e5feb989505a6d0b2","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NC/2025/8/S2C_29SNC_20250821_0_L2A/TCI.tif","derivedFrom":"abu-rgb.tif"},
+    "abul.pdf": {"bytes":447542,"sha256":"9bff26ca6652302e5172ce4922764b6ae14920fb1ebe69a999fc0d82ddc51360","url":"https://www.patrimoniocultural.gov.pt/wp-content/uploads/2026/02/Anuncio-13472-2012.pdf"},
+    "aia.pdf": {"bytes":787609,"sha256":"d16ff15b15c1013b5b860bb52c4c73ba097d63009e6187d87665329429c8770a","url":"https://siaia.apambiente.pt/AIADOC/AIA2790/estudo%20geoarqueologico2019416134536.pdf"},
+    "arade.json": {"bytes":94,"sha256":"cf3cfbb4149ff499db15f5d171b48368a8670c5dad2cf5e330eb3f59d1285020","url":"https://dados.gov.pt/api/1/datasets/?q=batim%C3%A9trico%20arade"},
+    "arc.pdf": {"bytes":1747655,"sha256":"252c1bcdea09cd95ab1b7c834f110e28d4827c011c8c6ea70649bbd4ce06704f","url":"https://ceur-ws.org/Vol-2024/IberCrono_18.pdf"},
+    "arr.pdf": {"bytes":2434739,"sha256":"7992194d06d916ad43e8b01cd4664a51f0379e082cc6eda03e4389b58bb17141","url":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/105/85"},
+    "b.html": {"bytes":8139,"sha256":"2f2a422ce9cb0720275fc0d3408201427abdf49a84d389a5e1dfcd87b6819c51","url":"https://droitromain.univ-grenoble-alpes.fr/Varia/Foedus_Cartha2.gr.html"},
+    "bathy.xml": {"bytes":15688,"sha256":"b6a39b095449318c751783d6f36509a95f85731ee766079a1b6a15ee950fcd2d","url":"https://ows.emodnet-bathymetry.eu/wcs?service=WCS&request=GetCapabilities&version=1.0.0"},
+    "cad.pdf": {"bytes":4902310,"sha256":"aa5c3693619d072e82963b7a682072b33705771bdce59449a8174e4e7a8c8f94","url":"https://tp.revistas.csic.es/index.php/tp/article/download/449/465/461"},
+    "cas-depth.tif": {"bytes":184704,"sha256":"018b26fbcc140c834443e5555bb5e5236439eb329ba207b665ffac737c1a40f1","url":"https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean&subset=Lat(37.1,37.3)&subset=Long(-7.55,-7.3)&format=image%2Ftiff"},
+    "cas-neg.json": {"bytes":137,"sha256":"c8ec5184141dfdef28e849dde86667d23044bbdf5b9c48e852ecb06527a43f31","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-7.55,37.1,-7.3,37.3&WIDTH=240&HEIGHT=192&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=117&J=69&INFO_FORMAT=application%2Fjson"},
+    "cas-ocean.tif": {"bytes":96146,"sha256":"1b3b2f7e22e94d16acc0ffb42ffb37c61181cdd746c502adb723fc82c49a6ec1","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_40N_v1_5_2024.tif"},
+    "cas-rgb.tif": {"bytes":540333,"sha256":"73c5ee74ecbdb225207b0e99676f25cf66064a49bac96b9b2f4bfc27672099f9","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/PB/2025/8/S2C_29SPB_20250821_0_L2A/TCI.tif"},
+    "cas-scl.tif": {"bytes":4391,"sha256":"600332ee5b011bbec3a6916bfcfbd6749d9776979191f37e98b0730fb61b8de6","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/PB/2025/8/S2C_29SPB_20250821_0_L2A/SCL.tif"},
+    "cas-sea.json": {"bytes":840,"sha256":"a8d63f337f22b4d3cef3d11704059dd11e18e083c7ad7e94ab05c0e3ef6b38ed","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-7.55,37.1,-7.3,37.3&WIDTH=240&HEIGHT=192&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=134&J=145&INFO_FORMAT=application%2Fjson"},
+    "cas-stac.json": {"bytes":418640,"sha256":"d5edfe52cb599c22c2d13cc02f155700d2279e6acea6778a51afaad2d4e30575","url":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-7.4436,37.2167,-7.4396,37.2207&datetime=2025-08-01T00:00:00Z/2025-08-31T23:59:59Z&limit=45"},
+    "cas.png": {"bytes":392900,"sha256":"2f25a0c26542ed8ee76a8fdfa6fb31c8668b4da42b85e517025e8550a6e71d94","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/PB/2025/8/S2C_29SPB_20250821_0_L2A/TCI.tif","derivedFrom":"cas-rgb.tif"},
+    "castro.html": {"bytes":1599498,"sha256":"8c1f3da70812626cd12beedb420a18ef9f9f8bf0dbc00cbc70b96bf7fec99014","url":"https://www.frontiersin.org/journals/environmental-archaeology/articles/10.3389/fearc.2024.1461150/full"},
+    "cat.pdf": {"bytes":17710751,"sha256":"b2dc3e2e281a8df831cda3d4a1704fe495ec36f3e3f3ad3e6f292929d48a9749","url":"https://www.museunacionalarqueologia.gov.pt/wp-content/uploads/Cat-De-Ulisses-Viriato-COMP.pdf"},
+    "claims.pdf": {"bytes":69722,"sha256":"bd040b0ce9f039665d4215af6bab46b8c69edd1ed2a14079c8308d18aed841ec","url":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/105/85","extractOf":"arr.pdf","pdfPages":"7"},
+    "crit.html": {"bytes":83645,"sha256":"22229703f43ec13391ca4f7a1f66ea1bc1b49bb2b6a578792d55377490ff6e7b","url":"https://topostext.org/work/553"},
+    "dgt.html": {"bytes":95504,"sha256":"90507af82cf25c362e366059dbed9494721552a2ef70c633cbd8d9813db0f3f7","url":"https://www.dgterritorio.gov.pt/atividades/cartografia/cartografia-topografica/modelos-digitais"},
+    "dios.html": {"bytes":1126281,"sha256":"4f1cfad3374ecd088cf25e5a38cb2bc66ac37ec25cf4e1c0253a5a53da3efda9","url":"https://topostext.org/work/147"},
+    "dom.pdf": {"bytes":586177,"sha256":"7a1399eef546f66123c2ec464ae5fd65923d7beefa80dc9f4dbbd8ca495748e2","url":"https://dialnet.unirioja.es/descarga/articulo/302822.pdf"},
+    "eia.pdf": {"bytes":21303319,"sha256":"a584323e37eba26f15b73efbe6439ae0f1705ac220dcb9a592492710bd1adcf7","url":"https://www.edp.com/sites/default/files/document/2025-04/lares_eia_anexos.pdf"},
+    "erin.html": {"bytes":77213,"sha256":"105d30c1ee6ebe5a9b828cc8e659717a492e06baa513a941a32263b9c7ea694c","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3E%2A.html"},
+    "estuary.pdf": {"bytes":740991,"sha256":"cd419b964056f7d3a235ddcc4478722cc44a47fa667585785e51dde2a84c6ddc","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Portugal-Wachsmann2009.pdf","extractOf":"ports.pdf","pdfPages":"14,15,16,17,18,19,20,23,24"},
+    "flet.pdf": {"bytes":6667233,"sha256":"c9ab1a1b74414fd8657993c948016ebe17188ae75e010a9d27e1b2e454aefbf8","url":"https://pure.manchester.ac.uk/ws/portalfiles/portal/33615144/FULL_TEXT.PDF"},
+    "fm06.html": {"bytes":111007,"sha256":"dfc7d5a07a05928230574d34de7aa265f5973663ac85b6cb18539167c9cf23f0","url":"https://catalogue.frantiq.fr/cgi-bin/koha/opac-detail.pl?biblionumber=316340"},
+    "fm97.html": {"bytes":110355,"sha256":"7553b239119e59719d266a7f5df90a32ea3f0504869319411adf72539cc21e12","url":"https://catalogue.frantiq.fr/cgi-bin/koha/opac-detail.pl?biblionumber=13239"},
+    "fm98.html": {"bytes":110887,"sha256":"1b0018007a3ead93de43c431f46b353df328e9a2c3870e2b09ead664c17189b1","url":"https://catalogue.frantiq.fr/cgi-bin/koha/opac-detail.pl?biblionumber=13434"},
+    "gua.json": {"bytes":94,"sha256":"cf3cfbb4149ff499db15f5d171b48368a8670c5dad2cf5e330eb3f59d1285020","url":"https://dados.gov.pt/api/1/datasets/?q=batim%C3%A9trico%20guadiana"},
+    "island.html": {"bytes":106857,"sha256":"dc7434e93e224e5c17d3e480b9e6300ab4d946dc3ae7f046a078351358d9d435","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html"},
+    "jrc.html": {"bytes":85949,"sha256":"3eb4755a7dd376f93a58868c88ef7ef48aa8e73fc5d54a6e2528614b8c8bfc20","url":"https://global-surface-water.appspot.com/download"},
+    "lands.pdf": {"bytes":29752,"sha256":"c59af8d476ffb4b8f50321c2dc726dcd402c3c9911fab0062ecab7e73eaef78c","url":"https://revistas.uam.es/cupauam/article/download/1150/1110/2843","extractOf":"ma.pdf","pdfPages":"12"},
+    "later.pdf": {"bytes":343301,"sha256":"e3de274c1cb6936b6ad098952ec598c5b695b7ccd63b1b654397d220173482f0","url":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/87/73","extractOf":"silva.pdf","pdfPages":"11,25"},
+    "legal.pdf": {"bytes":178183,"sha256":"3d9d3544dc902d778dac4c61b5665fa95eb831b540a66bbf2c6d1c9fbf0a7cb4","url":"https://www.bnrm.ma/bnrm/images/pdf/2002/juillet-decembre/notice.pdf"},
+    "livy.html": {"bytes":97071,"sha256":"95946e1f9d31fdcdc99a5c2c9f1a9198415ecf3e2faf5d7263b37b28f6b201b4","url":"https://www.thelatinlibrary.com/livy/liv.7.shtml"},
+    "location.pdf": {"bytes":241004,"sha256":"3bd15f64ee36d5121287b56bd41e417d3b895b7c96a05ab1b93d00683e631032","url":"https://www.edp.com/sites/default/files/document/2025-04/lares_eia_anexos.pdf","extractOf":"eia.pdf","pdfPages":"173"},
+    "ma.pdf": {"bytes":1125106,"sha256":"099de5caaf3bda8f5eed77388ff12596e24e0c0881495cf5a009603015f1d8d3","url":"https://revistas.uam.es/cupauam/article/download/1150/1110/2843"},
+    "mae.pdf": {"bytes":28060613,"sha256":"04ddac6a9e646010c07e0f1c04145149640c85e17f16eed2172aca5463f7d6f5","url":"https://auladelestrecho.uca.es/docs/AUE/Proyectos/Maarifa/2846.pdf"},
+    "maroc.html": {"bytes":149665,"sha256":"4cdb27d88b145e24796ab0881ae11cb0d122ab475b1d2adedac62ff5f87fec70","url":"https://alacademia.org.ma/bibliotheque/?wpv_paged=18&wpv_view_count=8920"},
+    "mir.pdf": {"bytes":117027,"sha256":"c5f4a30b4c954c133894cae69e588d7015b03c72ae474ad87e9fe439836111c1","url":"https://users.ntua.gr/dimour/greats/aristoteles/peri_thaumasion_akousmaton.pdf"},
+    "mol-rgb.tif": {"bytes":556521,"sha256":"6fdea9d90812efa93b81b0b2feb23736ea8a3f3070dbc1601ee013de5044bd14","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif"},
+    "mol-scl.tif": {"bytes":4676,"sha256":"c3cb7bb3f6a87025023dc256fc217b7e6cb3d84d6eb287a8696890e3aead6538","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/SCL.tif"},
+    "mol-stac.json": {"bytes":209418,"sha256":"80a1f9fb37de06c29c9a21026e25d33bf994c9d5ea834460221094638dfb049b","url":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-8.6758,37.1140,-8.6718,37.1180&datetime=2025-08-01T00:00:00Z/2025-08-31T23:59:59Z&limit=45"},
+    "mol.png": {"bytes":444098,"sha256":"e215223c2ee1b0ceee65b18231b9de6db7eb3b2c760f5be918fb17f43d79b8f6","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif","derivedFrom":"mol-rgb.tif"},
+    "moli.pdf": {"bytes":3009464,"sha256":"60096c613df90eb2f26b4a9ed6805d2d454d60f595d81c723893e97ea1861939","url":"https://www.uniarq.net/uploads/4/7/1/5/4715235/arruda_et_al_2008.pdf"},
+    "moliao.pdf": {"bytes":26555,"sha256":"cbd869aac2ad92a032f70bd1a49854b6b45a151667ed7be0e2b9f70c272a0a1e","url":"https://www.uniarq.net/uploads/4/7/1/5/4715235/arruda_et_al_2008.pdf","extractOf":"moli.pdf","pdfPages":"2"},
+    "mondego.json": {"bytes":11024,"sha256":"eb8709b680afd1b9aa3e603d6fbe1bf8dd29587f5a57c0f7fb20263255de70fc","url":"https://dados.gov.pt/api/1/datasets/?q=batim%C3%A9trico%20mondego"},
+    "moret.html": {"bytes":33138,"sha256":"8078850b26b55290c359dadd8f5a6c7fd41762c2c3108f49f89ac47d06ed6479","url":"https://doi.org/10.13125/CASTER/6686"},
+    "moret.pdf": {"bytes":717058,"sha256":"1fb950405d1a60c063fbaa803888f001a13817dd9af7eccaef41c0b633da952f","url":"https://ojs.unica.it/index.php/caster/article/download/6686/6404"},
+    "ola-depth.tif": {"bytes":258432,"sha256":"0c9f18fd5145a5153781d34ff0ac4d6c9efcc9ea6f39c337f0dca4b26a6bb470","url":"https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean&subset=Lat(40.05,40.25)&subset=Long(-9,-8.65)&format=image%2Ftiff"},
+    "ola-neg.json": {"bytes":137,"sha256":"4eca2ee2b85eb291c838c9f7f42f052a98e806e9771c1573eefb0175640f274f","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-9,40.05,-8.65,40.25&WIDTH=336&HEIGHT=192&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=267&J=74&INFO_FORMAT=application%2Fjson"},
+    "ola-ocean.tif": {"bytes":136651,"sha256":"e8227f7a12ff3e8ecf7031951bde3ee7fbb54b3eac79f769ed96cb75213a37f0","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_50N_v1_5_2024.tif"},
+    "ola-rgb.tif": {"bytes":509043,"sha256":"875c907c683de35ae52894ec853ba69576304fad5950c8f162ca6ce24fc88eaf","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/T/NE/2025/8/S2C_29TNE_20250821_0_L2A/TCI.tif"},
+    "ola-scl.tif": {"bytes":3707,"sha256":"bbbbd2191a17ca99f642e2f0572650f6766b195e97924e41e5a331fc158fd420","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/T/NE/2025/8/S2C_29TNE_20250821_0_L2A/SCL.tif"},
+    "ola-sea.json": {"bytes":3608,"sha256":"e0890834f41dbf6e2554e6213c19e48a384bb721020e477c51122328abba4430","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-9,40.05,-8.65,40.25&WIDTH=336&HEIGHT=192&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=62&J=109&INFO_FORMAT=application%2Fjson"},
+    "ola-stac.json": {"bytes":397357,"sha256":"3dd04ad7f05943e7e296ef0213d7be8f08b3a25f52535b7272676a3a6195069c","url":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-8.7233,40.1686,-8.7193,40.1726&datetime=2025-08-01T00:00:00Z/2025-08-31T23:59:59Z&limit=45"},
+    "ola.png": {"bytes":376716,"sha256":"8501284bf0ed59d8569c5b3925aeef17f0348f26320b0067acf14444404f9524","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/T/NE/2025/8/S2C_29TNE_20250821_0_L2A/TCI.tif","derivedFrom":"ola-rgb.tif"},
+    "p5-rgb.tif": {"bytes":548340,"sha256":"22d80c6ec6b5e487ffedaa418112e9707967f8194de2bef586d97f5e20d343c5","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif"},
+    "p5-scl.tif": {"bytes":6520,"sha256":"f6bc71df2a7b14cb07d9550b6733e9fdee516000353ee67d4d68af974d771552","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/SCL.tif"},
+    "p5.png": {"bytes":418483,"sha256":"e3ec2aacfac4b81a33abfca497484bb2f6793055ec3ca6250258496d689ccbcd","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif","derivedFrom":"p5-rgb.tif"},
+    "poly.html": {"bytes":303808,"sha256":"98e00cdd55a0a51b63bbd05fc6629056933121711118f42e53ea4750ecbca630","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"},
+    "ports.pdf": {"bytes":1519583,"sha256":"70c4b81f797ed4c3c0979b60ddfe990fe092dc1289c9c416fce98fafb5ff68e1","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Portugal-Wachsmann2009.pdf"},
+    "roc-depth.tif": {"bytes":786832,"sha256":"9a1a749e8112fa048f8d8add925ed225e7305f1e0dd23c71bd740a4354a05a11","url":"https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean&subset=Lat(37.05,37.25)&subset=Long(-8.8,-8.25)&format=image%2Ftiff"},
+    "roc-neg.json": {"bytes":137,"sha256":"6d19e529f04ef1dabc9898b2d36630b549ba311f33a7188513abd55db4d52efe","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-8.8,37.05,-8.25,37.25&WIDTH=528&HEIGHT=192&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=331&J=62&INFO_FORMAT=application%2Fjson"},
+    "roc-ocean.tif": {"bytes":103754,"sha256":"3310a5f11a0d190962c8cad2e1ca16cdd13f7ff57aed59a744464669c8e1c438","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_40N_v1_5_2024.tif"},
+    "roc-rgb.tif": {"bytes":559533,"sha256":"dd0e4b6edec5e83fe49eaeadcf9d4721ccf13bbcbf1cd0d7b27059356e00a903","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif"},
+    "roc-scl.tif": {"bytes":6243,"sha256":"1fd603afabab2033e12f460a908b44d7458799a1e3f7ac26116be957a72454cc","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/SCL.tif"},
+    "roc-sea.json": {"bytes":2153,"sha256":"8b7262466b26317ef0c1fcf8376559996bf3a07e34369dd94ed7074fd8234bab","url":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-8.8,37.05,-8.25,37.25&WIDTH=528&HEIGHT=192&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=253&J=156&INFO_FORMAT=application%2Fjson"},
+    "roc-stac.json": {"bytes":209418,"sha256":"8454fe998b05f9a26f99a0f375499cc99255b576c321150c85beec27e9644415","url":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-8.4596,37.1839,-8.4556,37.1879&datetime=2025-08-01T00:00:00Z/2025-08-31T23:59:59Z&limit=45"},
+    "roc.png": {"bytes":435207,"sha256":"2b1ddcb29ac01699f8e9e07f23f429a15db79acdb303c102924416928179b256","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif","derivedFrom":"roc-rgb.tif"},
+    "rocha.txt": {"bytes":2763811,"sha256":"4d367fa54fae727dd69130b8666ed9c0a4972b80b26ffaeb4af29957c144fa74","url":"https://archive.org/download/portugalia2190unse/portugalia2190unse_djvu.txt"},
+    "rock.pdf": {"bytes":449588,"sha256":"801bcecfaf4d0922413f21ba2b739b10ef21f375f1affdf5a86b9c801c575121","url":"https://ceur-ws.org/Vol-2024/IberCrono_18.pdf","extractOf":"arc.pdf","pdfPages":"15,16"},
+    "roman.html": {"bytes":167235,"sha256":"ea6bdbcbedd62791e08fa1caa47f5c9caf0af5e3bb3aa92a50b91e9560c0602a","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/16D%2A.html"},
+    "sado.json": {"bytes":7140,"sha256":"1edfc58a1a0e14b277bb024a50ca8d21d632c98bbae708c3aa879b8d2167fea4","url":"https://dados.gov.pt/api/1/datasets/modelo-batimetrico-estuario-do-sado/"},
+    "sail.pdf": {"bytes":1419494,"sha256":"e4ce3ab521ce6bdaca1e59bcff20e7c31dd4676d754ec9072b27bf0c9f4cdfac","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Mauro/Portugal-Morais2025.pdf"},
+    "sal-rgb.tif": {"bytes":528075,"sha256":"b9f6812d83ca2393c60897bb6cde2fe67fd566bfadb58a75e7099f1b516c1d75","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif"},
+    "sal-scl.tif": {"bytes":3408,"sha256":"28dd313ca95eea5dd3c5031ebd2d4bfb8de50aad31ea8306f2de5e0ac61f5750","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/SCL.tif"},
+    "sal-stac.json": {"bytes":209418,"sha256":"df5269df1658ea8c3dd7c588f9c34e73cc877e2466262b11025046af98d6f805","url":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-8.3347,37.0925,-8.3307,37.0965&datetime=2025-08-01T00:00:00Z/2025-08-31T23:59:59Z&limit=45"},
+    "sal.html": {"bytes":47116,"sha256":"0944ded4ecf9c4b72abb08e15412a1d4978f91a03c50d27e1e9eb8e0ea1b3327","url":"https://geoparquealgarvensis.pt/explorar-e-conhecer/sitios-geologicos/item/1181-lagoa-dos-salgados-tsunami-de-1755-en"},
+    "sal.png": {"bytes":396011,"sha256":"4d2a62a1b35a3d7a28fce2742f7c4d2e24fb7efe487e4309388a3c666ac2ffe6","url":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NB/2025/8/S2C_29SNB_20250821_0_L2A/TCI.tif","derivedFrom":"sal-rgb.tif"},
+    "section.pdf": {"bytes":173309,"sha256":"e442c1d84b92845a4cf48655d20c824505abe823b52acbb1a31c70bc44d6b03d","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Portugal-Wachsmann2009.pdf","extractOf":"ports.pdf","pdfPages":"9,10,11,12,29"},
+    "settle.pdf": {"bytes":404773,"sha256":"5ea16b52c92ae662930bca8aea1e9174e6584bff2ef4bf3f632680ca6a48ddc8","url":"https://www.museunacionalarqueologia.gov.pt/wp-content/uploads/Cat-De-Ulisses-Viriato-COMP.pdf","extractOf":"cat.pdf","pdfPages":"55,56,57,58,59,65"},
+    "silva.pdf": {"bytes":2727339,"sha256":"2e3d946eeb2fb0c2e6391a8fb6c0f998ca2576f34a23f26d8ab3056182438f18","url":"https://ophiussa.letras.ulisboa.pt/index.php/ophiussa/article/download/87/73"},
+    "tima.html": {"bytes":272264,"sha256":"ca2024136f95fad7af38eb1add0dd2c68a597bf4b8c9c71d3ea66cbbe8dd5ada","url":"https://topostext.org/work/552"},
+    "timing.pdf": {"bytes":315348,"sha256":"dd390d4fba995602f486b40a112af69c6075cd5c72d26f45b97ec959d9c0d080","url":"https://pure.manchester.ac.uk/ws/portalfiles/portal/33615144/FULL_TEXT.PDF","extractOf":"flet.pdf","pdfPages":"70,75,78,106,119,120,122,123"},
+    "trad.pdf": {"bytes":313910,"sha256":"a06e3f77970f69cf427dd32f74de1a612b3fd3a2615cf09a5807236789d8bfea","url":"https://auladelestrecho.uca.es/docs/AUE/Proyectos/Maarifa/2846.pdf","extractOf":"mae.pdf","pdfPages":"151,152"},
+    "ola-dtm.tif": {"bytes":593199,"sha256":"c29d4cf25e0717d119b34f006bf0b8a8e54d05a56e4a570ed683eaf64595bbec","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","derivedFrom":"dgt10.zip"},
+    "abu-dtm.tif": {"bytes":384470,"sha256":"bd19a49877fbb3801366d2b2e320e8e76f08a1790382d68ea852c82045dd9823","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","derivedFrom":"dgt10.zip"},
+    "cas-dtm.tif": {"bytes":583268,"sha256":"df6168b35e129e271580feae8f14e9d41458af6b4f767e4ee57680112e0431e1","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","derivedFrom":"dgt10.zip"},
+    "roc-dtm.tif": {"bytes":592498,"sha256":"6aa46ccd0fe1ab2d3539851b3a7b860cd1c7f2cd45d5136d1b53b041ce64273b","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","derivedFrom":"dgt10.zip"},
+    "p5-dtm.tif": {"bytes":586152,"sha256":"ef42f2d1db20b778413e7cfee12b4dde30241ddb16059a6159ea2e5f8a7c6154","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","derivedFrom":"dgt10.zip"},
+    "sal-dtm.tif": {"bytes":390997,"sha256":"375cbb92f72bb230f883e7818359f355e95d2ce17a68aaedeeeb7c8c77f9f1ae","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","derivedFrom":"dgt10.zip"},
+    "mol-dtm.tif": {"bytes":513562,"sha256":"ea45d388efdff18ba2f9e53124ec7038b88a9cd9030736669613c2f58caaaeea","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip","derivedFrom":"dgt10.zip"},
+    "dgt10.zip": {"bytes":3545398706,"sha256":"355149142dae80c8fd7a6ce78ca94b97981a5bf3c1f2cdfeccd535c024d44c4d","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"}
+  },
+  "archiveReferences": ["syracuse/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml","gades/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml","attica/mirab.html"],
+  "optical": {
+    "ola": [521240,4444720,526240,4448720],
+    "abu": [525280,4251420,530280,4255420],
+    "roc": [545640,4113640,550640,4117640],
+    "cas": [635760,4118280,640760,4122280],
+    "mol": [526480,4105800,531480,4109800],
+    "sal": [556800,4103560,561800,4107560],
+    "p5": [539060,4111980,544060,4115980]
+  },
+  "seaBoxes": {
+    "ola": [-9,40.06,-8.65,40.25],
+    "abu": [-9.075,38.35,-8.615,38.57],
+    "roc": [-8.8,37.05,-8.25,37.25],
+    "cas": [-7.55,37.1,-7.3,37.3]
+  },
+  "euro": {
+    "ola": [-9,40.05,-8.65,40.25],
+    "abu": [-9.1,38.35,-8.6,38.6],
+    "roc": [-8.8,37.05,-8.25,37.25],
+    "cas": [-7.55,37.1,-7.3,37.3]
+  },
+  "seeds": {
+    "ola": [-8.93489583,40.1359375],
+    "abu": [-9.00052083,38.45052083],
+    "roc": [-8.5359375,37.08697917],
+    "cas": [-7.40989583,37.1484375],
+    "sal": [-8.3326599,37.06],
+    "mol": [-8.673802,37.06]
+  },
+  "section": {
+    "locator": "Wachsmann et al. p.230 Fig.5 and p.249 Table 3. Cal BP ages as printed. Table plus sign on wood left unresolved.",
+    "renderHeight": 2000,
+    "fullPixelY": {
+      "zero": 284,
+      "two": 437,
+      "four": 590,
+      "contact": 403,
+      "woodTop": 416,
+      "woodBottom": 435,
+      "error": 3
+    },
+    "columns": "Beta code, sample, type, depth cm, conventional BP, sigma, cal BP ranges younger to older; only rows for Santa Olaia SO-02, SO-04, SO-06, Abul 19 and Castro Marim CM-02",
+    "rows": [
+      [
+        174226,
+        "Abul19",
+        "shell",
+        [540,560],
+        5850,
+        40,
+        [
+          [6190,6320]
+        ]
+      ],
+      [
+        174230,
+        "Cm02",
+        "shell",
+        [950,1000],
+        7360,
+        40,
+        [
+          [7730,7910]
+        ]
+      ],
+      [
+        174231,
+        "So02b",
+        "wood",
+        [175,200],
+        2290,
+        40,
+        [
+          [2300,2350],
+          [2170,2250]
+        ]
+      ],
+      [
+        174232,
+        "So02dy",
+        "wood",
+        [245,245],
+        2640,
+        50,
+        [
+          [2730,2840]
+        ]
+      ],
+      [
+        174233,
+        "So02e",
+        "wood",
+        [270,290],
+        2640,
+        40,
+        [
+          [2740,2790]
+        ]
+      ],
+      [
+        174234,
+        "So02f",
+        "shell",
+        [350,350],
+        3480,
+        60,
+        [
+          [3600,3900]
+        ]
+      ],
+      [
+        174235,
+        "So02h",
+        "shell",
+        [450,500],
+        4090,
+        70,
+        [
+          [4420,4830]
+        ]
+      ],
+      [
+        174236,
+        "So02ix",
+        "shell",
+        [610,625],
+        4430,
+        40,
+        [
+          [4490,4710]
+        ]
+      ],
+      [
+        174237,
+        "So02iy",
+        "shell",
+        [625,640],
+        4220,
+        40,
+        [
+          [4210,4410]
+        ]
+      ],
+      [
+        174238,
+        "So04a",
+        "shell",
+        [370,370],
+        3240,
+        40,
+        [
+          [2940,3170]
+        ]
+      ],
+      [
+        174239,
+        "So04b",
+        "shell",
+        [390,400],
+        3280,
+        40,
+        [
+          [3400,3600]
+        ]
+      ],
+      [
+        174240,
+        "So04c",
+        "shell",
+        [475,485],
+        3350,
+        60,
+        [
+          [3040,3350]
+        ]
+      ],
+      [
+        174241,
+        "So04d",
+        "shell",
+        [620,630],
+        4130,
+        40,
+        [
+          [4080,4300]
+        ]
+      ],
+      [
+        174242,
+        "So06a",
+        "shell",
+        [430,430],
+        3480,
+        40,
+        [
+          [3270,3440]
+        ]
+      ],
+      [
+        174243,
+        "So06b",
+        "shell",
+        [800,800],
+        4550,
+        50,
+        [
+          [4610,4840]
+        ]
+      ]
+    ]
+  },
+  "arade": {
+    "locator": "Fletcher pp.59,64,67,95,108–112 and fig. 5.3. Depth cm, calibrated medians BP. P5 alternate 645 cm age is a proposed knot not an assay.",
+    "p5": [
+      [481,3150],
+      [885,7570]
+    ],
+    "alternative": [645,7200],
+    "coarse": 525,
+    "offshoreComparison": 3600,
+    "p2": [615,5710],
+    "testedTop": 445
+  }
+}

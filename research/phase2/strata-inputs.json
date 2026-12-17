@@ -1,0 +1,135 @@
+{
+  "caseId": "strata",
+  "asOf": "2026-12-13",
+  "files": {
+    "guadiaro-table.pdf": {
+      "bytes": 75953, "sha256": "97732b3e27bca793c5b10090c922e0666b0e0fb9d8777a589a4bf288fcec6613",
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/388871.pdf"
+    },
+    "guadiaro-gap.pdf": {
+      "bytes": 51713, "sha256": "6d56cdd161c47ae9bb8a205d096c748cf9b93c789879e69d41795a934a3adde1",
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/388871.pdf"
+    },
+    "guadiaro.pdf": {
+      "bytes": 10439619,
+      "sha256": "38e9a07c2d2ac139a5f4a2237ce70eb62db4e403bf0cf06afad00c1db9267d7d",
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/388871.pdf"
+    },
+    "alcorrin.pdf": {
+      "bytes": 968310,
+      "sha256": "fa5f9ac5058c8377e67407e70213c0801c9a5009ca1594a76791ffc149765075",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/21261/1/AAA_2014_351_marzoli_PGIalcorrinfase1_malaga.pdf"
+    },
+    "corinth.pdf": {
+      "bytes": 242436,
+      "sha256": "e7ce5e84ee40bcaaeffab3d6308438054dc56ec463d10a30b666aeb55ca71f7c",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/657838d1-b495-4e6d-992c-8df6731d9b1e/content"
+    },
+    "factory.pdf": {
+      "bytes": 441438,
+      "sha256": "983db0506b8f7278b9e1b8b8fe3879bec79d3748d492e0acec90505e97346a80",
+      "url": "https://institutoecg.es/wp-content/uploads/2019/03/Almoraima33-235-249.pdf"
+    },
+    "pm6.pdf": {
+      "bytes": 1828356,
+      "sha256": "1927420ddff12f379240e4024e412154324d8b9af7e129417270658a16802663",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/3396/3/AAA_2006_044_diazrodriguez_sanroque_cadiz_borrador.pdf"
+    },
+    "landing.pdf": {
+      "bytes": 3116839,
+      "sha256": "94f9355de0d8e6b2da8d882d803f7e3309c6c743f7556008cceea482e78cd4b9",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2010.pdf"
+    },
+    "storm.pdf": {
+      "bytes": 65675591,
+      "sha256": "a1282a4f276123559aab35962e51f4feda9a2c47dcd36e89a0fa45d283d055de",
+      "url": "https://gdocu.upv.es/alfresco/service/api/node/content/workspace/SpacesStore/48621da7-7683-4f28-b550-8620cad2a52c/6734.pdf?guest=true"
+    },
+    "site2003.pdf": {
+      "bytes": 550056,
+      "sha256": "4889e79d5011318b35fa0dc645c10a3c4b1540006526dc5663d77b512c6ef014",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7994/1/AAA_2003_021_roldangomez_cadiz.pdf"
+    },
+    "lixus.pdf": {
+      "bytes": 3830093,
+      "sha256": "c196ed6031b85cb7363a4e7b8a64a29d5ce23fb5e65f27c774ebd70e9d42eee2",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/f9fb6f0f-11f1-4964-b923-18292978c7ee/content"
+    },
+    "montilla-review.pdf": {
+      "bytes": 77642,
+      "sha256": "ab9bd44c99e8ccd99db33a6174951acc86a700493ac625f7fc58b14efdd9f5b6",
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/388871.pdf"
+    },
+    "pottery39.pdf": {
+      "bytes": 42864,
+      "sha256": "01f29e1d89951a2bc9efe27394029cdb877630eaa35688aa032382f3e9b20b9b",
+      "url": "https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf"
+    }
+  },
+  "extracts": {
+    "guadiaro-table.pdf": "strata/guadiaro.pdf PDF 12–13, printed 140–141",
+    "guadiaro-gap.pdf": "strata/guadiaro.pdf PDF 22, printed 150",
+    "pottery39.pdf": "prado/bremen.pdf PDF 113, printed 103",
+    "montilla-review.pdf": "strata/guadiaro.pdf PDF 23–24, printed 151–152"
+  },
+  "bore39": {
+    "source": "Hoffmann 1988, Table 17 p. 103; method pp. 19–21",
+    "columns": ["below ground m","m over NN","maximum age code","assignment"],
+    "sherds": [
+      [1,2.6,2800,"röm.(?)"],
+      [1.4,2.2,2600,"pun./röm."],
+      [2,1.6,2600,"pun./röm."],
+      [2.2,1.4,2600,"pun./röm."],
+      [3,0.6,2600,"pun./röm."],
+      [3.5,0.1,2800,"phön."],
+      [3.8,-0.2,2800,"phön."],
+      [5.2,-1.6,2800,"phön."]
+    ],
+    "otherReport": "May et al. pp. 134, 151 citing Hoffmann 1988a, basal contact, not a sherd",
+    "baseDepth": 5.7,
+    "baseLevel": -1.5
+  },
+  "figure": {
+    "source": "May et al. fig. 12 inset only, PDF p. 18 first native image; manual symbol centres in pixels from top left. M7 and M8 share one mark.",
+    "size": [2050,2397],
+    "scaleBar": [595,704,50],
+    "points": {
+      "39": [569,1793],
+      "M7,8": [510,1848],
+      "M1": [318,1955]
+    },
+    "stressPx": 3
+  },
+  "assayBasis": "May et al. Table 1, all G2, G6 and transect B rows (including 14 printed B rows despite the sentence on p. 147). Calendar limits are printed 2-sigma extremes; negative BCE, positive CE.",
+  "columns": ["lab","sample","head m","depth m","material","14C BP","1 sigma","old","young"],
+  "assays": [
+    ["UBA29226","G2/5 HK",2.85,1.59,"Charcoal",198,28,1647,1950],
+    ["UBA29228","G2/17 PR",2.85,6.28,"Unid. PR",2071,30,-169,7],
+    ["UBA31182","G2/20 PR",2.85,null,"Unid. PR",6439,52,-5481,-5309],
+    ["UBA29230","G2/22 PR",2.85,7.4,"Unid. PR",6329,38,-5373,-5215],
+    ["UBA31239","G6/12+ HR",2.62,7.13,"Unid. PR or charcoal",3488,62,-2007,-1625],
+    ["UBA31240","G6/19+ PR",2.62,9.57,"Wood",7177,43,-6212,-5923],
+    ["UBA31242","G6/40+ PR",2.62,15.56,"Grape pip",7530,68,-6477,-6234],
+    ["UBA31177","M1/8 HK",2.76,2.23,"Charcoal",2572,38,-809,-549],
+    ["UBA31183","M2/19 PR",2.06,6.55,"Unid. PR + HK",6925,40,-5961,-5723],
+    ["UBA31184","M2/30+ PR",2.06,9.84,"Wood",7289,76,-6368,-6010],
+    ["UBA31185","M2/36+ PR",2.06,11.6,"Unid. PR + HK",7744,44,-6645,-6475],
+    ["UBA31178","M3/7+ PR",2.4,3.42,"Wood",5391,39,-4339,-4059],
+    ["UBA31179","M3/15+ PR",2.4,6.24,"Rhizome",6927,42,-5965,-5723],
+    ["UBA31180","M3/25 PR",2.4,7.74,"Wood",7380,40,-6377,-6087],
+    ["UBA31181","M3/27+ PR",2.4,8.55,"Leaf remains",7484,40,-6426,-6244],
+    ["UBA31186","M4/8 HK",2.35,2.42,"Charcoal",476,55,1321,1621],
+    ["UBA31187","M4/21 PR",2.35,7.76,"Charcoal",7991,41,-7051,-6701],
+    ["UBA31189","M4/25 M",2.35,9.67,"Articulated bivalve",7417,38,-6050,-5744],
+    ["UBA31190","M4/35+ PR",2.35,12.7,"Leaf (remains)",7247,62,-6232,-6006],
+    ["UBA33451","M7/8+ PR",2.76,3.37,"Unid. PR, rhizome",4065,30,-2845,-2475],
+    ["UBA33450","M7/11 PR",2.76,3.84,"Unid. PR, rhizome",5567,34,-4455,-4344]
+  ],
+  "depthSupplement": {
+    "UBA31182": {
+      "depth": 6.4,
+      "source": "p. 142 text; Table 1 depth blank"
+    }
+  },
+  "calibration": "IntCal20 conditional on terrestrial origin; Marine20 ΔR −160 ± 25 for UBA31189 per Table 1 note. Not a new measurement."
+}

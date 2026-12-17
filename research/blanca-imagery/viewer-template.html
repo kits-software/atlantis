@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doña Blanca · Compare the bend</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 4vw 28px;max-width:1450px;background:#f7f5ec;color:#162e2e;font:16px/1.45 system-ui,sans-serif}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{color:#884529;font:bold 12px system-ui;letter-spacing:2px}h1{font:normal clamp(27px,4vw,47px) Georgia,serif;margin:14px 0 7px}
+p{margin:6px 0 14px}button,select{background:#fffcf5;color:#193032;padding:8px 11px;border:1px solid #b6b9af;border-radius:5px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#1a5550;border-color:#1a5550}nav{justify-content:flex-start;font-size:14px;margin:12px 0 16px}
+#window{width:100%;aspect-ratio:1.75;max-height:62vh;position:relative;overflow:hidden;background:#d4d8d0;touch-action:pan-y;cursor:ew-resize}
+#window.full{aspect-ratio:1.25;max-height:none}#window svg{position:absolute;width:100%;height:100%;inset:0}
+#bar{position:absolute;width:3px;top:0;bottom:0;background:white;left:50%;box-shadow:0 0 4px #222;pointer-events:none}
+#bar:after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;font-size:23px;border-radius:50%;width:43px;line-height:43px;text-align:center}
+.tag{position:absolute;top:14px;color:#fff;padding:6px 12px;background:#132d2fed;border-radius:4px;font-weight:600;pointer-events:none}#a{left:12px}#b{right:12px}
+input{width:100%;accent-color:#216460;cursor:ew-resize}footer{font-size:13px;border-top:1px solid #babcaf;margin-top:18px;padding-top:12px}a{color:#155754}
+.row{font-size:14px}label{display:flex;gap:8px;align-items:center}#tip{max-width:920px}
+@media(max-width:680px){body{padding:15px}#window{aspect-ratio:1.3}nav{gap:6px}button,select{font-size:13px;padding:7px}.tag{font-size:12px}label{font-size:12px}.row{gap:5px}}
+</style>
+<header><span>FIELD NOTES　 /　 CÁDIZ</span><span>GRID NORTH ↑</span></header>
+<h1>The bend below Doña Blanca</h1>
+<p>Drag the divider. Watch the curve from the foot of the hill to the straight railway corridor.</p>
+<nav><button data-pair="0,1">Before &amp; after</button><button data-pair="5,0">Map &amp; photo</button><button data-pair="6,7">Satellite</button><button data-pair="8,9">Vegetation</button><button id="guide" aria-pressed="false">Trace the bend</button><button id="wide" aria-pressed="false">Full 3 km</button></nav>
+<div id="window">
+<svg viewBox="90 291 1020 610" preserveAspectRatio="xMidYMid slice"><image id="left" width="1500" height="1200"/></svg>
+<svg id="over" viewBox="90 291 1020 610" preserveAspectRatio="xMidYMid slice"><image id="right" width="1500" height="1200"/></svg>
+<svg viewBox="90 291 1020 610" preserveAspectRatio="xMidYMid slice"><g id="ink" fill="none" style="display:none"><polyline stroke="#172826" stroke-width="7"/><polyline stroke="#ffdb5b" stroke-width="3.5"/></g></svg>
+<div id="bar"></div><span class="tag" id="a"></span><span class="tag" id="b"></span></div>
+<input type="range" min="0" max="100" step="0.1" value="50" aria-label="Comparison divider">
+<div class="row"><label>Left <select id="first"></select></label><label>Right <select id="second"></select></label></div>
+<p id="tip"></p><footer><div id="credit"></div><a href="https://www.google.com/maps/search/?api=1&amp;query=36.625490%2C-6.166898">Bend in Google Maps ↗</a></footer>
+<script>
+const frames=/*images*/[], trace=/*trace*/[], el=id=>document.getElementById(id);
+const box=el("window"),slider=document.querySelector("input"), A=el("first"),B=el("second");
+for(const s of [A,B]) frames.forEach(([title],i)=>s.add(new Option(title,i)));
+document.querySelectorAll("polyline").forEach(p=>p.setAttribute("points",trace.map(a=>a.join(",")).join(" ")));
+function split(x){slider.value=x;el("bar").style.left=slider.value+"%";el("over").style.clipPath="inset(0 0 0 "+slider.value+"%)"}
+function update(){
+ const l=Number(A.value),r=Number(B.value),pair=[l,r];
+ pair.forEach((v,i)=>{el(i?"right":"left").setAttribute("href",frames[v][2]);el(i?"b":"a").textContent=frames[v][0]});
+ document.querySelectorAll("[data-pair]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.pair===pair.join(",")));
+ const info=pair.some(n=>n>7)?"NDVI is greenness, not water. The crop south of the bend changes more than the bend itself.":pair.includes(5)?"The green outline follows part of the curve. Its survey date and symbol meaning are unresolved.":"The upper bend persists. The wider band below the railway is harder to follow in the newer fields.";
+ el("tip").textContent=info+" The optional yellow guide follows the 2022 strip, not a reconstruction.";
+ const credits=pair.map(n=>n>=6?"Contains modified Copernicus Sentinel data 2025 · Earth Search · EPSG:32630":n>=4?"IGN Spain · CC BY 4.0 ign.es":["AMS Serie B","PNOA","Interministerial","PNOA"][n]+" / IGN Spain · CC BY 4.0 scne.es");
+ el("credit").textContent=pair.map(n=>frames[n][1]).join("  /  ")+" · "+[...new Set(credits)].join("  /  ")+" · Map and flight windows: EPSG:25830, 2 m display. Satellite: 10 m. Public research.";
+}
+function choose(pair){[A.value,B.value]=pair;split(50);update()}
+function toggle(btn){let on=btn.getAttribute("aria-pressed")!=="true";btn.setAttribute("aria-pressed",on);return on}
+el("guide").onclick=()=>el("ink").style.display=toggle(el("guide"))?"inline":"none";
+el("wide").onclick=()=>{const wide=toggle(el("wide"));box.classList.toggle("full",wide);box.querySelectorAll("svg").forEach(s=>s.setAttribute("viewBox",wide?"0 0 1500 1200":"90 291 1020 610"))};
+A.onchange=B.onchange=update;
+slider.oninput=()=>split(slider.value);
+document.querySelectorAll("[data-pair]").forEach(b=>b.onclick=()=>choose(b.dataset.pair.split(",")));
+function slide(e){const rect=box.getBoundingClientRect();split(100*(e.clientX-rect.left)/rect.width)}
+box.onpointerdown=e=>{box.setPointerCapture(e.pointerId);slide(e)};
+box.onpointermove=e=>{if(box.hasPointerCapture(e.pointerId))slide(e)};
+choose([0,1]);
+</script></html>

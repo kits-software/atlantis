@@ -1,0 +1,318 @@
+{
+  "comparator": {
+    "tree": {
+      "platonic": {
+        "commit": "790c84289edbdbe289dd7b752bfea29f0af4299d",
+        "treeSha256": "6dba3945d66540320039f1067c140dd219851da16dfa7d1364285b5c9c4c0b97"
+      },
+      "additional": {
+        "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+        "treeSha256": "7ca4490489a5523eb9e05344c8d57c31e247f74eb1d4dedda6300ca097283054"
+      },
+      "comparison": {
+        "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+        "treeSha256": "620285ac6f073e2d5b1c9a8766ce1e66ed66bae6f00a53ed6597f02dd011b326"
+      }
+    },
+    "extraTree": "0d1518dc3e76081bf9cf356a099b3773fc10d87efed52db191b78cdedebb8716",
+    "panels": {
+      "comparison": [
+        62,
+        890907
+      ],
+      "platonic": [
+        36,
+        574550
+      ],
+      "additional": [
+        2,
+        66961
+      ],
+      "extension": [
+        155,
+        1096891
+      ]
+    },
+    "editionCount": 255,
+    "tokens": 2629309
+  },
+  "method": {
+    "reader": "passage_greek / sicily_screen.read; Greek alphabet tokens, case/diacritics/iota subscript folded, final sigma unified, notes/bibliographies skipped. Iliad Book and Homeric Epigrams divisions mapped to the reader's book and poem subtypes for citations.",
+    "matching": "Exact normalized forms plus listed exploratory prefixes; only context-reviewed Achaean town names count. Alpha/eta/lookalike forms are sensitivity probes, not attested variants by fiat.",
+    "normalizationCollision": "After accent and iota-subscript removal ελικη may include a dative, and βουρα includes both Βοῦρα and Βούρᾳ. Epithet, ethnic, other places, common words, persons and the constellation homonym do not count as Achaean town names.",
+    "scope": "A literal token check in these editions, not a lemmatized or exhaustive ancient-text survey. It does not test unnamed allusions, lost testimony, borrowing or witness independence. The Platonic and Homeric files are edition groupings, not assertions of authorship."
+  },
+  "exactProbes": {
+    "helike": [
+      "ελικη",
+      "ελικησ",
+      "ελικην"
+    ],
+    "helike-alpha-sensitivity": [
+      "ελικα",
+      "ελικασ",
+      "ελικαν",
+      "ελικ"
+    ],
+    "boura": [
+      "βουρα",
+      "βουρασ",
+      "βουραν"
+    ],
+    "boura-eta-sensitivity": [
+      "βουρη",
+      "βουρησ",
+      "βουρην"
+    ],
+    "boura-lookalike-sensitivity": [
+      "βυρα",
+      "βυρασ",
+      "βυραν",
+      "βωρα",
+      "βωρασ",
+      "βωραν",
+      "βωρου",
+      "βωρω"
+    ],
+    "helikon-lookalike": [
+      "ελικων",
+      "ελικωνοσ",
+      "ελικωνι",
+      "ελικωνα"
+    ],
+    "other-place-lookalike": [
+      "ελικρανον"
+    ]
+  },
+  "prefixProbes": {
+    "helikonios-shaped": "ελικωνι",
+    "boura-ethnic-shaped": "βουρι"
+  },
+  "exploratoryPrefixes": [
+    "ελικ",
+    "βουρ",
+    "βυρ",
+    "βωρ"
+  ],
+  "outsideProbeForms": {
+    "βυρσαν": 1,
+    "βυρσασ": 2,
+    "βυρσησ": 1,
+    "βυρσησι": 1,
+    "βυρσοδεψασ": 1,
+    "βυρσοτενη": 1,
+    "βυρσοτονον": 1,
+    "ελικαων": 1,
+    "ελικεσ": 2,
+    "ελικεσσι": 1,
+    "ελικεσσιν": 1,
+    "ελικοβλεφαρον": 1,
+    "ελικοβλεφαρου": 1,
+    "ελικοσ": 2,
+    "ελικτα": 1,
+    "ελικτηρασ": 1,
+    "ελικτον": 1,
+    "ελικτοσ": 1,
+    "ελικωπασ": 3,
+    "ελικωπεσ": 3,
+    "ελικωπιδα": 3,
+    "ελικωπιδι": 1,
+    "ελικωπιδοσ": 1
+  },
+  "outsideComparator": {
+    "Diodorus Siculus": "tlg0060",
+    "Strabo": "tlg0099",
+    "Pausanias": "tlg0525"
+  },
+  "coverage": {
+    "Homeric files": {
+      "editionCount": 3,
+      "tokens": 199819,
+      "explicitHelike": 2,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 16
+    },
+    "Herodotus": {
+      "editionCount": 1,
+      "tokens": 184943,
+      "explicitHelike": 1,
+      "explicitBoura": 1,
+      "otherCandidateTokens": 1
+    },
+    "Xenophon": {
+      "editionCount": 14,
+      "tokens": 312271,
+      "explicitHelike": 0,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 8
+    },
+    "Platonic files": {
+      "editionCount": 36,
+      "tokens": 574550,
+      "explicitHelike": 0,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 2
+    },
+    "Polybius": {
+      "editionCount": 1,
+      "tokens": 312742,
+      "explicitHelike": 1,
+      "explicitBoura": 2,
+      "otherCandidateTokens": 2
+    },
+    "Iliad": {
+      "editionCount": 1,
+      "tokens": 111895,
+      "explicitHelike": 2,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 8
+    },
+    "Odyssey": {
+      "editionCount": 1,
+      "tokens": 87189,
+      "explicitHelike": 0,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 7
+    },
+    "Histories (Herodotus)": {
+      "editionCount": 1,
+      "tokens": 184943,
+      "explicitHelike": 1,
+      "explicitBoura": 1,
+      "otherCandidateTokens": 1
+    },
+    "Shield of Heracles": {
+      "editionCount": 1,
+      "tokens": 3298,
+      "explicitHelike": 0,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 2
+    },
+    "Hellenica": {
+      "editionCount": 1,
+      "tokens": 66528,
+      "explicitHelike": 0,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 4
+    },
+    "Timaeus": {
+      "editionCount": 1,
+      "tokens": 23790,
+      "explicitHelike": 0,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 1
+    },
+    "Critias": {
+      "editionCount": 1,
+      "tokens": 4973,
+      "explicitHelike": 0,
+      "explicitBoura": 0,
+      "otherCandidateTokens": 0
+    },
+    "Histories (Polybius)": {
+      "editionCount": 1,
+      "tokens": 312742,
+      "explicitHelike": 1,
+      "explicitBoura": 2,
+      "otherCandidateTokens": 2
+    }
+  },
+  "counts": {
+    "candidateTokens": 55,
+    "explicitTownNameTokens": 7,
+    "byClassification": {
+      "achaean-helike": 4,
+      "achaean-boura": 3,
+      "other-helike": 2,
+      "constellation": 0,
+      "poseidon-epithet": 2,
+      "boura-demonym": 1,
+      "mount-helikon": 13,
+      "helikon-derived": 6,
+      "other-place-name": 1,
+      "helikon-invocation": 1,
+      "personal-name": 3,
+      "common-word": 19,
+      "unresolved": 0
+    }
+  },
+  "reviewFields": [
+    "edition",
+    "locus",
+    "tokenIndex0",
+    "printedForm",
+    "normalizedForm",
+    "probe",
+    "classification",
+    "contextualRationale"
+  ],
+  "laterStraboSpotChecksOutsideComparator": {
+    "edition": "tlg0099.tlg001.perseus-grc2.xml",
+    "sha256": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a",
+    "checkedSections": {
+      "8.7.2": "2b57eef39c421513f64a1092681e0d6fc8052030e953deac3145659fc60e1072",
+      "8.7.4": "ae4473f9bda9c99dc81468f7a7bad1b52c7c00a3d806c60ad3391f51d176404d"
+    },
+    "notes": {
+      "8.7.2": "Strabo expressly distinguishes a Thessalian Helike in Hesiod.",
+      "8.7.4": "Strabo lists the Achaean Boura and Helike, separately from that homonym."
+    }
+  },
+  "hits": [
+    ["tlg0006.tlg009.perseus-grc2.xml", "240", 1426, "Ἑλικῶν", "ελικων", "helikon-lookalike", "mount-helikon", "Mountain alongside Parnassus in the chorus's appeal."],
+    ["tlg0006.tlg009.perseus-grc2.xml", "399", 2290, "ἕλικ", "ελικ", "helike-alpha-sensitivity", "common-word", "Elided common form describing the serpent guarding the apples."],
+    ["tlg0006.tlg009.perseus-grc2.xml", "791", 4446, "Ἑλικωνιάδων", "ελικωνιαδων", "helikonios-shaped", "helikon-derived", "Used of the Muses of Helikon."],
+    ["tlg0006.tlg014.perseus-grc2.xml", "180", 1168, "ἕλικά", "ελικα", "helike-alpha-sensitivity", "common-word", "Vegetation by the water in the chorus's scene."],
+    ["tlg0006.tlg014.perseus-grc2.xml", "1331", 8366, "ἑλίκων", "ελικων", "helikon-lookalike", "common-word", "Foliage for grazing flocks."],
+    ["tlg0006.tlg017.perseus-grc2.xml", "1170", 6638, "ἕλικα", "ελικα", "helike-alpha-sensitivity", "common-word", "A newly cut, curling growth from the mountains."],
+    ["tlg0011.tlg004.perseus-grc2.xml", "1107", 7079, "Ἑλικωνίδων", "ελικωνιδων", "helikonios-shaped", "helikon-derived", "Used of nymphs of Helikon."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "2.575", 8524, "Ἑλίκην", "ελικην", "helike", "achaean-helike", "Aigialos and nearby Achaean names in the Catalogue of Ships."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "5.44", 17922, "Βώρου", "βωρου", "boura-lookalike-sensitivity", "personal-name", "Boros, father of Phaistos."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "8.203", 32673, "Ἑλίκην", "ελικην", "helike", "achaean-helike", "Helike and Aegae receive gifts for Poseidon."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "9.466", 38559, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "16.177", 69992, "Βώρῳ", "βωρω", "boura-lookalike-sensitivity", "personal-name", "Boros, son of Perieres."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "18.401", 83155, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Spiral ornaments among the smith's works."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "18.524", 84081, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "20.404", 90596, "Ἑλικώνιον", "ελικωνιον", "helikonios-shaped", "poseidon-epithet", "The title of the lord in a bull-sacrifice simile, not a town name."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "21.448", 94606, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg001.perseus-grc2.xml", "23.166", 100723, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg002.perseus-grc2.xml", "1.92", 627, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg002.perseus-grc2.xml", "4.320", 12208, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg002.perseus-grc2.xml", "9.46", 29101, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg002.perseus-grc2.xml", "11.289", 39002, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg002.perseus-grc2.xml", "12.136", 42475, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg002.perseus-grc2.xml", "22.292", 79126, "ἑλίκων", "ελικων", "helikon-lookalike", "common-word", "Describes cattle."],
+    ["tlg0012.tlg002.perseus-grc2.xml", "24.66", 83751, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0012.tlg003.perseus-grc1.xml", "6.2", 217, "Ἑλικῶνος", "ελικωνοσ", "helikon-lookalike", "helikon-invocation", "A genitive of Helikon in an invocation of Poseidon, not the lexeme Helike. Referent not adjudicated."],
+    ["tlg0016.tlg001.perseus-grc2.xml", "1.145.1", 19803, "Βοῦρα", "βουρα", "boura", "achaean-boura", "Listed immediately before Helike among the Achaean districts."],
+    ["tlg0016.tlg001.perseus-grc2.xml", "1.145.1", 19805, "Ἑλίκη", "ελικη", "helike", "achaean-helike", "Listed among Achaean districts; refuge of the defeated Ionians."],
+    ["tlg0016.tlg001.perseus-grc2.xml", "1.148.1", 20088, "Ἑλικωνίῳ", "ελικωνιω", "helikonios-shaped", "poseidon-epithet", "Qualifies Poseidon at the Panionion on Mycale, not a town name."],
+    ["tlg0020.tlg001.perseus-grc2.xml", "1", 1, "Ἑλικωνιάδων", "ελικωνιαδων", "helikonios-shaped", "helikon-derived", "Used of the Muses of Helikon."],
+    ["tlg0020.tlg001.perseus-grc2.xml", "2", 5, "Ἑλικῶνος", "ελικωνοσ", "helikon-lookalike", "mount-helikon", "The Muses' mountain named in the proem."],
+    ["tlg0020.tlg001.perseus-grc2.xml", "7", 37, "Ἑλικῶνι", "ελικωνι", "helikon-lookalike", "mount-helikon", "The mountain where the Muses dance."],
+    ["tlg0020.tlg001.perseus-grc2.xml", "23", 133, "Ἑλικῶνος", "ελικωνοσ", "helikon-lookalike", "mount-helikon", "The Muses' mountain named in the proem."],
+    ["tlg0020.tlg002.perseus-grc2.xml", "452", 3250, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0020.tlg002.perseus-grc2.xml", "639", 4533, "Ἑλικῶνος", "ελικωνοσ", "helikon-lookalike", "mount-helikon", "Helikon beside Ascra."],
+    ["tlg0020.tlg002.perseus-grc2.xml", "658", 4670, "Ἑλικωνιάδεσσ", "ελικωνιαδεσσ", "helikonios-shaped", "helikon-derived", "Used of the Muses of Helikon."],
+    ["tlg0020.tlg002.perseus-grc2.xml", "795", 5633, "ἕλικας", "ελικασ", "helike-alpha-sensitivity", "common-word", "Describes cattle."],
+    ["tlg0020.tlg003.perseus-grc2.xml", "381", 2619, "Ἑλίκη", "ελικη", "helike", "other-helike", "Named with Iolcus and Arne; compare Strabo's distinct Thessalian Helike."],
+    ["tlg0020.tlg003.perseus-grc2.xml", "475", 3261, "Ἑλίκην", "ελικην", "helike", "other-helike", "Named near Trachis with Iolcus and Arne; same setting as Shield 381."],
+    ["tlg0033.tlg004.perseus-grc2.xml", "2.34", 633, "Ἑλικωνιάδων", "ελικωνιαδων", "helikonios-shaped", "helikon-derived", "Names the Muses of Helikon."],
+    ["tlg0033.tlg004.perseus-grc2.xml", "8.57", 2836, "Ἑλικώνιαι", "ελικωνιαι", "helikonios-shaped", "helikon-derived", "Describes the maidens of Helikon who sing the lament."],
+    ["tlg0059.tlg031.perseus-grc2.xml", "39a", 6233, "ἕλικα", "ελικα", "helike-alpha-sensitivity", "common-word", "Accusative of ἕλιξ: the spiral motion of the circles."],
+    ["tlg0059.tlg036.perseus-grc2.xml", "360c", 15767, "Ἑλίκων", "ελικων", "helikon-lookalike", "personal-name", "The letter introduces a man named Helikon from Cyzicus."],
+    ["tlg0032.tlg001.perseus-grc2.xml", "4.3.16", 27403, "Ἑλικῶνος", "ελικωνοσ", "helikon-lookalike", "mount-helikon", "Mount Helikon in the same battle narrative."],
+    ["tlg0032.tlg001.perseus-grc2.xml", "4.3.17", 27504, "Ἑλικῶνα", "ελικωνα", "helikon-lookalike", "mount-helikon", "The retreat toward Mount Helikon during the battle at Coronea."],
+    ["tlg0032.tlg001.perseus-grc2.xml", "4.3.18", 27548, "Ἑλικῶνι", "ελικωνι", "helikon-lookalike", "mount-helikon", "Mount Helikon in the same battle narrative."],
+    ["tlg0032.tlg001.perseus-grc2.xml", "4.3.19", 27607, "Ἑλικῶνα", "ελικωνα", "helikon-lookalike", "mount-helikon", "The retreat toward Mount Helikon during the battle at Coronea."],
+    ["tlg0032.tlg009.perseus-grc2.xml", "2.9", 2527, "Ἑλικῶνος", "ελικωνοσ", "helikon-lookalike", "mount-helikon", "Mount Helikon in the same battle narrative."],
+    ["tlg0032.tlg009.perseus-grc2.xml", "2.11", 2659, "Ἑλικῶνα", "ελικωνα", "helikon-lookalike", "mount-helikon", "The retreat toward Mount Helikon during the battle at Coronea."],
+    ["tlg0032.tlg009.perseus-grc2.xml", "2.11", 2703, "Ἑλικῶνι", "ελικωνι", "helikon-lookalike", "mount-helikon", "Mount Helikon in the same battle narrative."],
+    ["tlg0032.tlg009.perseus-grc2.xml", "2.12", 2782, "Ἑλικῶνα", "ελικωνα", "helikon-lookalike", "mount-helikon", "The retreat toward Mount Helikon during the battle at Coronea."],
+    ["tlg0543.tlg001.perseus-grc2.xml", "2.6.2", 26913, "Ἑλίκρανον", "ελικρανον", "other-place-lookalike", "other-place-name", "Helikranon, reached on campaign against the Illyrians, not Helike."],
+    ["tlg0543.tlg001.perseus-grc2.xml", "2.41.7", 36991, "Ἑλίκης", "ελικησ", "helike", "achaean-helike", "Explicitly swallowed by the sea before Leuctra in this later account."],
+    ["tlg0543.tlg001.perseus-grc2.xml", "2.41.8", 37011, "Βοῦρα", "βουρα", "boura", "achaean-boura", "Nominative in the list of Achaean cities."],
+    ["tlg0543.tlg001.perseus-grc2.xml", "2.41.13", 37150, "Βούριοι", "βουριοι", "boura-ethnic-shaped", "boura-demonym", "Inhabitants kill their tyrant; an ethnic plural, not the town lexeme."],
+    ["tlg0543.tlg001.perseus-grc2.xml", "2.41.14", 37178, "Βούρᾳ", "βουρα", "boura", "achaean-boura", "Dative after ἐν; location of the ruler, not a catastrophe statement."]
+  ]
+}

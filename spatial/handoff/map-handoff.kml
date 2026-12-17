@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Historical Atlantis comparative AOIs and controls</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="aoi-tartessos-huelva">
+      <name>Tartessian estuary network — Huelva–Tinto/Odiel window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@37.255000,-6.935000,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -7.05000000,37.15000000,0
+              -6.82000000,37.15000000,0
+              -6.82000000,37.36000000,0
+              -7.05000000,37.36000000,0
+              -7.05000000,37.15000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aoi-tartessos-algaida">
+      <name>Tartessian estuary network — La Algaida/lower Guadalquivir window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.855500,-6.306850,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.32080000,36.81060000,0
+              -6.29290000,36.81060000,0
+              -6.29290000,36.90040000,0
+              -6.32080000,36.90040000,0
+              -6.32080000,36.81060000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aoi-thera">
+      <name>Thera–Minoan composite — Santorini/Akrotiri focus</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.404000,25.396000,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              25.29600000,36.32300000,0
+              25.49600000,36.32300000,0
+              25.49600000,36.48500000,0
+              25.29600000,36.48500000,0
+              25.29600000,36.32300000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aoi-minoan-crete">
+      <name>Thera–Minoan composite — Cretan palatial and tsunami-test context</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@35.284166,25.140278,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              24.01972200,35.05111100,0
+              26.26083300,35.05111100,0
+              26.26083300,35.51722200,0
+              24.01972200,35.51722200,0
+              24.01972200,35.05111100,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aoi-helike">
+      <name>Helike delta event-model context</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.221000,22.144000,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              22.09900000,38.18500000,0
+              22.18900000,38.18500000,0
+              22.18900000,38.25700000,0
+              22.09900000,38.25700000,0
+              22.09900000,38.18500000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="aoi-spartel">
+      <name>Spartel/Majuán Bank palaeoisland</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@35.916650,-5.966650,16z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.00270000,35.89870000,0
+              -5.93060000,35.89870000,0
+              -5.93060000,35.93460000,0
+              -6.00270000,35.93460000,0
+              -6.00270000,35.89870000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="control-hinojos">
+      <name>Marisma de Hinojos imagery-claim control</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.955000,-6.375000,16z">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.40000000,36.93000000,0
+              -6.35000000,36.93000000,0
+              -6.35000000,36.98000000,0
+              -6.40000000,36.98000000,0
+              -6.40000000,36.93000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="control-pavlopetri">
+      <name>Pavlopetri submerged-town control</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.517300,22.989250,16z">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              22.98360000,36.51280000,0
+              22.99490000,36.51280000,0
+              22.99490000,36.52180000,0
+              22.98360000,36.52180000,0
+              22.98360000,36.51280000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="control-azores">
+      <name>Azores submerged-continent geological control</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@38.500000,-28.500000,16z">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -32.00000000,37.00000000,0
+              -25.00000000,37.00000000,0
+              -25.00000000,40.00000000,0
+              -32.00000000,40.00000000,0
+              -32.00000000,37.00000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="control-richat">
+      <name>Richat Structure ring-morphology geological control</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@21.000000,-11.520000,16z">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -11.71200000,20.82000000,0
+              -11.32800000,20.82000000,0
+              -11.32800000,21.18000000,0
+              -11.71200000,21.18000000,0
+              -11.71200000,20.82000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

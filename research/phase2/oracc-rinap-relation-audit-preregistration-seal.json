@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "sealedAt": "2026-08-13",
+  "timezone": "Europe/Warsaw",
+  "status": "sealed_before_held_out_inspection",
+  "files": [
+    {
+      "path": "research/phase2/oracc-rinap-relation-audit-preregistration.json",
+      "sha256": "512eb4883a4aa268ee5ce1c5e4b32da606677fda8d9ba4de15e35a2e76458652"
+    },
+    {
+      "path": "research/phase2/oracc-rinap-relation-audit-preregistration.md",
+      "sha256": "abddfd3afc8fe8d3428d5fb1713c30315145cda4a92d71e525a1bef855e3da28"
+    }
+  ],
+  "disclosure": "Sennacherib 223 and Sargon II 103 were known before sealing; RINAP 1, 4, and 5 were held out for target-relation inspection."
+}

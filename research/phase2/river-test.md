@@ -1,0 +1,66 @@
+# Can the rivers locate the Western Horn?
+
+**Not yet.** The most promising clue is a repeated sequence of two river mouths with a cape between them. The longitudes line up, but a second pair fits as soon as the same tolerance applies on both axes. Modern drainage can distinguish a coastal mountain from an inland plateau. It cannot tell us which one an ancient name meant.
+
+[Pliny’s other island](atlas-notice.md) · [Grid and text checks](river-grid.json) · [Drainage result](river-hydro.json) · [Ten claims](river-ledger.json) · [Audit](river-audit.json)
+
+![Ancient coastal patterns compared with modern river references](../../plates/river/comparison.png)
+
+## Why these rivers?
+
+Pliny’s [*Natural History* 6.199](https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml#L17733) describes an island named Atlantis and measures travel to a turning point on the coast. The [Latin edition and apparatus](atlas-notice.md) matter: the place name is omitted in some online renderings. In [Ptolemy’s *Geography* 4.6.7](https://topostext.org/work/209#4.6.7) the Nias and Masitholos mouths flank the Western Horn. Independent identification of the rivers could constrain the cape without assuming Hanno’s sailing speed. It would still leave separate questions: did the authors mean the same feature, and did Plato know this island?
+
+### The apparent doublet
+
+[Raymond Mauny, p. 300](https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf#page=318) proposes that Ptolemy lists both Oued Noun and Oued Massa twice. Mauny’s Nounos corresponds to the entry called Nuios in this transcript. This is a proposed crosswalk, not a resolved spelling or historical location. Pairing their intervening capes is **our additional test**.
+
+| Entry in the earlier run | Entry in the later run | East shift | South shift |
+|---|---|---:|---:|
+| Nuios | Nias | 210′ | 560′ |
+| Salventia | Western Horn | 210′ | 570′ |
+| Massa | Masitholos | 210′ | 590′ |
+
+These are ancient grid minutes. An exact translation fails. Stretch the poleward axis by 140/110 to force the end rivers into alignment and the middle cape differs by just 3.64′. That is a fitted residual from one remaining point, not independent confirmation.
+
+We transcribed all 47 ordered entries in [4.1.2–4](https://topostext.org/work/209#4.1.2) and [4.6.5–7](https://topostext.org/work/209#4.6.5), retaining settlements, harbours and the last population label. “Cape” means an explicit cape or promontory, not every mountain. Forty-five consecutive triples give 903 pairs whose members do not overlap. Nine have identical longitudinal shifts internally; six of those vary by at most 30′ in latitude, including our pair. None is an exact translation. Excluding two windows spanning the chapter boundary gives 43 windows, 823 pairs and the same nine and six.
+
+Only three triples have exactly the river–cape–river form. The third is Chusarios–Gannaria–Ophiodes. Among the three possible pairings, the offset-spread limits (east, north) of (0′, 30′), (30′, 30′) and (30′, 50′) admit **one, two and three** respectively. The control and the earlier proposed run pass the symmetric rule. These are exploratory thresholds chosen after reading the source, not a significance test, a measurement-error model or three independent trials. [Design](river-design.json) · [Sensitivity result](river-robustness.json)
+
+### Check the real order before assigning names
+
+From north to south the modern sequence is [Massa](https://explore-agadirsoussmassa.com/en/sidi-rbat-sidi-binzarne/), [Noun/Assaka](https://www.geonames.org/advanced-search.html?continentCode=AF&featureClass=H&q=stream&startRow=100) and [lower Drâa](https://www.getty.edu/vow/TGNFullDisplay?english=N&find=rodi&nation=&place=island&subjectid=1111146). Straight-line WGS84 distances between the reference points are 126.03 and 85.76 km. Both ancient sequences would place Noun **before** Massa going south. This contradicts straightforward order preservation, not every possible duplication. A reordered dossier, mistaken identification or different historic outlet remains possible. An unspecified moving sandbar does not demonstrate a reversal at this scale.
+
+In [Pliny 5.9](https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml#L12829), Masathat precedes Darat. That supports the case for the **separate** Massa before Daras in Ptolemy; Masitholos follows Daras. See [Desanges, pp. 135–136](https://www.persee.fr/doc/efr_0000-0000_1978_ths_38_1?pageId=T1_136), the [Barrington directory, map 1a](https://assets.press.princeton.edu/B_ATLAS/BATL001A.pdf#page=1) and the additional identification in [Aphrikerones, §1](https://journals.openedition.org/encyclopedieberbere/pdf/2561#page=2). Applying the resemblance twice assumes the very duplication under test.
+
+## What should have been mentioned?
+
+**The silence of the map caption has no weight against either river.** In [Book VIII.16.3–7](https://ancientlibrary.net/claudius-ptolemaeus-geography-books-48/8/) the Interior Libya paragraph selects notable *cities*. The search recovered Iarzeitha, also in the coastal sequence, and the four other city labels. It found none of eight specified Greek forms of the two hydronyms and no token beginning with the river stem *potam-*. The [recorded forms and paragraph boundaries](river-grid.json) define the result. A test copy with Νίας inserted is detected. That tests the matcher, not whether the author would have listed rivers. Both a compiler who knew them and one who did not might omit them.
+
+**An editorial difference is not silence by an eyewitness.** [Müller I.2, pp. 733–735](https://archive.org/download/bub_gb_ivlfAAAAMAAJ/bub_gb_ivlfAAAAMAAJ.pdf#page=178) prints the Nias beside the Stachir as coming from Rysadion. His note on p. 735 credits Wilberg with moving the words. [Nobbe I, p. 267](https://archive.org/details/claudiiptolemaei01ptol/page/267/mode/1up) and [the digital text](https://topostext.org/work/209#4.6.8) do not include Nias there. The proposed source is edition-sensitive. Müller’s tentative Nyses comparison does not fix a mouth: [Aristotle, *Meteorologica* I.13, 350b](https://fgh.perseids.org/read/greekLit/tlg0086/tlg026/1.12-2.3) gives a mountain origin but expressly sends a different river, Chremetes, to the outer sea. Repetition of the list in [Basil III.6](https://www.newadvent.org/fathers/32013.htm) does not add a coastal observation.
+
+**Senegal remains possible.** [Vivien de Saint-Martin, pp. 390–391](https://archive.org/details/lenorddelafrique00vivi/page/391/mode/1up) places the river between two proposed capes, Cap Blanc and Cap-Vert. This depends on both anchors and sets aside the disputed headwater. [Nizou’s shelf-core results](https://media.suub.uni-bremen.de/bitstream/elib/2780/1/00011817.pdf#page=80) support a wetter interval about 2750–1900 calibrated years BP, roughly 800 BCE–50 CE. Runoff does not give the position or depth of an entrance. The evidence for shifting multiple outlets discussed there is later; the [artificial breach in 2003](https://www.mdpi.com/2073-4441/9/5/357) is another reason to avoid projecting today’s mouth into antiquity.
+
+## A river source makes a testable prediction
+
+[Ptolemy 4.6.9](https://topostext.org/work/209#4.6.9) connects Masitholos to Theon Ochema. [Marx 2016, pp. 40–41](https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf#page=14) considers the Niger–Benue and **both Mount Cameroon and the Western High Plateau**. His [Table 3, item 29](https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf#page=6) uses an inland reference, not the volcano summit.
+
+- **Summit only.** Both nested [HydroBASINS](https://www.hydrosheds.org/products/hydrobasins) levels put Fako in a different open terminal. The nearest open Niger catchment is 201.3 km away. Even the generous [mountain rectangle](https://documents1.worldbank.org/curated/en/290571468007177234/pdf/E23260V30REPLA00Box391426B00PUBLICO.pdf#page=15) stays 165.2 km away. This is a different mapped outlet, not merely a missing river name. The [national diagnostic, §2.3 ¶92](https://minepat.gov.cm/wp-content/uploads/2022/01/1.1.SNADDT-Diagnostic-Cadre-physique-milieu-ressources-et-milieu-contraintes-1.pdf#page=33) describes short streams including Sanje, Ndongo and Ombe.
+- **Broader highlands.** The inland reference and the Menchum control share the modelled open basin recovered at Garoua and Lokoja. The [Cameroon water plan, §II.2.2.1](https://www.gwp.org/globalassets/global/gwp-caf-files/rapports-finaux-gire/eau-et-environnement.pdf#page=45) and [Pastore et al., §2, Fig. 1](https://doi.org/10.1029/2023JF007342) support a route from the highlands through tributaries into the Benue. Do not equate this with the source of the named upper Benue on the [Adamawa rim](https://minepat.gov.cm/wp-content/uploads/2024/09/1.1.-SRADDT-AD-Diagnostic-territorial-Atlas-cartographique.pdf#page=21).
+
+The [calculation](../../scripts/river_hydro.py) uses open connected polygons, not virtual links, and EPSG:32632 straight-line distances. Level 06 groups small coastal basins at Fako, level 08 does not. These are resolutions of **one** elevation-based model, not independent surveys. Neither result dates drainage, proves an ancient name or assigns a particular delta mouth. [Modern distributary changes](https://www.mdpi.com/2673-964X/2/3/10) concern the outlet, not the upstream divide.
+
+## What would change the verdict?
+
+For the Moroccan model, find an independently transmitted coastal sequence tying the two names to a diagnostic landmark on the same side of Daras. For the southern model, distinguish an inland range from the coastal peak in a witness independent of Hanno’s timings. A securely dated former channel crossing the modern divide could change the physical assessment. Neither result on its own would connect the island to Plato: that requires evidence for the settlement, chronology, loss and transmission. The historical source remains unresolved.
+
+## Reference points and replay
+
+12 December 2026. Public desk research only. No site or permission for field activity is implied. [KML](../../spatial/phase2/river/map-handoff.kml) · [GeoJSON](../../spatial/phase2/river/map-handoff.geojson) · [Source and precision for each point](river-controls.geojson). Modern regional controls only: [Massa](https://www.google.com/maps?q=30.073841,-9.666693), [Noun](https://www.google.com/maps?q=29.140194,-10.409161), [Drâa](https://www.google.com/maps?q=28.681,-11.117), [Fako](https://www.google.com/maps?q=4.203,9.17), [Plateau](https://www.google.com/maps?q=6.5,10.5), [Menchum](https://www.google.com/maps?q=6.2914,10.0277), [Garoua](https://www.google.com/maps?q=9.2931,13.4028), [Lokoja](https://www.google.com/maps?q=7.8,6.7667).
+
+Preserve the [grid pins](river-grid.json), [model inputs](river-hydro-inputs.json), [earlier editions](atlas-inputs.json) and [Natural Earth 1:50m v4.1.0 pin](kerne-inputs.json). The ignored cache uses `sources/cache/open-data/river/` for `ar-book8.html`, `muller-1901.pdf` and the model files. The Greek apparatus was checked visually, not newly collated. The web routes for several government PDFs varied; the 2022 and 2024 file paths are not independent publications. No inference from blocked or unexamined catalogues. No source polygons are redistributed.
+
+Run `python3 -B scripts/river_grid.py`, then `python3 -B scripts/river_hydro.py --check`. Run the skill’s `epistemic_sensitivity.py --input research/phase2/river-design.json` and `epistemic_audit.py audit --strict --input research/phase2/river-ledger.json --out research/phase2/river-audit.json`. Use the reporting skill’s `create_spatial_handoff.py --features research/phase2/river-controls.geojson --out-dir spatial/phase2/river --title "Western river comparisons · modern references only" --disclosure public` and run `python3 -B scripts/river_plate.py` with GDAL, PROJ and librsvg. The [ledger](river-ledger.json) is exploratory. The caption search is not a predeclared absence test.
+
+[Lehner, Verdin & Jarvis 2008](https://doi.org/10.1029/2008EO100001) · [Lehner & Grill 2013](https://doi.org/10.1002/hyp.9740) · [Required attribution](https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf#page=24)
+
+This product (Atlantis river-hydro control) incorporates data from the HydroSHEDS version 1 database which is © World Wildlife Fund, Inc. (2006-2022) and has been used herein under license. WWF has not evaluated the data as altered and incorporated within Atlantis river-hydro control, and therefore gives no warranty regarding its accuracy, completeness, currency or suitability for any particular purpose. Portions of the HydroSHEDS v1 database incorporate data which are the intellectual property rights of © USGS (2006-2008), NASA (2000-2005), ESRI (1992-1998), CIAT (2004-2006), UNEP-WCMC (1993), WWF (2004), Commonwealth of Australia (2007), and Her Royal Majesty and the British Crown and are used under license. The HydroSHEDS v1 database and more information are available at https://www.hydrosheds.org.

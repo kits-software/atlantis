@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-08-23",
+  "status": "published_map_digitization_with_conservative_coverage_envelope",
+  "question": "Where is the 52 m high marked in Gutscher Figure 4, and can the rounded research-AOI centre stand in for that high?",
+  "claimBoundary": "This is an analyst digitization of a printed figure, not a survey coordinate supplied by the author. It locates the marked high for coverage testing only and does not establish its vertical datum, age, archaeology, occupation, or Atlantis.",
+  "source": {
+    "doi": "https://doi.org/10.1130/G21597.1",
+    "localReadingCopySha256": "10b58c3ca83e7f277678e4aa6315afdbb5749acac2dd719d827c78e4fa91083f",
+    "pdfPage": 4,
+    "articlePage": 687,
+    "figure": 4,
+    "reportedGridSpacingM": 5,
+    "reportedHighDepthM": 52,
+    "survey": "TV-GIB, R/V Le Suroit, Simrad EM300, July 2003"
+  },
+  "renderContract": {
+    "command": "pdftoppm -f 4 -l 4 -png -r 300 -singlefile",
+    "dpi": 300,
+    "pagePixels": [
+      2550,
+      3300
+    ],
+    "figureCrop": {
+      "leftPx": 520,
+      "topPx": 2100,
+      "widthPx": 1150,
+      "heightPx": 1050
+    }
+  },
+  "manualPicksInFigureCrop": {
+    "scaleBar": {
+      "startXPx": 384.0,
+      "endXPx": 1065.0,
+      "lengthM": 6000.0
+    },
+    "longitudeAnchor": {
+      "xPx": 280.0,
+      "longitude": -6.0,
+      "label": "6°00′W"
+    },
+    "latitudeAnchor": {
+      "yPx": 720.0,
+      "latitude": 35.9,
+      "label": "35°54′N"
+    },
+    "marked52MHigh": {
+      "xPx": 479.0,
+      "yPx": 621.0,
+      "selection": "arrow tip at the orange high"
+    }
+  },
+  "derivation": {
+    "assumptions": [
+      "Figure axes are north-up and locally linear.",
+      "The horizontal scale bar applies in both plotted directions over this small map.",
+      "The arrow tip, not the label centre, marks the reported 52 m high."
+    ],
+    "metresPerPixel": 8.810572687224669,
+    "method": "Offset the marked high east of the 6°00′W tick and north of the 35°54′N tick using the printed 6 km scale and local WGS84 metres per degree."
+  },
+  "result": {
+    "nominalMarkedHigh": {
+      "lon": -5.980576780639242,
+      "lat": 35.907861113157566
+    },
+    "roundedForSearch": {
+      "lon": -5.98058,
+      "lat": 35.90786
+    },
+    "nominalDigitizationToleranceM": 500.0,
+    "robustCoverageEnvelopeM": 1000.0,
+    "priorResearchAoiCenter": {
+      "lon": -5.966667,
+      "lat": 35.916667
+    },
+    "distanceToPriorResearchAoiCenterM": 1589.9764558065422,
+    "priorResearchAoiCenterIsSummitProxy": false
+  },
+  "uncertainty": {
+    "interpretation": "The 500 m tolerance is deliberately wider than pixel-pick error. The 1 km envelope is a robustness challenge for survey-coverage claims, not a statistical confidence interval.",
+    "unresolved": [
+      "original grid georeferencing",
+      "map projection",
+      "author-supplied summit coordinate",
+      "vertical datum",
+      "label-to-cell convention"
+    ],
+    "reversalObservation": "An author-supplied grid or coordinate can replace this digitization; any coverage claim must then be rerun against the replacement geometry."
+  },
+  "epistemicAssessment": {
+    "identity": "The rounded 5 km research AOI and the published marked high are separate objects.",
+    "coverageRule": "A transit does not sample the published summit unless a valid measurement intersects the 1 km robustness envelope; mere intersection with the 5 km AOI is insufficient.",
+    "strongestAlternative": "The true shallowest grid cell differs materially from the printed arrow-tip digitization.",
+    "completionEffect": "This repairs the summit-location test instrument but cannot complete the Atlantis goal."
+  }
+}

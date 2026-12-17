@@ -1,0 +1,25 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -6.3045,
+          36.53065
+        ],
+        "type": "Point"
+      },
+      "id": "feature-001",
+      "properties": {
+        "featureRole": "known-site",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.530650%2C-6.304500",
+        "locationClass": "known-public",
+        "name": "Valc\u00e1rcel \u00b7 public building reference only",
+        "sensitivity": "public"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "PNOA2004.json",
+    "sha256": "e26e75ff86bf42a881dbc565175d0ea9c6af6e3a8676ccd4ec80b3441a23d2e4",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "PNOA2004.png",
+    "height": 1410,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "e1114a36e867486d62550c024decd291b773b62154014ef8d2c7f8abc52e6d42",
+    "width": 2095
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2004",
+    "attribution": "Obra derivada de Ortofotograf\u00edas IGN 2004 CC-BY 4.0 scne.es",
+    "imageFileName": "PNOA2004.png",
+    "imageSha256": "ec4f2bfc30f8a96d40863f6bed7b6680fe02bb4a809b216048375cb28e84c09d",
+    "license": "CC BY 4.0",
+    "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE",
+    "product": "PNOA2004",
+    "provider": "IGN Spain",
+    "resolution": "0.5 m nominal at query",
+    "sensor": "Orthophotography",
+    "sourceId": "bar-PNOA2004",
+    "sourceRole": "analysis"
+  },
+  "title": "Punta de Malandar \u00b7 2004"
+}

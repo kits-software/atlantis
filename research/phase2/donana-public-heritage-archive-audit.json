@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-12",
+  "goal_status": "active",
+  "goal_complete": false,
+  "atlantis_found": false,
+  "fieldwork_authorized": false,
+  "unauthorized_access_authorized": false,
+  "decision": {
+    "public_hinojos_prehistoric_site_record_found": false,
+    "public_hinojos_archaeological_record": "La Alqueria",
+    "public_hinojos_archaeological_period": "Middle Ages",
+    "primary_occupied_context_found": false,
+    "event_a_destruction_context_found": false,
+    "effect": "Public DIGITAL.CSIC field logs and laboratory certificates establish some labels and expose conflicts, but neither they nor the Carrizosa group photograph advance a settlement candidate. The original site cards, unpublished 1992-1993 catalogue, field-to-lab mapping and item catalogue remain gates.",
+    "absence_limit": "A public-register negative is not proof that buried, protected, unindexed, or non-public records are absent."
+  },
+  "method": {
+    "access": "official public reports and public catalogue interface only",
+    "retrieved_at": "2026-07-24; public archive and dataset refresh 2026-07-30",
+    "iaph_query": "(publico_s:\"true\" OR (*:* NOT publico_s:*)) AND municipio_smv:\"Hinojos\"",
+    "iaph_requested_fields": [
+      "id",
+      "codigo",
+      "denominacion",
+      "provincia_smv",
+      "municipio_smv",
+      "caracterizacion",
+      "tipologia_smv",
+      "pHistorico_smv",
+      "proteccion_s"
+    ],
+    "protected_coordinates_retrieved": false,
+    "protected_coordinates_published": false
+  },
+  "public_archive_refresh_2026_07_30": {
+    "gate_changing_primary_record_retrieved": false,
+    "scope": "Historical route-specific result. The separate December project-author review recovered public field logs and certificates, not the four restricted reports or the item-level catalogue.",
+    "absence_limit": "Zero results in public finding aids and dataset registries do not establish archival, dataset, or archaeological absence.",
+    "tabula_companion_reports": [
+      {
+        "municipality": "La Puebla del Rio",
+        "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8585",
+        "decision": "Sevilla total-coverage survey area, not a Hinojos entry list"
+      },
+      {
+        "municipality": "Pilas",
+        "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8586",
+        "decision": "Sevilla total-coverage survey area, not a Hinojos entry list"
+      },
+      {
+        "municipality": "Villamanrique de la Condesa",
+        "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8587",
+        "decision": "Sevilla total-coverage survey area, not a Hinojos entry list"
+      }
+    ],
+    "archivaweb_queries": [
+      "Catalogo de Proteccion del Patrimonio Historico de Donana",
+      "Hinojos arqueologia",
+      "Hinojos yacimientos",
+      "11/05/PU/HU",
+      "07/PU/HU/07"
+    ],
+    "archivaweb_public_result": "0 documentos en 0 archivos for each exact query",
+    "restricted_hinojos_reports": [
+      {
+        "year": 2010,
+        "title": "Actividad arqueologica puntual. Contrastacion de la Hipotesis Wickboldt-Kuhne, en Hinojos (Huelva), Fase II. Informe preliminar",
+        "reference": "EBD 18/2009; IDPH.CJ EXPTE. 07/PU/HU/07",
+        "pages": 56,
+        "status": "restricted scientific-technical document"
+      },
+      {
+        "year": 2009,
+        "title": "Proyecto Hinojos: contrastacion de la Hipotesis Wickboldt-Kuhne, Fase I, en Hinojos (Huelva). Informe de resultados, 2005-2008",
+        "reference": "17/2005",
+        "pages": 111,
+        "status": "restricted scientific-technical document"
+      },
+      {
+        "year": 2007,
+        "title": "Actividad arqueologica puntual. Contrastacion preliminar de la Hipotesis Wickboldt-Kuhne, en Hinojos, Huelva: Memoria de la Actividad (2005-2006)",
+        "reference": "IDPH.EN 11/05/PU/HU",
+        "status": "restricted scientific-technical document"
+      },
+      {
+        "year": 2006,
+        "title": "Actividad arqueologica puntual. Contrastacion preliminar de la Hipotesis Wickboldt-Kuhne, en Hinojos, Huelva: Memoria preliminar",
+        "reference": "IDPH.EN 11/05/PU/HU",
+        "status": "restricted scientific-technical document"
+      }
+    ],
+    "restricted_report_source": {
+      "url": "https://www.ih.csic.es/sites/default/files/2023-07/VillariasRobles_TodasLasPublicaciones_04jul2023.pdf",
+      "pdf_sha256": "70b27e4e915d26bb040bd9a1ccf8e126f24ce1d09f0270e5027270aae3a1da1a"
+    },
+    "cv1_pottery_publication": {
+      "url": "https://diposit.ub.edu/bitstreams/75bf969d-f88b-4b16-8e90-6f22faf06a84/download",
+      "pdf_sha256": "949190a56dcae6ac2d2118e9448fe8475fe056c462926d14c4960ffe7a0ecb2a",
+      "reported": "Sherds from Carrizosa-Vetalarena strands were sent to CSIC Merida for typological analysis and dating.",
+      "missing": [
+        "item inventory",
+        "forms and fabrics",
+        "drawings or photographs",
+        "refits",
+        "recovery-unit mapping",
+        "custody chain"
+      ]
+    },
+    "dataset_registry_result": {
+      "crossref_related_objects": "none exposed for the 2014 and 2015 papers",
+      "datacite": "zero exact-title and Carrizosa-Vetalarena results",
+      "zenodo": "zero exact-title results",
+      "interpretation": "public discovery gap only"
+    },
+    "source_family_effect": "All Hinojos technical reports, annual summaries, papers, and syntheses remain OF-IB-HINOJOS."
+  },
+  "public_csic_review_2026_12_12": {
+    "method": "Separate read-only DIGITAL.CSIC project-author listing; not an update to the July IAPH query or a new release date",
+    "project_author_listing": "https://digital.csic.es/browse?type=author&value=Proyecto+Hinojos%2C+Tesoro+de+Do%C3%B1ana&authority_lang=es_ES",
+    "deposit_count": 9,
+    "public_field_logs": ["https://digital.csic.es/handle/10261/395706", "https://digital.csic.es/handle/10261/395726"],
+    "public_laboratory_results": ["https://digital.csic.es/handle/10261/395720", "https://digital.csic.es/handle/10261/395772"],
+    "source_inventory": "research/phase2/hinojos-csic-records.json",
+    "origin_family": "OF-IB-HINOJOS",
+    "restricted_reports_recovered": false,
+    "sample_limit": "B-287646 is one assay; the 500 cm S6 submission depth conflicts with 50 cm in both the 2014 S6 and 2015 CV1 entries. Resolve sample depth and operation before using the age.",
+    "carrizosa_group_photo": {
+      "published": true,
+      "source": "https://proyectohinojos.es/wp-content/uploads/2018/02/Celestinoetal_RazonesConservDonnana_2016.pdf#page=8",
+      "locator": "pp. 90-91, Figure 4",
+      "item_level_key_found": false,
+      "assay_link_found": false
+    },
+    "primary_occupied_context_found": false,
+    "event_a_destruction_context_found": false
+  },
+  "source_families": [
+    {
+      "id": "OF-IB-CAMPOS-DONANA",
+      "role": "independent pre-Hinojos wider-landscape archaeology",
+      "members": [
+        "TABULA-8691-1988",
+        "TABULA-9759-1989",
+        "TABULA-16181-1990",
+        "TABULA-8229-1991",
+        "TABULA-8231-1991",
+        "TABULA-8360-1992",
+        "TABULA-29481-2001"
+      ],
+      "supports": "prehistoric use of the wider Donana-El Abalario landscape",
+      "does_not_support": [
+        "primary Carrizosa settlement",
+        "Event A destruction context",
+        "large polity",
+        "Atlantis transmission"
+      ],
+      "independence_rule": "Repeated campaigns and synthesis within the same project count as one origin family."
+    },
+    {
+      "id": "OF-IB-DONANA-HERITAGE-CATALOG",
+      "role": "1992-1993 heritage verification and inventory",
+      "members": [
+        "TABULA-8584-1993"
+      ],
+      "separate_from_hinojos_atlantis_project": true,
+      "fully_independent_of_campos_records": false,
+      "reason": "Hinojos work began from provincial site records, used original cards and surface ceramics for confirmation, and acknowledged Campos advice.",
+      "publication_status": "unpublished, explicitly cited as Inedito by two later official reports",
+      "independence_upgrade": "Recover the original entry, field observations, material description, and record genealogy."
+    },
+    {
+      "id": "OF-IB-IAPH-PUBLIC-REGISTER",
+      "role": "current public access layer, not a new field-observation family",
+      "supports": "what the public register exposes as of the retrieval date",
+      "does_not_support": "absence of non-public or buried archaeological records"
+    }
+  ],
+  "public_iaph_result": {
+    "response_sha256": "282f502b43724a5ee8b53d64f67ca3f015d1317e26d319c5606869698af3fe34",
+    "num_found": 13,
+    "archaeological_records": [
+      {
+        "id": "7746",
+        "code": "01210400001",
+        "name": "La Alqueria",
+        "characterization": "Archaeological",
+        "typology": "Settlement",
+        "historical_period": "Middle Ages",
+        "protected": false
+      }
+    ],
+    "prehistoric_records": [],
+    "detail_record": {
+      "response_sha256": "cb9eaf45e40044d6db53a2a1445eef232534b2b5c62fc44512237768f598f4e4",
+      "source_year": 1995,
+      "source_title": "Inventario de yacimientos arqueologicos de la Provincia de Huelva. La Alqueria",
+      "holding_institution": "Archivo Central de la Consejeria de Cultura",
+      "description_boundary": "The public detail refers to an older card with surface ceramics and construction remains; it supplies no prehistoric attribution."
+    }
+  },
+  "official_reports": [
+    {
+      "id": "TABULA-8691-1988",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8691",
+      "sha256": "a3680e28d406dabbae308799eba3e3baad4ed119d2ca74efac50d73ce957c2f4",
+      "decision_use": "aeolian-cover visibility limit and small coastal lithic scatters"
+    },
+    {
+      "id": "TABULA-9759-1989",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/9759",
+      "sha256": "d1db233cdd06cc2c5a8cb777e31443b3df5c2111c0fbc195f5fd75cc84075380",
+      "decision_use": "continuation of 1988, not independent replication"
+    },
+    {
+      "id": "TABULA-16181-1990",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/16181",
+      "sha256": "7571b8b8fd66a9a11aae1a061aa49f4fbf241028d1316f53873b289aee9da555",
+      "decision_use": "non-probabilistic project baseline and known-record review"
+    },
+    {
+      "id": "TABULA-8229-1991",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8229",
+      "sha256": "77620d77e862924aa81a452fbc42a621dc48d26cd85a6266a227652d45d29612",
+      "decision_use": "independent dispersed prehistoric landscape-use evidence"
+    },
+    {
+      "id": "TABULA-8231-1991",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8231",
+      "sha256": "24555c206b6ad0cb5d31f67470775941f0868c1db45c3e43b85a9a566c1bdffb",
+      "decision_use": "small El Asperillo lithic workshop and mobile-group evidence"
+    },
+    {
+      "id": "TABULA-8360-1992",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8360",
+      "sha256": "86bef3d97ad82eb9aef88c4d38cb5a6190a4bc25a542c66bbc80b01bc94e373b",
+      "decision_use": "inland Guadiamar-Candon settlement model outside the priority cell"
+    },
+    {
+      "id": "TABULA-8584-1993",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8584",
+      "sha256": "c248d49f85703d03cdbf4e229b7a866f40831667ef1ac471c562b765945a0987",
+      "decision_use": "separate protection catalogue; public article omits entry list and coordinates"
+    },
+    {
+      "id": "TABULA-29481-2001",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/29481",
+      "sha256": "79b157e1d8f306ed5da8aa4565ece29ecab7926e3943c7352f115b7791f3f9ae",
+      "decision_use": "330-site synthesis without UTM coordinates or a Hinojos municipality inventory"
+    },
+    {
+      "id": "TABULA-17962-2000",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/17962",
+      "sha256": "f82caf9e2858209b33899323670d6e0eb0c9b54bafb0b3d2d421ae383c35b0e4",
+      "decision_use": "later official report explicitly cites the 1993 protection catalogue as unpublished"
+    },
+    {
+      "id": "TABULA-11482-1996",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/11482",
+      "sha256": "dddf7fe877386583452b56e0835c39e2c1695e2604f380e1109ce9a2e1b4b4f8",
+      "decision_use": "second official report repeats the protection catalogue's unpublished status"
+    }
+  ],
+  "later_negative_controls": [
+    {
+      "id": "TABULA-6522-2011",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/6522",
+      "sha256": "6427ba6286c17446ebf7560271c4827e6236d2284c5df50644c7d119c8ed4833",
+      "limit": "narrow power-line tower and access-road disturbance footprints"
+    },
+    {
+      "id": "TABULA-6523-2011",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/6523",
+      "sha256": "8c98993ab586c6c81864f4c988be2c03a38f7f431d16322a2960c8d386b17c1e",
+      "limit": "shallow civil-work envelopes"
+    },
+    {
+      "id": "TABULA-6918-2012",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/6918",
+      "sha256": "ba9a6459dd0edb4dc1d6ef4ff3a1a7bebae30d4e0b0d1e8e07d59718f4e0fbcd",
+      "limit": "6.919 km project corridor at construction depth"
+    },
+    {
+      "id": "TABULA-9517-2016",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/9517",
+      "sha256": "048313529cc74983c06ce8d03d65a251aa4eee65a34dfd573b49909f5bb05f7f",
+      "limit": "northern cultivated trench and disturbed shallow horizon"
+    },
+    {
+      "id": "TABULA-33295-2022",
+      "handle": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/33295",
+      "sha256": "37236e57f599d682989deebf123ba180341a209a965dc00bc4bf9fa5e06da54c",
+      "limit": "northern Hinojos solar-development footprint"
+    }
+  ],
+  "hypothesis_updates": [
+    {
+      "id": "H1",
+      "status": "not_advanced",
+      "reason": "No public prehistoric primary context was recovered."
+    },
+    {
+      "id": "H2",
+      "status": "best_supported_archaeological_model",
+      "reason": "The independent Campos family reports sparse scatters and small workshops rather than a major center."
+    },
+    {
+      "id": "H3",
+      "status": "live",
+      "reason": "The group photograph has no item key, recovery depth or shell association. No item-level catalogue or source convergence was recovered."
+    },
+    {
+      "id": "H5",
+      "status": "strongly_supported_negative_control",
+      "reason": "No heritage record overturns the rejection of a visible city. Tomography anomalies are ambiguous and radar was shallow, so neither clears deeper contexts."
+    },
+    {
+      "id": "H0",
+      "status": "undefeated",
+      "reason": "No joint city, polity, destruction, and transmission evidence appears."
+    }
+  ],
+  "next_archive_gate": [
+    "final 1992-1993 protection catalogue with non-coordinate Hinojos metadata",
+    "original provincial site cards and record genealogy",
+    "authorized Arqueos or successor-database record lineage",
+    "four exact restricted Hinojos technical reports and the remaining core and laboratory metadata",
+    "sample-bag, core-box and subsampling records, and the CV1 shallow log or a dated correction for B-287646",
+    "item-level Carrizosa pottery catalogue, recovery-unit and depth key to photographs or drawings, and chain of custody"
+  ],
+  "claim_boundary": "Public records rank and constrain a lawful archive search. They neither identify Atlantis nor authorize access, fieldwork, collection, or disclosure of protected locations."
+}

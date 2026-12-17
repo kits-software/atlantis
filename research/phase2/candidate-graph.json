@@ -1,0 +1,601 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-12",
+  "goal_status": "active",
+  "target": "plato_atlantis_diagnostic_bundle",
+  "nodes": [
+    {"id":"palacio_7_9","type":"abandonment_context","status":"published_identifier_link_supported_physical_layer_unknown"},
+    {"id":"herodotus_islands","type":"literary_control","status":"lemnos_prophecy_kythera_counterfactual_not_western_disasters"},
+    {"id":"vazquez_8","type":"sand_contact","status":"cover_and_rubble_reported_provenance_open"},
+    {"id":"berdigon_13","type":"urban_comparator","status":"slate_fall_and_channel_in_different_trenches"},
+    {"id":"domingo_rubio_vr3","type":"channel_record","status":"two_age_bases_specimen_identity_unknown"},
+    {"id":"heraion_samos","type":"transmission_control","status":"exchange_plausible_named_disaster_not_established"},
+    {"id": "lebrija_1986_iv", "type": "published_excavation", "status": "sparse_layer_not_a_dated_destruction"},
+    {"id": "car21_shell", "type": "sediment_control", "status": "single_shell_offset_sensitive_basal_recovery_gap"},
+    {"id": "pradillo_2026", "type": "sediment_control", "status": "disturbance_younger_than_proposed_event_older_gap_unresolved"},
+    {"id": "huelva_port", "type": "transmission_control", "status": "greek_material_contact_damage_mechanism_and_century_unresolved"},
+    {"id": "last_flood_processing", "type": "derived_landsat_series", "status": "shared_acquisitions_possible_terrain_dependence"},
+    {"id": "rajaldabas_exposure", "type": "published_section", "status": "stone_layer_not_dated_final_occupation"},
+    {"id": "mt2_transport", "type": "marine_event_context", "status": "transported_material_not_directly_dated_in_2015_table_2"},
+    {
+      "id": "plato_atlantis_diagnostic_bundle",
+      "type": "target",
+      "status": "first_complete_attestation_in_reviewed_corpus"
+    },
+    {
+      "id": "single_literal_metropolis",
+      "type": "hypothesis",
+      "status": "strongly_demoted"
+    },
+    {
+      "id": "composite_source_complex",
+      "type": "hypothesis",
+      "status": "leading_inherited_material_model_literary_null_not_rejected"
+    },
+    {
+      "id": "pure_placeless_invention",
+      "type": "null_hypothesis",
+      "status": "not_rejected_older_ingredients_available_but_assembly_unproved"
+    },
+    {
+      "id": "unitary_western_dossier",
+      "type": "hypothesis",
+      "status": "strongly_weakened"
+    },
+    {
+      "id": "gades_tartessos",
+      "type": "geographic_source_zone",
+      "status": "retained"
+    },
+    {
+      "id": "lixus_lower_loukkos",
+      "type": "geographic_source_zone",
+      "status": "retained_source_rejected_destruction"
+    },
+    {
+      "id": "tahaddart_kouass",
+      "type": "process_control",
+      "status": "retained_control_synchronization_unknown"
+    },
+    {
+      "id": "spartel_bank",
+      "type": "literal_date_aoi",
+      "status": "habitable_island_strongly_disfavored_exact_summit_unresolved_no_archaeology"
+    },
+    {
+      "id": "homeric_phaeacia",
+      "type": "structural_control",
+      "status": "retained_maritime_poseidon_analogue"
+    },
+    {
+      "id": "herodotean_ecbatana",
+      "type": "structural_control",
+      "status": "retained_textual_ring_analogue"
+    },
+    {
+      "id": "persian_war_memory",
+      "type": "political_narrative_control",
+      "status": "strongest_plot_analogue"
+    },
+    {
+      "id": "thucydides_orobiae_atalante",
+      "type": "catastrophe_process_control",
+      "status": "retained_name_false_friend"
+    },
+    {
+      "id": "helike_373_bce",
+      "type": "catastrophe_control",
+      "status": "possible_recent_catalyst_mechanism_disputed"
+    },
+    {
+      "id": "sais_egyptian_archive",
+      "type": "documentary_claim",
+      "status": "uncorroborated"
+    },
+    {
+      "id": "natural_or_modern_ring_anomaly",
+      "type": "negative_control",
+      "status": "rejected_without_diagnostic_archaeology"
+    },
+    {
+      "id": "matched_literary_negative_controls",
+      "type": "negative_control_set",
+      "status": "named_composite_retained_for_relation_testing_not_confirmed"
+    },
+    {
+      "id": "controlled_preplatonic_background_corpus",
+      "type": "background_control_set",
+      "status": "english_and_greek_maxima_rejected_diagnostic_joins_absent"
+    },
+    {
+      "id": "formal_textual_discriminator",
+      "type": "derived_control",
+      "status": "unitary_western_demoted_composite_leads_literary_null_not_rejected"
+    },
+    {
+      "id": "thucydides_melos",
+      "type": "political_narrative_reversal_control",
+      "status": "retained_not_location_candidate"
+    },
+    {
+      "id": "valencina_ditched_aggregation",
+      "type": "western_archaeological_source_control",
+      "status": "phase_resolved_multi_period_control_synchronous_ring_capital_contradicted"
+    },
+    {
+      "id": "marroquies_bajos_concentric_ditches",
+      "type": "archaeological_geometry_and_hydraulic_control",
+      "status": "retained_not_atlantis"
+    },
+    {
+      "id": "donana_pln_tsu1",
+      "type": "coeval_regional_marine_event_control",
+      "status": "retained_calibration_sensitive_causal_link_unresolved"
+    },
+    {
+      "id": "barbate_zahara_4ka_deposit",
+      "type": "independent_regional_high_energy_process_control",
+      "status": "retained_partial_replication_same_event_unresolved"
+    },
+    {
+      "id": "el_abalario_carrizosa_vetalarena",
+      "type": "provenance_and_primary_context_test",
+      "status": "priority_one_provenance_test_primary_site_not_found"
+    },
+    {
+      "id": "hinojos_origin_family",
+      "type": "evidence_origin_family",
+      "status": "measurements_retained_not_independent_atlantis_corroboration"
+    },
+    {
+      "id": "hinojos_original_imagery_city",
+      "type": "remote_sensing_hypothesis",
+      "status": "rejected_as_ancient_city_evidence"
+    },
+    {
+      "id": "hinojos_revised_surface_patch",
+      "type": "published_image_claim_control",
+      "status": "relative_high_and_repeated_patch_at_2011_wgs84_reading_no_archaeological_identity"
+    },
+    {
+      "id": "mdt05_first_coverage",
+      "type": "terrain_model",
+      "status": "two_distributions_one_terrain_family_height_precision_limited"
+    },
+    {
+      "id": "pnoa_historical_imagery_control",
+      "type": "independent_official_imagery_control",
+      "status": "1956_to_2022_series_rejects_stable_visible_foundations"
+    },
+    {
+      "id": "campos_pre_hinojos_donana_survey",
+      "type": "independent_landscape_archaeology_control",
+      "status": "supports_wider_prehistoric_use_not_carrizosa_settlement"
+    },
+    {
+      "id": "donana_heritage_catalog_archive_gate",
+      "type": "heritage_record_verification",
+      "status": "public_register_does_not_advance_context_project_logs_recovered_restricted_items_unresolved"
+    },
+    {
+      "id": "carrizosa_transported_sink",
+      "type": "formation_process_hypothesis",
+      "status": "retained_source_count_and_direction_unresolved"
+    },
+    {
+      "id": "western_name_audit",
+      "type": "documentary_name_and_referent_control",
+      "status": "gadeira_geographic_vocabulary_attested_named_rulers_and_transmission_unresolved",
+      "artifact": "research/phase2/western-name-audit.json"
+    },
+    {
+      "id": "hinojos_public_csic_records",
+      "type": "public_project_archive_review",
+      "status": "field_lab_and_geophysics_records_recovered_within_hinojos_family",
+      "artifact": "research/phase2/hinojos-csic-records.json"
+    },
+    {
+      "id": "hinojos_b287646_provenience_conflict",
+      "type": "laboratory_provenience_review",
+      "status": "shared_lab_id_context_unresolved",
+      "artifact": "research/phase2/hinojos-certificate-comparison.json"
+    },
+    {
+      "id": "carrizosa_group_pottery_photo",
+      "type": "published_group_illustration",
+      "status": "published_group_photo_without_item_key_or_assay_link",
+      "artifact": "research/phase2/hinojos-csic-records.json"
+    },
+    {
+      "id": "donana_pn_marine_calibration_sensitivity",
+      "type": "conditional_shell_date_model",
+      "status": "temporal_compatibility_only_not_event_synchronization",
+      "artifact": "research/phase2/donana-calibration-sensitivity.json"
+    },
+    {
+      "id": "donana_event_a_shell_comparison",
+      "type": "exploratory_core_chronology_test",
+      "status": "pooled_event_age_unsupported_under_common_offset_lab_error_model",
+      "artifact": "research/phase2/event-a-dates.json"
+    }
+  ],
+  "edges": [
+    {
+      "from":"palacio_7_9","to":"huelva_port","relation":"contact_not_transmission",
+      "evidence":["P/04/II/121/2003 in fig.3","HEp 243 reports A/DJ 8108/1","CIG 13518 caption contains both identifiers; context indeterminate"],
+      "limit":"Physical accession-to-layer tie, writer, and specific disaster transmission not established."
+    },
+    {
+      "from":"herodotus_islands","to":"composite_source_complex","relation":"available_motif_not_direct_dependency",
+      "evidence":["Herodotus 7.6.3 and 7.235.2: both occurrences of the selected under-sea phrase in this roster"],
+      "limit":"One work, different islands, neither an observed sinking. A phrase match is not a chain of transmission."
+    },
+    {
+      "from":"vazquez_8","to":"palacio_7_9","relation":"adjacent_not_synchronized",
+      "evidence":["UE59 covers 63; UE105 includes 110 and 111"],
+      "limit":"Separate overlying UE82 runoff, no marine tie to code 121."
+    },
+    {
+      "from":"berdigon_13","to":"huelva_port","relation":"separate_collapse_control",
+      "evidence":["Trench I UE26 on 27; UE23 then 22; trench II UE21"],
+      "limit":"No.330 dates material in UE22, not the fall."
+    },
+    {
+      "from":"domingo_rubio_vr3","to":"huelva_port","relation":"common_event_not_demonstrated",
+      "evidence":["VR-3 3090 ± 60 vs UBAR-404 3490 ± 60","Same +400 discrepancy in VR-17; no uniform offset across the regional tables"],
+      "limit":"Dating conventions unresolved; no demonstrated urban stratigraphic correlation."
+    },
+    {
+      "from":"huelva_port","to":"heraion_samos","relation":"possible_exchange_not_story_transfer",
+      "evidence":["Samian attribution near the earlier entrance, not a sealed unit","Western Phoenician-style comb E 158 in Samos","Herodotus 4.152 and 2.182 describe different dedications"],
+      "limit":"No demonstrated common actor or transmission of a Huelva disaster."
+    },
+    {
+      "from": "lebrija_1986_iv", "to": "rajaldabas_exposure",
+      "relation": "proposed_shared_loss_not_demonstrated",
+      "evidence": ["LE-86 A level 28: localized pottery and hearth traces", "41 vertebrate remains from 1.88 cubic metres"],
+      "limit": "No shared destruction bed. Survey no. 86 for Rajaldabas is not the LE-86 excavation code."
+    },
+    {
+      "from": "car21_shell", "to": "mt2_transport", "relation": "conditional_temporal_compatibility_only",
+      "evidence": ["Beta-412221, 3200 ± 30 BP; same shell in two publications"],
+      "limit": "No associated archaeological material in the shell row, missing recovery below it and no proven bed correlation."
+    },
+    {
+      "from": "pradillo_2026", "to": "mt2_transport", "relation": "retained_inland_control_not_synchronization",
+      "evidence": ["Three selected anchors around 2800 cal BP", "KIA-56959 range also covers 1150 BCE"],
+      "limit": "The inland record cannot exclude a coastal wave; older depositional gaps remain possible."
+    },
+    {
+      "from": "huelva_port", "to": "gades_tartessos", "relation": "supports_exchange_not_polity_identity",
+      "evidence": ["1997 Greek ceramic imports", "1989 clearance graffito in secondary context"],
+      "limit": "Possible damage and later rebuilding in the separate 1998 exposure; event century and cause disputed."
+    },
+    {
+      "from": "huelva_port", "to": "composite_source_complex", "relation": "possible_contact_channel_not_transmission",
+      "evidence": ["Herodotus 1.163 and 4.152 discuss Tartessos but do not identify the excavated parcel", "Isaiah 23:10 reading and referent contested"],
+      "limit": "No demonstrated pre-Platonic link between that port, a specific catastrophe and the diagnostic narrative."
+    },
+    {
+      "from": "last_flood_processing", "to": "hinojos_revised_surface_patch",
+      "relation": "compatible_with_drier_high_not_independent_of_terrain",
+      "evidence": ["7 of 11 v2 cycles drier inside and 4 ties; v1 and v2 agree on 9 of 10 signs"],
+      "limit": "Shared Landsat acquisitions and terrain masks. No construction date."
+    },
+    {
+      "from": "mt2_transport", "to": "rajaldabas_exposure",
+      "relation": "proposed_contact_not_demonstrated",
+      "evidence": ["1975 section published in 1978", "2015 transported debris and regional shell ages", "2024 termination interpretation"],
+      "limit": "No demonstrated direct contact with a dated occupied surface. Abandoned material can be transported."
+    },
+    {
+      "from": "gades_tartessos",
+      "to": "composite_source_complex",
+      "relation": "supports_western_geography_wealth_rulership",
+      "evidence": ["Herodotus 1.163", "Herodotus 4.8", "Stesichorus Geryoneis fragment"],
+      "limit": "No literal Atlantis capital or synchronized destruction."
+    },
+    {
+      "from": "lixus_lower_loukkos",
+      "to": "composite_source_complex",
+      "relation": "supports_western_transmission_and_landscape",
+      "evidence": ["Periplus of Hanno", "Lower Loukkos geoarchaeological record"],
+      "limit": "Hanno dating is disputed and CARLA-11 is not directly dated."
+    },
+    {
+      "from": "lixus_lower_loukkos",
+      "to": "single_literal_metropolis",
+      "relation": "fails_synchronized_destruction_test",
+      "evidence": ["CARLA-11 broad correlation predates conventional Lixus foundation"],
+      "limit": "Age inversions and absent direct event dating prevent precision."
+    },
+    {
+      "from": "tahaddart_kouass",
+      "to": "single_literal_metropolis",
+      "relation": "fails_synchronized_destruction_test",
+      "evidence": ["SM1 and SM2 shell ages", "Kouass urbanism", "AM102 later building after fire"],
+      "limit": "No shared destruction contact. A shell age can bound antiquity but cannot exclude later deposition."
+    },
+    {
+      "from": "spartel_bank",
+      "to": "single_literal_metropolis",
+      "relation": "falsifies_literal_date_landscape",
+      "evidence": ["published TV-GIB 5 m reconstruction reports approximately -52 m summit and only tiny wave-swept exposure", "EMODnet approximately 115 m grid has zero emergence at -55/-60/-65 m", "GMRT service-reported 61.15 m per node has zero emergence at -55/-60/-65 m", "GEBCO 2026 15 arc-second grid has zero emergence at -55 through -75 m", "public SHOM S200801600 package contains no target-AOI soundings", "public EW0107 raw Hydrosweep data provide a southern AOI transect with no decoded raw survey beam shallower than 74 m", "independent public SO175 EM120 data cross the frozen summit envelope; its 40 m grid has zero -55 m nodes, one -60 m node, and 17 nodes in three tiny -65 m components"],
+      "limit": "SO175 resolves independent summit coverage but not an absolute palaeoshore: v1 and modeled-tide v2 both have zero -55 m cells, different -60 m singletons, limited -65 m support, and no complete 3x3 core. Neither branch supplies a trustworthy absolute datum or TPU, and v1 cleaning rejects a 16.07 m raw outlier. TV-GIB 5 m/raw EM300 remains unavailable; the official NCEI point catalogue rejects the generalized RC2911 summit crossing; and no archaeology has been found."
+    },
+    {
+      "from": "homeric_phaeacia",
+      "to": "composite_source_complex",
+      "relation": "supports_poseidon_maritime_harbor_wealth_imagery",
+      "evidence": ["Odyssey 6-8", "Odyssey 13"],
+      "limit": "No rings, empire, or city submergence."
+    },
+    {
+      "from": "herodotean_ecbatana",
+      "to": "composite_source_complex",
+      "relation": "supports_concentric_royal_design",
+      "evidence": ["Herodotus 1.98-99"],
+      "limit": "Wall rings, not water rings; seven circuits are not archaeologically confirmed."
+    },
+    {
+      "from": "persian_war_memory",
+      "to": "composite_source_complex",
+      "relation": "supports_imperial_invasion_athenian_freedom_plot",
+      "evidence": ["Aeschylus Persians", "Herodotus 7.139", "Herodotus 8.109"],
+      "limit": "Eastern historical aggressor; no geological destruction."
+    },
+    {
+      "from": "thucydides_orobiae_atalante",
+      "to": "composite_source_complex",
+      "relation": "supports_earthquake_inundation_process",
+      "evidence": ["Thucydides 3.89"],
+      "limit": "Atalante was an uninhabited fortified island and is not etymologically Atlantis."
+    },
+    {
+      "from": "helike_373_bce",
+      "to": "composite_source_complex",
+      "relation": "possible_recent_catastrophe_catalyst",
+      "evidence": ["buried Classical horizon", "rapid coastal change", "later destruction narratives"],
+      "limit": "Direct Platonic dependence unproved; giant-tsunami and permanent-submergence model disputed."
+    },
+    {
+      "from": "sais_egyptian_archive",
+      "to": "single_literal_metropolis",
+      "relation": "does_not_independently_corroborate",
+      "evidence": ["Plato target claim", "Plutarch derivative reception", "Proclus grammatical ambiguity"],
+      "limit": "No identified pre-Platonic Egyptian object, text, edition, or findspot."
+    },
+    {
+      "from": "natural_or_modern_ring_anomaly",
+      "to": "single_literal_metropolis",
+      "relation": "rejected_as_visual_match_only",
+      "evidence": ["absence of diagnostic occupation and destruction context"],
+      "limit": "Remote imagery may guide survey but cannot establish cultural origin."
+    },
+    {
+      "from": "pure_placeless_invention",
+      "to": "composite_source_complex",
+      "relation": "remains_alternative_despite_older_independent_ingredients",
+      "evidence": ["pre-Platonic transmission matrix", "matched structural controls", "formal textual discriminator"],
+      "limit": "Inherited ingredients do not prove deliberate use of the named source set, a single historical substrate, or anything beyond Plato composing with generally available material."
+    },
+    {
+      "from": "matched_literary_negative_controls",
+      "to": "composite_source_complex",
+      "relation": "narrows_support_to_conjunction_and_sequence",
+      "evidence": ["11-control fixed-selection audit", "conservative positive-score sensitivity"],
+      "limit": "Small purposive sample; correlated features; no p-value or historical identification."
+    },
+    {
+      "from": "controlled_preplatonic_background_corpus",
+      "to": "composite_source_complex",
+      "relation": "supports_separated_source_families_over_keyword_coincidence",
+      "evidence": ["62 eligible works", "1,346,309 translated words", "891,370 Greek tokens", "manual rejection of all English and Greek maxima", "zero western engineered-center plus catastrophe or erasure windows in both languages"],
+      "limit": "Lexical windows are overlapping, work lengths are unequal, Greek stems are not lemmatized, and direct dependence is not proved."
+    },
+    {
+      "from": "formal_textual_discriminator",
+      "to": "unitary_western_dossier",
+      "relation": "strongly_weakens",
+      "evidence": ["maximum 3 of 10 features in one secure western witness", "maximum 0 of 5 high-specificity features in one secure western witness", "date-uncertain Hanno adds only naval polity"],
+      "limit": "The test uses the frozen manually coded transmission matrix and does not prove that no lost western tradition existed."
+    },
+    {
+      "from": "formal_textual_discriminator",
+      "to": "composite_source_complex",
+      "relation": "retains_as_leading_inherited_material_model",
+      "evidence": ["named composite exact union 9 of 10", "exact or structural union 10 of 10", "weighted union 9.5 of 10"],
+      "limit": "Controls were resemblance-selected and manually coded; relation, coreference, and causal order were not tested blindly."
+    },
+    {
+      "from": "formal_textual_discriminator",
+      "to": "pure_placeless_invention",
+      "relation": "fails_to_reject",
+      "evidence": ["3 of 40 distinct-source-family four-subsets tie the named composite on exact and weighted coverage", "descriptive tail fraction 0.075"],
+      "limit": "The descriptive tail is not a p-value, and motif union is too permissive to distinguish deliberate combination from general literary construction."
+    },
+    {
+      "from": "thucydides_melos",
+      "to": "composite_source_complex",
+      "relation": "supports_imperial_athens_role_reversal",
+      "evidence": ["Thucydides 5.84-116", "island city", "freedom claim", "circular siege wall", "civic defeat"],
+      "limit": "Athens is the aggressor, the ring is siege infrastructure, and no marine catastrophe or physical disappearance occurs."
+    },
+    {
+      "from": "valencina_ditched_aggregation",
+      "to": "composite_source_complex",
+      "relation": "supports_western_aggregation_metallurgy_wealth_and_enclosure_tradition",
+      "evidence": ["more than 460 ha", "Lower Guadalquivir palaeoestuary", "multi-phase activity about 3300/3200-2200 cal BCE", "2019 five-enclosure proposal explicitly provisional and different from six-enclosure model", "2025 plan revised to enclosures 1-9", "ditch 10 cuts older features and ditches 11-12", "ditch 1 has older V-section and later U-section phases", "enclosure 9 is cut by enclosure 5"],
+      "limit": "The reports are one OF-IB-VALENCINA-NORTH program family; the phase sequence contradicts synchronous rings, and no navigable water-ring function, documented marine destruction horizon, or independent transmission is established."
+    },
+    {
+      "from": "marroquies_bajos_concentric_ditches",
+      "to": "composite_source_complex",
+      "relation": "supports_real_concentric_settlement_engineering_and_possible_water_management",
+      "evidence": ["113 ha", "at least six concentric ditches", "inner settlement and outer fields", "defensive and irrigation interpretations"],
+      "limit": "The settlement is inland, millennia too late for the literal date, multi-phase, not submerged, and independently unnamed in the Atlantis tradition."
+    },
+    {
+      "from": "valencina_ditched_aggregation",
+      "to": "marroquies_bajos_concentric_ditches",
+      "relation": "demonstrates_feature_fragmentation_between_western_and_ring_geometry_controls",
+      "evidence": ["western palaeoestuary features cluster at Valencina", "strong concentric geometry clusters at Marroquies"],
+      "limit": "Separate sites cannot be merged into one location claim."
+    },
+    {
+      "from": "donana_pln_tsu1",
+      "to": "valencina_ditched_aggregation",
+      "relation": "shell_date_overlaps_valencina_window_without_synchronizing_events",
+      "evidence": ["One PN/PLN assay B-228881: 4269-3665 cal BP in 2015, 4400-4090 in 2020 and 4256-3845 in 2025", "Valencina activity nearly ends 2300-2200 BCE", "5.57%-35.28% conditional shell-date mass in the window across published regional Marine20 scenarios"],
+      "limit": "All three printed envelopes contain the activity-decline window, but shell carbon and bed deposition are distinct. The multi-core printed intersection is younger, and no event layer or damage horizon is reported at Valencina."
+    },
+    {
+      "from": "barbate_zahara_4ka_deposit",
+      "to": "donana_pln_tsu1",
+      "relation": "partially_replicates_circa_4ka_regional_high_energy_process",
+      "evidence": ["independent outcrop core GPR and OSL program", "BAR 06-1: 4.32 +/- 0.90 ka", "BAR 06-2: 3.88 +/- 0.56 ka"],
+      "limit": "The authors leave same-event correlation unresolved; incomplete OSL bleaching and reworked shells limit precision."
+    },
+    {
+      "from": "hinojos_origin_family",
+      "to": "donana_pln_tsu1",
+      "relation": "supplies_project_measurements_and_interpretations",
+      "evidence": ["Hinojos annual reports", "Rodriguez-Ramirez et al. 2014 and 2015"],
+      "limit": "The family inherited the Wickboldt-Kuhne Atlantis-Tartessos selection prior and counts once for Atlantis-facing independence."
+    },
+    {
+      "from": "hinojos_original_imagery_city",
+      "to": "natural_or_modern_ring_anomaly",
+      "relation": "retained_as_control_for_overinterpreted_surface_geometry",
+      "evidence": ["no matching central surface archaeology", "R-1 no earlier than Islamic-medieval", "ambiguous tomography anomalies at R-8, C-1 and A-4", "radar reached only a few decimetres in saline sediment at Cabannas I", "ancient deposits too deep to create surface marks", "independent official 1956-2022 orthophoto series does not reproduce stable claimed foundations"],
+      "limit": "The combined evidence rejects the visible-city reading, not deeper or geographically separate occupation."
+    },
+    {
+      "from": "mdt05_first_coverage",
+      "to": "hinojos_revised_surface_patch",
+      "relation": "supports_relative_high_at_conditional_locator",
+      "evidence": ["11 of 18 API and 10 of 18 WCS rotations clear the four-sided threshold at the later WGS84 interpretation"],
+      "limit": "Unresolved vertical accuracy and origin. Synthetic ridges and smooth mounds can pass. Of 39 matched marsh highs, 19 pass and 10 equal or beat B's rotation count."
+    },
+    {
+      "from": "pnoa_historical_imagery_control",
+      "to": "hinojos_revised_surface_patch",
+      "relation": "recovers_recurrent_patch",
+      "evidence": ["Four dates with curved margins and changing tone"],
+      "limit": "Equal-axis ellipse fits better than a rectangle. Equal-area results differ."
+    },
+    {
+      "from": "pnoa_historical_imagery_control",
+      "to": "natural_or_modern_ring_anomaly",
+      "relation": "independently_supports_formation_process_control",
+      "evidence": ["1956-1957 American-flight orthophoto", "1981 National flight", "2002 SIGPAC", "2004 2010 and 2022 PNOA", "persistent landforms with changing wetness vegetation margins and tracks"],
+      "limit": "Orthophotos do not test deeply buried or spatially separate prehistoric occupation."
+    },
+    {
+      "from": "campos_pre_hinojos_donana_survey",
+      "to": "el_abalario_carrizosa_vetalarena",
+      "relation": "independently_supports_wider_landscape_use",
+      "evidence": ["1991 survey published in 1993", "lithic localities near wetlands and old coastal contacts"],
+      "limit": "It does not identify Carrizosa, a primary Event A surface, or a destroyed settlement."
+    },
+    {
+      "from": "donana_heritage_catalog_archive_gate",
+      "to": "el_abalario_carrizosa_vetalarena",
+      "relation": "bounds_public_record_search_without_advancing_candidate",
+      "evidence": ["1992-1993 catalogue re-located existing Hinojos records but omits public entry list", "public IAPH result exposes only medieval La Alqueria as archaeological", "CSIC bibliography identifies 2010 Phase II report EBD 18/2009 and 07/PU/HU/07", "CSIC bibliography identifies 2009 Phase I report 17/2005 and 2006-2007 reports IDPH.EN 11/05/PU/HU", "accepted manuscript reports Carrizosa-Vetalarena sherd transfer to CSIC Merida but exposes no item catalogue"],
+      "limit": "The restricted reports remain OF-IB-HINOJOS; finding-aid and dataset-registry negatives do not prove buried, protected, unindexed, unregistered, or non-public records are absent."
+    },
+    {
+      "from": "carrizosa_transported_sink",
+      "to": "el_abalario_carrizosa_vetalarena",
+      "relation": "requires_plural_source_and_mixing_test",
+      "evidence": ["small sherds described as highly reworked and transported", "published group photograph lacks an item key, depths and a link to B-287646", "item-level catalogue unavailable"],
+      "limit": "A mixed sink cannot define one source settlement or a site boundary. The reused assay ID does not connect S6, CV1 or these sherds to one physical context."
+    },
+    {
+      "from": "donana_pln_tsu1",
+      "to": "el_abalario_carrizosa_vetalarena",
+      "relation": "provides_regional_process_context_for_provenance_test",
+      "evidence": ["Event A facies correlated through S7 S9 S11 PN and ML", "approximately 10 km reported extent"],
+      "limit": "The sediment correlation is a same-family hypothesis, not a pooled event age or a dated causal link to the displaced pottery."
+    },
+    {
+      "from": "el_abalario_carrizosa_vetalarena",
+      "to": "composite_source_complex",
+      "relation": "priority_provenance_test_for_possible_western_occupied_contexts",
+      "evidence": ["affected Copper Age landscape", "multi-core high-energy event", "regional settlement decline near the Chalcolithic-Early Bronze Age transition"],
+      "limit": "Possible source areas, transport mechanisms, and mixing histories remain unresolved; aridification and social reorganization are alternatives, and settlement scale, polity, and transmission are unknown."
+    },
+    {
+      "from": "donana_pln_tsu1",
+      "to": "composite_source_complex",
+      "relation": "provides_possible_regional_high_energy_ingredient_without_synchronization",
+      "evidence": ["marine high-energy proxies", "printed calibrations of one shell contain the Valencina decline window", "independent Barbate circa-4-ka process control", "former Gulf of Tartessos setting"],
+      "limit": "A shell age does not date a wave. Valencina stands more than 100 m above the floodplain, models attenuate inner-gulf tsunamis, and neither a causal link nor a transmission path is known."
+    },
+    {
+      "from": "western_name_audit",
+      "to": "gades_tartessos",
+      "relation": "supports_gadeira_vocabulary_for_western_setting",
+      "evidence": ["Pindar Nemean 4.69-72 and Herodotus 4.8 independently attest Gadeira", "Critias 114b gives the Gadeiric region at the edge allotted to Gadeiros/Eumelos"],
+      "limit": "A geographical connection does not identify a capital, identify a named ruler outside Plato, or establish a transmission path."
+    },
+    {
+      "from": "western_name_audit",
+      "to": "unitary_western_dossier",
+      "relation": "does_not_supply_a_western_named_polity_join",
+      "evidence": ["P.Oxy. VIII 1084 is a Roman-period copy (100-150 CE in Princeton APIS, 100-199 CE in DCLP) with uncertain relationship to Hellanicus", "its secure prose wording names Lycus and the Isles of the Blessed, not a king Atlas", "separate Venetian scholion, Hesiodic fragment and Cádiz objects have different roles"],
+      "limit": "The 62-work lexical comparison is exploratory and follows reading the target. It is not a calibrated rarity or transmission estimate."
+    },
+    {
+      "from": "hinojos_public_csic_records",
+      "to": "donana_heritage_catalog_archive_gate",
+      "relation": "supersedes_route_limited_public_log_gap_only",
+      "evidence": ["nine deposits surfaced via the DIGITAL.CSIC project-author listing", "2006 and 2009 Vorsevi logs, Beta/Uppsala records and geophysics are public"],
+      "limit": "This is not a new release date or a new IAPH query. The four named restricted reports, protection catalogue, site cards, and pottery item key remain unresolved. All project records retain the Hinojos origin family."
+    },
+    {
+      "from": "hinojos_public_csic_records",
+      "to": "hinojos_b287646_provenience_conflict",
+      "relation": "supplies_certificate_and_core_box_evidence",
+      "evidence": ["November 2010 Beta certificate: B-287646 labelled S6, 500 cm", "2014 S6 and 2015 CV1 entries both show 50 cm", "the two depths fall in different S6 core boxes, and 5 m exceeds reported CV1 drill length"],
+      "limit": "The shared assay is confirmed; field depth, operation and shell deposition are unresolved until recovery and split records are reconciled."
+    },
+    {
+      "from": "hinojos_b287646_provenience_conflict",
+      "to": "el_abalario_carrizosa_vetalarena",
+      "relation": "withdraws_physical_context_alias_and_shell_to_pottery_age_link",
+      "evidence": ["one B-287646 conventional age of 4370 +/- 40 BP", "conflicting submitted and published depths"],
+      "limit": "Retain the public S6 coordinate as a geological reference only; it is not the CV1 or sherd location."
+    },
+    {
+      "from": "carrizosa_group_pottery_photo",
+      "to": "carrizosa_transported_sink",
+      "relation": "illustrates_material_without_item_provenience",
+      "evidence": ["Celestino et al. 2016, pp. 90-91, Figure 4: six illustrated groups and a 0-2 cm scale"],
+      "limit": "The figure cannot resolve sherd counts, individual depths, refits, custody or an association with B-287646. The separate Vera find stays separate."
+    },
+    {
+      "from": "donana_pn_marine_calibration_sensitivity",
+      "to": "donana_pln_tsu1",
+      "relation": "limits_shell_date_interpretation_to_conditional_scenarios",
+      "evidence": ["one B-228881 assay, 4060 +/- 40 BP", "published Marine20 regional corrections span 5.57%-35.28% of modeled mass in the Valencina window", "invalid carryover of the Marine13 correction to Marine20 nearly reproduces Romero et al. numerical envelopes"],
+      "limit": "Numerical agreement does not recover the authors' actual CALIB settings. Shell age distributions do not date the bed or measure odds of tsunami, synchronicity or causation."
+    },
+    {
+      "from": "donana_event_a_shell_comparison",
+      "to": "donana_pln_tsu1",
+      "relation": "rules_out_simple_pooling_without_identifying_event_count",
+      "evidence": ["the five printed envelopes share 4066-3931 cal BP, 83 years younger at the closest edge than the Valencina decline window", "Ward-Wilson T = 46.92 with 4 df under one expected age, one common offset and lab errors alone"],
+      "limit": "Envelope intersection is not a joint confidence interval. S11 and ML provenience, varying reservoirs and shell reworking leave open one or more depositional events."
+    }
+  ],
+  "decision": {
+    "leading_model": "composite_source_complex",
+    "leading_model_limit": "The named Greek composite is the leading inherited-material model, but the literary null is not rejected.",
+    "leading_geographic_source_zone": "Atlantic approaches spanning Gades-Tartessos and Lixus-Lower Loukkos as a low-specificity geography and wealth substrate",
+    "found_single_city": false,
+    "completion_gate_met": false,
+    "next_discriminator": "The target, witnesses, protocol, packets, and pass-specific output contracts are frozen. Finish the qualified two-reviewer Greek span, lexeme, morphology, and residue audit; then create disjoint hash-bound deliveries and obtain independent Greek-competent relation, coreference, and causal-order coding. In parallel, lawfully obtain the four exact restricted Hinojos reports and the missing field-to-lab mapping, shallow CV1 log, and item-level pottery catalogue. Independently bracket S7/S9 and any intact occupied event context before testing correlation with Barbate. Datum-resolve the independent public SO175 raw EM120 summit crossing against an author-supplied TV-GIB 5 m/raw EM300 surface. EW0107 remains a southern-transect control; RC2911 remains only a wider-AOI and catalogue-access control unless source bytes or an NCEI correction reverse the zero-point summit result."
+  }
+}

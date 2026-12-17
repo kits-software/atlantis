@@ -1,0 +1,553 @@
+{
+  "asOf": "2026-12-12",
+  "scope": {
+    "purpose": "Test whether reported marine ages have already had a reservoir correction, whether their provenance is physically verified, and how the comparison to Huelva's seventh or early sixth century BCE wall changes. Retain all six regional rows including adverse checks; no claim of synchrony from overlap.",
+    "sources": "Public source tables; no authenticated access, contacts or field actions. Published Huelva and Domingo Rubio contexts, no new AOI.",
+    "stop": "Locate lab/author correction evidence, use independent calibrated controls for convention sensitivity, advance archive/urban evidence where possible. If no tie, record scope and do not infer missing data never existed."
+  },
+  "retained": {
+    "berdigon.pdf": "fa545ecfe322fbef7de53c6295570bed7b4b461bcc845a5c944f2459a560a3b7",
+    "geo97.pdf": "f88dda4b4b5941cde30a38e7c9e9269c48bc469bf449b4ccce61886ca5432eb0",
+    "hep.pdf": "45a7c43421ee81174497f3e9078363757647eb33089882c7f2168b4f52277e68",
+    "monjas.pdf": "5fa3d413b10d0da6699d33ba4c2fb767cc1c2435e086beb8e0d729a956b54fbc",
+    "palacios2024.pdf": "07e77fad75b3465999a88c6c14dd026bbaf78667a0a878cd8f9e40912134f686",
+    "plaza.pdf": "842a792cd7e5cd16d0505a81aefce7655843509939cfe1d5e1142488b8fd8272",
+    "san.pdf": "fc0834950690ab8d06b3e1f82d286e95005a71eae86b94726c2222264e26c9e6",
+    "tresdeagosto.pdf": "bfdc7107f0eb354d2b0bbc38e88b53a9b452003349b8b880880e3321f750e019",
+    "vazquez.pdf": "ae42b821fe9dcaa9c9dcdf016749360e8fedd58b62fa82445692d929e68e5408"
+  },
+  "sectionSources": "Public articles and table transcriptions. See port-ledger.json for authors and locators. No permission for redistribution of figures assumed.",
+  "geo97": {
+    "locator": "González-Regalado and Ruiz Muñoz, Geogaceta 21 (1997) pp.125–126, Fig.1. Manual visual reading of scan, not web table reconstruction.",
+    "grams": 50,
+    "rows": "Core number; ordered individuals and species rows as printed. Include zeros, do not regularize irregular sample labels.",
+    "cores": [
+      [
+        1,
+        [
+          122,
+          65
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      [
+        2,
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      [
+        3,
+        [
+          15,
+          37,
+          38,
+          12,
+          21
+        ],
+        [
+          7,
+          8,
+          6,
+          5,
+          2
+        ]
+      ],
+      [
+        4,
+        [
+          17,
+          21,
+          16,
+          102,
+          0
+        ],
+        [
+          5,
+          8,
+          5,
+          4,
+          0
+        ]
+      ],
+      [
+        5,
+        [
+          16,
+          5,
+          774,
+          278,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          5,
+          5,
+          0,
+          0
+        ]
+      ],
+      [
+        6,
+        [
+          25,
+          38,
+          32,
+          68,
+          248,
+          4
+        ],
+        [
+          3,
+          6,
+          2,
+          6,
+          9,
+          2
+        ]
+      ],
+      [
+        7,
+        [
+          26,
+          610,
+          51
+        ],
+        [
+          8,
+          5,
+          4
+        ]
+      ],
+      [
+        8,
+        [
+          0,
+          24,
+          42,
+          16
+        ],
+        [
+          0,
+          7,
+          7,
+          4
+        ]
+      ],
+      [
+        9,
+        [
+          32,
+          608,
+          22,
+          1
+        ],
+        [
+          5,
+          6,
+          6,
+          1
+        ]
+      ]
+    ],
+    "core3": {
+      "notes": "Selected after seeing Fig. 1. Nonblank species cells read top to bottom. Row indices follow the older printed order. New names not assumed to be biological synonyms.",
+      "rowKeys": [
+        "Ammonia inflata",
+        "Ammonia beccari",
+        "Astrononion stelligerum",
+        "Bolivina spathulata",
+        "Bulimina subulata",
+        "Cornuspira involvens",
+        "Cribroelph. vadescens",
+        "Elphidium advenum",
+        "Elphidium crispum",
+        "Elphidium macellum",
+        "Elphidium oceanensis",
+        "Elphid. williamsoni",
+        "Florilus boueanum",
+        "Gaud. pseudocollinsi",
+        "Haynesina germanica",
+        "Heterolepa bellincionii",
+        "Jadammina macrescens",
+        "Planorbul. mediterranens.",
+        "Protelphidium granosum",
+        "Quinqueloculina jugosa",
+        "Quinqueloc. seminulum",
+        "Rosalina globularis",
+        "Triloculina oblonga",
+        "Trochammina inflata"
+      ],
+      "countsByRow": {
+        "1": [
+          5,
+          14,
+          17,
+          5,
+          0
+        ],
+        "2": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "3": [
+          1,
+          8,
+          15,
+          1,
+          0
+        ],
+        "5": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "6": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "7": [
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "9": [
+          0,
+          6,
+          0,
+          1,
+          0
+        ],
+        "10": [
+          2,
+          0,
+          3,
+          0,
+          0
+        ],
+        "12": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "17": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "20": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "21": [
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "22": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "23": [
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        "24": [
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      }
+    }
+  },
+  "later": {
+    "locator": "González-Regalado et al., §3.2 and Table 1 p.106, public text. Nonblank percentages by taxon in source order. Column spacing lost: compare row prefixes only; do not reconstruct individual later blank cells.",
+    "grams": 50,
+    "densityPerG": 10,
+    "series": {
+      "VR-3": {
+        "richness": [
+          7,
+          8,
+          6,
+          5,
+          2
+        ],
+        "density": [
+          3,
+          7.4,
+          7.6,
+          2.2,
+          4.2
+        ]
+      },
+      "VR-17": {
+        "richness": [
+          2,
+          3,
+          6,
+          5,
+          0
+        ],
+        "density": [
+          3,
+          "<1",
+          15.5,
+          5.5,
+          0
+        ]
+      }
+    },
+    "rowMap": "Earlier one-based taxon key mapped for the numerical test only. Compare exact calculated one-decimal prefixes, not all later taxa or taxonomic identity.",
+    "rows": {
+      "1": [
+        "Ammonia tepida",
+        33.3,
+        37.8,
+        44.7,
+        45.5,
+        66.7,
+        66.6,
+        43.3,
+        67.3
+      ],
+      "2": [
+        "Ammonia beccarii",
+        13.3,
+        33.3
+      ],
+      "3": [
+        "Astrononion stelligerum",
+        6.7,
+        21.6,
+        39.5,
+        9.1,
+        37,
+        21.7
+      ],
+      "5": [
+        "Bulimina subulata",
+        6.7,
+        2.7
+      ],
+      "6": [
+        "Cornuspira involves",
+        2.7
+      ],
+      "7": [
+        "Cribroelphidium vadescens",
+        10.8,
+        0.4
+      ],
+      "9": [
+        "Elphidium crispum",
+        16.2,
+        9.1,
+        33.3
+      ],
+      "10": [
+        "Elphidium macellum",
+        13.3,
+        7.9
+      ],
+      "11": [
+        "Elphidium oceanensis",
+        1.7
+      ],
+      "12": [
+        "Elphidium williamsoni",
+        2.6,
+        10.8,
+        9.4
+      ],
+      "15": [
+        "Haynesina germanica",
+        7
+      ],
+      "17": [
+        "Jadammina macrescens",
+        28.6
+      ],
+      "20": [
+        "Quinqueloculina jugosa",
+        13.3
+      ],
+      "21": [
+        "Quinqueloculina seminulum",
+        13.3,
+        2.7,
+        2.6,
+        18.2
+      ],
+      "22": [
+        "Rosalina globularis",
+        5.4,
+        1.1
+      ],
+      "23": [
+        "Triloculina oblonga",
+        2.6,
+        18.2,
+        0.3
+      ],
+      "24": [
+        "Trochammina inflata",
+        71.4
+      ]
+    }
+  },
+  "dating": {
+    "source": "huelva-inputs.json tables.geom and tables.basal VR-3. Use printed 2σ as numerical controls only. Preceding project-wide broad screen carried forward; subwindows are exploratory, not chosen dates.",
+    "windowBCE": {
+      "broad": [
+        700,
+        500
+      ],
+      "seventh": [
+        700,
+        601
+      ],
+      "earlySixth": [
+        600,
+        576
+      ]
+    },
+    "publishedSetup": "Test Marine04 +100 ±100 for both inputs as a common legacy reconstruction. The numerical fit cannot identify the operator's curve or the physical specimens.",
+    "regional": "Soares & Valério 2025 Table 1, all and both subsets. Δ20R high subset mostly relates to a much earlier interval; this is a stress test. No paired interval spans the target window.",
+    "pairedBoundsBP": [
+      [
+        5573,
+        4882
+      ],
+      [
+        5307,
+        4887
+      ],
+      [
+        5294,
+        4859
+      ],
+      [
+        5304,
+        4848
+      ],
+      [
+        5211,
+        3931
+      ],
+      [
+        2299,
+        1831
+      ],
+      [
+        1862,
+        1414
+      ],
+      [
+        911,
+        732
+      ],
+      [
+        425,
+        1
+      ]
+    ]
+  },
+  "urban": {
+    "palacio": {
+      "figure3": [
+        "P/04/II/121/2003",
+        "P/04/II/121/1999"
+      ],
+      "inventory": "A/DJ 8108/1",
+      "readAs": "Heracles, restored initial",
+      "unitInterpretation": "Code segment 121; plausible unit, no key verified here.",
+      "directTrenchJoin": null,
+      "sharedWallMetres": 18
+    },
+    "vazquez": {
+      "trench1": {
+        "sand": 59,
+        "wall": 63
+      },
+      "trench4": {
+        "sand": 105,
+        "wall": 110,
+        "fall": 111,
+        "laterRunoff": 82,
+        "laterWall": 103
+      }
+    },
+    "berdigon": {
+      "trench1": {
+        "phaseOrderOldToYoung": [
+          25,
+          27,
+          26,
+          23,
+          22
+        ],
+        "note": "UE27 from text and plate I, not separately labelled in fig.2. 22 and 23 have lateral variability.",
+        "figure10": [
+          "BE13/06/I/22/328",
+          "BE13/06/I/22/329",
+          "BE13/06/I/22/330",
+          "BE13/06/I/23/339",
+          "BE13/06/I/23/340"
+        ]
+      },
+      "trench2": {
+        "earlierChannel": 21,
+        "figure10": [
+          "BE13/06/II/20/299",
+          "BE13/06/II/21/308"
+        ]
+      },
+      "overlyingAmphora": {
+        "number": 330,
+        "type": "T.1.3.2.4",
+        "assignedCenturyBCE": 5
+      },
+      "warning": "No. 330 is not a direct date on the fall; #308 is a sixth-century attribution from the other trench."
+    }
+  }
+}

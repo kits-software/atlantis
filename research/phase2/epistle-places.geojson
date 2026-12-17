@@ -1,0 +1,212 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "emp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.119886,
+          42.134956
+        ]
+      },
+      "properties": {
+        "name": "Empúries · museum area",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=42.134956%2C3.119886",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Northern Neapolis context; not the find room.",
+        "sourceCredit": "Pobles de Catalunya",
+        "sourceUrl": "https://www2.poblesdecatalunya.cat/mapa_element.php?e=4964",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pech",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.956447,
+          43.045639
+        ]
+      },
+      "properties": {
+        "name": "Pech Maho",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=43.045639%2C2.956447",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Site reference only; not a river mooring.",
+        "sourceCredit": "Aude Tourisme",
+        "sourceUrl": "https://www.audetourisme.com/en/fiche/sigean/oppidum-de-pech-maho_TFOPCULAR011V508P8U/",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sig",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.979537,
+          43.028854
+        ]
+      },
+      "properties": {
+        "name": "Sigean · museum",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=43.028854%2C2.979537",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Modern town associated with the northern name proposal.",
+        "sourceCredit": "Aude Tourisme",
+        "sourceUrl": "https://www.audetourisme.com/fr/fiche/sigean/musee-des-corbieres_TFOPCULAR0110000053/",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grau",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.239671,
+          39.635332
+        ]
+      },
+      "properties": {
+        "name": "Grau Vell · tower",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.635332%2C-0.239671",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Coastal reference for the southern proposal; not the excavated sheet.",
+        "sourceCredit": "Mapcarta",
+        "sourceUrl": "https://mapcarta.com/N4027628161",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sag",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.277884,
+          39.678484
+        ]
+      },
+      "properties": {
+        "name": "Sagunt · museum",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.678484%2C-0.277884",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Collection reference only; custody unresolved.",
+        "sourceCredit": "AroundUs",
+        "sourceUrl": "https://es.aroundus.com/p/10156386-museo-historico-de-sagunto",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "san",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.191521,
+          36.468414
+        ]
+      },
+      "properties": {
+        "name": "San Fernando · Castillo de San Romualdo",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.468414%2C-6.191521",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Town landmark for the Cádiz Bay pottery comparison, not a workshop.",
+        "sourceCredit": "Mapcarta",
+        "sourceUrl": "https://mapcarta.com/es/W571956710",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ugarit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.785126,
+          35.60231
+        ]
+      },
+      "properties": {
+        "name": "Ugarit",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.602310%2C35.785126",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "General site of the earlier independent control.",
+        "sourceCredit": "Mapcarta",
+        "sourceUrl": "https://mapcarta.com/W145167629",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tyre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.195833,
+          33.269167
+        ]
+      },
+      "properties": {
+        "name": "Tyre",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=33.269167%2C35.195833",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Public World Heritage reference, not the anchorage.",
+        "sourceCredit": "UNESCO WHC 299",
+        "sourceUrl": "https://whc.unesco.org/en/list/299",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.066667,
+          32.916667
+        ]
+      },
+      "properties": {
+        "name": "Acre",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=32.916667%2C35.066667",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Modern reference only. Decimal formatting does not imply survey accuracy.",
+        "observation": "Minute-resolution town reference; ancient destination reading.",
+        "sourceCredit": "UNESCO nomination 1042",
+        "sourceUrl": "https://whc.unesco.org/uploads/nominations/1042.pdf",
+        "fieldwork_authorized": false
+      }
+    }
+  ]
+}

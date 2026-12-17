@@ -1,0 +1,212 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "banasa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.1154,
+          34.6019
+        ]
+      },
+      "properties": {
+        "name": "Banasa",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.601900%2C-6.115400",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "observation": "Public town reference, not an individual workshop.",
+        "sourceCredit": "ToposText",
+        "sourceUrl": "https://topostext.org/place/346-61UBan",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BAN",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.113055,
+          34.602992
+        ]
+      },
+      "properties": {
+        "name": "Gharb · BAN",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.602992%2C-6.113055",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "observation": "Riverside BAN-BS, not the southern quarter.",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BANQS",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.117196,
+          34.600047
+        ]
+      },
+      "properties": {
+        "name": "Gharb · BANQS",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.600047%2C-6.117196",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "observation": "Southern district core; not a find location.",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BANC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.11550204,
+          34.60221155
+        ]
+      },
+      "properties": {
+        "name": "Secondary cardo",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.602212%2C-6.115502",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "observation": "BAN-C group reference; not each borehole.",
+        "sourceCredit": "EauMaghreb",
+        "sourceUrl": "https://shs.hal.science/halshs-02068650",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "control",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.11872213,
+          34.60765625
+        ]
+      },
+      "properties": {
+        "name": "Dry-image river control",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.607656%2C-6.118722",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "observation": "Selected 20 m centre in the current Sebou. Not an ancient channel fix.",
+        "sourceCredit": "Contains modified Copernicus Sentinel data (2025).",
+        "sourceUrl": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ksiri",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9566,
+          34.5734
+        ]
+      },
+      "properties": {
+        "name": "Mechra Bel Ksiri",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.573400%2C-5.956600",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "observation": "Town only; endpoint check, not a berth.",
+        "sourceCredit": "OpenStreetMap via Mapcarta",
+        "sourceUrl": "https://mapcarta.com/25439502",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kenitra",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.64487,
+          34.27151
+        ]
+      },
+      "properties": {
+        "name": "Port of Kenitra",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.271510%2C-6.644870",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Published reference or grid conversion, not field precision.",
+        "observation": "Modern port proxy, not the 1914 quay position.",
+        "sourceCredit": "GeoNames via Mapcarta",
+        "sourceUrl": "https://mapcarta.com/fr/31908164",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scene",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.17709596,
+              34.56115686
+            ],
+            [
+              -6.04645513,
+              34.55806367
+            ],
+            [
+              -6.04326209,
+              34.64812368
+            ],
+            [
+              -6.17404368,
+              34.65122723
+            ],
+            [
+              -6.17709596,
+              34.56115686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Banasa · Sentinel-2 analysis window",
+        "googleMapsLink": "https://www.google.com/maps/@34.604645,-6.110179,12z",
+        "featureRole": "image-footprint",
+        "locationClass": "ordinary",
+        "sensitivity": "public",
+        "precision": "Four UTM grid corners, reported in WGS84.",
+        "observation": "Same raster bounds on all three dates. 20 m scene classes are not bathymetry.",
+        "sourceCredit": "Contains modified Copernicus Sentinel data (2025, 2026).",
+        "sourceUrl": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+        "imagePath": "plates/banasa/flood.png",
+        "imageSourceId": "29SQU-20250808-20260214-20260224",
+        "imageCaption": "Dry and February observations; cloud excluded in counts.",
+        "fieldwork_authorized": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "ij_952aeeccb343",
+  "question": "Can two groups explain all Asian ivory entries in the early Guadalquivir row?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {
+      "id": "GS13",
+      "originFamily": "Iberian-ivory-2013",
+      "kind": "García Sanjuán et al. 2013, European Journal of Archaeology",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.1179/1461957113Y.0000000037",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Guadalquivir and Cádiz",
+        "temporal": "c. 3200/3000–1900 BCE",
+        "collection": "Tables 1–4, pp. 623–627",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Repeated labels, five rows and four objects in prose, no item keys in Table 4"
+      ]
+    },
+    {
+      "id": "MS",
+      "originFamily": "Iberian-ivory-2013",
+      "kind": "Southampton author manuscript",
+      "capability": "authoritative-record",
+      "locator": "https://eprints.soton.ac.uk/353784/1/Garc%25C3%25ADa%2520Sanju%25C3%25A1n%2520et%2520al.pdf",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Guadalquivir and Cádiz",
+        "temporal": "Copper and Early Bronze Ages",
+        "collection": "Table 2, Table 4 and discussion",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Same paper. Search index text accessible, direct local download returned HTTP 401. Typeset author copy also checked online."
+      ]
+    },
+    {
+      "id": "SX",
+      "originFamily": "Iberian-ivory-2013",
+      "kind": "Schuhmacher synthesis",
+      "capability": "authoritative-record",
+      "locator": "https://publications.dainst.org/books/dai/catalog/view/2087/2780/5011",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "corroboration",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Southern Iberia",
+        "temporal": "Later Copper Age",
+        "collection": "Scientific Analysis, PDF p. 21",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Overlapping investigator and samples, not new species testing"
+      ]
+    },
+    {
+      "id": "D18",
+      "originFamily": "Oxford-402",
+      "kind": "García Sanjuán et al. 2018",
+      "capability": "authoritative-record",
+      "locator": "https://dspace.stir.ac.uk/retrieve/de7b61da-36a0-4d9d-9acb-7fbf0bc666e4/GarciaSanjuan_etal_JWorldPrehist_2018.pdf",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "CC BY 4.0",
+      "coverage": {
+        "spatial": "Valencina IES",
+        "temporal": "Third millennium BCE",
+        "collection": "Table 3 PDF p. 25, IES Figs. 11–12",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Oxford IDs not linked to Elf IDs. Rendered with pdftoppm -f 25 -l 25 -scale-to 1700 -singlefile -png. Web transcription of T values rejected in favour of printed row."
+      ]
+    },
+    {
+      "id": "CRAFT",
+      "originFamily": "Valencina-objects",
+      "kind": "Luciañez-Triviño et al., Cambridge Archaeological Journal",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.1017/S0959774321000287",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "negative-control",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina",
+        "temporal": "Copper Age",
+        "collection": "IES and interpretation of debris",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Overlapping collection and authors, caution about scale"
+      ]
+    },
+    {
+      "id": "LH",
+      "originFamily": "interpretive-review",
+      "kind": "Legarra Herrero, Complutum",
+      "capability": "authoritative-record",
+      "locator": "https://discovery.ucl.ac.uk/id/eprint/10220214/1/Legarra%20Herrero%202026%20complutum.pdf",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "negative-control",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Iberia",
+        "temporal": "Third millennium BCE",
+        "collection": "pp. 431–432 §2.2",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Critique, no reassay"
+      ]
+    },
+    {
+      "id": "LB",
+      "originFamily": "La-Belena",
+      "kind": "Navero Rosales et al. 2026",
+      "capability": "authoritative-record",
+      "locator": "https://www.nature.com/articles/s41598-026-44569-3",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "negative-control",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "La Beleña",
+        "temporal": "Iberian prehistory",
+        "collection": "Figs. 7, 9–10 and Discussion",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "The 19 collagen specimens and 27 infrared samples are different denominators. Different site."
+      ]
+    },
+    {
+      "id": "Q",
+      "originFamily": "Palace-Museum",
+      "kind": "Microchemical Journal, 2026",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.1016/j.microc.2026.119956",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "negative-control",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Palace Museum",
+        "temporal": "Qing period",
+        "collection": "Abstract, ten dowels",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Different materials and depositional history. Indexed abstract only for this check."
+      ]
+    },
+    {
+      "id": "BJ",
+      "originFamily": "Bom-Jesus",
+      "kind": "de Flamingh et al. 2021 supplement",
+      "capability": "authoritative-record",
+      "locator": "https://repository.up.ac.za/bitstream/handle/2263/86399/DeFlamingh_SourcingSupplInfo_2021.pdf?sequence=2",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "negative-control",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "One shipwreck tusk",
+        "temporal": "1500s CE",
+        "collection": "Table S4, B6082, 6 and 14 mm",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "One selected African example cannot assign Valencina species or frequencies."
+      ]
+    },
+    {
+      "id": "MAP",
+      "originFamily": "Sevilla-guide",
+      "kind": "Provincial visitor resource",
+      "capability": "authoritative-record",
+      "locator": "https://patricia.dipusevilla.es/ver-punto/es/01972037-d764-7c70-ad6f-fd6b1fca3122",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "manual-reference",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina museum",
+        "temporal": "Present",
+        "collection": "Public map and displays",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Not a findspot or evidence of custody."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "counts",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The intact seven-group model gives one allocation in 128 matching both rows. All ten early Asian entries are in IES and PP4.",
+      "scope": "Southwestern Iberia, 2013 synthesis, two Table 4 rows",
+      "evidence": [
+        {
+          "sourceId": "GS13",
+          "locator": "Tables 2 and 4, pp. 626–627",
+          "note": "26 entries plus two each at Cueva Antoniana and Los Algarbes. See test_counts.py.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "MS",
+          "locator": "Tables 2 and 4",
+          "note": "Same counts and repeated labels.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SX",
+          "locator": "PDF p. 21",
+          "note": "Later group assignments compatible with reconstruction.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Keeping monuments together may be wrong. The article does not publish the actual join."
+      ],
+      "alternatives": [
+        "Allow individual row splits. There are 19,448 assignments without phase constraints."
+      ],
+      "whatWouldChange": "Original source spreadsheet using different entries or periods.",
+      "unsearched": [
+        "Unpublished specimen-to-period list"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Reproduce later as well as early counts and relax grouping.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      }
+    },
+    {
+      "id": "chips",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Two chips in feature 402/403 yield T values of 2.1, 15.1 and 10.9 for age, carbon and nitrogen respectively.",
+      "scope": "Two Oxford samples in 2018 Table 3",
+      "evidence": [
+        {
+          "sourceId": "D18",
+          "locator": "Table 3, 402/403, OxA-28285 and OxA-30382",
+          "note": "Original page and recalculation. 30 cm refers to the ivory cluster.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Web extraction confused isotope test values with values in an earlier row."
+      ],
+      "alternatives": [
+        "Within-tusk variation could account for isotope differences."
+      ],
+      "whatWouldChange": "Revised measurement or uncertainty model.",
+      "unsearched": [
+        "Original lab reports"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Check printed test statistic against independent arithmetic.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      }
+    },
+    {
+      "id": "number",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The dated fragments came from two different tusks.",
+      "scope": "Within-tusk versus between-tusk differences for archaeological dentine collagen",
+      "evidence": [
+        {
+          "sourceId": "D18",
+          "locator": "Table 3",
+          "note": "Dates consistent, carbon and nitrogen differences exceed analytical error.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "BJ",
+          "locator": "Table S4, B6082",
+          "note": "Larger differences occur within a tusk.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Single tusk yields 3.7 and 1.5 per mille contrasts at two growth increments."
+      ],
+      "alternatives": [
+        "Two parts of one tusk, or different tusks from one animal."
+      ],
+      "whatWouldChange": "Physical refit or reliable evidence of different individuals.",
+      "unsearched": [
+        "Fragment joins and item-level reanalysis"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "One tusk from an unrelated deposit, selected after inspecting the data.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      },
+      "referenceClass": "Within-tusk versus between-tusk differences for archaeological dentine collagen",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Exploratory selection, no representative sampling.",
+        "implication": "No frequency or probability inference."
+      }
+    },
+    {
+      "id": "asian",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Asian elephant ivory was worked locally in the sampled pit assemblage.",
+      "scope": "IES production waste in the 2013 publication",
+      "evidence": [
+        {
+          "sourceId": "GS13",
+          "locator": "Table 2",
+          "note": "Asian identification for Elf 766–770.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "D18",
+          "locator": "Table 3",
+          "note": "Dates, not taxon.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "CRAFT",
+          "locator": "Morphologies and designs",
+          "note": "Production waste and limits of workshop interpretation.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "LB",
+          "locator": "Figures 7 and 10, discussion",
+          "note": "Infrared features are not uniquely diagnostic.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "Q",
+          "locator": "Abstract",
+          "note": "Spectral overlap.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "LH",
+          "locator": "§2.2",
+          "note": "Historical and method objections.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The original work used multiple methods. Newer comparisons come from different material."
+      ],
+      "alternatives": [
+        "A mistaken species assignment, or debris moved from elsewhere."
+      ],
+      "whatWouldChange": "Blinded taxonomic reanalysis of securely linked offcuts and review of cut surfaces and context.",
+      "unsearched": [
+        "Unpublished archived samples and records of transfers"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Compare independently identified references and evaluate preservation.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      },
+      "referenceClass": "IES production waste in the 2013 publication",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Exploratory selection, no representative sampling.",
+        "implication": "No frequency or probability inference."
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Original concordance",
+    "Preservation and custody",
+    "Species, individuals, routes and transaction counts"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "resolve-counts",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "counts"
+        ]
+      },
+      {
+        "id": "resolve-chips",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "chips"
+        ]
+      },
+      {
+        "id": "resolve-number",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "number"
+        ]
+      },
+      {
+        "id": "resolve-asian",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "asian"
+        ]
+      }
+    ]
+  }
+}

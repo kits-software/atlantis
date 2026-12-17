@@ -1,0 +1,68 @@
+{
+  "question": "Does one accumulation rate shared by HEL 1 and HEL 8 single out 373 BCE on the tested grid?",
+  "target": -373,
+  "testedCount": 15,
+  "classification": "model-sensitive",
+  "gate": "pass",
+  "declared": "model-sensitive",
+  "targetFitChanges": true,
+  "targetAloneChanges": false,
+  "runs": [
+    {
+      "id": "IntCal20-feasible",
+      "targetFits": false,
+      "rivalFits": [
+        -300,
+        -250,
+        -200,
+        -150
+      ],
+      "noFit": false
+    },
+    {
+      "id": "IntCal20-sensitivity99",
+      "targetFits": true,
+      "rivalFits": [
+        -400,
+        -372,
+        -300,
+        -250,
+        -200,
+        -150,
+        -100,
+        -50,
+        1
+      ],
+      "noFit": false
+    },
+    {
+      "id": "IntCal13-feasible",
+      "targetFits": false,
+      "rivalFits": [
+        -300,
+        -250,
+        -200,
+        -150
+      ],
+      "noFit": false
+    },
+    {
+      "id": "IntCal13-sensitivity99",
+      "targetFits": true,
+      "rivalFits": [
+        -400,
+        -372,
+        -350,
+        -300,
+        -250,
+        -200,
+        -150
+      ],
+      "noFit": false
+    }
+  ],
+  "limitations": "Exploratory stress test. Date probes, not a population. Shared constant rate is a deliberately restrictive assumption; both curves use the same samples. A 99% set is not a joint event interval.",
+  "designSha256": "18a82b84737daaf8415b30456fc6de6457a10f315b33fc4abadcffe8f2c67d5c",
+  "resultSha256": "72d62e4df16b62ca4898a74f8830cda805d7f749429042ef42ed0103f42527c6",
+  "checkerSha256": "047ff5403db25a1a8fe832b4be974f6becadca359c19e2b20a99e93761cde5b4"
+}

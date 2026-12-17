@@ -1,0 +1,370 @@
+{
+  "protocol": {
+    "file": "cardales-controls-protocol.json",
+    "sha256": "edc8e147e42719722c809e1d1b2f5550832779b90fc8839f99063cf811146255"
+  },
+  "sourceManifest": {
+    "file": "cardales-inputs.json",
+    "sha256": "b27136fd88ac7b9a91a6d1cbfe64445ebd5d9be41c69a0e275968d8bbc1ac798"
+  },
+  "terrain": {
+    "method": "Original 5 m MDT05 WCS; 2011 B locator under WGS84.",
+    "wcsSha256": "c32dc3f30b7a46144f2aee8cad001e34f5de4f58e7be1db19817c473f55bb464",
+    "bComponentCells": 674,
+    "bComponentAreaM2": 16850,
+    "interior": "Seeded 4-connected component at elevation >= 1.5 m.",
+    "exterior": "5 m cells at exactly 1 m elevation within 200 m of the published B locator, excluding the high component. Radius uses MDT cell centres."
+  },
+  "method": {
+    "unit": "Nominal hydroperiod days (September–August). WCS declares an inconsistent radiance unit.",
+    "pixelShape": [
+      41,
+      41
+    ],
+    "assignment": "Project native flood pixel centres to EPSG:25830 and look up the nearest MDT cell. Exact grid-edge ties go east or south. Shifts affect only the terrain lookup, along native east/north axes before projection; no interpolation of flood values.",
+    "shiftFractionsEastNorth": {
+      "center": [
+        0,
+        0
+      ],
+      "east": [
+        0.5,
+        0
+      ],
+      "west": [
+        -0.5,
+        0
+      ],
+      "north": [
+        0,
+        0.5
+      ],
+      "south": [
+        0,
+        -0.5
+      ]
+    },
+    "validity": "Exclude GDAL-masked, -32768, nonfinite, and values outside 0–366. Keep zeros.",
+    "eligibility": {
+      "minimumObserved": {
+        "interior": 8,
+        "exterior": 40
+      },
+      "minimumObservedFractionOfExpected": 0.8
+    },
+    "tails": "Min, linear 10th and 90th percentiles, median and max of valid pixels; partial samples can show tails but have no eligible contrast. Across shifts and cycles, tails describe contrasts.",
+    "contrast": "Exterior median minus interior median. Positive means lower mapped inundation on B.",
+    "paired": "Compare same-season contrasts from each version’s own grid, v2 minus v1. Keep exact ties and ineligible contrasts separate.",
+    "limits": "Descriptive comparison only; neighbouring pixels, shifts, cycles and both versions are not treated as independent. The versions share Landsat inputs. Published v2 rules use slope and DTM filters as well as vegetation rules; local processing lineage is not independently verified. These modeled durations cannot date or diagnose construction."
+  },
+  "series": {
+    "v2": {
+      "nativeEpsg": 32629,
+      "pixelSizeM": [
+        [
+          30.0,
+          30.0
+        ]
+      ],
+      "cyclesUnavailableInVersion": [],
+      "byShift": {
+        "center": {
+          "attempted": 11,
+          "eligible": 11,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 4,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 40.0,
+          "q90": 110.5,
+          "max": 133.5
+        },
+        "east": {
+          "attempted": 11,
+          "eligible": 11,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 4,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 40.0,
+          "q90": 111.0,
+          "max": 134.0
+        },
+        "west": {
+          "attempted": 11,
+          "eligible": 11,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 4,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 32.0,
+          "q90": 101.0,
+          "max": 125.0
+        },
+        "north": {
+          "attempted": 11,
+          "eligible": 11,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 4,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 32.0,
+          "q90": 92.0,
+          "max": 110.5
+        },
+        "south": {
+          "attempted": 11,
+          "eligible": 11,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 4,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 40.0,
+          "q90": 115.5,
+          "max": 142.5
+        }
+      }
+    },
+    "v1": {
+      "nativeEpsg": 25829,
+      "pixelSizeM": [
+        [
+          29.989925,
+          29.989925
+        ]
+      ],
+      "cyclesUnavailableInVersion": [
+        2024
+      ],
+      "byShift": {
+        "center": {
+          "attempted": 10,
+          "eligible": 10,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 3,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 47.0,
+          "q90": 151.75,
+          "max": 176.5
+        },
+        "east": {
+          "attempted": 10,
+          "eligible": 10,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 3,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 56.75,
+          "q90": 151.75,
+          "max": 176.5
+        },
+        "west": {
+          "attempted": 10,
+          "eligible": 10,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 3,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 47.0,
+          "q90": 151.7,
+          "max": 176.0
+        },
+        "north": {
+          "attempted": 10,
+          "eligible": 10,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 3,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 49.0,
+          "q90": 153.4,
+          "max": 193.0
+        },
+        "south": {
+          "attempted": 10,
+          "eligible": 10,
+          "ineligible": 0,
+          "signCounts": {
+            "positive": 7,
+            "tie": 3,
+            "negative": 0
+          },
+          "min": 0.0,
+          "q10": 0.0,
+          "median": 47.0,
+          "q90": 150.1,
+          "max": 160.0
+        }
+      }
+    }
+  },
+  "pairSummary": {
+    "center": {
+      "v2MinusV1": {
+        "attempted": 10,
+        "eligible": 10,
+        "ineligible": 0,
+        "signCounts": {
+          "positive": 2,
+          "tie": 3,
+          "negative": 5
+        },
+        "min": -149.0,
+        "q10": -53.6,
+        "median": -2.25,
+        "q90": 22.3,
+        "max": 34.0
+      },
+      "sameSign": 9,
+      "differentSign": 1
+    },
+    "east": {
+      "v2MinusV1": {
+        "attempted": 10,
+        "eligible": 10,
+        "ineligible": 0,
+        "signCounts": {
+          "positive": 2,
+          "tie": 3,
+          "negative": 5
+        },
+        "min": -149.0,
+        "q10": -53.15,
+        "median": -1.0,
+        "q90": 20.55,
+        "max": 21.0
+      },
+      "sameSign": 9,
+      "differentSign": 1
+    },
+    "west": {
+      "v2MinusV1": {
+        "attempted": 10,
+        "eligible": 10,
+        "ineligible": 0,
+        "signCounts": {
+          "positive": 1,
+          "tie": 4,
+          "negative": 5
+        },
+        "min": -149.0,
+        "q10": -60.8,
+        "median": -7.0,
+        "q90": 3.4,
+        "max": 34.0
+      },
+      "sameSign": 9,
+      "differentSign": 1
+    },
+    "north": {
+      "v2MinusV1": {
+        "attempted": 10,
+        "eligible": 10,
+        "ineligible": 0,
+        "signCounts": {
+          "positive": 1,
+          "tie": 3,
+          "negative": 6
+        },
+        "min": -149.0,
+        "q10": -89.15,
+        "median": -16.5,
+        "q90": 3.4,
+        "max": 34.0
+      },
+      "sameSign": 9,
+      "differentSign": 1
+    },
+    "south": {
+      "v2MinusV1": {
+        "attempted": 10,
+        "eligible": 10,
+        "ineligible": 0,
+        "signCounts": {
+          "positive": 3,
+          "tie": 3,
+          "negative": 4
+        },
+        "min": -149.0,
+        "q10": -43.7,
+        "median": 0.0,
+        "q90": 22.3,
+        "max": 34.0
+      },
+      "sameSign": 9,
+      "differentSign": 1
+    }
+  },
+  "cycles": [
+    {"version": 2, "start": 1984, "end": 1985, "input": "hydro-v2-1984.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 96.0, "q10": 96.0, "median": 168.0, "q90": 168.0, "max": 168.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 168.0, "q10": 168.0, "median": 168.0, "q90": 168.0, "max": 176.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 96.0, "q10": 96.0, "median": 168.0, "q90": 168.0, "max": 168.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 168.0, "q10": 168.0, "median": 168.0, "q90": 168.0, "max": 176.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 96.0, "q10": 96.0, "median": 168.0, "q90": 168.0, "max": 168.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 96.0, "q10": 168.0, "median": 168.0, "q90": 168.0, "max": 176.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 96.0, "q10": 96.0, "median": 168.0, "q90": 168.0, "max": 168.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 96.0, "q10": 168.0, "median": 168.0, "q90": 168.0, "max": 176.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 96.0, "q10": 96.0, "median": 168.0, "q90": 168.0, "max": 168.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 168.0, "q10": 168.0, "median": 168.0, "q90": 168.0, "max": 176.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 0, "tie": 5, "negative": 0}, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}},
+    {"version": 2, "start": 1989, "end": 1990, "input": "hydro-v2-1989.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 96.0, "q10": 96.0, "median": 96.0, "q90": 160.0, "max": 160.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 96.0, "q10": 160.0, "median": 160.0, "q90": 184.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 64.0, "sign": "positive"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 96.0, "q10": 96.0, "median": 96.0, "q90": 108.8, "max": 160.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 96.0, "q10": 160.0, "median": 184.0, "q90": 184.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 88.0, "sign": "positive"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 96.0, "q10": 96.0, "median": 96.0, "q90": 160.0, "max": 160.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 96.0, "q10": 160.0, "median": 160.0, "q90": 184.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 64.0, "sign": "positive"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 96.0, "q10": 96.0, "median": 96.0, "q90": 160.0, "max": 160.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 96.0, "q10": 143.2, "median": 160.0, "q90": 184.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 64.0, "sign": "positive"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 96.0, "q10": 96.0, "median": 96.0, "q90": 115.2, "max": 160.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 96.0, "q10": 160.0, "median": 160.0, "q90": 184.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 64.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 64.0, "q10": 64.0, "median": 64.0, "q90": 78.4, "max": 88.0}},
+    {"version": 2, "start": 1994, "end": 1995, "input": "hydro-v2-1994.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 20, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 112, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 115, "observed": 115, "zero": 115, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 115, "observed": 115, "zero": 115, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 114, "observed": 114, "zero": 114, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 114, "observed": 114, "zero": 114, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 0, "tie": 5, "negative": 0}, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}},
+    {"version": 2, "start": 1999, "end": 2000, "input": "hydro-v2-1999.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 20, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 43, "min": 0.0, "q10": 0.0, "median": 72.0, "q90": 135.0, "max": 168.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 72.0, "sign": "positive"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 115, "observed": 115, "zero": 40, "min": 0.0, "q10": 0.0, "median": 78.0, "q90": 135.0, "max": 168.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 78.0, "sign": "positive"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 115, "observed": 115, "zero": 44, "min": 0.0, "q10": 0.0, "median": 72.0, "q90": 135.0, "max": 168.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 72.0, "sign": "positive"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 114, "observed": 114, "zero": 43, "min": 0.0, "q10": 0.0, "median": 72.0, "q90": 135.0, "max": 154.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 72.0, "sign": "positive"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 114, "observed": 114, "zero": 44, "min": 0.0, "q10": 0.0, "median": 72.0, "q90": 139.2, "max": 168.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 72.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 72.0, "q10": 72.0, "median": 72.0, "q90": 75.6, "max": 78.0}},
+    {"version": 2, "start": 2004, "end": 2005, "input": "hydro-v2-2004.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 20, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 112, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 115, "observed": 115, "zero": 115, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 115, "observed": 115, "zero": 115, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 114, "observed": 114, "zero": 114, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 114, "observed": 114, "zero": 114, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 0, "tie": 5, "negative": 0}, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}},
+    {"version": 2, "start": 2009, "end": 2010, "input": "hydro-v2-2009.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 136.0, "q10": 136.0, "median": 136.0, "q90": 156.0, "max": 161.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 136.0, "q10": 168.0, "median": 180.0, "q90": 192.0, "max": 192.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 44.0, "sign": "positive"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 136.0, "q10": 136.0, "median": 136.0, "q90": 148.0, "max": 156.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 136.0, "q10": 168.0, "median": 180.0, "q90": 192.0, "max": 192.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 44.0, "sign": "positive"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 136.0, "q10": 136.0, "median": 148.0, "q90": 157.0, "max": 168.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 136.0, "q10": 160.8, "median": 180.0, "q90": 192.0, "max": 192.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 32.0, "sign": "positive"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 136.0, "q10": 136.0, "median": 148.0, "q90": 163.1, "max": 168.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 136.0, "q10": 156.0, "median": 180.0, "q90": 192.0, "max": 192.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 32.0, "sign": "positive"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 136.0, "q10": 136.0, "median": 136.0, "q90": 148.0, "max": 156.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 136.0, "q10": 163.1, "median": 180.0, "q90": 192.0, "max": 192.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 44.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 32.0, "q10": 32.0, "median": 44.0, "q90": 44.0, "max": 44.0}},
+    {"version": 2, "start": 2014, "end": 2015, "input": "hydro-v2-2014.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 8, "min": 0.0, "q10": 0.0, "median": 17.5, "q90": 80.2, "max": 119.0}, "exterior": {"expected": 112, "observed": 112, "zero": 1, "min": 0.0, "q10": 113.0, "median": 151.0, "q90": 180.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 133.5, "sign": "positive"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 9, "min": 0.0, "q10": 0.0, "median": 17.0, "q90": 44.2, "max": 86.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 42.0, "q10": 113.0, "median": 151.0, "q90": 180.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 134.0, "sign": "positive"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 7, "min": 0.0, "q10": 0.0, "median": 26.0, "q90": 89.4, "max": 119.0}, "exterior": {"expected": 115, "observed": 115, "zero": 2, "min": 0.0, "q10": 108.2, "median": 151.0, "q90": 180.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 125.0, "sign": "positive"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 5, "min": 0.0, "q10": 0.0, "median": 40.5, "q90": 114.8, "max": 119.0}, "exterior": {"expected": 114, "observed": 114, "zero": 4, "min": 0.0, "q10": 61.1, "median": 151.0, "q90": 180.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 110.5, "sign": "positive"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 9, "min": 0.0, "q10": 0.0, "median": 8.5, "q90": 50.4, "max": 80.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 37.0, "q10": 110.9, "median": 151.0, "q90": 180.0, "max": 184.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 142.5, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 110.5, "q10": 116.3, "median": 133.5, "q90": 139.1, "max": 142.5}},
+    {"version": 2, "start": 2016, "end": 2017, "input": "hydro-v2-2016.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 67.0, "q10": 75.3, "median": 110.5, "q90": 161.0, "max": 172.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 104.0, "q10": 168.0, "median": 221.0, "q90": 224.0, "max": 224.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 110.5, "sign": "positive"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 67.0, "q10": 74.6, "median": 110.0, "q90": 139.6, "max": 160.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 104.0, "q10": 168.0, "median": 221.0, "q90": 224.0, "max": 224.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 111.0, "sign": "positive"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 69.0, "q10": 77.6, "median": 120.0, "q90": 162.4, "max": 172.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 67.0, "q10": 168.0, "median": 221.0, "q90": 224.0, "max": 224.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 101.0, "sign": "positive"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 67.0, "q10": 77.4, "median": 129.0, "q90": 169.2, "max": 184.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 69.0, "q10": 150.5, "median": 221.0, "q90": 224.0, "max": 224.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 92.0, "sign": "positive"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 67.0, "q10": 73.9, "median": 105.5, "q90": 140.4, "max": 161.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 104.0, "q10": 168.0, "median": 221.0, "q90": 224.0, "max": 224.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 115.5, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 92.0, "q10": 95.6, "median": 110.5, "q90": 113.7, "max": 115.5}},
+    {"version": 2, "start": 2017, "end": 2018, "input": "hydro-v2-2017.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 52.0, "q10": 52.0, "median": 72.0, "q90": 82.5, "max": 108.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 72.0, "q10": 96.0, "median": 96.0, "q90": 116.0, "max": 152.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 24.0, "sign": "positive"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 52.0, "q10": 52.0, "median": 72.0, "q90": 81.0, "max": 96.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 72.0, "q10": 96.0, "median": 96.0, "q90": 116.0, "max": 152.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 24.0, "sign": "positive"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 52.0, "q10": 52.0, "median": 72.0, "q90": 96.0, "max": 108.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 52.0, "q10": 96.0, "median": 96.0, "q90": 116.0, "max": 152.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 24.0, "sign": "positive"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 52.0, "q10": 52.0, "median": 77.0, "q90": 99.6, "max": 108.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 52.0, "q10": 72.0, "median": 96.0, "q90": 116.0, "max": 152.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 19.0, "sign": "positive"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 52.0, "q10": 52.0, "median": 72.0, "q90": 77.0, "max": 81.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 72.0, "q10": 96.0, "median": 96.0, "q90": 116.0, "max": 152.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 24.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 19.0, "q10": 21.0, "median": 24.0, "q90": 24.0, "max": 24.0}},
+    {"version": 2, "start": 2019, "end": 2020, "input": "hydro-v2-2019.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 12.0}, "exterior": {"expected": 112, "observed": 112, "zero": 105, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 83.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 12.0}, "exterior": {"expected": 115, "observed": 115, "zero": 106, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 83.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 12.0}, "exterior": {"expected": 115, "observed": 115, "zero": 108, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 83.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 17, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 12.0}, "exterior": {"expected": 114, "observed": 114, "zero": 107, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 83.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 17, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 12.0}, "exterior": {"expected": 114, "observed": 114, "zero": 106, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 83.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 0, "tie": 5, "negative": 0}, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}},
+    {"version": 2, "start": 2024, "end": 2025, "input": "hydro-v2-2024.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 108.0, "q10": 108.0, "median": 108.0, "q90": 110.4, "max": 132.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 108.0, "q10": 132.0, "median": 148.0, "q90": 200.0, "max": 200.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 40.0, "sign": "positive"}, "east": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 108.0, "q10": 108.0, "median": 108.0, "q90": 108.0, "max": 108.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 108.0, "q10": 132.0, "median": 148.0, "q90": 200.0, "max": 200.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 40.0, "sign": "positive"}, "west": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 108.0, "q10": 108.0, "median": 108.0, "q90": 132.0, "max": 132.0}, "exterior": {"expected": 115, "observed": 115, "zero": 0, "min": 108.0, "q10": 132.0, "median": 148.0, "q90": 200.0, "max": 200.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 40.0, "sign": "positive"}, "north": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 108.0, "q10": 108.0, "median": 108.0, "q90": 132.0, "max": 140.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 108.0, "q10": 108.0, "median": 148.0, "q90": 200.0, "max": 200.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 40.0, "sign": "positive"}, "south": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 108.0, "q10": 108.0, "median": 108.0, "q90": 108.0, "max": 108.0}, "exterior": {"expected": 114, "observed": 114, "zero": 0, "min": 108.0, "q10": 132.0, "median": 148.0, "q90": 200.0, "max": 200.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 40.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 40.0, "q10": 40.0, "median": 40.0, "q90": 40.0, "max": 40.0}},
+    {"version": 1, "start": 1984, "end": 1985, "input": "hydro-v1-1984.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 1.0, "q10": 30.7, "median": 34.0, "q90": 51.0, "max": 51.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 34.0, "q10": 133.0, "median": 183.0, "q90": 183.0, "max": 183.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 149.0, "sign": "positive"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 1.0, "q10": 24.1, "median": 34.0, "q90": 51.0, "max": 84.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 34.0, "q10": 54.3, "median": 183.0, "q90": 183.0, "max": 183.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 149.0, "sign": "positive"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 1.0, "q10": 24.1, "median": 34.0, "q90": 39.1, "max": 51.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 34.0, "q10": 84.0, "median": 183.0, "q90": 183.0, "max": 183.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 149.0, "sign": "positive"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 1.0, "q10": 27.4, "median": 34.0, "q90": 51.0, "max": 51.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 34.0, "q10": 93.8, "median": 183.0, "q90": 183.0, "max": 183.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 149.0, "sign": "positive"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 1.0, "q10": 27.4, "median": 34.0, "q90": 51.0, "max": 51.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 34.0, "q10": 93.8, "median": 183.0, "q90": 183.0, "max": 183.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 149.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 149.0, "q10": 149.0, "median": 149.0, "q90": 149.0, "max": 149.0}},
+    {"version": 1, "start": 1989, "end": 1990, "input": "hydro-v1-1989.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 38.0, "q10": 38.0, "median": 38.0, "q90": 128.0, "max": 128.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 56.0, "q10": 128.0, "median": 128.0, "q90": 128.0, "max": 128.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 90.0, "sign": "positive"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 38.0, "q10": 38.0, "median": 38.0, "q90": 128.0, "max": 128.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 38.0, "q10": 128.0, "median": 128.0, "q90": 128.0, "max": 128.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 90.0, "sign": "positive"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 38.0, "q10": 38.0, "median": 38.0, "q90": 128.0, "max": 128.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 56.0, "q10": 128.0, "median": 128.0, "q90": 128.0, "max": 128.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 90.0, "sign": "positive"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 38.0, "q10": 38.0, "median": 38.0, "q90": 128.0, "max": 128.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 38.0, "q10": 128.0, "median": 128.0, "q90": 128.0, "max": 128.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 90.0, "sign": "positive"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 38.0, "q10": 38.0, "median": 38.0, "q90": 110.0, "max": 128.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 38.0, "q10": 128.0, "median": 128.0, "q90": 128.0, "max": 128.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 90.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 90.0, "q10": 90.0, "median": 90.0, "q90": 90.0, "max": 90.0}},
+    {"version": 1, "start": 1994, "end": 1995, "input": "hydro-v1-1994.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 20, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 111, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 1.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 110, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 1.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 110, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 1.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 111, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 1.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 111, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 1.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 0, "tie": 5, "negative": 0}, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}},
+    {"version": 1, "start": 1999, "end": 2000, "input": "hydro-v1-1999.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 20, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 30, "min": 0.0, "q10": 0.0, "median": 38.0, "q90": 105.0, "max": 105.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 38.0, "sign": "positive"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 30, "min": 0.0, "q10": 0.0, "median": 57.5, "q90": 105.0, "max": 105.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 57.5, "sign": "positive"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 34, "min": 0.0, "q10": 0.0, "median": 38.0, "q90": 105.0, "max": 105.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 38.0, "sign": "positive"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 32, "min": 0.0, "q10": 0.0, "median": 38.0, "q90": 105.0, "max": 105.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 38.0, "sign": "positive"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 33, "min": 0.0, "q10": 0.0, "median": 38.0, "q90": 105.0, "max": 105.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 38.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 38.0, "q10": 38.0, "median": 38.0, "q90": 49.7, "max": 57.5}},
+    {"version": 1, "start": 2004, "end": 2005, "input": "hydro-v1-2004.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 20, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 113, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 112, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 112, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 113, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 113, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 0, "tie": 5, "negative": 0}, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}},
+    {"version": 1, "start": 2009, "end": 2010, "input": "hydro-v1-2009.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 103.0, "q10": 103.0, "median": 122.0, "q90": 124.1, "max": 125.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 103.0, "q10": 124.0, "median": 145.0, "q90": 146.0, "max": 166.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 23.0, "sign": "positive"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 103.0, "q10": 103.0, "median": 122.0, "q90": 125.0, "max": 125.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 103.0, "q10": 124.0, "median": 145.0, "q90": 146.0, "max": 166.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 23.0, "sign": "positive"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 103.0, "q10": 103.0, "median": 113.0, "q90": 124.0, "max": 125.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 103.0, "q10": 124.0, "median": 145.0, "q90": 146.0, "max": 166.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 32.0, "sign": "positive"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 103.0, "q10": 103.0, "median": 103.0, "q90": 124.0, "max": 124.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 104.0, "q10": 124.0, "median": 145.0, "q90": 146.0, "max": 146.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 42.0, "sign": "positive"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 103.0, "q10": 103.0, "median": 122.0, "q90": 129.0, "max": 145.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 103.0, "q10": 124.0, "median": 145.0, "q90": 146.0, "max": 166.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 23.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 23.0, "q10": 23.0, "median": 23.0, "q90": 38.0, "max": 42.0}},
+    {"version": 1, "start": 2014, "end": 2015, "input": "hydro-v1-2014.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 4, "min": 0.0, "q10": 0.0, "median": 17.5, "q90": 73.1, "max": 119.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 1.0, "q10": 101.0, "median": 194.0, "q90": 194.0, "max": 194.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 176.5, "sign": "positive"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 4, "min": 0.0, "q10": 0.0, "median": 17.5, "q90": 83.3, "max": 119.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 1.0, "q10": 87.5, "median": 194.0, "q90": 194.0, "max": 194.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 176.5, "sign": "positive"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 4, "min": 0.0, "q10": 0.0, "median": 17.5, "q90": 39.1, "max": 119.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 1.0, "q10": 87.5, "median": 193.5, "q90": 194.0, "max": 194.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 176.0, "sign": "positive"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 4, "min": 0.0, "q10": 0.0, "median": 1.0, "q90": 34.0, "max": 51.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 34.0, "q10": 101.0, "median": 194.0, "q90": 194.0, "max": 194.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 193.0, "sign": "positive"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 4, "min": 0.0, "q10": 0.0, "median": 34.0, "q90": 119.0, "max": 119.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 1.0, "q10": 68.0, "median": 194.0, "q90": 194.0, "max": 194.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 160.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 160.0, "q10": 166.4, "median": 176.5, "q90": 186.4, "max": 193.0}},
+    {"version": 1, "start": 2016, "end": 2017, "input": "hydro-v1-2016.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 58.0, "q10": 59.0, "median": 117.0, "q90": 175.0, "max": 183.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 117.0, "q10": 175.0, "median": 232.0, "q90": 240.0, "max": 248.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 115.0, "sign": "positive"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 58.0, "q10": 59.0, "median": 117.0, "q90": 175.0, "max": 183.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 59.0, "q10": 159.7, "median": 232.0, "q90": 240.0, "max": 248.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 115.0, "sign": "positive"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 58.0, "q10": 59.0, "median": 117.0, "q90": 142.0, "max": 183.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 117.0, "q10": 175.0, "median": 232.0, "q90": 240.0, "max": 248.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 115.0, "sign": "positive"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 58.0, "q10": 59.0, "median": 117.0, "q90": 127.6, "max": 142.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 117.0, "q10": 175.0, "median": 232.0, "q90": 240.0, "max": 240.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 115.0, "sign": "positive"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 58.0, "q10": 59.0, "median": 117.0, "q90": 176.6, "max": 183.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 59.0, "q10": 158.0, "median": 232.0, "q90": 240.0, "max": 248.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 115.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 115.0, "q10": 115.0, "median": 115.0, "q90": 115.0, "max": 115.0}},
+    {"version": 1, "start": 2017, "end": 2018, "input": "hydro-v1-2017.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 0, "min": 84.0, "q10": 84.0, "median": 103.0, "q90": 103.0, "max": 103.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 103.0, "q10": 103.0, "median": 159.0, "q90": 159.0, "max": 178.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 56.0, "sign": "positive"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 84.0, "q10": 84.0, "median": 103.0, "q90": 103.0, "max": 103.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 84.0, "q10": 103.0, "median": 159.0, "q90": 159.0, "max": 178.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 56.0, "sign": "positive"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 0, "min": 84.0, "q10": 84.0, "median": 103.0, "q90": 103.0, "max": 103.0}, "exterior": {"expected": 112, "observed": 112, "zero": 0, "min": 103.0, "q10": 103.0, "median": 159.0, "q90": 159.0, "max": 178.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 56.0, "sign": "positive"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 84.0, "q10": 84.0, "median": 103.0, "q90": 103.0, "max": 103.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 103.0, "q10": 103.0, "median": 159.0, "q90": 159.0, "max": 177.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 56.0, "sign": "positive"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 0, "min": 84.0, "q10": 84.0, "median": 103.0, "q90": 103.0, "max": 103.0}, "exterior": {"expected": 113, "observed": 113, "zero": 0, "min": 84.0, "q10": 103.0, "median": 159.0, "q90": 159.0, "max": 178.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 56.0, "sign": "positive"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 5, "tie": 0, "negative": 0}, "min": 56.0, "q10": 56.0, "median": 56.0, "q90": 56.0, "max": 56.0}},
+    {"version": 1, "start": 2019, "end": 2020, "input": "hydro-v1-2019.tif", "byShift": {"center": {"interior": {"expected": 20, "observed": 20, "zero": 20, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 91, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 57.0, "max": 79.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "east": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 89, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 57.0, "max": 79.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "west": {"interior": {"expected": 18, "observed": 18, "zero": 18, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 112, "observed": 112, "zero": 95, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 1.0, "max": 79.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "north": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 96, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 1.0, "max": 68.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}, "south": {"interior": {"expected": 19, "observed": 19, "zero": 19, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}, "exterior": {"expected": 113, "observed": 113, "zero": 90, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 65.8, "max": 79.0}, "eligible": true, "failures": [], "exteriorMinusInterior": 0.0, "sign": "tie"}}, "acrossShifts": {"attempted": 5, "eligible": 5, "ineligible": 0, "signCounts": {"positive": 0, "tie": 5, "negative": 0}, "min": 0.0, "q10": 0.0, "median": 0.0, "q90": 0.0, "max": 0.0}}
+  ],
+  "sameSeason": [
+    {"start": 1984, "byShift": {"center": {"v1": 149.0, "v2": 0.0, "v1Sign": "positive", "v2Sign": "tie", "v2MinusV1": -149.0, "changeSign": "negative", "sameSign": false}, "east": {"v1": 149.0, "v2": 0.0, "v1Sign": "positive", "v2Sign": "tie", "v2MinusV1": -149.0, "changeSign": "negative", "sameSign": false}, "west": {"v1": 149.0, "v2": 0.0, "v1Sign": "positive", "v2Sign": "tie", "v2MinusV1": -149.0, "changeSign": "negative", "sameSign": false}, "north": {"v1": 149.0, "v2": 0.0, "v1Sign": "positive", "v2Sign": "tie", "v2MinusV1": -149.0, "changeSign": "negative", "sameSign": false}, "south": {"v1": 149.0, "v2": 0.0, "v1Sign": "positive", "v2Sign": "tie", "v2MinusV1": -149.0, "changeSign": "negative", "sameSign": false}}},
+    {"start": 1989, "byShift": {"center": {"v1": 90.0, "v2": 64.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -26.0, "changeSign": "negative", "sameSign": true}, "east": {"v1": 90.0, "v2": 88.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -2.0, "changeSign": "negative", "sameSign": true}, "west": {"v1": 90.0, "v2": 64.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -26.0, "changeSign": "negative", "sameSign": true}, "north": {"v1": 90.0, "v2": 64.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -26.0, "changeSign": "negative", "sameSign": true}, "south": {"v1": 90.0, "v2": 64.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -26.0, "changeSign": "negative", "sameSign": true}}},
+    {"start": 1994, "byShift": {"center": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "east": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "west": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "north": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "south": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}}},
+    {"start": 1999, "byShift": {"center": {"v1": 38.0, "v2": 72.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 34.0, "changeSign": "positive", "sameSign": true}, "east": {"v1": 57.5, "v2": 78.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 20.5, "changeSign": "positive", "sameSign": true}, "west": {"v1": 38.0, "v2": 72.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 34.0, "changeSign": "positive", "sameSign": true}, "north": {"v1": 38.0, "v2": 72.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 34.0, "changeSign": "positive", "sameSign": true}, "south": {"v1": 38.0, "v2": 72.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 34.0, "changeSign": "positive", "sameSign": true}}},
+    {"start": 2004, "byShift": {"center": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "east": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "west": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "north": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "south": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}}},
+    {"start": 2009, "byShift": {"center": {"v1": 23.0, "v2": 44.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 21.0, "changeSign": "positive", "sameSign": true}, "east": {"v1": 23.0, "v2": 44.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 21.0, "changeSign": "positive", "sameSign": true}, "west": {"v1": 32.0, "v2": 32.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "north": {"v1": 42.0, "v2": 32.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -10.0, "changeSign": "negative", "sameSign": true}, "south": {"v1": 23.0, "v2": 44.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 21.0, "changeSign": "positive", "sameSign": true}}},
+    {"start": 2014, "byShift": {"center": {"v1": 176.5, "v2": 133.5, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -43.0, "changeSign": "negative", "sameSign": true}, "east": {"v1": 176.5, "v2": 134.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -42.5, "changeSign": "negative", "sameSign": true}, "west": {"v1": 176.0, "v2": 125.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -51.0, "changeSign": "negative", "sameSign": true}, "north": {"v1": 193.0, "v2": 110.5, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -82.5, "changeSign": "negative", "sameSign": true}, "south": {"v1": 160.0, "v2": 142.5, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -17.5, "changeSign": "negative", "sameSign": true}}},
+    {"start": 2016, "byShift": {"center": {"v1": 115.0, "v2": 110.5, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -4.5, "changeSign": "negative", "sameSign": true}, "east": {"v1": 115.0, "v2": 111.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -4.0, "changeSign": "negative", "sameSign": true}, "west": {"v1": 115.0, "v2": 101.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -14.0, "changeSign": "negative", "sameSign": true}, "north": {"v1": 115.0, "v2": 92.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -23.0, "changeSign": "negative", "sameSign": true}, "south": {"v1": 115.0, "v2": 115.5, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": 0.5, "changeSign": "positive", "sameSign": true}}},
+    {"start": 2017, "byShift": {"center": {"v1": 56.0, "v2": 24.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -32.0, "changeSign": "negative", "sameSign": true}, "east": {"v1": 56.0, "v2": 24.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -32.0, "changeSign": "negative", "sameSign": true}, "west": {"v1": 56.0, "v2": 24.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -32.0, "changeSign": "negative", "sameSign": true}, "north": {"v1": 56.0, "v2": 19.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -37.0, "changeSign": "negative", "sameSign": true}, "south": {"v1": 56.0, "v2": 24.0, "v1Sign": "positive", "v2Sign": "positive", "v2MinusV1": -32.0, "changeSign": "negative", "sameSign": true}}},
+    {"start": 2019, "byShift": {"center": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "east": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "west": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "north": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}, "south": {"v1": 0.0, "v2": 0.0, "v1Sign": "tie", "v2Sign": "tie", "v2MinusV1": 0.0, "changeSign": "tie", "sameSign": true}}}
+  ]
+}

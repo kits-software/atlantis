@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewedAt": "2026-08-13",
+  "reviewClass": "same-model-adversarial-instrument-check",
+  "independentReview": false,
+  "contaminatedBySourceCrosswalk": true,
+  "inputs": {
+    "generatorSha256": "d010bbd0b2552551d7324dff395589805a3c8c07621c1a2c9d4c71a6e7dce8bd",
+    "protocolSha256": "648b587e1f5e7f002923fad3d3fb60ac8c55e5df8abf8f696b48ad88b765f94c",
+    "responseContractSha256": "580b2355f4882be6da1f5152d2b413bca889ceeba5dfeea875383e7e2a46b72c",
+    "responseValidatorSha256": "5e796ff3a1c806b98b66ad26c888fada33f70e8cd8bbf6030aeb8b224b3d8ee2",
+    "publicPacketsSha256": "9db1305b50ab5e5110c13f8c0794e8aeb88e5d569403557f19d1ca71980be505",
+    "hiddenSealSha256": "d94ef224b2ac60040f3d1e64c0d03a054a33a74489f6a739c3bc9df64ed3c353"
+  },
+  "decision": "fail-coding-ready",
+  "allowedStatus": "metadata-masked-source-searchable-manual-review-pending",
+  "passed": [
+    "Exact inventory: 49 relation packets, 25 coreference panels, and 25 temporal-causal panels",
+    "Relation inventory contains 15 named, 15 seeded-random, and 19 purposive-control units",
+    "No Plato target packet is delivered to witness coders",
+    "Public-to-hidden inventory, visible-text hashes, source order, seed commitments, and replay are consistent",
+    "Packet IDs are opaque and unique; automatic occurrence IDs and aliases never repeat within a packet",
+    "Aeschylus and Melos speaker surfaces are replaced by neutral turn boundaries",
+    "One identical 35-predicate set and order is used within each pass",
+    "The full assembly requires disjoint relation, coreference, and temporal-causal coder cohorts",
+    "Automatic fatal metadata scan reports zero findings",
+    "Pass-specific relation, coreference, and temporal-causal JSON response schemas are sealed and hash-bound to every packet",
+    "NFC text with zero-based, half-open Unicode code-point evidence spans is executable and tested",
+    "Opaque recognition choices are revealed only after the coding payload is locked"
+  ],
+  "blockingFindings": [
+    {
+      "id": "P0-MANUAL-SPAN-MAP",
+      "finding": "Capitalization-only masking is not a complete Greek proper-name, ethnonym, demonym, patronymic, deity, or speaker-span map; lowercase identity-bearing forms can remain.",
+      "requiredRepair": "Two qualified reviewers must approve a complete occurrence-level span map and classify every residual identity diagnostic."
+    },
+    {
+      "id": "P0-LEXEME-MORPHOLOGY",
+      "finding": "The safe automatic rebuild gives every occurrence a unique alias, avoiding pre-solved identity but erasing repeated lexeme evidence and inflectional case, number, and gender needed for some joins.",
+      "requiredRepair": "Add reviewer-approved stable lexeme aliases and morphology without supplying entity clusters; entity and coreference clusters remain coder output."
+    },
+    {
+      "id": "P0-SOURCE-RETRIEVABILITY",
+      "finding": "A five-token retrieval attack against the frozen corpus recovers all 49 relation units top-1; minimum top1-to-top2 overlap margin is 0.3529411765.",
+      "requiredRepair": "Do not claim source blindness. Keep the design metadata-masked and recognition-monitored, deny coders corpus/repository access, and record post-coding source and role guesses."
+    },
+    {
+      "id": "P1-RESIDUE-LEDGER",
+      "finding": "The automatic Greek-root scan records 47 diagnostic matches across 36 packets; true identity residues and substring false positives are not yet adjudicated.",
+      "requiredRepair": "Create a packet-by-packet, reviewer-signed residue classification before any coding delivery."
+    },
+    {
+      "id": "P1-DELIVERY-SEALS",
+      "finding": "The current JSON is a combined assembly. Disjoint coder cohorts are policy but pass-specific delivery files, byte hashes, and per-coder commitments are not yet materialized.",
+      "requiredRepair": "Generate separate delivery artifacts after manual mask approval and bind each to its coder, pass, seed commitment, packet inventory, and output schema."
+    },
+    {
+      "id": "P1-LENGTH-SENSITIVITY",
+      "finding": "Long purposive controls are distinguishable from the primary matched batch by length and should not be mixed into a primary role-blind comparison.",
+      "requiredRepair": "Materialize purposive controls as a declared sensitivity batch and report length-stratified recognition diagnostics."
+    }
+  ],
+  "epistemicBoundary": [
+    "This review tests the instrument and is not independent philological coding.",
+    "The reviewers were exposed to the repository and hidden crosswalk and cannot later serve as blinded or independent coders.",
+    "Passing the eventual packet gate would support only a conditional textual comparison, not direct borrowing, historicity, location, or discovery of Atlantis."
+  ],
+  "regressionTests": {
+    "textualPacketPipeline": "3 passed",
+    "textualCoderOutput": "6 passed",
+    "coverage": [
+      "one-branch TEI choice precedence plus deletion and lacuna handling",
+      "automatic mention and alias uniqueness",
+      "source-selector bundle ordering",
+      "positive relation, coreference, and temporal-causal responses",
+      "NFC code-point quote agreement, mention and edge references, abstention, fail-closed fields, and opaque recognition choices"
+    ]
+  },
+  "goalStatus": "active"
+}

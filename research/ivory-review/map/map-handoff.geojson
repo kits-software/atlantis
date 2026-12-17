@@ -1,0 +1,25 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -6.077651844448525,
+          37.41743878204462
+        ],
+        "type": "Point"
+      },
+      "id": "feature-001",
+      "properties": {
+        "featureRole": "known-site",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.417439%2C-6.077652",
+        "locationClass": "known-public",
+        "name": "Valencina museum \u00b7 public reference only",
+        "sensitivity": "public"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

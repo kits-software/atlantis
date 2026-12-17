@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "J-marks.json",
+    "sha256": "539ca93fe47c854836e5bc3b59751436ca5cd185043eb17989c299cd7fb35446",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "J-marks.png",
+    "height": 766,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "633b8d5cf48127ab704d50ae95caf19d0815d2bc1a71d77db147d906d99536ca",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-04-29",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "J1.png",
+    "imageSha256": "26a5abf856ed8922cdef1a0af373db7ddb4b7ca337d062f9bef8be0b512b4189",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T31UCR_20250429T110413_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "J-first",
+    "sourceRole": "analysis"
+  },
+  "title": "J   /   Authie, France"
+}

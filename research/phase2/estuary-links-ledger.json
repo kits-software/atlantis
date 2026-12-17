@@ -1,0 +1,671 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlantis-estuary-links",
+  "question": "Can regional sediment evidence, excavated occupation and an independent pre-Platonic witness be joined?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"survey","originFamily":"Survey-1994","kind":"research record","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7407/1/AAA_1994_007_barrionuevocontreras_cadiz.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"Barrionuevo Contreras, Aguilar Moya & González Rodríguez, 1994 survey published 1999, printed 33–36, fig. 1, n.18","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Maps nos. 29 and 86 separately. The description of no. 86 depends on Ménanteau 1978."]},
+    {"id":"catalogue","originFamily":"ABES","kind":"research record","capability":"authoritative-record","locator":"https://www.sudoc.fr/006635687.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Paris IV, catalogued as 1982","collection":"ABES UNIMARC PPN 006635687, fields 035, 200, 215, 328; holding records","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Thesis and shelf identifiers, not a scan of pages."]},
+    {"id":"issue","originFamily":"de-Caso-review","kind":"research record","capability":"authoritative-record","locator":"https://rodin.uca.es/bitstream/handle/10498/22907/TesisMercedesdeCaso%20%284%29.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"de Caso Bernal, Las relaciones comerciales marítimas, Universidad de Cádiz, pp. 75 and 77, bibliography Caro Bellido A. (1982)","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Secondary bridge to 1982 p. 115. Caro citation inconsistent with journal index."]},
+    {"id":"earlier","originFamily":"Hinojos","kind":"research record","capability":"authoritative-record","locator":"https://proyectohinojos.es/wp-content/uploads/2018/01/RodriguezVillarias_Longhand_11Jan2018.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"Rodríguez-Ramírez & Villarías-Robles, Paleo-geography of the Gulf of Cadiz, extended conference manuscript, PDF pp. 11, 15, 17–19","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Figs. 5–6 and Table 1 inherit 2015. Strong impact language already here, not new evidence."]},
+    {"id":"fr","originFamily":"Hinojos","kind":"research record","capability":"authoritative-record","locator":"https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1379920/pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"Villarías-Robles et al. 2024, figs. 5B and 9, p. 16 nn.143–144","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Schematic period 1200–900 BCE; wider regional interpretation, not a registered contact."]},
+    {"id":"le","originFamily":"Alcazaba-1986","kind":"research record","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/export/drupaljda/1986_SISTEMATICAS_OCR.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"Caro Bellido, Acosta Martínez & Escacena Carrasco, AAA 1986 II, printed pp. 168–174, esp. figs. 2–3 and p.173","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Separate the two columns, yellow layers II and IV, and destruction in VIII."]},
+    {"id":"fauna","originFamily":"Alcazaba-1986","kind":"research record","capability":"authoritative-record","locator":"https://repositorio.iaph.es/bitstream/11532/200309/1/1052-1052-1-PB.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"E. & M. Bernáldez Sánchez 2000, PH 32, printed pp. 147–149, tables 3–7","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Additional specialist analysis, same cut. Not independent settlement dates."]},
+    {"id":"third","originFamily":"Castillo-1998","kind":"research record","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17402/1/AAA_1998_137_quirosesteban_cerrocastillo_sevilla.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"Quirós Esteban & Rodrigo Cámara, AAA 1998 III-2, p. 1028, fig. 7","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Third cut. Some finds reworked. Regional continuity claim not proof of continuous use in the same cut."]},
+    {"id":"car","originFamily":"CAR-21","kind":"research record","capability":"authoritative-record","locator":"https://idus.us.es/bitstreams/fb1413a9-8aff-4425-957b-ac8db0236d16/download","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"D. Barragán Mallofret, La transgresión flandriense, thesis title page 2015, Seville repository 2016; printed pp. 79,81–82,89,94,152,157–158,226–227,231–233,289–290","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Original CAR log and older calibration; indirect discussion of Ménanteau. Not all evidence in this document is independent of the cited works."]},
+    {"id":"carnew","originFamily":"CAR-21","kind":"research record","capability":"authoritative-record","locator":"https://danielbarraganarqueologia.com/wp-content/uploads/2025/11/Barragan-2024.-Holocene-coastline-evolution-in-the-northern-area-of-the-Guadalquivir-palaeoestuary._compressed.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"D. Barragán Mallofret 2024, CuPAUAM 50.2, pp. 18–19,23,32–33,45–47, figs. 4,35,36,37. DOI 10.15366/cupauam2024.50.2.001","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Reanalysis, not a second shell. High/low/medium energy language at different scales."]},
+    {"id":"dr","originFamily":"Andalusia-paired-dates","kind":"research record","capability":"authoritative-record","locator":"https://recyt.fecyt.es/index.php/CUGEO/article/download/117029/85880","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"Soares & Valério 2025, Cuaternario y Geomorfología 39, p. 60, Table 1","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Nine paired contexts, none directly brackets this shell in its own setting; scenarios only."]},
+    {"id":"site","originFamily":"Menanteau-1975","kind":"original section","capability":"direct","locator":"https://doi.org/10.3406/casa.1978.2263","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Bronze Age and later sedimentation","collection":"Ménanteau 1978, pp. 55–58","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Four displayed pages checked directly via anonymous Persée; fig. 6 is regional, fig. 7 and plate VIII show a section and photograph; no digitized location or plate redistributed."]},
+    {"id":"ep","originFamily":"EP-Kiel","kind":"published age table","capability":"primary-measurement","locator":"https://www.mdpi.com/2076-3263/16/11/476","accessedAt":"2026-12-12","coverage":{"spatial":"Santiponce; inland cores","temporal":"2022/2024 coring, Holocene","collection":"El Pradillo Tables 2 and 3, §§3.1–3.5, 4–5","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Independent cores. Reference 8 is the 2022 chapter. Numerical subset with provenance in pradillo-inputs.json. CC BY."]},
+    {"id":"search","originFamily":"retrieval","kind":"search register","capability":"direct","locator":"estuary-source-checks.json","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir","temporal":"Through 2026-12-12","collection":"Public catalogue and repository pass","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Denials and out-of-scope catalogues are not zero results. No physical or restricted access."]},
+    {"id":"wave22","originFamily":"Hinojos","kind":"research record","capability":"authoritative-record","locator":"https://www.academia.edu/109512499/Extreme_Wave_Events_in_the_Guadalquivir_Estuary_in_the_Late_Holocene_Paleogeographical_and_Cultural_Implications","accessedAt":"2026-12-12","coverage":{"spatial":"Lower Guadalquivir and Huelva port district","temporal":"Multiple events, not assumed synchronous","collection":"EWE chronology 2022 manuscript §§4.4 and 5","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Regional model and speculative Tarshish reading; no new local section."]},
+    {"id":"test","originFamily":"Huelva-1997","kind":"research record","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/7661/1/AAA_1997_080_fernandezjurado_actividadesurgencias_huelva.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Fernández Jurado & García Sanz, 1997 test published 2001, AAA_1997_080, pp. 336–339","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Small first investigation; cannot assign M-6 to E.T.311."]},
+    {"id":"damage","originFamily":"Huelva-1998-reanalysis","kind":"research record","capability":"authoritative-record","locator":"https://riuma.uma.es/xmlui/bitstream/handle/10630/35961/A%CC%81lvarez-Marti%CC%81-Aguilar%202024%20-%20Crisis%20y%20adaptacio%CC%81n%20en%20la%20Huelva%20tarte%CC%81sica.pdf?sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Álvarez-Martí-Aguilar, Crisis y adaptación en la Huelva tartésica, 2024, pp. 259–261, 270–271","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Chapter from arch.pdf volume. Relays Osuna p. 179, juxtaposes dates; additional events proposed."]},
+    {"id":"build","originFamily":"Huelva-1998-reanalysis","kind":"research record","capability":"authoritative-record","locator":"https://www.archaeopress.com/Archaeopress/download/9781803277400","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Bermejo Meléndez et al., La Huelva Protohistórica cien años después del descubrimiento, 2024, pp. 67–69, 78","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Alternative architectural assessment, not an independent event exposure."]},
+    {"id":"pot","originFamily":"Huelva-1989","kind":"research record","capability":"authoritative-record","locator":"https://www.uhu.es/publicaciones/ojs/index.php/huelvahistoria/es/article/download/945/3059/10803","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Llompart et al. 2010, Huelva en su historia 13, pp. 1–2 and 6–8","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Secondary context, not a destruction association."]},
+    {"id":"wash","originFamily":"Puerto-2005","kind":"research record","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/3104/1/AAA_2005_204_haroordonez_callepuerto.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"de Haro Ordóñez et al. 2005, Puerto 29, pp. 1601, 1605–1606","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Names 1987 parcel as renumbered 27. Secondary slope wash rather than assumed wave."]},
+    {"id":"old","originFamily":"Puerto-1987","kind":"research record","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/15622/1/AAA_1987_103_fernandezjuradojes_callepuerto29_huelva.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Fernández Jurado & Rufete Tomico, 1987 excavation at then Puerto 29, p. 275","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Different from parcel called 29 in 2005. Origin of sediment uncertain."]},
+    {"id":"codir","originFamily":"Huelva-1998-reanalysis","kind":"research record","capability":"authoritative-record","locator":"https://www.huelvainformacion.es/opinion/articulos/terremoto-tsunami-Huelva-siglo-VII_0_535446794.html","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district and Mediterranean comparators","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Gustavo A. Rey, 2011-11-21","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Excavation co-director; recollection, not independent trench or assay."]},
+    {"id":"east","originFamily":"Hacienda","kind":"research record","capability":"authoritative-record","locator":"https://raco.cat/index.php/Pyrenae/article/download/980000010702/552734","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district and Mediterranean comparators","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Cano et al. 2026 §3.3–3.4","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Eastern sector only. Local PDF access denied, indexed text available."]},
+    {"id":"greek","originFamily":"Herodotus","kind":"research record","capability":"authoritative-record","locator":"https://lexundria.com/hdt/1.163/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district and Mediterranean comparators","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Herodotus 1.163","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Tartessos and Arganthonios, not a specific port excavation."]},
+    {"id":"trade","originFamily":"Herodotus","kind":"research record","capability":"authoritative-record","locator":"https://lexundria.com/hdt/4.152/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district and Mediterranean comparators","temporal":"Archaic contact; 7th–6th centuries BCE","collection":"Herodotus 4.152","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Trade journey and profit."]},
+    {"id":"isa","originFamily":"Isaiah-editions","kind":"research record","capability":"authoritative-record","locator":"https://classic.net.bible.org/verse.php?book=isa&chapter=23&verse=10","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port district and Mediterranean comparators","temporal":"Text variants; no proposed dating assumed","collection":"NET Isaiah 23:10 textual note","completeness":"Only the cited entries or sections; see estuary-source-checks.json."},"limitations":["Variants affect the reading of port loss. Not an excavated datum."]}
+  ],
+  "claims": [
+    {
+      "id": "survey-key",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1994 survey uses no. 86 for Majada Vieja and lists both 29 and 86 as Marisma de Rajaldabas.",
+      "scope": {
+        "spatial": "Lower Guadalquivir",
+        "temporal": "Bronze Age and later sedimentation",
+        "population": "One printed survey",
+        "source": [
+          "survey",
+          "site"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "survey",
+          "locator": "pp.33–36 fig.1 n.18",
+          "note": "Prose, inventory and plotted symbols distinguish the records.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "site",
+          "locator": "pp.55–58",
+          "note": "Cited excavation-era account, not a second exposure.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The geographic inlet names are distinct in 2024 fig.9."
+      ],
+      "alternatives": [
+        "Reused marsh label for different sites."
+      ],
+      "whatWouldChange": "Survey erratum or field inventory contradicting the numbered entries.",
+      "unsearched": [
+        "Survey cards and individual find keys."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No. 29 and separate no. 91."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."}
+    },
+    {
+      "id": "thesis-holdings",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The French record describes a two-volume 1982 Paris IV thesis.",
+      "scope": {
+        "spatial": "Lower Guadalquivir",
+        "temporal": "1978–1982 references",
+        "population": "Sudoc PPN 006635687",
+        "source": [
+          "catalogue",
+          "issue"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "catalogue",
+          "locator": "215, 328 and holdings",
+          "note": "Two volumes and defense metadata.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "issue",
+          "locator": "pp.75,77",
+          "note": "Secondary 1982 citation to p.115.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "1981 cited elsewhere; no scan inspected."
+      ],
+      "alternatives": [
+        "Dates may identify different manuscript states."
+      ],
+      "whatWouldChange": "An alternative official record or defense leaf.",
+      "unsearched": [
+        "Physical volumes."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Earlier dates not assumed to be new publications."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."}
+    },
+    {
+      "id": "thesis-retrieval",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The anonymous search did not recover the cited thesis leaves and plates.",
+      "scope": {
+        "spatial": "Lower Guadalquivir",
+        "temporal": "2026-12-12",
+        "population": "Named library and public repository routes",
+        "source": [
+          "search",
+          "catalogue"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "search",
+          "locator": "routes: thesis title",
+          "note": "Metadata only on successful routes.",
+          "relation": "fails-to-find"
+        },
+        {
+          "sourceId": "catalogue",
+          "locator": "holding fields",
+          "note": "Known physical holdings.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Physical holdings are verified."
+      ],
+      "alternatives": [
+        "A print-only or unindexed witness may exist."
+      ],
+      "whatWouldChange": "A publicly accessible complete copy with edition evidence.",
+      "unsearched": [
+        "Physical stacks and blocked routes."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Title, PPN and OCLC variants."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."},
+      "silence": {
+        "expectedObservation": "A usable digitized thesis with the cited leaves and figures.",
+        "expectationBasis": "A public indexed full copy might appear on a catalogue or repository path.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "Undigitized plates",
+          "Name or date variants",
+          "Access restrictions"
+        ],
+        "contrast": {
+          "target": "A copy is exposed on these routes",
+          "rival": "Copies are held only on other routes",
+          "ifTarget": "Readable matching leaves may appear",
+          "ifRival": "Only citations or access notices",
+          "opportunity": "Public metadata and open item pages, not library stacks",
+          "basis": "Discovery depends on actual indexing and access policy.",
+          "traceMoreLikelyUnder": "target"
+        },
+        "attempts": [
+          {
+            "sourceId": "search",
+            "date": "2026-12-12",
+            "operation": "Check the title, 006635687, 489912843 and variants in the registered catalogues and open indexes.",
+            "coverage": "Sudoc/BIS, HAL, theses.fr, BnF, Internet Archive and Open Library as logged",
+            "outcome": "no-match", "result": "Holdings found, requested pages not retrieved",
+            "limitations": "Incomplete coverage, denied and rate-limited paths not counted as negative."
+          }
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "lebrija-empty",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The excavation and faunal records contain zero remains for Alcazaba IV.",
+      "scope": {
+        "spatial": "Lebrija LE-86 A",
+        "temporal": "Bronze Age and later sedimentation",
+        "population": "Stratum IV / level 28",
+        "source": [
+          "le",
+          "fauna"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "le",
+          "locator": "p.173 left column",
+          "note": "Localized pottery, shells, bones and probable hearth marks.",
+          "relation": "contradicts"
+        },
+        {
+          "sourceId": "fauna",
+          "locator": "pp.147–149 tables 3, 4, 6, 7",
+          "note": "NRT 41 in 1.88 m³ despite the label in the mollusc summary.",
+          "relation": "contradicts"
+        }
+      ],
+      "counterEvidence": [
+        "Table 7 uses Estéril."
+      ],
+      "alternatives": [
+        "The label may refer to a poor environmental signal rather than the entire layer."
+      ],
+      "whatWouldChange": "Corrected lot attribution or faunal catalogue.",
+      "unsearched": [
+        "Original bags and fine recovery records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare III and IV per excavated volume, not just totals."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."}
+    },
+    {
+      "id": "lebrija-cause",
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "The wave around 1150 BCE terminated occupation across Lebrija.",
+      "scope": {
+        "spatial": "Lebrija",
+        "temporal": "Bronze Age and later sedimentation",
+        "population": "Published cuts on distinct slopes",
+        "source": [
+          "fr",
+          "le",
+          "fauna",
+          "third"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "fr",
+          "locator": "p.16 n.144",
+          "note": "Proposed link.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "le",
+          "locator": "pp.169,173",
+          "note": "Sparse layer, no diagnosed wave contact.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "fauna",
+          "locator": "pp.147–149",
+          "note": "Differential preservation.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "third",
+          "locator": "p.1028 fig.7",
+          "note": "Different comparison and redeposition.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The explicit destruction passage in the same report is in VIII, not IV."
+      ],
+      "alternatives": [
+        "Local disuse or variable preservation without general destruction."
+      ],
+      "whatWouldChange": "A traceable bed sealing a directly dated floor in multiple cuts.",
+      "unsearched": [
+        "Independent dates on last use and the initial Huerto Pimentel publication."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["II below III versus IV above it."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."},
+      "referenceClass": "Published cuts on distinct slopes",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive documentary comparison, no representative event series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "causal": {
+        "cause": "Extreme wave",
+        "effect": "Town-wide abandonment",
+        "temporalOrderEvidence": "Cultural bins only.",
+        "mechanismEvidence": "No common inundation or disruption surface documented here.",
+        "sameEventEvidence": "No demonstrated synchrony across cuts.",
+        "testableConsequence": "Synchronous occupation endpoints and independently traced event damage.",
+        "consequenceEvidence": "Not established by the reported hiatus.",
+        "alternatives": [
+          "Redeployment of activity",
+          "Weathering or slope wash"
+        ]
+      }
+    },
+    {
+      "id": "car21-replay",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The tested 2024 CAR21 settings miss both published interval endpoints by more than 40 years; the CAR19 cross-check misses by less than two.",
+      "scope": {
+        "spatial": "Lower Guadalquivir",
+        "temporal": "Late Holocene",
+        "population": "Two shell rows in the same report",
+        "source": [
+          "carnew",
+          "car",
+          "dr"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "carnew",
+          "locator": "pp.18,45–47",
+          "note": "CAR21 inputs, same offset on CAR19.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "car",
+          "locator": "pp.152,157–158,227,289",
+          "note": "Same assay; different calibration.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "dr",
+          "locator": "Table 1",
+          "note": "Regional comparison only.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The exact CALIB output and range algorithm are unknown."
+      ],
+      "alternatives": [
+        "Different output settings, reporting or software may explain the residual."
+      ],
+      "whatWouldChange": "An original file or validated independent run resolving the difference.",
+      "unsearched": [
+        "Original Beta and CALIB output."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["CAR19, alternative curves and quadrature; see car21-dates.json."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."}
+    },
+    {
+      "id": "pradillo-order",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "45 numerical ages among 46 lab rows produce 22 within-core median reversals in 41 neighboring dated pairs.",
+      "scope": {
+        "spatial": "El Pradillo",
+        "temporal": "Holocene",
+        "population": "All laboratory rows in table 3",
+        "source": [
+          "ep"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "ep",
+          "locator": "Table 3, §3.4",
+          "note": "MAMS-77430 lacks an age; within-core comparisons only.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "The authors already recognize reworking and use selected ages."
+      ],
+      "alternatives": [
+        "Old carbon, section misalignment and sediment movement can produce reversals."
+      ],
+      "whatWouldChange": "An amended age table or corrected depths.",
+      "unsearched": [
+        "Composite-depth transform and dated fractions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No ordering across holes; retain all outliers and one unusable ID."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."}
+    },
+    {
+      "id": "pradillo-join",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The reported ca. 2800 cal BP disturbance is independently synchronized with destruction of Rajaldabas around 1150 BCE.",
+      "scope": {
+        "spatial": "Lower Guadalquivir",
+        "temporal": "Bronze Age and later sedimentation",
+        "population": "Two archives under different sediment regimes",
+        "source": [
+          "ep",
+          "wave22",
+          "site"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "ep",
+          "locator": "§§3.4 and 4",
+          "note": "Selected anchors younger. One unselected comparison range includes 1150 BCE.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "wave22",
+          "locator": "§4.4",
+          "note": "Regional correlation source, not a new drill.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "site",
+          "locator": "pp.55–58",
+          "note": "No dated final floor.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "KIA-56959 overlaps 1150 BCE; authors allow an earlier gap."
+      ],
+      "alternatives": [
+        "A distinct younger disturbance or reworking away from a coastal wave."
+      ],
+      "whatWouldChange": "Independently dated event contacts at both sites and provenance for remobilized sediment.",
+      "unsearched": [
+        "Short-lived terrestrial age brackets and raw depth offsets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check all age ranges, not just the highlighted subset."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."},
+      "referenceClass": "Two archives under different sediment regimes",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive documentary comparison, no representative event series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "synchronous-date",
+          "state": "not-supported"
+        },
+        {
+          "id": "same-deposit",
+          "state": "unknown"
+        },
+        {
+          "id": "occupation-contact",
+          "state": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "huelva-contact",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Excavators report Greek imports, and a separate publication describes Greek writing on pottery from the district.",
+      "scope": {
+        "spatial": "Huelva port district",
+        "temporal": "Archaic contact; 7th–6th centuries BCE",
+        "population": "1997 test and 1989 clearance",
+        "source": [
+          "test",
+          "pot"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "test",
+          "locator": "p.339",
+          "note": "Varied Greek ceramics reported.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "pot",
+          "locator": "pp.1–2 and 6–8",
+          "note": "Incised vessel from secondary context.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "The inscription reading and deposit are not secure evidence of a particular speaker or date."
+      ],
+      "alternatives": [
+        "Trade and circulation of objects without transmission of a disaster account."
+      ],
+      "whatWouldChange": "Corrected identification of the vessels or inscription.",
+      "unsearched": [
+        "Item-level inventory and depositional crosswalk."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate acquisition histories, no claimed event witness."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."}
+    },
+    {
+      "id": "huelva-tsunami",
+      "type": "causal",
+      "state": "unknown",
+      "proposition": "A tsunami caused the Huelva sanctuary phase I collapse.",
+      "scope": {
+        "spatial": "Huelva port district",
+        "temporal": "Archaic contact; 7th–6th centuries BCE",
+        "population": "1998 intervention and neighboring controls",
+        "source": [
+          "codir",
+          "damage",
+          "build",
+          "wash",
+          "old",
+          "east"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "codir",
+          "locator": "1998 recollection, E.T.311",
+          "note": "Proposed seventh-century event.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "damage",
+          "locator": "pp.259–261",
+          "note": "Different date and proposed rebuild.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "build",
+          "locator": "p.68",
+          "note": "Displacement not reported across the whole phase.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "wash",
+          "locator": "pp.1601 and 1605–1606",
+          "note": "Adjacent wash alternative.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "old",
+          "locator": "p.275",
+          "note": "Unresolved gravel origin.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "east",
+          "locator": "§§3.3–3.4",
+          "note": "Other cut, no common horizon.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Dating disagreement, continued use and only one reported displaced unit."
+      ],
+      "alternatives": [
+        "Local instability with separate runoff or flooding."
+      ],
+      "whatWouldChange": "Synchronous offshore assemblage sealing dated fall in two independent cuts.",
+      "unsearched": [
+        "Full 1998 unit records and shell analysis."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Old and new Puerto 29 are different parcels."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."},
+      "referenceClass": "1998 intervention and neighboring controls",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive documentary comparison, no representative event series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "causal": {
+        "cause": "Marine inundation",
+        "effect": "Collapse",
+        "temporalOrderEvidence": "Relative damage sequence only.",
+        "mechanismEvidence": "Proposed from shells and deformation, alternatives unresolved.",
+        "sameEventEvidence": "No independent signed contact in adjacent parcel.",
+        "testableConsequence": "Same dated deposit directly tied to wall fall and independent inland decay.",
+        "consequenceEvidence": "Not demonstrated in reviewed publications.",
+        "alternatives": [
+          "Structural settlement",
+          "Slope wash",
+          "Fluvial flooding"
+        ]
+      }
+    },
+    {
+      "id": "huelva-transmission",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "A particular disaster at Huelva is demonstrably the source of Plato’s narrative.",
+      "scope": {
+        "spatial": "Huelva port district",
+        "temporal": "Archaic contact; 7th–6th centuries BCE to Plato",
+        "population": "Western port contact and disaster accounts",
+        "source": [
+          "greek",
+          "trade",
+          "pot",
+          "wave22",
+          "isa"
+        ]
+      },
+      "evidence": [
+        {
+          "sourceId": "greek",
+          "locator": "1.163",
+          "note": "Ruler and trading contact.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "trade",
+          "locator": "4.152",
+          "note": "Voyage and profit; same author.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "pot",
+          "locator": "pp.1–8",
+          "note": "Greek dedication proposed, no narrative-bearing context.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "wave22",
+          "locator": "§5",
+          "note": "Tarshish reading proposed.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "isa",
+          "locator": "23:10 textual note",
+          "note": "Alternative readings and referents.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Exchange and a possible damaged site are compatible with transmission."
+      ],
+      "alternatives": [
+        "Trade plus unrelated local damage and independent literary construction."
+      ],
+      "whatWouldChange": "A pre-Platonic account naming the polity, place and distinctive event sequence.",
+      "unsearched": [
+        "Other witnesses, lost traditions and a full Hebrew source-critical collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Tradition versus geographic coincidence; a dedication is not expected to narrate disasters."],"stoppingRule":"Stop after checking the indicated source families or when the next step requires unpublished records."},
+      "referenceClass": "Western port contact and disaster accounts",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive documentary comparison, no representative event series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Unpublished contacts and site identity",
+    "Direct sample-to-bed and calibration records",
+    "Transmission rather than contact"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "western-occupation-and-destruction",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "lebrija-cause",
+          "pradillo-join",
+          "huelva-tsunami"
+        ]
+      },
+      {
+        "id": "transmission",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "huelva-transmission"
+        ]
+      }
+    ]
+  }
+}

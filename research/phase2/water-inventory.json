@@ -1,0 +1,121 @@
+{
+  "attribution": "Source: © NC Geological Survey of Spain (IGME)",
+  "bonanzaStation": {
+    "differencesM": {
+      "alicanteMean1998AboveChartZero2018": 1.177,
+      "alicanteMean1998AboveGaugePortZero": 1.419,
+      "chartZero2018AboveGaugePortZero": 0.242,
+      "localObservedMeanAboveAlicanteMean1998": 0.312,
+      "localObservedMeanAboveChartZero2018": 1.489,
+      "localObservedMeanAboveGaugePortZero": 1.731
+    },
+    "offsetsBelowBenchmarkM": {
+      "alicanteMean1998": 3.105,
+      "chartZero2018": 4.282,
+      "gaugePortZero": 4.524,
+      "localObservedMean": 2.793
+    },
+    "referenceBenchmark": "CN-BON",
+    "scope": "Modern Bonanza datums only; not a historical level or a correction for another site.",
+    "sourcePage": 1
+  },
+  "cardAlignment": {
+    "cardCrs": "EPSG:25829",
+    "layerCrs": "EPSG:25830",
+    "maxResidualM": 4e-05,
+    "records": [
+      {
+        "code": "11-032-01",
+        "residualM": 3e-05
+      },
+      {
+        "code": "11-032-02",
+        "residualM": 4e-05
+      },
+      {
+        "code": "11-015-01",
+        "residualM": 2e-05
+      }
+    ],
+    "scope": "Same-source coordinate consistency, not a survey accuracy estimate."
+  },
+  "completeness": {
+    "cardLabelRows": 3,
+    "declarationRows": 581,
+    "distinctIntakeCodes": 581,
+    "geometryRows": 581,
+    "joinedRows": 581,
+    "matchingSharedFields": [
+      "DES_PRO",
+      "Municipio",
+      "DES_NAT",
+      "DES_UTI"
+    ],
+    "maxRecordCount": 2000,
+    "serviceCount": 581
+  },
+  "declarationCounts": {
+    "DM": 1,
+    "MI": 22,
+    "MM": 184,
+    "MM + MI": 2,
+    "MM + MN": 16,
+    "MM + T": 16,
+    "MN": 82,
+    "S - DM": 1,
+    "S - MI": 25,
+    "S - MM": 118,
+    "S - MM + T": 3,
+    "S - MN": 24,
+    "S - T": 1,
+    "SD": 84,
+    "X": 2
+  },
+  "inputs": "research/phase2/water-inputs.json",
+  "inputsSha256": "0a9fa22b15155b5b573647d47e642738c675ae3885b2195a2c173790889f0ab2",
+  "positiveControls": [
+    {
+      "code": "11-015-01",
+      "declaration": "MM + T",
+      "nature": "Pozo",
+      "use": "Balneario"
+    },
+    {
+      "code": "18-054-02",
+      "declaration": "MM + T",
+      "nature": "Manantial",
+      "use": "Balneario"
+    }
+  ],
+  "sanlucarDeBarrameda": {
+    "count": 2,
+    "matchField": "Municipio",
+    "matchValue": "Sanlúcar de Barrameda",
+    "records": [
+      {
+        "code": "11-032-01",
+        "declaration": "MI",
+        "nature": "Manantial",
+        "use": "Industrial"
+      },
+      {
+        "code": "11-032-02",
+        "declaration": "MI",
+        "nature": "Manantial",
+        "use": "Industrial"
+      }
+    ]
+  },
+  "scope": "Aggregate of the cached IGME Andalucía layer 0 queries; entries are administrative records.",
+  "verifiedFiles": [
+    "11-015-01.pdf",
+    "11-032-01.pdf",
+    "11-032-02.pdf",
+    "igcount.json",
+    "labels.json",
+    "springs.json",
+    "station.pdf",
+    "types.json",
+    "wells.json"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0.0",
+  "asOf": "2026-08-13",
+  "goalStatus": "active",
+  "goalComplete": false,
+  "atlantisFound": false,
+  "authorization": "anonymous public read-only sources; no registration, forms, authentication, contact, requests, or fieldwork",
+  "aoi": {"centerLatitude": 35.916667, "centerLongitude": -5.966667, "radiusKm": 5.0, "featureId": "aoi-spartel"},
+  "question": "Does a current lawful anonymous source expose high-resolution analyzable measurements capable of resolving the Spartel/Majuan summit at relative sea levels of -55, -60, or -65 m?",
+  "claimBoundary": "Public-route non-observation is evidence about distribution and coverage, not seabed absence; source counts are collapsed to independent measurement origin families.",
+  "sources": [
+    {
+      "id": "IEO-2012-STRAIT-SHEET",
+      "role": "manual-reference compiled cartography",
+      "url": "https://www.ieo.es/documents/10640/35483/estrecho_IEO_70x100.pdf/3fa92d0d-c798-4b6b-b956-311c4850b763",
+      "currentAccess": "official legacy URL redirects to 404; archived official bytes inspected only as manual reference",
+      "archivedOfficialBytesSha256": "89ab6f73d79967a43278dae758c2733c9b87d02356596201c2bf00b744a2f482",
+      "coverage": "AOI center inside; approximately 14.22 percent of 5 km circle west of printed bound",
+      "resolution": "compiled 50 m mesh; 20 m contours",
+      "horizontalReference": "WGS84, Lambert Conformal Conic",
+      "verticalDatum": "not stated",
+      "numericData": false,
+      "rights": "reproduction prohibited; not for navigation",
+      "lineage": ["CAPESME-2003", "EZA-GIBRALTAR-2000", "MARGUAL-06", "LE-SUROIT-91", "HERCULES-83", "TARIK", "IBCM-2009", "IHM-charts", "ESPACE"],
+      "tvGibListed": false,
+      "limitations": ["exact summit source polygon unresolved", "internal Vizconde de Eza instrument inconsistency"]
+    },
+    {
+      "id": "TV-GIB-3020070",
+      "role": "independent high-resolution target family",
+      "url": "https://campagnes.flotteoceanographique.fr/campagnes/3020070/",
+      "instrument": "EM300 multibeam plus backscatter, chirp, and magnetics",
+      "coverageEvidence": {"trackVerticesWithinAoi": 99, "nearestTrackVertexKm": 0.325, "limitation": "track centerlines do not prove complete swath coverage"},
+      "rawAccess": "restricted; no request submitted",
+      "openNavigationRights": "CC BY 4.0",
+      "verticalDatum": "not stated",
+      "publishedDerivative": "Gutscher 2005 figure/map derived from a 5 m grid, approximately -52 m summit; no open processed grid located"
+    },
+    {
+      "id": "SEADATANET-CDI-3342709",
+      "role": "current official survey-wide metadata and footprint",
+      "url": "https://cdi.seadatanet.org/report/3342709",
+      "metadataXml": "https://cdi.seadatanet.org/report/3342709/v0/xml",
+      "localIdentifier": "S200801600",
+      "soundingCount": 1398471,
+      "soundingCountScope": "whole record, not AOI",
+      "geometry": {"polygonFeatures": 1, "trackFeatures": 0, "aoiIntersection": false},
+      "distribution": "XYZ web data access with registration; #XYZ is a report anchor, not file bytes",
+      "rights": "CC BY 4.0",
+      "verticalDatum": "Lowest Astronomical Tide",
+      "oldTargetIdentifier": {"id": "540-S200801600-3", "currentUrlStatus": 404, "historicalSoundingCount": 13202, "historicalStatus": "identity and AOI coverage unresolved; not current corroboration"}
+    },
+    {
+      "id": "SHOM-S200801600",
+      "role": "current public survey package and map control",
+      "metadata": "https://services.data.shom.fr/geonetwork/WS/api/records/S200801600_LEVE_BATHY",
+      "package": "https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/LEVES_BATHY_APRES_2005_PACK_DL/prepackage/S200801600/file/S200801600.7z",
+      "rights": "Etalab Open Licence 2.0; differs from SeaDataNet registered-access CC BY metadata",
+      "verticalDatum": "LAT",
+      "packageSoundingCount": 1398471,
+      "aoiSoundingCount": 0,
+      "wmsAoiFeature": false,
+      "lineage": "same SHOM survey family as CDI 3342709"
+    },
+    {
+      "id": "IEO-COMPOSITE-FAMILY",
+      "members": ["IEO-2012 sheet", "IEO reference isobaths", "353_291711", "IHM inputs", "likely IEO base DTM"],
+      "independence": "substantial shared compilation and survey ancestry; do not count as independent corroborating measurements"
+    }
+  ],
+  "silentDog": {
+    "proposition": "A current anonymous high-resolution AOI measurement package is exposed through the exact official routes reviewed.",
+    "expectedObservation": "A direct file response or distribution locator for numeric grid or sounding bytes.",
+    "expectationBasis": "Official catalogues normally expose a distribution route when an anonymously downloadable package exists.",
+    "preservation": "expected",
+    "detectability": "high",
+    "coverage": "substantial exact-identity and official-route review",
+    "access": "partial because registered and restricted sources were not entered",
+    "missingnessMechanisms": ["legacy migration", "renamed identifiers", "registration", "restricted archive", "differently titled deposit", "unindexed custody record"],
+    "attempts": ["IEO legacy catalogue and map", "IEO WMS/REST", "SeaDataNet current and old identifiers", "SeaDataNet distribution and WFS footprint", "SHOM metadata, WMS, preview, and known package", "Ifremer TV-GIB archive", "exact SEANOE identifier and place searches"],
+    "result": "No anonymous analyzable high-resolution AOI measurement bytes found beyond the known non-covering SHOM package.",
+    "strength": "moderate",
+    "inference": "supports a route-bounded non-observation only"
+  },
+  "decisions": {
+    "oldSeaDataNetTargetCurrentlyCorroborated": false,
+    "currentS200801600AoiCoverageSupported": false,
+    "noRelevantSurveyExists": "unknown",
+    "exactSummitResolved": false,
+    "habitableLiteralDateIsland": "strongly disfavored, not fully resolved at the summit",
+    "archaeologyFound": false
+  },
+  "nextTest": "Treat current SeaDataNet CDI 3342709 as a documented AOI non-match and historical 540-S200801600-3 as unresolved; then, with separate user authorization for any identity-bearing request, obtain TV-GIB raw EM300 or the true 5 m processed grid and compare it with a genuinely independent AOI sounding family after datum and coverage normalization."
+}

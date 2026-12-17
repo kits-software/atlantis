@@ -1,0 +1,14 @@
+{
+  "A": {
+    "item": "S2A_T29SNC_20180808T112558_L2A",
+    "at": "2018-08-08T11:30:43.548000Z",
+    "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20180808T112558_L2A",
+    "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-8.68576,38.42463,-8.67776,38.43263&datetime=2018-05-01T00:00:00Z%2F2018-08-31T23:59:59Z&limit=80"
+  },
+  "C": {
+    "item": "S2A_T29SQV_20180805T111514_L2A",
+    "at": "2018-08-05T11:21:24.536000Z",
+    "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQV_20180805T111514_L2A",
+    "query": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-6.11421,35.19581,-6.10621,35.20381&datetime=2018-05-01T00:00:00Z%2F2018-08-31T23:59:59Z&limit=80"
+  }
+}

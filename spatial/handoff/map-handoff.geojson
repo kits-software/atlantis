@@ -1,0 +1,509 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -7.05,
+              37.15
+            ],
+            [
+              -6.82,
+              37.15
+            ],
+            [
+              -6.82,
+              37.36
+            ],
+            [
+              -7.05,
+              37.36
+            ],
+            [
+              -7.05,
+              37.15
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aoi-tartessos-huelva",
+      "properties": {
+        "candidateGroup": "tartessian-estuary-network",
+        "center": [
+          -6.95,
+          37.26
+        ],
+        "evidenceGrade": "E2 as a testable historical-substrate AOI; E1 for Atlantis linkage; E4 for documented occupation and exchange",
+        "featureRole": "research-aoi",
+        "googleMapsLink": "https://www.google.com/maps/@37.255000,-6.935000,16z",
+        "locationClass": "ordinary",
+        "name": "Tartessian estuary network \u2014 Huelva\u2013Tinto/Odiel window",
+        "precision": "analyst-defined regional context bbox",
+        "researchPriority": 1,
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-IB-HUELVA-EXC",
+          "OF-IB-GEOMORPH"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.3208,
+              36.8106
+            ],
+            [
+              -6.2929,
+              36.8106
+            ],
+            [
+              -6.2929,
+              36.9004
+            ],
+            [
+              -6.3208,
+              36.9004
+            ],
+            [
+              -6.3208,
+              36.8106
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aoi-tartessos-algaida",
+      "properties": {
+        "candidateGroup": "tartessian-estuary-network",
+        "center": [
+          -6.30683,
+          36.8555
+        ],
+        "evidenceGrade": "E2 as a testable historical-substrate AOI and Tartessos-capital hypothesis; E1 for Atlantis linkage",
+        "featureRole": "research-aoi",
+        "googleMapsLink": "https://www.google.com/maps/@36.855500,-6.306850,16z",
+        "locationClass": "ordinary",
+        "name": "Tartessian estuary network \u2014 La Algaida/lower Guadalquivir window",
+        "precision": "bbox derived from published approximately 10 by 2.5 km sand-spit dimensions",
+        "researchPriority": 1,
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-IB-GEOMORPH",
+          "OF-IB-HYDROMODEL",
+          "OF-IB-AVIENUS-ALGAIDA",
+          "OF-IB-ALGAIDA-EXC"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              25.296,
+              36.323
+            ],
+            [
+              25.496,
+              36.323
+            ],
+            [
+              25.496,
+              36.485
+            ],
+            [
+              25.296,
+              36.485
+            ],
+            [
+              25.296,
+              36.323
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aoi-thera",
+      "properties": {
+        "candidateGroup": "thera-minoan-composite",
+        "center": [
+          25.396,
+          36.404
+        ],
+        "evidenceGrade": "E2 as a possible composite historical template; underlying archaeology and eruption E4",
+        "featureRole": "research-aoi",
+        "googleMapsLink": "https://www.google.com/maps/@36.404000,25.396000,16z",
+        "locationClass": "ordinary",
+        "name": "Thera\u2013Minoan composite \u2014 Santorini/Akrotiri focus",
+        "precision": "analyst bbox around a 9 km research radius; not a site footprint",
+        "researchPriority": 2,
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-AE-AKROTIRI",
+          "OF-AE-VOLCANO",
+          "OF-AE-PALAEO"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              24.019722,
+              35.051111
+            ],
+            [
+              26.260833,
+              35.051111
+            ],
+            [
+              26.260833,
+              35.517222
+            ],
+            [
+              24.019722,
+              35.517222
+            ],
+            [
+              24.019722,
+              35.051111
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aoi-minoan-crete",
+      "properties": {
+        "candidateGroup": "thera-minoan-composite",
+        "center": [
+          25.140278,
+          35.284167
+        ],
+        "evidenceGrade": "E2 as a possible composite historical template; underlying palatial sites E4",
+        "featureRole": "research-aoi",
+        "googleMapsLink": "https://www.google.com/maps/@35.284166,25.140278,16z",
+        "locationClass": "ordinary",
+        "name": "Thera\u2013Minoan composite \u2014 Cretan palatial and tsunami-test context",
+        "precision": "analyst bbox spanning six public UNESCO component points; not one site",
+        "researchPriority": 2,
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-AE-UNESCO",
+          "OF-AE-TSUNAMI"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              22.099,
+              38.185
+            ],
+            [
+              22.189,
+              38.185
+            ],
+            [
+              22.189,
+              38.257
+            ],
+            [
+              22.099,
+              38.257
+            ],
+            [
+              22.099,
+              38.185
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aoi-helike",
+      "properties": {
+        "candidateGroup": "helike-literary-catastrophe",
+        "center": [
+          22.14423,
+          38.22064
+        ],
+        "evidenceGrade": "E1 for Platonic influence; physical site E4; catastrophe mechanism E2\u2013E3 and disputed",
+        "featureRole": "research-aoi",
+        "googleMapsLink": "https://www.google.com/maps/@38.221000,22.144000,16z",
+        "locationClass": "ordinary",
+        "name": "Helike delta event-model context",
+        "precision": "analyst bbox around a 4 km context radius and public gazetteer disagreement",
+        "researchPriority": 3,
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-AE-HELIKE-PROJECT",
+          "OF-AE-HELIKE-REVISION"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.0027,
+              35.8987
+            ],
+            [
+              -5.9306,
+              35.8987
+            ],
+            [
+              -5.9306,
+              35.9346
+            ],
+            [
+              -6.0027,
+              35.9346
+            ],
+            [
+              -6.0027,
+              35.8987
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aoi-spartel",
+      "properties": {
+        "candidateGroup": "spartel-literal-stress-test",
+        "center": [
+          -5.966667,
+          35.916667
+        ],
+        "evidenceGrade": "E1 for Atlantis or habitation; mapped palaeolandform E3\u2013E4",
+        "featureRole": "research-aoi",
+        "googleMapsLink": "https://www.google.com/maps/@35.916650,-5.966650,16z",
+        "locationClass": "ordinary",
+        "name": "Spartel/Maju\u00e1n Bank palaeoisland",
+        "precision": "bbox derived from published 6.5 by 4 km Last Glacial Maximum island at the -130 m contour",
+        "researchPriority": 4,
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-SPARTEL-BATHY",
+          "OF-SPARTEL-PALAEOCOAST"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.4,
+              36.93
+            ],
+            [
+              -6.35,
+              36.93
+            ],
+            [
+              -6.35,
+              36.98
+            ],
+            [
+              -6.4,
+              36.98
+            ],
+            [
+              -6.4,
+              36.93
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "control-hinojos",
+      "properties": {
+        "center": [
+          -6.382778,
+          36.956944
+        ],
+        "evidenceGrade": "E0 for a concentric Atlantis capital; at most E1 for individual unresolved anomalies",
+        "featureRole": "control",
+        "googleMapsLink": "https://www.google.com/maps/@36.955000,-6.375000,16z",
+        "locationClass": "ordinary",
+        "name": "Marisma de Hinojos imagery-claim control",
+        "precision": "context bbox around published but internally inconsistent anomaly coordinates",
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-IB-HINOJOS-CLAIM"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              22.9836,
+              36.5128
+            ],
+            [
+              22.9949,
+              36.5128
+            ],
+            [
+              22.9949,
+              36.5218
+            ],
+            [
+              22.9836,
+              36.5218
+            ],
+            [
+              22.9836,
+              36.5128
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "control-pavlopetri",
+      "properties": {
+        "center": [
+          22.98924,
+          36.51732
+        ],
+        "evidenceGrade": "E0 for Atlantis relationship; physical submerged town E4",
+        "featureRole": "control",
+        "googleMapsLink": "https://www.google.com/maps/@36.517300,22.989250,16z",
+        "locationClass": "known-public",
+        "name": "Pavlopetri submerged-town control",
+        "precision": "analyst bbox around a 500 m research radius; not a heritage boundary",
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-AE-PAVLOPETRI"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -32.0,
+              37.0
+            ],
+            [
+              -25.0,
+              37.0
+            ],
+            [
+              -25.0,
+              40.0
+            ],
+            [
+              -32.0,
+              40.0
+            ],
+            [
+              -32.0,
+              37.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "control-azores",
+      "properties": {
+        "center": [
+          -28.5,
+          38.5
+        ],
+        "evidenceGrade": "E0 for a Holocene submerged continent",
+        "featureRole": "control",
+        "googleMapsLink": "https://www.google.com/maps/@38.500000,-28.500000,16z",
+        "locationClass": "ordinary",
+        "name": "Azores submerged-continent geological control",
+        "precision": "broad archipelago comparison bbox; not the -2000 m plateau isobath",
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-AZORES-SEISMIC",
+          "OF-AZORES-MARINE"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -11.712,
+              20.82
+            ],
+            [
+              -11.328,
+              20.82
+            ],
+            [
+              -11.328,
+              21.18
+            ],
+            [
+              -11.712,
+              21.18
+            ],
+            [
+              -11.712,
+              20.82
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "control-richat",
+      "properties": {
+        "center": [
+          -11.52,
+          21.0
+        ],
+        "evidenceGrade": "E0 for Atlantis; Cretaceous dome geology independently established",
+        "featureRole": "control",
+        "googleMapsLink": "https://www.google.com/maps/@21.000000,-11.520000,16z",
+        "locationClass": "ordinary",
+        "name": "Richat Structure ring-morphology geological control",
+        "precision": "bbox derived from approximately 40 km published diameter",
+        "sensitivity": "public",
+        "sourceIds": [
+          "OF-RICHAT-GEOLOGY"
+        ],
+        "spatialRestriction": "public"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

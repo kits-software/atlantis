@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Banasa and the Sebou: coverage and context</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="banasa">
+      <name>Banasa</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.601900%2C-6.115400">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public town reference, not an individual workshop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11540000,34.60190000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="BAN">
+      <name>Gharb · BAN</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.602992%2C-6.113055">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Riverside BAN-BS, not the southern quarter.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11305500,34.60299200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="BANQS">
+      <name>Gharb · BANQS</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.600047%2C-6.117196">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Southern district core; not a find location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11719600,34.60004700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="BANC">
+      <name>Secondary cardo</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.602212%2C-6.115502">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: BAN-C group reference; not each borehole.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11550204,34.60221155,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="control">
+      <name>Dry-image river control</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.607656%2C-6.118722">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Selected 20 m centre in the current Sebou. Not an ancient channel fix.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.11872213,34.60765625,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ksiri">
+      <name>Mechra Bel Ksiri</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.573400%2C-5.956600">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Town only; endpoint check, not a berth.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-5.95660000,34.57340000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="kenitra">
+      <name>Port of Kenitra</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=34.271510%2C-6.644870">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Modern port proxy, not the 1914 quay position.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.64487000,34.27151000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="scene">
+      <name>Banasa · Sentinel-2 analysis window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@34.604645,-6.110179,12z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/banasa/flood.png<br/>Image source: 29SQU-20250808-20260214-20260224<br/>Image caption: Dry and February observations; cloud excluded in counts.<br/>Observation: Same raster bounds on all three dates. 20 m scene classes are not bathymetry.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.17709596,34.56115686,0
+              -6.04645513,34.55806367,0
+              -6.04326209,34.64812368,0
+              -6.17404368,34.65122723,0
+              -6.17709596,34.56115686,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,110 @@
+{
+  "inputSha256": "649d4c3ba3637f02108dcaf02cc46f64a35c2ed103eb4b03b1660b9c658f9e4e",
+  "sensitivity": "public",
+  "geometry": "WGS84 direct vs arc along Natural Earth 1:50m mainland between nearest interpolated vertices (100 equal subdivisions per degree-space edge). No connectors. Neither is a sailing track.",
+  "coastVertices": 264,
+  "snap": {
+    "carthage": {"nearestVertexLonLat": [10.325918, 36.848604], "offsetKm": 0.55},
+    "europa": {"nearestVertexLonLat": [-5.397363, 35.929883], "offsetKm": 20.5},
+    "spartel": {"nearestVertexLonLat": [-5.923036, 35.786093], "offsetKm": 0.56},
+    "lixus": {"nearestVertexLonLat": [-6.163258, 35.210512], "offsetKm": 4.91},
+    "draa": {"nearestVertexLonLat": [-11.118037, 28.681861], "offsetKm": 0.14},
+    "mogador": {"nearestVertexLonLat": [-9.776594, 31.49334], "offsetKm": 0.84},
+    "herne": {"nearestVertexLonLat": [-15.80166, 23.842236], "offsetKm": 3.56},
+    "arguin": {"nearestVertexLonLat": [-16.414418, 20.614508], "offsetKm": 5.37}
+  },
+  "accountingOnly": {
+    "Skylax": {"insideStades": 7000, "outsideStades": 6000, "outsideInsideRatio": 0.85714, "insideKm": [1243.2, 1295.0], "outsideKm": [1065.6, 1110.0]},
+    "Herodotus": {"insideStades": 9100, "outsideStades": 8400, "outsideInsideRatio": 0.92308, "insideKm": [1616.16, 1683.5], "outsideKm": [1491.84, 1554.0]}
+  },
+  "orderInversions": [["thymiaterion", "lixus"], ["soloeis", "lixus"]],
+  "kyrauisMinimumCircuitStades": 400,
+  "ratiosToKerneCircuits": [80.0, 26.667],
+  "halfLegUnderSymmetricTimeOnly": {"countDaysOnly": 5.0, "countDayAndNightUnits": 10.0, "textsForIslandDays": [5, 2]},
+  "tested": ["mogador", "herne", "arguin"],
+  "nearestDistanceOnly": {
+    "direct-europa": {
+      "equal": {"referenceKm": 1404.62, "nearest": ["herne"], "minGapKm": 282.78, "leadOverSecondKm": 344.65},
+      "SkylaxRatio": {"referenceKm": 1203.96, "nearest": ["herne"], "minGapKm": 483.44, "leadOverSecondKm": 64.16},
+      "Skylax1": {"referenceKm": 1065.6, "nearest": ["mogador"], "minGapKm": 409.25, "leadOverSecondKm": 212.56},
+      "Skylax2": {"referenceKm": 1110.0, "nearest": ["mogador"], "minGapKm": 453.65, "leadOverSecondKm": 123.76},
+      "Herodotus1": {"referenceKm": 1491.84, "nearest": ["herne"], "minGapKm": 195.56, "leadOverSecondKm": 344.65},
+      "Herodotus2": {"referenceKm": 1554.0, "nearest": ["herne"], "minGapKm": 133.4, "leadOverSecondKm": 344.65}
+    },
+    "direct-spartel": {
+      "equal": {"referenceKm": 1461.61, "nearest": ["herne"], "minGapKm": 165.48, "leadOverSecondKm": 346.14},
+      "SkylaxRatio": {"referenceKm": 1252.81, "nearest": ["herne"], "minGapKm": 374.28, "leadOverSecondKm": 282.54},
+      "Skylax1": {"referenceKm": 1065.6, "nearest": ["mogador"], "minGapKm": 469.61, "leadOverSecondKm": 91.88},
+      "Skylax2": {"referenceKm": 1110.0, "nearest": ["mogador"], "minGapKm": 514.01, "leadOverSecondKm": 3.08},
+      "Herodotus1": {"referenceKm": 1491.84, "nearest": ["herne"], "minGapKm": 135.26, "leadOverSecondKm": 346.14},
+      "Herodotus2": {"referenceKm": 1554.0, "nearest": ["herne"], "minGapKm": 73.1, "leadOverSecondKm": 346.14}
+    },
+    "shore-europa": {
+      "equal": {"referenceKm": 1693.1, "nearest": ["herne"], "minGapKm": 184.62, "leadOverSecondKm": 517.94},
+      "SkylaxRatio": {"referenceKm": 1451.23, "nearest": ["herne"], "minGapKm": 426.49, "leadOverSecondKm": 346.93},
+      "Skylax1": {"referenceKm": 1065.6, "nearest": ["mogador"], "minGapKm": 387.79, "leadOverSecondKm": 424.33},
+      "Skylax2": {"referenceKm": 1110.0, "nearest": ["mogador"], "minGapKm": 432.19, "leadOverSecondKm": 335.53},
+      "Herodotus1": {"referenceKm": 1491.84, "nearest": ["herne"], "minGapKm": 385.88, "leadOverSecondKm": 428.15},
+      "Herodotus2": {"referenceKm": 1554.0, "nearest": ["herne"], "minGapKm": 323.72, "leadOverSecondKm": 517.94}
+    },
+    "shore-spartel": {
+      "equal": {"referenceKm": 1744.03, "nearest": ["herne"], "minGapKm": 82.77, "leadOverSecondKm": 517.94},
+      "SkylaxRatio": {"referenceKm": 1494.88, "nearest": ["herne"], "minGapKm": 331.92, "leadOverSecondKm": 517.94},
+      "Skylax1": {"referenceKm": 1065.6, "nearest": ["mogador"], "minGapKm": 438.72, "leadOverSecondKm": 322.48},
+      "Skylax2": {"referenceKm": 1110.0, "nearest": ["mogador"], "minGapKm": 483.12, "leadOverSecondKm": 233.68},
+      "Herodotus1": {"referenceKm": 1491.84, "nearest": ["herne"], "minGapKm": 334.96, "leadOverSecondKm": 517.94},
+      "Herodotus2": {"referenceKm": 1554.0, "nearest": ["herne"], "minGapKm": 272.8, "leadOverSecondKm": 517.94}
+    }
+  },
+  "equalVoyageDistanceStress": [
+    {
+      "mode": "direct",
+      "gate": "europa",
+      "insideKm": 1404.62,
+      "records": [
+        {"endpoint": "herne", "outsideKm": 1687.4, "outsideInsideRatio": 1.20132, "absoluteGapKm": 282.78, "kmPerOutsideDay": 140.62},
+        {"endpoint": "arguin", "outsideKm": 2032.05, "outsideInsideRatio": 1.44669, "absoluteGapKm": 627.43, "kmPerOutsideDay": 169.34},
+        {"endpoint": "mogador", "outsideKm": 656.35, "outsideInsideRatio": 0.46728, "absoluteGapKm": 748.27, "kmPerOutsideDay": 54.7}
+      ]
+    },
+    {
+      "mode": "direct",
+      "gate": "spartel",
+      "insideKm": 1461.61,
+      "records": [
+        {"endpoint": "herne", "outsideKm": 1627.1, "outsideInsideRatio": 1.11322, "absoluteGapKm": 165.48, "kmPerOutsideDay": 135.59},
+        {"endpoint": "arguin", "outsideKm": 1973.24, "outsideInsideRatio": 1.35004, "absoluteGapKm": 511.62, "kmPerOutsideDay": 164.44},
+        {"endpoint": "mogador", "outsideKm": 595.99, "outsideInsideRatio": 0.40776, "absoluteGapKm": 865.62, "kmPerOutsideDay": 49.67}
+      ]
+    },
+    {
+      "mode": "shore",
+      "gate": "europa",
+      "insideKm": 1693.1,
+      "records": [
+        {"endpoint": "herne", "outsideKm": 1877.72, "outsideInsideRatio": 1.10904, "absoluteGapKm": 184.62, "kmPerOutsideDay": 156.48},
+        {"endpoint": "arguin", "outsideKm": 2395.66, "outsideInsideRatio": 1.41496, "absoluteGapKm": 702.56, "kmPerOutsideDay": 199.64},
+        {"endpoint": "mogador", "outsideKm": 677.81, "outsideInsideRatio": 0.40034, "absoluteGapKm": 1015.29, "kmPerOutsideDay": 56.48}
+      ]
+    },
+    {
+      "mode": "shore",
+      "gate": "spartel",
+      "insideKm": 1744.03,
+      "records": [
+        {"endpoint": "herne", "outsideKm": 1826.8, "outsideInsideRatio": 1.04746, "absoluteGapKm": 82.77, "kmPerOutsideDay": 152.23},
+        {"endpoint": "arguin", "outsideKm": 2344.74, "outsideInsideRatio": 1.34444, "absoluteGapKm": 600.71, "kmPerOutsideDay": 195.39},
+        {"endpoint": "mogador", "outsideKm": 626.88, "outsideInsideRatio": 0.35945, "absoluteGapKm": 1117.14, "kmPerOutsideDay": 52.24}
+      ]
+    }
+  ],
+  "riverChange": [
+    {"from": "lixus", "to": "mogador", "deltaLatitudeDeg": -3.70458, "direct": {"km": 534.5, "kmPerDayOver3And13": [178.17, 41.12]}, "shore": {"km": 559.28, "kmPerDayOver3And13": [186.43, 43.02]}},
+    {"from": "lixus", "to": "herne", "deltaLatitudeDeg": -11.32877, "direct": {"km": 1565.33, "kmPerDayOver3And13": [521.78, 120.41]}, "shore": {"km": 1759.19, "kmPerDayOver3And13": [586.4, 135.32]}},
+    {"from": "lixus", "to": "arguin", "deltaLatitudeDeg": -14.60226, "direct": {"km": 1909.55, "kmPerDayOver3And13": [636.52, 146.89]}, "shore": {"km": 2277.13, "kmPerDayOver3And13": [759.04, 175.16]}},
+    {"from": "draa", "to": "mogador", "deltaLatitudeDeg": 2.81412, "direct": {"km": 337.33, "kmPerDayOver3And13": [112.44, 25.95]}, "shore": {"km": 379.44, "kmPerDayOver3And13": [126.48, 29.19]}},
+    {"from": "draa", "to": "herne", "deltaLatitudeDeg": -4.81007, "direct": {"km": 707.98, "kmPerDayOver3And13": [235.99, 54.46]}, "shore": {"km": 820.48, "kmPerDayOver3And13": [273.49, 63.11]}},
+    {"from": "draa", "to": "arguin", "deltaLatitudeDeg": -8.08356, "direct": {"km": 1045.86, "kmPerDayOver3And13": [348.62, 80.45]}, "shore": {"km": 1338.41, "kmPerDayOver3And13": [446.14, 102.95]}}
+  ],
+  "limits": "Exploratory; timings not necessarily distances. No winds, currents, stops, piloting or ancient shoreline. A bay or segment can be unresolved at this scale."
+}

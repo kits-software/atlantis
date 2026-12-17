@@ -1,0 +1,258 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 14,
+  "features": [
+    {
+      "featureId": "PSM102",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.18771,
+          36.5973
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.597300%2C-6.187710",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "PSM102 \u00b7 Database locator; field coordinates unverified."
+    },
+    {
+      "featureId": "PSM104",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.18227,
+          36.5905
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.590500%2C-6.182270",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "PSM104 \u00b7 Database locator; field coordinates unverified."
+    },
+    {
+      "featureId": "PSM106",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.18489,
+          36.562
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.562000%2C-6.184890",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "PSM106 \u00b7 Database locator; field coordinates unverified."
+    },
+    {
+      "featureId": "PSM107",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.19946,
+          36.5645
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.564500%2C-6.199460",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "PSM107 \u00b7 Duplicate position in database, separate on original plan."
+    },
+    {
+      "featureId": "PSM108",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.20083,
+          36.5613
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.561300%2C-6.200830",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "PSM108 \u00b7 Age comparison, not a dated outlet."
+    },
+    {
+      "featureId": "PSM109",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.19946,
+          36.5645
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.564500%2C-6.199460",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "PSM109 \u00b7 Duplicate position in database, separate on original plan."
+    },
+    {
+      "featureId": "PSM110",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.17738,
+          36.5517
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.551700%2C-6.177380",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "PSM110 \u00b7 Database locator; field coordinates unverified."
+    },
+    {
+      "featureId": "S1",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.20513,
+          36.5688
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.568800%2C-6.205130",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "S1 \u00b7 Database locator; field coordinates unverified."
+    },
+    {
+      "featureId": "S4",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.20785,
+          36.5853
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.585300%2C-6.207850",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "S4 \u00b7 Database locator; field coordinates unverified."
+    },
+    {
+      "featureId": "S5",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.19496,
+          36.5581
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.558100%2C-6.194960",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "S5 \u00b7 Database locator; field coordinates unverified."
+    },
+    {
+      "featureId": "gadir",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.266,
+          36.499
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.499000%2C-6.266000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gadeira \u00b7 City reference, not a production site."
+    },
+    {
+      "featureId": "kor",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          22.8802,
+          37.9054
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.905400%2C22.880200",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Corinth \u00b7 City reference, not the amphora building."
+    },
+    {
+      "featureId": "ath",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          23.72793,
+          37.9718
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.971800%2C23.727930",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Athens \u00b7 City reference, not a performance site."
+    },
+    {
+      "featureId": "db",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.161250482,
+          36.62710848
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.627108%2C-6.161250",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Castillo de Do\u00f1a Blanca \u00b7 Site label, not a trench, borehole or the La Martela anomaly."
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.597300%2C-6.187710",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.597300%2C-6.187710",
+    "https://www.google.com/maps/search/?api=1&query=36.590500%2C-6.182270",
+    "https://www.google.com/maps/search/?api=1&query=36.562000%2C-6.184890",
+    "https://www.google.com/maps/search/?api=1&query=36.564500%2C-6.199460",
+    "https://www.google.com/maps/search/?api=1&query=36.561300%2C-6.200830",
+    "https://www.google.com/maps/search/?api=1&query=36.564500%2C-6.199460",
+    "https://www.google.com/maps/search/?api=1&query=36.551700%2C-6.177380",
+    "https://www.google.com/maps/search/?api=1&query=36.568800%2C-6.205130",
+    "https://www.google.com/maps/search/?api=1&query=36.585300%2C-6.207850",
+    "https://www.google.com/maps/search/?api=1&query=36.558100%2C-6.194960",
+    "https://www.google.com/maps/search/?api=1&query=36.499000%2C-6.266000",
+    "https://www.google.com/maps/search/?api=1&query=37.905400%2C22.880200",
+    "https://www.google.com/maps/search/?api=1&query=37.971800%2C23.727930",
+    "https://www.google.com/maps/search/?api=1&query=36.627108%2C-6.161250"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 14,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Guadalete: sample references and the Gadeiran connection"
+}

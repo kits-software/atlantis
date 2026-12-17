@@ -1,0 +1,139 @@
+{
+  "caseId": "tagus",
+  "date": "2026-12-15",
+  "access": "Public desk only. No account or field work. Private copies retain source rights. PDF page numbers in file order.",
+  "windows": {
+    "tag00": [
+      -52700,
+      -54500,
+      -47700,
+      -50500
+    ],
+    "tag01": [
+      -47700,
+      -54500,
+      -42700,
+      -50500
+    ],
+    "tag02": [
+      -42700,
+      -54500,
+      -37700,
+      -50500
+    ],
+    "tag10": [
+      -52700,
+      -50500,
+      -47700,
+      -46500
+    ],
+    "tag11": [
+      -47700,
+      -50500,
+      -42700,
+      -46500
+    ],
+    "tag12": [
+      -42700,
+      -50500,
+      -37700,
+      -46500
+    ],
+    "tag20": [
+      -52700,
+      -46500,
+      -47700,
+      -42500
+    ],
+    "tag21": [
+      -47700,
+      -46500,
+      -42700,
+      -42500
+    ],
+    "tag22": [
+      -42700,
+      -46500,
+      -37700,
+      -42500
+    ]
+  },
+  "terrainCRC": 2735657898,
+  "sourceTiles": 42,
+  "sourceStreamSha256": "24a4d04f0d04d6efea6d2d5cde201e621e649783e78bd145f1442f6b45f71dfb",
+  "remoteIndexKey": "portugal/dgt10.zip",
+  "outputsAndRecipes": {
+    "plates/tagus/flood.png": "019f8c30a8f9df1ab5fe76c2a9b1612dde9b74e51cd986baa209795447249395",
+    "research/phase2/tagus-design.json": "b3cb11bca43f97521b71023753910e6abe385476d437a98cb6dc09f7b4f970d1",
+    "research/phase2/tagus-check.json": "0c07b487716b6804b7bb8cd710d2d6a65427d2453ead1c0c0b8c2b89ab37d5f5",
+    "research/phase2/tagus-routes.json": "735dc0f9225b19f59d022ede27eb96dfaa8d92ed6cc454f7287ebfc5f44391b8",
+    "research/phase2/tagus-places.geojson": "4a6d83726e67a2a642a24fbbae0ebd11f4e9f4f13490c4ee1666942e0d862df1",
+    "scripts/tagus.py": "70e662067a4e3ae414bb128196e3681aff39580bb14b1e355c3f27f76368400c",
+    "scripts/tagus_figure.py": "014a4e06d27e41e8c862ea6baab95dbcf458455e9ccba49e295af636b980bf1e",
+    "scripts/tagus_masks.py": "6db92249de3252ae5f6322ca1f1936c65310bdecdd65fa67411c5eb724e84c9f",
+    "scripts/tagus_routes.py": "e8ef262024e5fc5b942678f070d8998d2895d24d20dd1d9c77c14ea9260107f0"
+  },
+  "files":[
+    {"k":"tagus/athenaeus.html","bytes":2865296,"sha256":"c5d34e075c3cae65b262dec52f4e31876b92f685e37d337351ed17ad1782df50","url":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0008.tlg001.perseus-grc3%3A11/"},
+    {"k":"tagus/bronze.pdf","bytes":1173153,"sha256":"201855cf718e688efc4ea130395a322e78794f8b6eefeeacf20cf853a59ed114","url":"https://www.museumunicipalvfxira.pt/uploads/document/file/880/03_-_A_ocupa__o_da_idade_do_bronze_final_da_Pra_a_da_Figueira.pdf"},
+    {"k":"tagus/cira.pdf","bytes":6777920,"sha256":"575c517ef3f841da3addb7ad3cf3b145d17c5e9bab6273a371c4e6d08bbcac00","url":"https://www.cm-vfxira.pt/uploads/document/file/895/Cira_Arqueologia_N_1.pdf"},
+    {"k":"tagus/cross.pdf","bytes":14381280,"sha256":"6b88b6094ffcf78cfc5ee4830d9cb09339c5965314dcee8c1050adc7ccbc2cae","url":"https://www.pure.ed.ac.uk/ws/portalfiles/portal/24474885/24467260._Figs_Vis_etal_small.pdf"},
+    {"k":"tagus/ems0.zip","bytes":29713605,"sha256":"09a332bc01563a3e3786f36b983f77d98be003d47bd64a44950e1bb57fd6639a","url":"https://rapidmapping.emergency.copernicus.eu/backend/EMSR864/AOI03/DEL_PRODUCT/EMSR864_AOI03_DEL_PRODUCT_v1.zip"},
+    {"k":"tagus/ems1.zip","bytes":33558546,"sha256":"a2a73125921c736b08ae09371a162b6ed772c24176577efe3b2a9f61cc2f82bc","url":"https://rapidmapping.emergency.copernicus.eu/backend/EMSR864/AOI03/DEL_MONIT01/EMSR864_AOI03_DEL_MONIT01_v2.zip"},
+    {"k":"tagus/ems2.zip","bytes":32594853,"sha256":"e1e41d62aad182328ef613ea34478dcf84b35930e5022c5487ee9e7b394529ba","url":"https://rapidmapping.emergency.copernicus.eu/backend/EMSR864/AOI03/DEL_MONIT02/EMSR864_AOI03_DEL_MONIT02_v1.zip"},
+    {"k":"tagus/history.pdf","bytes":1805982,"sha256":"daccc81094e921ae3bad3823cbbb4d281a7622f2d5572eaf1f775f200f332037","url":"https://repositorioaberto.uab.pt/server/api/core/bitstreams/6ee31b75-4692-4dd4-b8ad-409eca7b9754/content"},
+    {"k":"tagus/island.pdf","bytes":1663443,"sha256":"a70b0ed3c2ad87412c5c3a4d7fad5f65ed20e8ec61cfeb80669ad865f1fe6b57","url":"https://cbg.uvt.ro/wp-content/uploads/2022/04/Santarem-the-paradise-of-delights.pdf"},
+    {"k":"tagus/lneg.pdf","bytes":4016215,"sha256":"3d00ed63c0a63f2914293808d1648ee782d9025cdc6b3a404056197ded1fcdb7","url":"https://repositorio.lneg.pt/server/api/core/bitstreams/987741b6-4efe-4d98-8bb9-ce375f1ebdc5/content"},
+    {"k":"tagus/proxy.pdf","bytes":7507908,"sha256":"a918c5ea05fa622d5c7b474ae69889cb09f43ecbb19fd24cb3335c100a28d1b0","url":"https://museuarqueologicodocarmo.pt/publicacoes/outras_publicacoes/II_congresso_actas/Artigo59_ArqPort_2017.pdf"},
+    {"k":"tagus/sao.pdf","bytes":10513219,"sha256":"b1db5f7bf7d2f8f7822adb527d7d94b1f3c6077070a4adb79564c595b99f0ec2","url":"https://research.unl.pt/ws/portalfiles/portal/3382045/Sobre_a_ocupa_o_pr_romana_de_Olisipo_a_IAU_da_Rua_de_S_o_Mamede_ao_Caldas_15.pdf"},
+    {"k":"tagus/spal.pdf","bytes":4804757,"sha256":"01cc3d231920d53cc4f48a561d727609ca589679f336b907133d977a61550d31","url":"https://institucional.us.es/revistas/spal/30_2/Art_22.pdf"},
+    {"k":"tagus/vis.pdf","bytes":19467214,"sha256":"68a5a1d9ce71d99c64f1e9e75698f9141eeac6843bf593c49d15860d3638e0ac","url":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf"},
+    {"k":"tagus/almeirim.html","bytes":39668,"sha256":"f4bb6fbe30754264e797a73544a121cb113eea3e7580dfd356b3a512b198d85b","url":"https://portalautarquico.dgal.gov.pt/pt-PT/entidades-locais/freguesias/almeirim--almeirim-/"},
+    {"k":"tagus/bank.html","bytes":167233,"sha256":"5265d04c4dacc96dc82c27e92c8e3848bbf14976ae9aebc2a0032f4213e78a94","url":"https://rcaribatejo.com/almeirim-reforca-diques-da-tapada-apos-problemas-nas-cheias-de-fevereiro/"},
+    {"k":"tagus/cira-extract.pdf","bytes":112371,"sha256":"1116e90091c9bd8091311f0f9e988f79e7a61edca42140ceb8a2c3026d10fa5b","url":"https://www.cm-vfxira.pt/uploads/document/file/895/Cira_Arqueologia_N_1.pdf","pages":[16]},
+    {"k":"tagus/cite.html","bytes":22739,"sha256":"955d7e5abd51097d5c46aa5c2c2e7ef9c1cbccf5b98e0722a9e826de5a6822f9","url":"https://mapping.emergency.copernicus.eu/about/citation-guidelines/"},
+    {"k":"tagus/cova.html","bytes":70029,"sha256":"29cf729f293c0a73e180d648e5a6300c40289c5b3e2abfe91a2942974831c7e7","url":"https://mapcarta.com/pt/N1603955903"},
+    {"k":"tagus/cross-extract.pdf","bytes":238424,"sha256":"ad8e3c2a96c66d7262c9582f389d1a99597ecf783155d969c144496c5df10c05","url":"https://www.pure.ed.ac.uk/ws/portalfiles/portal/24474885/24467260._Figs_Vis_etal_small.pdf","pages":[15,16]},
+    {"k":"tagus/dunn.pdf","bytes":1026093,"sha256":"1b032c51394b0948d9b41a53361aab3dd24c211b2d1fea0eef552e0f4af4af43","url":"https://www.uvm.edu/~vtgeosoc/GMG%20archive%20issues/GMGwinter04.pdf"},
+    {"k":"tagus/egu.pdf","bytes":34141,"sha256":"c90b4d1a9a072a9baef69b405c77424aecd809debdb822e4c441072ae5727571","url":"https://www.meetings.copernicus.org/www.cosis.net/abstracts/EGU2007/05790/EGU2007-J-05790.pdf"},
+    {"k":"tagus/egu2.pdf","bytes":32079,"sha256":"b54432d2af47f3ebe1a55770d5ab6d137404de5081c15a2b5cfaf6b3ed3eff50","url":"https://meetings.copernicus.org/www.cosis.net/abstracts/EGU2007/00568/EGU2007-J-00568-1.pdf"},
+    {"k":"tagus/flood.html","bytes":29498,"sha256":"4bd9362310b2ad2b386051632b82a64d5698db4bcb6fb92e495cfa0170cab559","url":"https://omirante.pt/sociedade/2026-02-11-tapada-temporariamente-isolada-ate-cerca-das-22h00-0846a392"},
+    {"k":"tagus/greek.html","bytes":205393,"sha256":"c9adf891d8e2e4428bd5053706798bd09694868ac43e365c75fffde41b79af0b","url":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-grc2%3A3.3/"},
+    {"k":"tagus/hecat.html","bytes":428405,"sha256":"52bc75d9bf2c0199d11e97cd7d73030676eb5cd835cef9499152e53cf8c1b771","url":"https://opengreek.org/read/ogc001344/2.16"},
+    {"k":"tagus/island-extract.pdf","bytes":614450,"sha256":"f7f2047f1f36483eedcf263ce6dfb2ee884bd585c4dbc84d37767226d024dc14","url":"https://cbg.uvt.ro/wp-content/uploads/2022/04/Santarem-the-paradise-of-delights.pdf","pages":[5,16]},
+    {"k":"tagus/occurrence.tif","bytes":39773,"sha256":"5976a75117b3be67961c4cb30ce07822e4a9500142ec01b784d8f6e3528fb3e5","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_40N_v1_5_2024.tif"},
+    {"k":"tagus/pin.html","bytes":70519,"sha256":"e1b3ec630e220a00e06b9fc0a75eeac377b098d9175359cdca1df0e41eefe2bc","url":"https://mapcarta.com/16871198"},
+    {"k":"tagus/pliny.html","bytes":64252,"sha256":"14dad9ae96c235c6a2546c4fc32aecc6863ad1d50cc3375ab27ce954440a73ed","url":"https://www.thelatinlibrary.com/pliny.nh4.html"},
+    {"k":"tagus/proxy-extract.pdf","bytes":113166,"sha256":"eb061e788b5bae662a96639c1896958e7d3fe3f0daec2b3789575ec94637d481","url":"https://museuarqueologicodocarmo.pt/publicacoes/outras_publicacoes/II_congresso_actas/Artigo59_ArqPort_2017.pdf","pages":[6,10]},
+    {"k":"tagus/rapid.json","bytes":356740,"sha256":"c1e0b59b7dd23002f4fc64387adb16dceb225c94d727f131efd839bc1183b50f","url":"https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR864"},
+    {"k":"tagus/river.tif","bytes":158392,"sha256":"c6633776a8b62519cd7196650f94723509c89395769722bd4c5ea80f6c30e4ba","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_40N_v1_5_2024.tif"},
+    {"k":"tagus/route.tif","bytes":523973,"sha256":"d90c7bd817186577a6e713f4bc61a1043dfc6ea77196270796228bd0e7352f2e","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_40N_v1_5_2024.tif"},
+    {"k":"tagus/santarem.html","bytes":68288,"sha256":"1eabef1d85283d64246c60a286c43708ea2e66ebf9cb4af600fe645ff6e7e10c","url":"https://mapcarta.com/pt/35981988"},
+    {"k":"tagus/sol.html","bytes":824088,"sha256":"8bbd056e1a5cb95f7c807c6c35fafb17f1048723fd96b562fd39b186a1f63935","url":"https://topostext.org/work/747"},
+    {"k":"tagus/stra4.html","bytes":81816,"sha256":"5b51f08ea9510f7f4afedc1c71f99d4c74f9548d5278ec3ac94368897d9198f6","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3D%2A.html"},
+    {"k":"tagus/strabo.html","bytes":39112,"sha256":"f2d27c9060957f9f398cfb4074467f1b955600b8e1a812467815aa56e266009b","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3C%2A.html"},
+    {"k":"tagus/strabo5.html","bytes":380646,"sha256":"fc3f91e0283b55f028ac48243f16e6a8d663ac9334dbf8fff5ffe950ffb1ac0d","url":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-grc2%3A3.5/"},
+    {"k":"tagus/terms.html","bytes":20624,"sha256":"e11eee5c7aa534ac8d85f2f0afcb9a601f63627a255620e5356d4be81965b4ee","url":"https://mapping.emergency.copernicus.eu/terms-and-conditions/"},
+    {"k":"tagus/tides.html","bytes":214587,"sha256":"0080bcb8cb7ddd3ea21c1781dbf30f37f92fff02312b474117401faa6467c5cf","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3846479/"},
+    {"k":"tagus/tower.html","bytes":72997,"sha256":"75a406f84364d0923250a43076df4710d91d203e228e0804f863aa1128be3e82","url":"https://mapcarta.com/pt/17490280"},
+    {"k":"tagus/vis-46.pdf","bytes":126868,"sha256":"1adb1b4896410f731db9ae45f30d9139b19d1f83f05edeb683ca5e19b3ea6a66","url":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","pages":[46]},
+    {"k":"tagus/vis-69.pdf","bytes":860699,"sha256":"ff7c2949d25505cba70f7fae7e0a67f13f48e00931ca51a70b891c13049edf9d","url":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","pages":[69]},
+    {"k":"tagus/vis-73.pdf","bytes":125552,"sha256":"57ade902bd301e7d1f34679c918ca2220d745e34c8951cccb40ff347b3dc1e6f","url":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","pages":[73]},
+    {"k":"tagus/vis-76.pdf","bytes":113378,"sha256":"52653319adbdcb4643f398b9bd830e45d1a688622608445d5212da7ae0c7dcbb","url":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","pages":[76]},
+    {"k":"tagus/vis-80.pdf","bytes":50354,"sha256":"acdfcbaa15f1ee0b4e8f3e4c1f0c4538157b440f9b49ec8ff1e29ccef741d5e1","url":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","pages":[80]},
+    {"k":"tagus/vis-93.pdf","bytes":50861,"sha256":"35f41db3ec0c86273faab52b428af99ad11a6aaaab9dc353a1a7170035e10603","url":"https://research.vu.nl/ws/portalfiles/portal/42184331/pagina_s%20van%20phd%20thesis%20g-jvis%20small%201-100.pdf","pages":[93]},
+    {"k":"tagus/water.tif","bytes":20891,"sha256":"a66c08550ca7c70d0fee991efab77e163b3f992a95fdfa46637fef0cda9bd71a","url":"https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_40N_v1_5_2024.tif"},
+    {"k":"tagus/water0.tif","bytes":76966,"sha256":"45bc288afa6d55af2838a8e584e271f34dbe0192d269f07f48cbb3699b15c3b5","url":"https://rapidmapping.emergency.copernicus.eu/backend/EMSR864/AOI03/DEL_PRODUCT/EMSR864_AOI03_DEL_PRODUCT_v1.zip"},
+    {"k":"tagus/water1.tif","bytes":53534,"sha256":"e49ffbe9ca6ce0807236ebaca8cfe29159c23ab4bfc2f1831760060c18a52a03","url":"https://rapidmapping.emergency.copernicus.eu/backend/EMSR864/AOI03/DEL_MONIT01/EMSR864_AOI03_DEL_MONIT01_v2.zip"},
+    {"k":"tagus/water2.tif","bytes":53977,"sha256":"40d63cae86d481a14a527b16c4a574f4ff834b422b5d89f580744a5e6033ba51","url":"https://rapidmapping.emergency.copernicus.eu/backend/EMSR864/AOI03/DEL_MONIT02/EMSR864_AOI03_DEL_MONIT02_v1.zip"},
+    {"k":"portugal/tag00-dtm.tif","bytes":563246,"sha256":"8870622998c78f5e50a892f722e1b21b0a72b411bf65274d6b21cf638ca9ebcc","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag01-dtm.tif","bytes":557945,"sha256":"021b70f61dbf2e9a1d7408dbbc2fa3924165cdf1dc00a5116f373a2cb3d192e5","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag02-dtm.tif","bytes":503598,"sha256":"f35a4389e8be1970edf7c8f1869bd4d01aeba599bbb5c5f93dd136b866d5eb1b","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag10-dtm.tif","bytes":580039,"sha256":"21e9602018ef911056fe79612ed465a03c4b34807af82f6ddc7d9f2bb78dec95","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag11-dtm.tif","bytes":555751,"sha256":"a09e124d1cabc734c7f1e8116b11f57e7c25197c3e8cc1d21d7346f9c95071fe","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag12-dtm.tif","bytes":543189,"sha256":"82b0e1fa241432ccef8782443ac8dcd7a85ebe452a7cccd5d6d7a74b82892068","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag20-dtm.tif","bytes":551826,"sha256":"892105cd0afac86fdfe825f1fd2918531b676019561f5588bd170f82931f83b3","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag21-dtm.tif","bytes":552564,"sha256":"037a68d73253d96012cbc67646677ebea768029acd7785654f9dad6fedba3654","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"},
+    {"k":"portugal/tag22-dtm.tif","bytes":531686,"sha256":"d9e35586db34ed5cd09993ff1f6418166cdf53654040bdb907d7912a2160aab6","url":"https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/MDT10m2024_PTcontinente.zip"}
+  ]
+}

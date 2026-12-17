@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Doña Blanca · Bend and control points</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="crest">
+      <name>Bend in the narrow strip</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.625490%2C-6.166898">Open in Google Maps</a><br/>Feature role: candidate-point<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: IGN-MULTI<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16689841,36.62549022,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cross">
+      <name>Strip near railway corridor</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.620456%2C-6.157638">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: IGN-MULTI<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.15763753,36.62045579,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="lower">
+      <name>Southern tonal band · comparison only</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.617413%2C-6.151388">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: IGN-MULTI<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.15138765,36.61741349,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="db">
+      <name>Castillo de Doña Blanca · public site label</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.627108%2C-6.161250">Open in Google Maps</a><br/>Feature role: known-site<br/>Location class: known-public<br/>Image: plates/blanca17/compare.html<br/>Image source: IGN-MULTI<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16125048,36.62710848,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx1">
+      <name>Spectral check 1 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.613384%2C-6.166392">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16639161,36.61338390,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx2">
+      <name>Spectral check 2 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.613261%2C-6.167616">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16761613,36.61326121,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx3">
+      <name>Spectral check 3 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.629455%2C-6.151621">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.15162121,36.62945507,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx4">
+      <name>Spectral check 4 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.627899%2C-6.162738">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16273756,36.62789866,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx5">
+      <name>Spectral check 5 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.616036%2C-6.164935">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16493523,36.61603582,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx6">
+      <name>Spectral check 6 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.622307%2C-6.166310">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16630973,36.62230697,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx7">
+      <name>Spectral check 7 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.614281%2C-6.166540">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16654010,36.61428105,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx8">
+      <name>Spectral check 8 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.616858%2C-6.164522">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16452173,36.61685780,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx9">
+      <name>Spectral check 9 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.619256%2C-6.169203">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.16920304,36.61925635,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="rx10">
+      <name>Spectral check 10 · no site identification</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.625963%2C-6.174509">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: S2C-2025<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.17450864,36.62596332,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="frame">
+      <name>Common 3 × 2.4 km study and image window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.623895,-6.159055,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: IGN-MULTI<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.17535946,36.61264942,0
+              -6.14186285,36.61353819,0
+              -6.14274062,36.63514157,0
+              -6.17624656,36.63425211,0
+              -6.17535946,36.61264942,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="range">
+      <name>Middle kilometre, 21 test positions and flanks</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.624363,-6.165220,15z">Open in Google Maps</a><br/>Feature role: research-aoi<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: IGN-MULTI<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.17180220,36.62130470,0
+              -6.15840218,36.62166101,0
+              -6.15863747,36.62742182,0
+              -6.17203847,36.62706544,0
+              -6.17180220,36.62130470,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="crop">
+      <name>Printed comparison window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.622874,-6.161863,15z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/blanca17/compare.html<br/>Image source: IGN-MULTI<br/>Image caption: Full extent in comparison viewer. Some check pixels outside summary crop.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.17412221,36.61518558,0
+              -6.14899904,36.61585282,0
+              -6.14959804,36.63056291,0
+              -6.17472597,36.62989532,0
+              -6.17412221,36.61518558,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

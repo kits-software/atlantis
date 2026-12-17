@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sanlúcar outer bar · historical comparison only</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="chart">
+      <name>S1-35-N-28 · cropped comparison</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.785276,-6.388498,16z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Frame of the chart derivative.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.41188305,36.79609443,0
+              -6.36539192,36.79648298,0
+              -6.36511387,36.77445729,0
+              -6.41159166,36.77406832,0
+              -6.41188305,36.79609443,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="ortho">
+      <name>Malandar · all three aerial frames</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.788831,-6.379815,16z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Image: plates/bar/PNOA2022.png<br/>Image source: bar-PNOA2022<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Same 2 km window in 1956–1957, 2004 and 2022.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.39131819,36.78007265,0
+              -6.36892819,36.77957921,0
+              -6.36831188,36.79758965,0
+              -6.39070711,36.79808341,0
+              -6.39131819,36.78007265,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="grid">
+      <name>Bathymetric model window</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/@36.775000,-6.404687,16z">Open in Google Maps</a><br/>Feature role: image-footprint<br/>Location class: ordinary<br/>Observation: Model comparison only.]]></description>
+      <styleUrl>#evidence-area</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -6.51979167,36.70000000,0
+              -6.28958333,36.70000000,0
+              -6.28958333,36.85000000,0
+              -6.51979167,36.85000000,0
+              -6.51979167,36.70000000,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark id="chip">
+      <name>Registration anchor chip</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.737917%2C-6.442183">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Reference only; old chart coordinates not treated as WGS84.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.44218333,36.73791667,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="bon">
+      <name>Registration anchor bon</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.802783%2C-6.336033">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Reference only; old chart coordinates not treated as WGS84.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.33603333,36.80278333,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="jer">
+      <name>Registration anchor jer</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.805981%2C-6.327166">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Reference only; old chart coordinates not treated as WGS84.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.32716573,36.80598103,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="G1">
+      <name>G1 · former marker midpoint</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.778599%2C-6.402557">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Hand-picked symbols, not a sounding.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.40255726,36.77859865,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="P1">
+      <name>G1 · comparison normal</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.777262%2C-6.401915">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Model projection, not a surveyed channel location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.40191453,36.77726201,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="G2">
+      <name>G2 · former marker midpoint</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.783052%2C-6.395279">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Hand-picked symbols, not a sounding.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.39527894,36.78305227,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="P2">
+      <name>G2 · comparison normal</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.779811%2C-6.393721">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Model projection, not a surveyed channel location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.39372077,36.77981121,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="G3">
+      <name>G3 · former marker midpoint</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.786974%2C-6.388940">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Hand-picked symbols, not a sounding.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38893963,36.78697403,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="P3">
+      <name>G3 · comparison normal</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.782036%2C-6.386566">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Model projection, not a surveyed channel location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38656628,36.78203646,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="G4">
+      <name>G4 · former marker midpoint</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.793572%2C-6.381282">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Hand-picked symbols, not a sounding.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.38128151,36.79357152,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="P4">
+      <name>G4 · comparison normal</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.784966%2C-6.377146">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/bar/window.png<br/>Image source: bar-window<br/>Image caption: IGN source derivative, historical comparison only; not navigation data.<br/>Observation: Model projection, not a surveyed channel location.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.37714578,36.78496565,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="GeoB19518-3">
+      <name>GeoB19518-3</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.566033%2C-6.633517">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Offshore core, not a mapped breach.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.63351667,36.56603333,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="GeoB19519-3">
+      <name>GeoB19519-3</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.610300%2C-6.538933">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Offshore core, not a mapped breach.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.53893333,36.61030000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="GeoB19520-3">
+      <name>GeoB19520-3</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.708583%2C-6.569183">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Offshore core, not a mapped breach.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-6.56918333,36.70858333,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="GeoB19522-3">
+      <name>GeoB19522-3</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.141333%2C-7.279667">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Observation: Offshore core, not a mapped breach.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-7.27966667,37.14133333,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

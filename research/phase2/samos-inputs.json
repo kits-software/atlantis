@@ -1,0 +1,219 @@
+{
+  "caseId": "samos",
+  "asOf": "2026-12-12",
+  "files": {
+    "ig259.xml": {
+      "url": "https://xmlpublic.bbaw.de/legacy/apps/ig/IG%20XII%206%2C%201%2C%20259?xml=true",
+      "bytes": 4173,
+      "sha256": "0557adcba5618218e0e1af8c57beab3fe741eefb76f80240370361fa5874ab00"
+    },
+    "ig260.xml": {
+      "url": "https://xmlpublic.bbaw.de/legacy/apps/ig/IG%20XII%206%2C%201%2C%20260?xml=true",
+      "bytes": 5566,
+      "sha256": "4086562afeab7e2c9b59268c36510309343a594c432caacafa92fec8fa0128a0"
+    },
+    "ig261.xml": {
+      "url": "https://xmlpublic.bbaw.de/legacy/apps/ig/IG%20XII%206%2C%201%2C%20261?xml=true",
+      "bytes": 28553,
+      "sha256": "1b822aa9b941c2fade9214cfca87f52aa1bdb60a63d15714a0459234a5e9c6ef"
+    },
+    "ig659.xml": {
+      "url": "https://xmlpublic.bbaw.de/legacy/apps/ig/IG%20XII%206%2C%202%2C%20659?xml=true",
+      "bytes": 4389,
+      "sha256": "ceeacf70228ad4875dc298588b19f8ac8d6d21b703fe3c4db705efab2107d86b"
+    },
+    "ig895.xml": {
+      "url": "https://xmlpublic.bbaw.de/legacy/apps/ig/IG%20XII%206%2C%202%2C%20895?xml=true",
+      "bytes": 4367,
+      "sha256": "ec2f2c5076c1c76eafb1b26c5a81907a67ab8a69b7b929fc8bc08ec44f7bc126"
+    },
+    "ig262.html": {
+      "url": "https://xmlpublic.bbaw.de/legacy/apps/ig/IG%20XII%206%2C%201%2C%20262",
+      "bytes": 35771,
+      "sha256": "987d56c0b4d235d791a1a0bc42837de0dc48bb5117016a32a95aacdb81e00bdd"
+    },
+    "cup.pdf": {
+      "url": "https://pure.uva.nl/ws/files/755640/70414_text.pdf",
+      "bytes": 15087184,
+      "sha256": "ee4de6772dcb83d37779a79b222632a65a679b15fb7f0d054a4d392ef5c69124"
+    },
+    "cyrene.pdf": {
+      "url": "https://helios.eie.gr/helios/bitstream/10442/8103/1/A01.012.0.pdf",
+      "bytes": 17853990,
+      "sha256": "08e2a1a56c5893be2c0b62d23300fab029eeb1804f03ec33059ed3d686a9d32d"
+    },
+    "flood.pdf": {
+      "url": "https://publications.dainst.org/journals/aa/article/download/3618/7518",
+      "bytes": 3888250,
+      "sha256": "3e7c79d3115ef71b4ed31c3912ae22a934f50078ab18423efd857c86be556021"
+    },
+    "griffin.pdf": {
+      "url": "https://publications.dainst.org/journals/aa/article/download/4796/9175",
+      "bytes": 2885007,
+      "sha256": "b856f4561eab9319c7c2e846a2f1cb56a23190d45f79144ab4a726c27f302497"
+    },
+    "identity.pdf": {
+      "url": "https://journal.phaselis.org/wp-content/uploads/2023/12/Pha.23006.pdf",
+      "bytes": 1144380,
+      "sha256": "92e2d7ce314604cb6705fa4150e6d12596641a0b1b6934db41dd7a858a92277d"
+    },
+    "olympia.pdf": {
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/3182028.pdf",
+      "bytes": 4919724,
+      "sha256": "27f842c71257a67ea69feec3da9456e6ea098f660633271b3f30e1b312ff76b4"
+    },
+    "recon.pdf": {
+      "url": "https://publications.dainst.org/journals/efb/article/download/2120/6449",
+      "bytes": 4069266,
+      "sha256": "e95499bfb72d754dd7a273ae686406de21c260da7e0f45dd2d338f0365974e5c"
+    },
+    "voyage.pdf": {
+      "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1729775869021392&disposition=inline",
+      "bytes": 4268478,
+      "sha256": "a306a91157fdfbc2f75177fc94e0fd5def152f134a401ced95f3197fa1833cd2"
+    },
+    "samos-21-1-dai.pdf": {
+      "url": "https://publications.dainst.org/books/dai/catalog/view/432/653/1654",
+      "bytes": 34181407,
+      "sha256": "039889db9affec4f222b7e3a29a8549baa96c02e5f021980939d99d030e07b10"
+    },
+    "la-joya-2021.pdf": {
+      "url": "https://publications.dainst.org/journals/mm/article/download/3654/7477",
+      "bytes": 13227353,
+      "sha256": "e9787e5791e17ef58388fec3d6de5ef072d4724f90aec528bfea4bbae255ce3d"
+    },
+    "gardner.pdf": {
+      "url": "https://mc.dlib.nyu.edu/files/books/ifa_egypt000234/ifa_egypt000234_lo.pdf",
+      "bytes": 14592528,
+      "sha256": "aceb385b9bf41a1d58e86a733a54dc5ccd6a5157742b79a4541a695665b0b61d"
+    },
+    "bay.pdf": {
+      "url": "https://institutoecg.es/wp-content/uploads/2019/03/Almoraima33-337-358.pdf",
+      "bytes": 733568,
+      "sha256": "c7961834daca05b6c4f4c75cca19d5bcbac4cf67ec81a3f898db37daec528374"
+    },
+    "pliny.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/3%2A.html",
+      "bytes": 123767,
+      "sha256": "c44df679c36b0a57a2563e0af05d9f973abaa816c4ab8080a4aea8f2aaf0a18c"
+    },
+    "mela.html": {
+      "url": "https://magalia.wiki/impression-litus/fulltext/mela-chorographia.html",
+      "bytes": 127808,
+      "sha256": "c5957e86e6dd1f18a7020b82257969c47bdfba79f1fc32851229bf49ee8f4c5a"
+    },
+    "attic.pdf": {
+      "url": "https://tp.revistas.csic.es/index.php/tp/article/download/398/406/408",
+      "bytes": 1874076,
+      "sha256": "60df0727d6af38aa0bc9f3e401335705d15040db1700150a9d54de0290f8a937"
+    },
+    "cartecore.pdf": {
+      "url": "https://recyt.fecyt.es/index.php/CUGEO/article/download/31978/pdf_7",
+      "bytes": 5874390,
+      "sha256": "0c7d6a42e1bfdadb2abb7304f807d4168580fb6c3ed99898644479c7229be729"
+    }
+  },
+  "combs": [
+    [
+      "E 89",
+      "A 590",
+      "S.1",
+      "S1",
+      26,
+      "29a",
+      "17a–b",
+      "1958",
+      "Well G",
+      "lion and griffin / serpents",
+      "lion and griffin / serpents"
+    ],
+    [
+      "E 62",
+      null,
+      "S.3",
+      "S2",
+      27,
+      "30a",
+      "18a–b",
+      "1956",
+      "South Hall",
+      "lion and griffin / long lion",
+      "goat and reclining lion"
+    ],
+    [
+      "E 90",
+      null,
+      "S.4",
+      "S3",
+      28,
+      "29b",
+      "19a–b",
+      "1956",
+      "South Hall",
+      "ram head / hindquarter",
+      "lion and griffin / long lion"
+    ],
+    [
+      "E 128",
+      null,
+      "S.2",
+      "S4",
+      null,
+      null,
+      "19c–d",
+      "1965",
+      "South Temenos",
+      "goat and reclining lion",
+      "ram head / hindquarter"
+    ],
+    [
+      "E 158",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "1991",
+      "IV 7 / 91-325",
+      "not applicable",
+      "not applicable"
+    ]
+  ],
+  "fields": [
+    "Samian key",
+    "museum alias",
+    "Aubet",
+    "Medellin",
+    "Freyer book no.",
+    "book plate",
+    "MM plate",
+    "year recovered",
+    "context",
+    "reported motif Aubet",
+    "reported motif Medellin"
+  ],
+  "sources": {
+    "old": "https://uvadoc.uva.es/bitstream/handle/10324/12496/BSAA-1978-44-MarfilesFeniciosBajoGuadalquivir.pdf",
+    "critic": "https://www.academia.edu/1164471/Phokaische_Thalassokratie_Oder_Phantom_Phokaer_Die_Fruhgriechischen_Keramikfunde_Im_Suden_Der_Iberischen_Halbinsel_Aus_Der_Agaischen_Perspektive",
+    "samian": "https://www.amth.gr/sites/amth.gr/files/attachments/publications/ellines_kai_foinikes_sta_stayrodromia_tis_mesogeioy_low_.pdf",
+    "dai": "https://publications.dainst.org/books/dai/catalog/view/2085/2748/4944",
+    "webb": "https://real.mtak.hu/237319/1/AePIX_Webb.pdf",
+    "hdt": "https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+    "hp": "https://lexundria.com/hdt/4.152/mcly",
+    "med": "https://www.academia.edu/33453141/La_necr%C3%B3polis_de_Medell%C3%ADn_II_Estudio_de_los_hallazgos_Badajoz_Extremadura_Spain_",
+    "six": "https://www.academia.edu/127852740/",
+    "bardo": "https://www.inp2020.tn/periodiques/reppal/reppal11.pdf",
+    "male": "https://www.academia.edu/35367962/Figuras_fenicias_del_Mediterr%C3%A1neo_caracterizaci%C3%B3n_y_novedades",
+    "female": "https://publications.dainst.org/books/dai/catalog/view/63/3276/6708",
+    "diehl": "https://www.degruyterbrill.com/document/doi/10.1515/9783112319956-006/html",
+    "john": "https://paperzz.com/doc/9460312/read-full-chapter",
+    "demet": "https://www.academia.edu/figures/9940226/figure-10-vac-ybano-dedication-by-hyblesios-at-the-sanctuary",
+    "city": "https://www.juntadeandalucia.es/aaiicc/enclaves/noticias/carteia-puerto-p%C3%BAnico-y-ciudad-romana",
+    "thesis": "https://www.academia.edu/3179517/El_paisaje_antiguo_de_Carteia_San_Roque_C%C3%A1diz_Estudio_diacr%C3%B3nico_de_%C3%A9poca_fenicia_p%C3%BAnica_y_romana_Tesis_Doctoral_Universidad_Aut%C3%B3noma_de_Madrid",
+    "coords": "https://repositorio.uam.es/bitstream/handle/10486/660382/jimenez_vialas_helena.pdf?isAllowed=y&sequence=1",
+    "paus": "https://www.theoi.com/Text/Pausanias6B.html",
+    "jones": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3B%2A.html",
+    "tabula": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/27194"
+  }
+}

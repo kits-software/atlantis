@@ -1,0 +1,66 @@
+{
+  "pdfSha256": "9f161f1480265582c2dd20c9ad06493f255277e000d014c67e6d34d4183f3894",
+  "figure": "4, lower panel, T5 black and green, printed page 4504",
+  "xTicks": [
+    [
+      149.495,
+      0
+    ],
+    [
+      457.808,
+      300
+    ]
+  ],
+  "yTicks": [
+    [
+      444.007,
+      -0.5
+    ],
+    [
+      513.541,
+      1
+    ]
+  ],
+  "zeroNote": "Flat start near y=468.45 pt plots about 0.027 m above the axis zero.",
+  "scope": "Plotted paths including cubic y extrema; not measured water, inundation depth or raw model output.",
+  "traces": {
+    "2200BP": {
+      "peak": {
+        "pdfPt": [
+          273.34,
+          474.343
+        ],
+        "minute": 120.5,
+        "elevationM": 0.154
+      },
+      "trough": {
+        "pdfPt": [
+          357.836,
+          465.325
+        ],
+        "minute": 202.7,
+        "elevationM": -0.04
+      },
+      "riseFromInitialLineM": 0.127
+    },
+    "4000BP": {
+      "peak": {
+        "pdfPt": [
+          255.149,
+          508.724
+        ],
+        "minute": 102.8,
+        "elevationM": 0.896
+      },
+      "trough": {
+        "pdfPt": [
+          342.107,
+          448.67
+        ],
+        "minute": 187.4,
+        "elevationM": -0.399
+      },
+      "riseFromInitialLineM": 0.869
+    }
+  }
+}

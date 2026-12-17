@@ -1,0 +1,153 @@
+{
+  "readings": [
+    {
+      "passage": "Panegyricus 68–71",
+      "source": "sources/cache/perseus-canonical-greekLit/data/tlg0010/tlg011/tlg0010.tlg011.perseus-grc2.xml",
+      "sha256": "fa6fb2f314855b3d0e0bd37448ae319fca2e80d5738546c9bd552ed65c467a7f",
+      "lines": [
+        558,
+        583
+      ],
+      "anchors": [
+        "Εὐμόλπου τοῦ Ποσειδῶνος",
+        "Ἀμαζόνων",
+        "οὐ κατὰ τὸν αὐτὸν χρόνον",
+        "μίαν",
+        "ἁπασῶν",
+        "μόνους",
+        "Δαρεῖον",
+        "Ξέρξην"
+      ]
+    },
+    {
+      "passage": "Panegyricus 93–97",
+      "source": "sources/cache/perseus-canonical-greekLit/data/tlg0010/tlg011/tlg0010.tlg011.perseus-grc2.xml",
+      "sha256": "fa6fb2f314855b3d0e0bd37448ae319fca2e80d5738546c9bd552ed65c467a7f",
+      "lines": [
+        733,
+        769
+      ],
+      "anchors": [
+        "ἔρημοι συμμάχων",
+        "μόνοι διαναυμαχεῖν ἐμέλλησαν",
+        "οὐ μὴν εἰάθησαν",
+        "Πελοποννήσιοι",
+        "ἠναγκάσθησαν μετασχεῖν"
+      ]
+    },
+    {
+      "passage": "Menexenus 239b–d; 240c",
+      "source": "sources/cache/open-data/syracuse/data/tlg0059/tlg028/tlg0059.tlg028.perseus-grc2.xml",
+      "sha256": "ad78d37a6f38da6d28aafece98672edbb527f83c386cd3398610eed69be0966c",
+      "lines": [
+        167,
+        170
+      ],
+      "anchors": [
+        "Εὐμόλπου",
+        "Ἀμαζόνων",
+        "ποιηταί",
+        "Πέρσας ἡγουμένους",
+        "ἐβοήθησεν",
+        "πλὴν Λακεδαιμονίων"
+      ]
+    },
+    {
+      "passage": "Thucydides 2.15.1",
+      "source": "sources/cache/perseus-canonical-greekLit/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+      "sha256": "0565b20acd3fa78e5738ba33853a34abad616c93c8dc89804dd282ae25fec976",
+      "lines": [
+        4039,
+        4039
+      ],
+      "anchors": [
+        "Ἐλευσίνιοι",
+        "Εὐμόλπου",
+        "Ἐρεχθέα"
+      ]
+    },
+    {
+      "passage": "Ion 277–282",
+      "source": "sources/cache/perseus-canonical-greekLit/data/tlg0006/tlg010/tlg0006.tlg010.perseus-grc2.xml",
+      "sha256": "ed2d169b88b59059ddae364749363cbe9eba410993c4af1a28cf9d2780d91fe5",
+      "lines": [
+        518,
+        533
+      ],
+      "anchors": [
+        "Ἐρεχθεὺς",
+        "χάσμα",
+        "χθονός",
+        "τριαίνης",
+        "ἀπώλεσαν"
+      ]
+    },
+    {
+      "passage": "Critias 110a–b",
+      "source": "sources/cache/perseus-plato-target/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml",
+      "sha256": "381a66b13e409af620225f86f57c04b919cdd5856c6d931243522dc30911291e",
+      "lines": [
+        120,
+        121
+      ],
+      "anchors": [
+        "ὀνόματα ἄνευ τῶν ἔργων",
+        "Ἐρεχθέως",
+        "Ἐριχθονίου",
+        "ἱερέας",
+        "πόλεμον"
+      ]
+    },
+    {
+      "passage": "Critias 113c–114a",
+      "source": "sources/cache/perseus-plato-target/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml",
+      "sha256": "381a66b13e409af620225f86f57c04b919cdd5856c6d931243522dc30911291e",
+      "lines": [
+        134,
+        137
+      ],
+      "anchors": [
+        "Ποσειδῶν",
+        "Ἀτλαντίδα",
+        "ἐκγόνους",
+        "διδύμους"
+      ]
+    },
+    {
+      "passage": "Timaeus 25b–d",
+      "source": "sources/cache/perseus-plato-target/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml",
+      "sha256": "9280b741ab6e430b710d3cea58979e0b2b117b1762074798ece640e099858289",
+      "lines": [
+        197,
+        197
+      ],
+      "anchors": [
+        "μονωθεῖσα",
+        "ἀποστάντων",
+        "τρόπαιον",
+        "ὑστέρῳ δὲ χρόνῳ",
+        "μάχιμον πᾶν",
+        "κατὰ γῆς",
+        "Ἀτλαντὶς",
+        "θαλάττης",
+        "ἄπορον",
+        "πηλοῦ"
+      ]
+    }
+  ],
+  "draw": {
+    "id": "D004",
+    "sha256": "940a220409072bbbf4e258b4c740bb58af7eb7fb43f944cfa1d097c8252064a2",
+    "seed": "38649c02a97622e0",
+    "index": 0,
+    "selected": "Etruria: Pyrgi",
+    "drawnUTC": "2026-12-15 18:15:37 UTC"
+  },
+  "directBorrowing": "unknown",
+  "harbourClosure": {
+    "Huelva": "unknown",
+    "Pyrgi": "unknown"
+  },
+  "identity": "not-supported",
+  "exploratory": true
+}

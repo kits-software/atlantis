@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Window D   /   Barbate",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "Sentinel-D",
+    "provider": "Copernicus via Earth Search",
+    "product": "Sentinel-2 C1",
+    "sensor": "MSI",
+    "acquiredAt": "2025-05-20",
+    "resolution": "10 m",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+    "publicLocator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "source-measurement",
+    "orientation": "Grid north",
+    "locationLabel": "Barbate · EPSG:32630",
+    "processing": [
+      "L2A RGB fixed stretch; grey = excluded."
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "rectangle",
+      "points": [
+        [
+          277,
+          310
+        ],
+        [
+          343,
+          353
+        ]
+      ],
+      "label": "Pale fork",
+      "observation": "Reader window, not a site boundary.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#ffdb62"
+    },
+    {
+      "id": "2",
+      "kind": "rectangle",
+      "points": [
+        [
+          324,
+          224
+        ],
+        [
+          383,
+          323
+        ]
+      ],
+      "label": "Striped enclosure",
+      "observation": "Reader window, not a site boundary.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#6ee9fc"
+    }
+  ]
+}

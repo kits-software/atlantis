@@ -1,0 +1,19 @@
+{
+  "id": "D003",
+  "frozenUTC": "2026-12-13 05:16:20 UTC",
+  "stage": "exploratory",
+  "inclusion": "Eight purposely named Atlantic settlements or coastal landscapes without individual dossiers in the current inventory, chosen before new web searches. The lead investigated by the main party is outside this pool. A coastline with compatible materials is eligible even when no loss or ancient witness is known; this is not a representative survey.",
+  "prompt": "Independently seek an excavated pre-347 BCE disruption and a distinct later change in access to the sea. Check sequence, competing causes and any contemporary name. Report missing or contrary evidence even if it ends the lead.",
+  "eligible": [
+    "Portugal: Santa Olaia and the Mondego estuary",
+    "Portugal: Abul and the Sado estuary",
+    "Portugal: Rocha Branca and the Arade estuary",
+    "Spain: El Carambolo and the old Guadalquivir waterfront",
+    "Spain: La Tiñosa and the lower Piedras",
+    "Spain: Castro de Elviña and the A Coruña coast",
+    "Morocco: Mogador and its island approaches",
+    "Morocco: Thamusida and the Sebou"
+  ],
+  "seedRule": "Save pool before a single openssl rand -hex 8 draw. Use the unsigned big-endian value modulo 8, zero based, record seed, SHA-256 and result; never redraw a miss.",
+  "independence": "No favoured location in the investigator brief; no case notes until return. Parent checks the original evidence separately. Discovery is not confirmation."
+}

@@ -1,0 +1,383 @@
+{
+  "caseId": "euboea",
+  "asOf": "2026-12-13",
+  "files": {
+    "rovi.pdf": {"bytes":1955628,"sha256":"faa452935c3a34fb66b4060a7f35be62b5f06c2799abb11001c62c0300922fa1","url":"https://npalyvos.wordpress.com/wp-content/uploads/2010/05/e10.pdf"},
+    "sack.html": {"bytes":1421218,"sha256":"a4fcc25fcd2c7193216783fe200149cd3b7db7372a98f69f736f62d1c7be09a7","url":"https://doi.org/10.1017/S006824540001892X"},
+    "page-3.pdf": {"bytes":213430,"sha256":"ed20e2f11868475f6e92eb93834964a0b4667dce840b94f89cb9107bad8f2d87","url":"https://npalyvos.wordpress.com/wp-content/uploads/2010/05/e10.pdf","derivedFrom":"rovi.pdf"},
+    "stele.html": {"bytes":68604,"sha256":"2e141d737416040339d1e89fabd01640064999b112c3648e9f4461ec1dadb0dd","url":"https://www.searchculture.gr/aggregator/edm/mnam/000150-313156?language=en"},
+    "armen.pdf": {"bytes":30811671,"sha256":"72d481191ee9af775c45fc97d1d818a89045b258f16a1ae30006419e8904b9fc","url":"https://archive.org/download/EusebiiPamphiliChroniconBipartumGraeco-armeno-latinumVol.2/EusebChronArm2_text.pdf"},
+    "page-227.pdf": {"bytes":65305,"sha256":"2e57ad84bc5c9d5e4234ab4c7abe35fcd45aa4ca5e2956007d77a4e86d47f242","url":"https://archive.org/download/EusebiiPamphiliChroniconBipartumGraeco-armeno-latinumVol.2/EusebChronArm2_text.pdf","derivedFrom":"armen.pdf"},
+    "page-228.pdf": {"bytes":71338,"sha256":"4069de2a95797f19ea2f671960d16767453ee2b25111012249ad17abf8f20f02","url":"https://archive.org/download/EusebiiPamphiliChroniconBipartumGraeco-armeno-latinumVol.2/EusebChronArm2_text.pdf","derivedFrom":"armen.pdf"},
+    "foth.pdf": {
+      "bytes": 14975467,
+      "sha256": "77cfb88ebe774eae129afee7fa524b6afc9f4bbed716dd6d51e7a488af7c5547",
+      "url": "https://archive.org/download/jerome-eusebii_chronici_canones_fotheringham_1923/jerome-eusebii_chronici_canones_fotheringham_1923_text.pdf"
+    },
+    "orig.pdf": {
+      "bytes": 2892949,
+      "sha256": "dbe861a2bffe323654f8d8b6c1e4c1d3121baf6138ca0ae380741a49cb101b10",
+      "url": "https://npalyvos.wordpress.com/wp-content/uploads/2008/04/e01.pdf"
+    },
+    "phd.pdf": {
+      "bytes": 3716923,
+      "sha256": "65dbef13e1d455081ff81262b324b91ad9f4bcd4e23cfce14b4368e1da745408",
+      "url": "https://npalyvos.wordpress.com/wp-content/uploads/2008/06/phd_chapt_1.pdf"
+    },
+    "shell2.pdf": {
+      "bytes": 11410737,
+      "sha256": "86c757533d90f2b713abb58e81990312a4c891db6f2b157745af5602a43668f5",
+      "url": "https://www.pure.ed.ac.uk/ws/files/8408280/PDF_Jackson.et.al2010.pdf"
+    },
+    "psatha.pdf": {
+      "bytes": 4611443,
+      "sha256": "188e462c77ded30b4f6ce82dbf58aa8fc99436d99e91bb47c249c901eac754b3",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/GreeceContinental/Psatha-Karkani2023.pdf"
+    },
+    "jeng.html": {
+      "bytes": 2113494,
+      "sha256": "904c1f34beb4f77221b44945d2b7fce142a44595f14630694bc7bd9f3e33c6e4",
+      "url": "https://www.tertullian.org/fathers/jerome_chronicle_03_part2.htm"
+    },
+    "jlat.html": {
+      "bytes": 2078939,
+      "sha256": "8f98c998052e8a95b3be96b240d2ece394aab3fba9afa2e51530f1dbc0ea6f11",
+      "url": "https://www.tertullian.org/fathers/jerome_chronicle_06_latin_part2.htm"
+    },
+    "jerome.html": {
+      "bytes": 2069913,
+      "sha256": "99f5dfa11940842777cec0aa7db7757e6a71e6f368473429601264757e09614b",
+      "url": "https://www.attalus.org/armenian/jerome_chronicle_03_part2.htm"
+    },
+    "migne2.html": {
+      "bytes": 1692161,
+      "sha256": "70298cecd43a120d45f004baceafa64c11137f58355711d8f3781d3ec93d27de",
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=%2FFathers-OR%2FJerome.Chronicle.la.html"
+    },
+    "halai.pdf": {
+      "bytes": 2222092,
+      "sha256": "015cd33d61864f6c5f9c712f0c5f3519ff2de513bbe4061281df30f8aaff5a4c",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/GreeceContinental/Halai-Kakavas2018.pdf"
+    },
+    "monaco.pdf": {
+      "bytes": 46527887,
+      "sha256": "13a864c89ed250dbffcc0aa9cd839ca75abba2a884753f34b0938f3c5d15fbd7",
+      "url": "https://ciesm.org/online/archives/abstracts/pdf/36/2001_Monaco.pdf"
+    },
+    "opstudy.pdf": {
+      "bytes": 5906769,
+      "sha256": "6bdc649051cf50e94f925f6bfa498beed421363ffcac4104ec6ea5d2c69c18c5",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/148307.pdf"
+    },
+    "report.pdf": {
+      "bytes": 17365179,
+      "sha256": "43a7f9ed441c7ef6c424c151177cc6fe6dd2b59942daed29da905bdeaaf6fb16",
+      "url": "https://pergamos.lib.uoa.gr/uoa/dl/object/1316823/file.pdf"
+    },
+    "rowe.pdf": {
+      "bytes": 1360327,
+      "sha256": "a4180ab9d04db6879e44eb140d704f341e65bedda304f681109b493d7b2fe123",
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/55083/1/Rowe_et_al._Lithophaga_accepted_2015.pdf"
+    },
+    "thesis.pdf": {
+      "bytes": 7965224,
+      "sha256": "3d267e3d86df2da9e8417eaa0e74cb5c25980dafb9cb731d3ed8d0e01a673a1e",
+      "url": "https://pergamos.lib.uoa.gr/uoa/dl/object/1319408/file.pdf"
+    },
+    "lat.html": {
+      "bytes": 57454,
+      "sha256": "865e0c0c48ff3cb58dfe4fbee11f1c94885678c9e69fa17a70ad7280d48655ba",
+      "url": "https://www.thelatinlibrary.com/sen/sen.qn6.shtml"
+    },
+    "livy.html": {
+      "bytes": 93058,
+      "sha256": "a28444ddd2a12cc44504fb8600cf62e2ea1e9ca433ffec72dd87b4f5144aa953",
+      "url": "https://www.thelatinlibrary.com/livy/liv.35.shtml"
+    },
+    "orosius.html": {
+      "bytes": 60440,
+      "sha256": "cec405e1ee508ccd950d4132aaae10a70fe61bc83a4bd6d16e4dd7c41b4e4f0b",
+      "url": "https://www.thelatinlibrary.com/orosius/orosius2.shtml"
+    },
+    "greek.html": {
+      "bytes": 331025,
+      "sha256": "675c8e51ebfd4bfa8bde4d4cde205b644470646c21c3a82b0731e9d28995e5e4",
+      "url": "https://eulogikon.org/works/diodorus-sicily-historical-library-book-12-nde-ao"
+    },
+    "dioden.html": {
+      "bytes": 82654,
+      "sha256": "7f88a5611c30708045d5e03b2cf0caa1eb99582b4adb321383a76edeb2191be3",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/12c%2A.html"
+    },
+    "pref.html": {
+      "bytes": 46805,
+      "sha256": "017fbaa0a4976c9710324db0a3a2d3cf6251abcf56287e64e5876a0f993f11a9",
+      "url": "https://www.tertullian.org/fathers/jerome_chronicle_00_eintro.htm"
+    },
+    "migne.html": {
+      "bytes": 290083,
+      "sha256": "bfd0d48bff58c75dab56d9dad7e1485ce672be4fb2a1d265f8cd092c5f20c031",
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000071&docId=%2FFathers-OR%2FPL.027.html"
+    },
+    "mer.json": {
+      "bytes": 288566,
+      "sha256": "3b56727e8dcf8c54c46d29633d603bc3623618ca44743e904eddc58973c9090b",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/6c2d7998-5b67-42ea-bfbd-8fd4c9bc4445.json"
+    },
+    "ox.json": {
+      "bytes": 340328,
+      "sha256": "c05016ebf517a67e7d1f33500ab10ea7ecc1ed12fd858c3204bcf1f12fa08420",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/71e1863f-9c42-4461-b948-393cd976765a.json"
+    },
+    "ox-line.jpg": {
+      "bytes": 175772,
+      "sha256": "4cb3f8bc16774c4fdb9a0caf252ca2a984b735b92b9434df6084f095394cd735",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/7bf11118-6da7-4fad-8558-dce57a4aeff5/1770,2820,2780,740/1550,/0/default.jpg"
+    },
+    "mer-line.jpg": {
+      "bytes": 75764,
+      "sha256": "e70fee8dd1430543ed394ec46aedc75f8672872b5641ded246a14ef254f6b81f",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/7e3af1fd-5b7a-4a23-9344-302052f94481/930,540,1490,695/1330,/0/default.jpg"
+    },
+    "f86v-950.jpg": {
+      "bytes": 321559,
+      "sha256": "05f66953497adc1956ab0d7275a6c9a16508c1afb8a230440a12c1122e03ba96",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/7bf11118-6da7-4fad-8558-dce57a4aeff5/full/950,/0/default.jpg"
+    },
+    "m100r-830.jpg": {
+      "bytes": 169707,
+      "sha256": "b2485bca0c0aed7b62759432a2038cda1850c810b0040127608a70c77be7427c",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/7e3af1fd-5b7a-4a23-9344-302052f94481/full/830,/0/default.jpg"
+    },
+    "page-6.pdf": {
+      "bytes": 337797,
+      "sha256": "70c836c841ddfa356401da1e15a5b6a588f7b8e75cd8463b35563ec906b04163",
+      "url": "https://npalyvos.wordpress.com/wp-content/uploads/2008/04/e01.pdf",
+      "derivedFrom": "orig.pdf"
+    },
+    "page-10.pdf": {
+      "bytes": 354428,
+      "sha256": "97b1d6f0dd0128dafa79386c3942cccd22be95bedce4148bfc600ab43e3b4bb4",
+      "url": "https://npalyvos.wordpress.com/wp-content/uploads/2008/04/e01.pdf",
+      "derivedFrom": "orig.pdf"
+    },
+    "page-29.pdf": {
+      "bytes": 128448,
+      "sha256": "115a21976bce200a6aeea306991ad8ecefd91fb020ccdbcd534eda3f48dcd07e",
+      "url": "https://npalyvos.wordpress.com/wp-content/uploads/2008/06/phd_chapt_1.pdf",
+      "derivedFrom": "phd.pdf"
+    },
+    "page-120.pdf": {
+      "bytes": 95392,
+      "sha256": "d5fc3cbc9f3a660c7d9e439078bfe67be8d6e0202275e02d15387113437d2baa",
+      "url": "https://archive.org/download/jerome-eusebii_chronici_canones_fotheringham_1923/jerome-eusebii_chronici_canones_fotheringham_1923_text.pdf",
+      "derivedFrom": "foth.pdf"
+    },
+    "lens.pdf": {
+      "bytes": 916533,
+      "sha256": "4039a8c402ae004ddef2c4d40ee545678fbe69c9490cb9fda53b5d6647c1bd98",
+      "url": "https://ciesm.org/online/archives/abstracts/pdf/36/CIESM_Congress_2001_Monaco_article_0025.pdf"
+    },
+    "palaeo.pdf": {
+      "bytes": 237914,
+      "sha256": "c177a6584182f5b15bf8c25b5d7a5b8bbc9179a55cf2f6d46f3465a08e1e395a",
+      "url": "https://npalyvos.wordpress.com/wp-content/uploads/2008/06/phd_summary-bibliogr-annex.pdf"
+    },
+    "palyvos.html": {
+      "bytes": 95416,
+      "sha256": "14b7a063c3e95676830d619ff0f348c00f1ad0d5f3c060df2712fa221724f8d0",
+      "url": "https://npalyvos.wordpress.com/3-%CE%B5%CF%80%CE%B9%CF%83%CF%84%CE%B7%CE%BC%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE-%CE%B4%CF%81%CE%B1%CF%83%CF%84%CE%B7%CF%81%CE%B9%CF%8C%CF%84%CE%B7%CF%84%CE%B1/%CE%A3%CF%85%CE%BC%CE%BC%CE%B5%CF%84%CE%BF%CF%87%CE%AD%CF%82-%CF%83%CE%B5-%CE%A3%CF%85%CE%BD%CE%AD%CE%B4%CF%81%CE%B9%CE%B1/"
+    },
+    "variants.png": {
+      "bytes": 83680,
+      "sha256": "27d1d9d0f480bf4d98ea870eb7432115fa9e406d94f7908c9163b59cf5803299",
+      "url": "https://archive.org/download/jerome-eusebii_chronici_canones_fotheringham_1923/jerome-eusebii_chronici_canones_fotheringham_1923_text.pdf",
+      "derivedFrom": "foth.pdf"
+    }
+  },
+  "leaf": [
+    [
+      "ox.json",
+      "fol. 86v",
+      "f86v-950.jpg",
+      "ox-line.jpg",
+      "Terrae motu apud Locros scis- / sa Ath[a]lante facta est insula / Plato nascitur",
+      "O: name letter corrected, see Fotheringham p.197 n.9, no civitas."
+    ],
+    [
+      "mer.json",
+      "fol. 100r",
+      "m100r-830.jpg",
+      "mer-line.jpg",
+      "Terrae motu apud Locros abscisa / Atalante ciuitas facta est insula / Plato nascitur",
+      "T: expanded spacing, compare Fotheringham p.197 nn.8–9."
+    ]
+  ],
+  "stratigraphy": {
+    "cliff": "X2",
+    "axisM": [
+      0,
+      120
+    ],
+    "old": {
+      "source": "orig.pdf pp.106-107,110",
+      "units": [
+        [
+          "A",
+          1,
+          200,
+          "transported ceramics, Roman"
+        ],
+        [
+          "B1",
+          201,
+          400,
+          "ceramics, Roman"
+        ]
+      ],
+      "lensM": [
+        0,
+        10
+      ],
+      "thicknessCm": 10,
+      "assignedCE": [
+        105,
+        551
+      ]
+    },
+    "newer": {
+      "source": "lens.pdf Fig.3",
+      "thicknessCm": [
+        20,
+        30
+      ],
+      "assigned": [
+        -426,
+        105
+      ],
+      "plottedM": [
+        [
+          0,
+          20
+        ],
+        [
+          100,
+          120
+        ]
+      ],
+      "destructionM": [
+        75,
+        120
+      ],
+      "imageScaleTo": 3400,
+      "imageCrop": [
+        1200,
+        705,
+        925,
+        1320
+      ],
+      "scaleX0X20": [
+        [
+          98,
+          890
+        ],
+        [
+          53,
+          845
+        ]
+      ],
+      "sampleTriangleX": [
+        428,
+        625
+      ]
+    },
+    "assays": [
+      [
+        "T",
+        "marine bivalve",
+        2450,
+        80,
+        -580,
+        -420
+      ],
+      [
+        "B1",
+        "charcoal",
+        1870,
+        40,
+        60,
+        240
+      ]
+    ]
+  },
+  "distinct": [
+    [
+      "GifA92465",
+      "hill breccia shell",
+      3350,
+      80,
+      -1520,
+      -1130
+    ],
+    [
+      "GifA97388",
+      "raised +1.3 m",
+      2690,
+      60,
+      -750,
+      -370
+    ],
+    [
+      "GifA89373",
+      "raised +1.3 m",
+      2310,
+      110,
+      -360,
+      210
+    ]
+  ],
+  "alope": [
+    [
+      "Beta-218939",
+      "05/1",
+      -916,
+      -724
+    ],
+    [
+      "Beta-218940",
+      "05/1",
+      -1001,
+      -783
+    ],
+    [
+      "Beta-236948",
+      "06/5",
+      -1581,
+      -1332
+    ],
+    [
+      "nummus",
+      "05/1",
+      378,
+      383
+    ]
+  ],
+  "comparisons": {
+    "alope": "https://www.academia.edu/78191945/Geological_and_geomorphological_evidence_of_recent_coastal_uplift_along_a_major_Hellenic_normal_fault_system_the_Kamena_Vourla_fault_zone_NW_Evoikos_Gulf_Greece_",
+    "ky": "https://www.academia.edu/17703760/Late_holocene_coseismic_vertical_displacements_and_tsunami_deposits_near_Kynos_Gulf_of_Euboea_Central_Greece",
+    "noti": "https://www.mdpi.com/2073-4441/14/22/3688",
+    "coleman": "https://www.academia.edu/86574130/THE_PORTS_OF_THE_OPOUNTIAN_GULF_KYNOS_PYRGOS_PALIOMAGAZA_AND_ATALANTI_ISLAND_KORSEIA_AND_HALAI"
+  },
+  "unresolved": [
+    "2000 Lisbon p. 73: citation only",
+    "T laboratory certificate, species and any prior reservoir adjustment",
+    "Find numbers and positions of dated Roman sherds below T",
+    "Independent phase of alleged island split",
+    "Direct Armenian manuscript collation and earliest recoverable Greek exemplar"
+  ],
+  "exclusions": [
+    "No claim of continuous housing or a shipping closure",
+    "Jérôme manuscripts are witnesses to text, not independent reports of inundation",
+    "Kynos is not Orobiai or Atalante"
+  ]
+}

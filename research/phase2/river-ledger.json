@@ -1,0 +1,340 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "river-test",
+  "question": "Do the two mouths distinguish a geographic source for the island notice?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"coast","originFamily":"author:Ptolemy","originKeys":["author:Ptolemy"],"kind":"textual witness","capability":"direct","locator":"https://topostext.org/work/209","accessedAt":"2026-12-12","coverage":{"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","collection":"4.1.2–4 and 4.6.5–9","completeness":"Named entries, texts or model versions only."},"limitations":["Modern digital reading of an ancient grid."]},
+    {"id":"ed","originFamily":"author:Ptolemy","originKeys":["author:Ptolemy"],"kind":"textual witness","capability":"direct","locator":"https://archive.org/download/bub_gb_ivlfAAAAMAAJ/bub_gb_ivlfAAAAMAAJ.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","collection":"Müller I.2, pp. 733–735","completeness":"Named entries, texts or model versions only."},"limitations":["A textual alternative, not a second sighting."]},
+    {"id":"cities","originFamily":"author:Ptolemy","originKeys":["author:Ptolemy"],"kind":"textual witness","capability":"direct","locator":"https://ancientlibrary.net/claudius-ptolemaeus-geography-books-48/8/","accessedAt":"2026-12-12","coverage":{"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","collection":"Book VIII.16.3–7, Interior Libya","completeness":"Named entries, texts or model versions only."},"limitations":["Selective list of cities."]},
+    {"id":"grid","originFamily":"author:Ptolemy","originKeys":["author:Ptolemy"],"kind":"calculation","capability":"direct","locator":"research/phase2/river-grid.json","accessedAt":"2026-12-12","coverage":{"spatial":"Western African shore","temporal":"Classical and later textual transmission","collection":"Coordinates, caption, ordered tokens","completeness":"Named entries, texts or model versions only."},"limitations":["A derivative calculation."]},
+    {"id":"modes","originFamily":"author:Ptolemy","originKeys":["author:Ptolemy"],"kind":"sensitivity","capability":"direct","locator":"research/phase2/river-robustness.json","accessedAt":"2026-12-12","coverage":{"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","collection":"All three typed comparisons","completeness":"Named entries, texts or model versions only."},"limitations":["Exploratory margins, not probabilities."]},
+    {"id":"pliny","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"textual witness","capability":"direct","locator":"https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","collection":"Natural History 5.9 and 6.199","completeness":"Named entries, texts or model versions only."},"limitations":["Does not translate names to modern rivers."]},
+    {"id":"mauny","originFamily":"author:Mauny","originKeys":["author:Mauny","author:Ptolemy"],"kind":"interpretation","capability":"direct","locator":"https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic Morocco","temporal":"Classical and later textual transmission","collection":"Cambridge History of Africa II p. 300","completeness":"Named entries, texts or model versions only."},"limitations":["Geographic interpretation of the same Ptolemy text."]},
+    {"id":"marx","originFamily":"author:Marx","originKeys":["author:Marx","author:Ptolemy"],"kind":"interpretation","capability":"direct","locator":"https://hgss.copernicus.org/articles/7/27/2016/hgss-7-27-2016.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","collection":"Table 3, 29; pp. 40–41, items 22–24 and 29","completeness":"Named entries, texts or model versions only."},"limitations":["Hanno and modern identifications supply assumptions."]},
+    {"id":"massa","originFamily":"register:SoussMassa","originKeys":["register:SoussMassa"],"kind":"modern reference","capability":"direct","locator":"https://explore-agadirsoussmassa.com/en/sidi-rbat-sidi-binzarne/","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic Morocco","temporal":"Modern reference only","collection":"Sidi R’bat estuary location","completeness":"Named entries, texts or model versions only."},"limitations":["Modern descriptive point."]},
+    {"id":"noun","originFamily":"register:GeoNames","originKeys":["register:GeoNames"],"kind":"gazetteer","capability":"direct","locator":"https://www.geonames.org/advanced-search.html?continentCode=AF&featureClass=H&q=stream&startRow=100","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic Morocco","temporal":"Modern reference only","collection":"Oued Noun / Assaka","completeness":"Named entries, texts or model versions only."},"limitations":["Stream reference only."]},
+    {"id":"draa","originFamily":"register:Getty","originKeys":["register:Getty"],"kind":"gazetteer","capability":"direct","locator":"https://www.getty.edu/vow/TGNFullDisplay?english=N&find=rodi&nation=&place=island&subjectid=1111146","accessedAt":"2026-12-12","coverage":{"spatial":"Atlantic Morocco","temporal":"Modern reference only","collection":"TGN 1111146","completeness":"Named entries, texts or model versions only."},"limitations":["River, not ancient shoreline."]},
+    {"id":"hy06","originFamily":"model:HydroSHEDS","originKeys":["model:HydroSHEDS"],"kind":"derived drainage","capability":"direct","locator":"https://data.hydrosheds.org/file/hydrobasins/standard/hybas_af_lev06_v1c.zip","accessedAt":"2026-12-12","coverage":{"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","collection":"HydroBASINS AF v1c L06","completeness":"Named entries, texts or model versions only."},"limitations":["Modelled 15-arcsecond input; correlated levels."]},
+    {"id":"hy08","originFamily":"model:HydroSHEDS","originKeys":["model:HydroSHEDS"],"kind":"derived drainage","capability":"direct","locator":"https://data.hydrosheds.org/file/hydrobasins/standard/hybas_af_lev08_v1c.zip","accessedAt":"2026-12-12","coverage":{"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","collection":"HydroBASINS AF v1c L08","completeness":"Named entries, texts or model versions only."},"limitations":["Modelled 15-arcsecond input; correlated levels."]},
+    {"id":"derived","originFamily":"model:HydroSHEDS","originKeys":["model:HydroSHEDS"],"kind":"calculation","capability":"direct","locator":"research/phase2/river-hydro.json","accessedAt":"2026-12-12","coverage":{"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","collection":"Controlled modern basin distances","completeness":"Named entries, texts or model versions only."},"limitations":["Not a channel or ancient network."]},
+    {"id":"gov","originFamily":"register:CameroonGIRE","originKeys":["register:CameroonGIRE"],"kind":"official hydrography","capability":"direct","locator":"https://www.gwp.org/globalassets/global/gwp-caf-files/rapports-finaux-gire/eau-et-environnement.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","collection":"Water plan, §II.2.2.1, Fig. 12","completeness":"Named entries, texts or model versions only."},"limitations":["Regional drainage only."]},
+    {"id":"gov2","originFamily":"register:CameroonMINEPAT","originKeys":["register:CameroonMINEPAT"],"kind":"official hydrography","capability":"direct","locator":"https://minepat.gov.cm/wp-content/uploads/2024/09/1.1.SNADDT-Diagnostic-Cadre-physique-milieu-ressources-et-milieu-contraintes.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","collection":"National diagnostic §2.3 ¶92","completeness":"Named entries, texts or model versions only."},"limitations":["Selected coastal streams."]},
+    {"id":"mouth","originFamily":"study:Sadio","originKeys":["study:Sadio"],"kind":"estuary study","capability":"direct","locator":"https://www.mdpi.com/2073-4441/9/5/357","accessedAt":"2026-12-12","coverage":{"spatial":"Senegal delta","temporal":"Modern reference only","collection":"Sadio et al. 2017, Figs. 6–10","completeness":"Named entries, texts or model versions only."},"limitations":["Recent change does not date old mouths."]},
+    {"id":"gates","originFamily":"analysis:river","originKeys":["analysis:river"],"kind":"register","capability":"direct","locator":"research/phase2/river-hydro-inputs.json","accessedAt":"2026-12-12","coverage":{"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","collection":"Named stations, envelope and source pins","completeness":"Named entries, texts or model versions only."},"limitations":["Control metadata, not an ancient survey."]}
+  ],
+  "claims": [
+    {
+      "id": "flanks",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The coastal list places Nias before the promontory and Masitholos after it.",
+      "scope": {"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","population":"Coastal features","source":["coast","ed"]},
+      "evidence": [
+        {"sourceId":"coast","locator":"4.6.7","note":"Two mouths straddle Hesperou Keras.","relation":"supports"},
+        {"sourceId":"ed","locator":"733–734","note":"The same sequence in a second edition.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The name and placement of an associated inland source vary."
+      ],
+      "alternatives": [
+        "Itinerary assembled from several routes."
+      ],
+      "whatWouldChange": "A witness moving the coastal entries.",
+      "unsearched": [
+        "Uncollated manuscripts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate mouths from inland sources."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "headwater",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The edited Rysadion clause differs in whether it includes Nias.",
+      "scope": {"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","population":"Ancient text as edited","source":["ed","coast"]},
+      "evidence": [
+        {"sourceId":"ed","locator":"735, main text and note to lines 10–11","note":"Wilberg’s placement of Nias.","relation":"supports"},
+        {"sourceId":"coast","locator":"4.6.8–9","note":"No Nias there; Theon and Masitholos specified separately.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Müller gives reasons for the inclusion."
+      ],
+      "alternatives": [
+        "The words belong elsewhere."
+      ],
+      "whatWouldChange": "Independent manuscript apparatus resolving word order.",
+      "unsearched": [
+        "Full stemma."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not count editions as expeditions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "caption",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The specified forms of the two river names were not returned in this city paragraph.",
+      "scope": {"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","population":"Interior Libya paragraph","source":["cities","grid"]},
+      "evidence": [
+        {"sourceId":"cities","locator":"VIII.16.3 through Garama","note":"Declared forms not found.","relation":"fails-to-find"},
+        {"sourceId":"grid","locator":"caption","note":"Token controls and search terms.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both rivers appear in the coastal list."
+      ],
+      "alternatives": [
+        "Place category deliberately omitted."
+      ],
+      "whatWouldChange": "A match in that paragraph.",
+      "unsearched": [
+        "Other forms and other captions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Recover Iarzeitha in both lists."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A listed Greek form of either hydronym",
+        "expectationBasis": "A surviving exact form can be detected; this list is not expected to include rivers.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Genre excludes rivers",
+          "Other inflections",
+          "Edition variants"
+        ],
+        "attempts": [
+          {
+            "sourceId": "cities",
+            "date": "2026-12-12",
+            "operation": "Run river_grid.caption: normalize diacritics and sigma; search the eight exact forms recorded in river-grid.json.",
+            "coverage": "City paragraph only, until the switch to Ethiopia.",
+            "result": "no-match",
+            "outcome": "no-match",
+            "limitations": "Exact forms do not cover every spelling."
+          }
+        ],
+        "contrast": {
+          "target": "Rivers known to this compiler",
+          "rival": "Rivers unknown to this compiler",
+          "ifTarget": "Names can be omitted from a city list.",
+          "ifRival": "Names would also not be printed.",
+          "opportunity": "Read the city entries, not a universal catalogue.",
+          "basis": "Different feature classes were selected.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "translation",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The two named triples are an exact translation in both ancient axes.",
+      "scope": {"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","population":"Two three-place windows","source":["grid","coast"]},
+      "evidence": [
+        {"sourceId":"grid","locator":"comparison.namedPair","note":"Latitude shifts are −560, −570 and −590 minutes.","relation":"contradicts"},
+        {"sourceId":"coast","locator":"4.6.6–7","note":"Fixed grid reading.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An exact eastward shift holds."
+      ],
+      "alternatives": [
+        "A stretched list or unrelated similar turns."
+      ],
+      "whatWouldChange": "A better attested equivalent latitude shift.",
+      "unsearched": [
+        "Other coordinate recensions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare both axes and all windows."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "unique",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The named pair alone fits every stated tolerance.",
+      "scope": {"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","population":"Three pairs of adjacent river–cape–river windows","source":["modes","grid"]},
+      "evidence": [
+        {"sourceId":"modes","locator":"runs x30y30 and x30y50","note":"Rival survives.","relation":"contradicts"},
+        {"sourceId":"grid","locator":"comparison.fits","note":"One, two and three pairs respectively.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "It is the sole fit with exact east shifts."
+      ],
+      "alternatives": [
+        "Template or coincidence."
+      ],
+      "whatWouldChange": "Independent place-type constraints.",
+      "unsearched": [
+        "Other coastlines."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Same alternatives under each tolerance."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "order",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The proposed Noun then Massa mapping keeps modern north-to-south order.",
+      "scope": {"spatial":"Atlantic Morocco","temporal":"Modern reference only","population":"Reference points","source":["grid","massa","noun","draa","mauny"]},
+      "evidence": [
+        {"sourceId":"grid","locator":"modern","note":"Massa north of Noun.","relation":"contradicts"},
+        {"sourceId":"massa","locator":"Sidi R’bat estuary","note":"Northern point.","relation":"context"},
+        {"sourceId":"noun","locator":"Assaka aliases","note":"Southern point.","relation":"context"},
+        {"sourceId":"draa","locator":"Lower Drâa","note":"Southern control.","relation":"context"},
+        {"sourceId":"mauny","locator":"p. 300","note":"Doublet proposal.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An edited or rearranged list need not preserve order."
+      ],
+      "alternatives": [
+        "Disordered references or different waters."
+      ],
+      "whatWouldChange": "Revised identifications or different order.",
+      "unsearched": [
+        "Ancient river mouths."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the lower Drâa separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "summit",
+      "type": "derivation",
+      "state": "contradicted",
+      "proposition": "The Fako summit belongs to the mapped open Niger drainage.",
+      "scope": {"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","population":"Surveyed modern points","source":["derived","hy06","hy08","gov2"]},
+      "evidence": [
+        {"sourceId":"derived","locator":"levels.06 and levels.08","note":"Both place it in a different outlet, 201.3 km outside.","relation":"contradicts"},
+        {"sourceId":"hy06","locator":"standard L06","note":"Source model.","relation":"context"},
+        {"sourceId":"hy08","locator":"standard L08","note":"Same lineage.","relation":"context"},
+        {"sourceId":"gov2","locator":"§2.3 ¶92","note":"Local coastal streams.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The plateau is not the volcano."
+      ],
+      "alternatives": [
+        "Different inland source region."
+      ],
+      "whatWouldChange": "Corrected divide or coordinates.",
+      "unsearched": [
+        "Ancient channels."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check mountain envelope and open sink."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "plateau",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The specified inland point and Menchum control belong to the same mapped open basin as the two gauges.",
+      "scope": {"spatial":"Cameroon and Niger–Benue","temporal":"Modern reference only","population":"Surveyed modern points","source":["derived","gates","gov","marx"]},
+      "evidence": [
+        {"sourceId":"derived","locator":"Both levels","note":"Inside with the two gauges.","relation":"supports"},
+        {"sourceId":"gates","locator":"locators","note":"Controls not mouth identifications.","relation":"context"},
+        {"sourceId":"gov","locator":"§II.2.2.1","note":"Menchum drainage route.","relation":"context"},
+        {"sourceId":"marx","locator":"Table 3 item 29","note":"Inland comparator.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The summit has a separate terminal."
+      ],
+      "alternatives": [
+        "Coarse highland extent or a differently named river."
+      ],
+      "whatWouldChange": "Revised outlet or point metadata.",
+      "unsearched": [
+        "Ancient extent of the name."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Two levels, one model."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "senegal",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The Senegal outlet is the ancient Nias.",
+      "scope": {"spatial":"Senegal littoral","temporal":"Classical and later textual transmission","population":"Proposed mouth identifications","source":["marx","mouth","mauny"]},
+      "evidence": [
+        {"sourceId":"marx","locator":"item 22","note":"Assumed match.","relation":"context"},
+        {"sourceId":"mouth","locator":"Figures 6–10","note":"Recent movement.","relation":"context"},
+        {"sourceId":"mauny","locator":"p. 300","note":"A different proposal.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Proposed landmarks disagree."
+      ],
+      "alternatives": [
+        "Noun, Cacheu or another major mouth."
+      ],
+      "whatWouldChange": "Linked ancient place names independent of sailing days.",
+      "unsearched": [
+        "Unpublished and undated channels."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not backdate the artificial cut."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Proposed mouth identifications",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The two names independently localize Pliny’s island as the historical source for Plato.",
+      "scope": {"spatial":"Ptolemy's western coast","temporal":"Classical and later textual transmission","population":"Named and proposed geographic correlates","source":["pliny","coast","marx","derived"]},
+      "evidence": [
+        {"sourceId":"pliny","locator":"NH 5.9 and 6.199","note":"A sequence and an island report.","relation":"context"},
+        {"sourceId":"coast","locator":"4.6.7","note":"Mouth sequence.","relation":"context"},
+        {"sourceId":"marx","locator":"pp. 40–41","note":"Modern scenario.","relation":"context"},
+        {"sourceId":"derived","locator":"levels","note":"Physical controls only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Neither an ancient route nor a destroyed city follows from a basin."
+      ],
+      "alternatives": [
+        "Later namesake, composite route, literary construction or another place."
+      ],
+      "whatWouldChange": "An independently dated pre-dialogue bridge linking the names, site and destruction.",
+      "unsearched": [
+        "Lost route documents and undated shoreline."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not count texts and modern placements as separate observations."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Named and proposed geographic correlates",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "loss",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Extent of the mountain name",
+    "Mouth positions in antiquity",
+    "Transmission to Plato"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

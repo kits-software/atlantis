@@ -1,0 +1,473 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "banasa",
+  "question": "Do a riverside workshop, imported objects and flood deposits identify a lost Atlantic port?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"bam","originFamily":"mission:Banasa","originKeys":["mission:Banasa"],"kind":"research record","capability":"direct","locator":"https://wp-test.insap.ac.ma/wp-content/uploads/2021/06/RACHID_AGHARBI.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"BAM XX pp.234–237, 242–243, 263 and 269","completeness":"Named entries, dates or passages only."},"limitations":["One excavation, conflicting assignments."]},
+    {"id":"early","originFamily":"mission:Banasa","originKeys":["mission:Banasa"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/51589619/%C3%80_412_Rachid_Arharbi","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"Proceedings pp.402–403, 409–411","completeness":"Named entries, dates or passages only."},"limitations":["Kiln numeral differs."]},
+    {"id":"works","originFamily":"mission:Banasa","originKeys":["mission:Banasa"],"kind":"research record","capability":"direct","locator":"https://iris.uniss.it/retrieve/e1dc1a2d-0ad1-1507-e053-3a05fe0ac7a3/Akerraz_A_Africa_romana_2006_4.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"pp.2154–2156 workshop sequence","completeness":"Named entries, dates or passages only."},"limitations":["Overlaps earlier sounding."]},
+    {"id":"later","originFamily":"mission:Banasa","originKeys":["mission:Banasa"],"kind":"research record","capability":"direct","locator":"https://journals.openedition.org/nda/1416","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"Paragraphs 11–17","completeness":"Named entries, dates or passages only."},"limitations":["Expanded excavation, not an independent chronology."]},
+    {"id":"bo","originFamily":"register:Morocco","originKeys":["mission:Banasa","register:Morocco"],"kind":"research record","capability":"direct","locator":"https://www.sgg.gov.ma/BO/bo_ar/2021/BO_6974_Ar.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"BO 6974 p.2152","completeness":"Named entries, dates or passages only."},"limitations":["Selected list, no context slips."]},
+    {"id":"pendant","originFamily":"catalog:Girard","originKeys":["catalog:Girard"],"kind":"research record","capability":"direct","locator":"https://www.persee.fr/doc/antaf_0066-4871_1984_num_20_1_1100?pageId=T1_69","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"Girard pp.68–69 no.214","completeness":"Named entries, dates or passages only."},"limitations":["Context from a separate older excavation."]},
+    {"id":"marion","originFamily":"coins:Rabat","originKeys":["coins:Rabat"],"kind":"research record","capability":"direct","locator":"https://www.persee.fr/doc/antaf_0066-4871_1967_num_1_1_885?pageId=T1_100","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"Marion p.100","completeness":"Named entries, dates or passages only."},"limitations":["Aggregate counts only."]},
+    {"id":"ruiz","originFamily":"coins:Rabat","originKeys":["coins:Rabat"],"kind":"research record","capability":"direct","locator":"https://dialnet.unirioja.es/descarga/tesis/23768.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","collection":"Ruiz López p.97","completeness":"Named entries, dates or passages only."},"limitations":["No inventory-level join."]},
+    {"id":"section","originFamily":"project:EauMaghreb","originKeys":["project:EauMaghreb"],"kind":"research record","capability":"direct","locator":"https://shs.hal.science/halshs-02068650/document","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"Late Holocene","collection":"Castanet pp.124,134,147","completeness":"Named entries, dates or passages only."},"limitations":["Sections cannot be transferred between places."]},
+    {"id":"pliny","originFamily":"author:Pliny","originKeys":["author:Pliny"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/5%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Sebou navigation","temporal":"Roman period","collection":"NH 5.5","completeness":"Named entries, dates or passages only."},"limitations":["Later, no sounded route."]},
+    {"id":"sail","originFamily":"author:Rosenberger","originKeys":["author:Rosenberger"],"kind":"research record","capability":"direct","locator":"https://www.hesperis-tamuda.com/Downloads/2010-2019/2019/fascicule-1/5.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Sebou navigation","temporal":"Early sixteenth century","collection":"pp.105–106","completeness":"Named entries, dates or passages only."},"limitations":["River distances are estimates."]},
+    {"id":"boat","originFamily":"press:Illustration","originKeys":["press:Illustration"],"kind":"research record","capability":"direct","locator":"https://www.gutenberg.org/files/37428/37428-h/37428-h.htm","accessedAt":"2026-12-13","coverage":{"spatial":"Sebou navigation","temporal":"December 1912","collection":"11 January 1913 account","completeness":"Named entries, dates or passages only."},"limitations":["Not a cargo or gauge register."]},
+    {"id":"senate","originFamily":"document:Senate","originKeys":["document:Senate"],"kind":"research record","capability":"direct","locator":"https://www.senat.fr/comptes-rendus-seances/3eme/pdf/documents_parlementaires/1914/DP1914_001_084.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Sebou navigation","temporal":"1914","collection":"Parliamentary papers pp.54–55","completeness":"Named entries, dates or passages only."},"limitations":["Practical assessment, not ancient conditions."]},
+    {"id":"baths","originFamily":"mission:Banasa","originKeys":["mission:Banasa"],"kind":"research record","capability":"direct","locator":"https://lejardindeshesperides.com/wp-content/uploads/SMAP-N%C2%B0-15-MAIL.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"2010 episode","collection":"Arharbi pp.54–59","completeness":"Named entries, dates or passages only."},"limitations":["Later baths, new mechanisms."]},
+    {"id":"optical","originFamily":"sensor:S2C","originKeys":["sensor:S2C"],"kind":"research record","capability":"direct","locator":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-6.123,34.595,-6.105,34.609&datetime=2025-08-01T00:00:00Z/2025-08-31T23:59:59Z&limit=18&query=%7B%22grid%3Acode%22%3A%7B%22eq%22%3A%22MGRS-29SQU%22%7D%7D","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"2025–26","collection":"August STAC selection and derived counts","completeness":"Named entries, dates or passages only."},"limitations":["Dry-selected control."]},
+    {"id":"feb","originFamily":"sensor:S2C","originKeys":["sensor:S2C"],"kind":"research record","capability":"direct","locator":"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=-6.123,34.595,-6.105,34.609&datetime=2026-01-01T00:00:00Z/2026-02-28T23:59:59Z&limit=32&query=%7B%22grid%3Acode%22%3A%7B%22eq%22%3A%22MGRS-29SQU%22%7D%7D","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"2025–26","collection":"February STAC selection and derived counts","completeness":"Named entries, dates or passages only."},"limitations":["Cloud and mixed pixels."]},
+    {"id":"sar","originFamily":"product:Kzadri","originKeys":["product:Kzadri"],"kind":"research record","capability":"direct","locator":"https://zenodo.org/api/records/22964153","accessedAt":"2026-12-13","coverage":{"spatial":"Banasa on the Sebou","temporal":"2025–26","collection":"Zone 4 full mask and metadata","completeness":"Named entries, dates or passages only."},"limitations":["Composite dates disagree; edge cuts the site."]},
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Literary Atlantic","temporal":"Fourth century BCE","collection":"Timaeus 24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["The comparison text, not an external witness."]}
+  ],
+  "claims": [
+    {
+      "id": "inventory",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The US 18 column contains eight populated rows despite the adjacent sterile description.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Level VI inventory","source":["bam","early"]},
+      "evidence": [
+        {"sourceId":"bam","locator":"pp.234–235","note":"Common 89, modelled 61, bones 59 and five other entries.","relation":"supports"},
+        {"sourceId":"early","locator":"p.409","note":"Sterile wording persists.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The prose describes a homogeneous fill."
+      ],
+      "alternatives": [
+        "A lens, mixed lot or layout error."
+      ],
+      "whatWouldChange": "Field inventory resolving label scope.",
+      "unsearched": [
+        "1998 registers."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read header and floor column in order."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "silver",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The sole silver entry points to US 21 as the probable context of BAN 98-287.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Silver ornament","source":["bam","works"]},
+      "evidence": [
+        {"sourceId":"bam","locator":"pp.234–235 and fig.31.1","note":"One silver earring, one illustration.","relation":"supports"},
+        {"sourceId":"works","locator":"p.2155","note":"In destruction fill.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No unit on the illustration."
+      ],
+      "alternatives": [
+        "Illustrated specimen could be a different object of the same type."
+      ],
+      "whatWouldChange": "Object slip assigning another unit.",
+      "unsearched": [
+        "1998 accession entry."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude gold no.214."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "unfired",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The inventory and section legend give different locations for unfired pottery.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Drying ware","source":["bam"]},
+      "evidence": [
+        {"sourceId":"bam","locator":"pp.235,242–243","note":"Table 15 in 22; key mentions 21.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both units could contain some unfired material."
+      ],
+      "alternatives": [
+        "Description versus counted material."
+      ],
+      "whatWouldChange": "Full collection counts and sediment notes.",
+      "unsearched": [
+        "Square-level sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep blank cells distinct from zero."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "rim",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The Korba-like rim belongs to the three Punic entries in US 19.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Bowl and bag","source":["bam","early"]},
+      "evidence": [
+        {"sourceId":"bam","locator":"pp.234–235","note":"One candidate row, no exact key.","relation":"context"},
+        {"sourceId":"early","locator":"fig.16","note":"Profile type rather than a US in the text.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No demonstrable join to the row."
+      ],
+      "alternatives": [
+        "Another unit or displaced material."
+      ],
+      "whatWouldChange": "Drawing number matched to register and deposit.",
+      "unsearched": [
+        "Rim object slip."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate fired and unfired finds."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Bowl and bag",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "phases",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The expanded report separates phase 9 drying damage, phase 8 fire and phase 7 alluvium.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Southern deposits","source":["later","works"]},
+      "evidence": [
+        {"sourceId":"later","locator":"paragraphs 12–15","note":"Different installations and fills.","relation":"supports"},
+        {"sourceId":"works","locator":"pp.2154–2156","note":"Earlier workshop scheme.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Absolute chronology is weak for phase 9."
+      ],
+      "alternatives": [
+        "Seasonal reuse across many flood cycles."
+      ],
+      "whatWouldChange": "Formal revision with new sections.",
+      "unsearched": [
+        "Full deposit concordance."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate phase 6 domestic fire."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "cup",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The numbered cup connects older Level V to the younger Mauretanian 3 inventory.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"BAN 98.39","source":["bam","bo","later"]},
+      "evidence": [
+        {"sourceId":"bam","locator":"p.263 fig.25.2","note":"Level V cup.","relation":"supports"},
+        {"sourceId":"bo","locator":"p.2152","note":"Matching inventory number and form.","relation":"supports"},
+        {"sourceId":"later","locator":"paragraph 13 fig.4","note":"Phase 8 group.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Other inventory keys differ by year."
+      ],
+      "alternatives": [
+        "Reused numbers across reports."
+      ],
+      "whatWouldChange": "Register contradicting the match.",
+      "unsearched": [
+        "Direct accession ledger."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not join the 842 discrepancy."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "pendant-origin",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The gold rosette was manufactured in Cádiz.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Object 214","source":["pendant"]},
+      "evidence": [
+        {"sourceId":"pendant","locator":"p.69","note":"Multiple comparanda.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An eastern workshop was proposed."
+      ],
+      "alternatives": [
+        "Shared production traditions."
+      ],
+      "whatWouldChange": "Independent material or workshop linkage.",
+      "unsearched": [
+        "Object assay and production record."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish style from geography."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Object 214",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "money",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The 18 Gades bronzes and later 2 + 3 + 13 agree in count but lack a piece-level join.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Gades reports","source":["marion","ruiz"]},
+      "evidence": [
+        {"sourceId":"marion","locator":"p.100","note":"18 of 77 attributed to Banasa.","relation":"supports"},
+        {"sourceId":"ruiz","locator":"p.97","note":"Five plus thirteen.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Same total need not mean identical coins."
+      ],
+      "alternatives": [
+        "Overlapping samples or reused figures."
+      ],
+      "whatWouldChange": "Reconcile museum accession numbers.",
+      "unsearched": [
+        "Full catalogue of El-Harrif."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not sum publications."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "core",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The end of bank stability dated to 386–204 BCE represents the same episode as the workshop fill.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Bank to workshop","source":["section","bam"]},
+      "evidence": [
+        {"sourceId":"section","locator":"pp.124 and 134","note":"Different series and positions.","relation":"context"},
+        {"sourceId":"bam","locator":"pp.234–235","note":"Internal disagreement about fill.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No lateral event tie."
+      ],
+      "alternatives": [
+        "Independent ordinary overbank episodes."
+      ],
+      "whatWouldChange": "Tracer and dates replicated on a continuous section.",
+      "unsearched": [
+        "Complete BAN-QS log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate cardo and bank series."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Bank to workshop",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "passage",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The cited 30-tonneau reach falls 76–87 km short of the published route estimate.",
+      "scope": {"spatial":"Sebou navigation","temporal":"Early sixteenth century","population":"Two river-distance ranges","source":["sail"]},
+      "evidence": [
+        {"sourceId":"sail","locator":"pp.105–106","note":"115–120 minus 33–39.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Winter boats could navigate farther."
+      ],
+      "alternatives": [
+        "Smaller craft or transshipment."
+      ],
+      "whatWouldChange": "Revised distance or vessel reading.",
+      "unsearched": [
+        "Route survey result."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare river distance to river distance."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "season",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "An upstream winter trip is reported alongside later concerns about sustaining commercial navigation.",
+      "scope": {"spatial":"Sebou navigation","temporal":"1912–1914","population":"Vessel and assessment","source":["boat","senate"]},
+      "evidence": [
+        {"sourceId":"boat","locator":"11 January 1913","note":"At Bel Ksiri in December.","relation":"supports"},
+        {"sourceId":"senate","locator":"pp.54–55","note":"Seasonal shoals and commercial constraints.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A newspaper is not a continuous record."
+      ],
+      "alternatives": [
+        "Unusual discharge on a particular voyage."
+      ],
+      "whatWouldChange": "Logs showing mistaken place or date.",
+      "unsearched": [
+        "Contemporary gauge series."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Differentiate draft, cargo and season."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "optical-change",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "On 24 February 2026 the 500 m bank and southern discs have 93 and zero water-class cells respectively.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"2025–26","population":"Common clear grid","source":["optical","feb"]},
+      "evidence": [
+        {"sourceId":"optical","locator":"dry 29SQU","note":"Both baselines use the same grid.","relation":"supports"},
+        {"sourceId":"feb","locator":"last 29SQU","note":"1964 and 1963 clear cells.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Index and class counts differ."
+      ],
+      "alternatives": [
+        "Channel width and turbidity alone can change classification."
+      ],
+      "whatWouldChange": "Independent simultaneous field water levels.",
+      "unsearched": [
+        "Subpixel surface conditions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Dry-selected river control and full ring."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "edge",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The radar mask covers 71 of 77 cells in the southern 100 m disc and none of the 78 riverbank cells.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"2025–26","population":"Zone 4 footprint","source":["sar"]},
+      "evidence": [
+        {"sourceId":"sar","locator":"full mask north edge","note":"Nearest centres within 34.6006793 degrees N.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Patch metadata are not the full footprint."
+      ],
+      "alternatives": [
+        "Alternate grid sampling may change edge counts."
+      ],
+      "whatWouldChange": "Different geotransform or source extent.",
+      "unsearched": [
+        "Exact individual radar dates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check whole mask not selected patches."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "quiet",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The tested February masks show no open-water class within the visible part of the 100 m southern disc.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"2025–26","population":"Covered cells","source":["feb","sar","baths"]},
+      "evidence": [
+        {"sourceId":"feb","locator":"14 and 24 February","note":"Zero of 77 usable on each date.","relation":"fails-to-find"},
+        {"sourceId":"sar","locator":"Zone 4 full binary mask","note":"Zero of 71 covered.","relation":"fails-to-find"},
+        {"sourceId":"baths","locator":"pp.56–59","note":"Pooling could be small and local.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The earlier radar mask clips the neighbourhood."
+      ],
+      "alternatives": [
+        "Transient or confined water could evade both."
+      ],
+      "whatWouldChange": "A verified local extent on intervening dates.",
+      "unsearched": [
+        "Contemporaneous water levels."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Control river, mask edge and date checks."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Wide persistent exposed water should yield some water-class cells.",
+        "expectationBasis": "River-control recoveries on both optical dates.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Composite filtering",
+          "Timing gaps",
+          "Groundwater and vegetation"
+        ],
+        "attempts": [
+          {
+            "sourceId": "feb",
+            "date": "2026-12-13",
+            "operation": "Count usable cells around the southern core",
+            "coverage": "Two February optical dates only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Short-lived flooding not tested."
+          },
+          {
+            "sourceId": "sar",
+            "date": "2026-12-13",
+            "operation": "Inspect the full Zone 4 mask",
+            "coverage": "71 of 77 centres.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Composite before optical dates."
+          }
+        ],
+        "contrast": {
+          "target": "Brief local flood",
+          "rival": "Dry area",
+          "ifTarget": "Flood may recede before observation.",
+          "ifRival": "Dry cells expected.",
+          "opportunity": "Timing too coarse.",
+          "basis": "Different acquisition periods and mosaic edge.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "port",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A pre-Platonic port became impassable during the workshop destruction.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Landing and dated loss","source":["pliny","section","later"]},
+      "evidence": [
+        {"sourceId":"pliny","locator":"NH 5.5","note":"Later navigability.","relation":"context"},
+        {"sourceId":"section","locator":"p.147 n.72","note":"Port not confirmed.","relation":"context"},
+        {"sourceId":"later","locator":"paragraphs 12–16","note":"Multiple workshops.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Subsequent industry and later navigation."
+      ],
+      "alternatives": [
+        "Ordinary seasonal transshipment or intermittent access."
+      ],
+      "whatWouldChange": "Dated landing linked to a channel closure.",
+      "unsearched": [
+        "Bank-to-quay evidence."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import modern gauge conditions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Landing and dated loss",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "identityGates": [{"id":"chronology","state":"not-supported"},{"id":"diagnostic-settlement","state":"not-supported"},{"id":"cause","state":"not-supported"},{"id":"transmission","state":"not-supported"}],
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "This documented sequence identifies the place behind the Atlantis account.",
+      "scope": {"spatial":"Banasa on the Sebou","temporal":"First millennium BCE","population":"Candidate and literary comparator","source":["tim","later","section"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"24e–25d","note":"Narrative comparison only.","relation":"context"},
+        {"sourceId":"later","locator":"paragraphs 12–17","note":"Working areas in successive centuries.","relation":"context"},
+        {"sourceId":"section","locator":"p.147","note":"No linked port loss.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No independent narrative connection and no matched loss."
+      ],
+      "alternatives": [
+        "Recurring occupational hazards plus a literary or composite narrative."
+      ],
+      "whatWouldChange": "Independent transmitted account tied to a distinctive dated sequence.",
+      "unsearched": [
+        "Early named testimony."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Preserve occupation after flooding."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Candidate and literary comparator",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Rim accession",
+    "Register assignments",
+    "Bank to floor chronology",
+    "Harbour and date",
+    "Story transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

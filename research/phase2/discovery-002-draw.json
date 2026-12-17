@@ -1,0 +1,9 @@
+{
+  "id": "D002",
+  "seed": "e7dc0c120276d206",
+  "index": 6,
+  "selected": "Spain: Sa Caleta and its coastal approaches",
+  "poolSha256": "62b8285ad5661f887cd372bf78e0c0a823c062751c641eb747621d4957e9d067",
+  "status": "drawn",
+  "method": "After writing this file, draw exactly once with openssl rand -hex 8; unsigned big-endian value modulo eight. Save seed, digest and zero-based selection. No substitution."
+}

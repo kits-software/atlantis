@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "scope": "Bounded readings of the locally pinned witnesses: what the passages report, without verifying a voyage, findspot or transmission of a loss story.",
+  "text": {
+    "Herodotus": {
+      "edition": "A. D. Godley, Herodotus, 1920–1925",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+      "fileSha256": "03836a4c33ad93a72391bac4bb945137752fefd2a3ae2e954b631f1ee1f39ada",
+      "checks": {
+        "4.151": {
+          "reading": "After a reported seven-year drought on Thera, the Therans consult the Pythia and seek someone who knows Libya. At Itanos they find Korobios, a purple fisher who says winds carried him to Libya and Plataia. He guides a Theran reconnaissance to the island; the scouts leave him provisions and return to Thera.",
+          "anchors": [
+            "ἑπτὰ δὲ ἐτέων μετὰ ταῦτα οὐκ ὗε τὴν Θήρην",
+            "τὴν ἐς Λιβύην ἀποικίην",
+            "ἐς Ἴτανον πόλιν",
+            "ἀνδρὶ πορφυρέι τῷ οὕνομα ἦν Κορώβιος",
+            "ὑπʼ ἀνέμων ἀπενειχθεὶς",
+            "ἐς Πλατέαν νῆσον",
+            "ἔπλεον κατάσκοποι",
+            "σιτία καταλιπόντες",
+            "ἀπαγγελέοντες Θηραίοισι"
+          ],
+          "startTokens0": [
+            0,
+            29,
+            60,
+            67,
+            75,
+            83,
+            96,
+            118,
+            128
+          ],
+          "textSha256": "b2ca43a6dab37608f7008a228946986e910e9f1120d845b6940bac2461f27251"
+        },
+        "4.152.1–2": {
+          "reading": "When Korobios runs out of supplies, an Egypt-bound Samian ship under Kolaios is blown to Plataia. The Samians give him a year's provisions. On leaving, they again aim for Egypt, but an easterly wind carries them through the Pillars of Heracles to Tartessos; the narrative calls it divine guidance. These clauses give no absolute voyage date and report no Egyptian landfall for this ship.",
+          "anchors": [
+            "τὸν Κορώβιον ἐπέλιπε τὰ πάντα",
+            "νηῦς Σαμίη",
+            "τῆς ναύκληρος ἦν Κωλαῖος",
+            "πλέουσα ἐπʼ Αἰγύπτου ἀπηνείχθη ἐς τὴν Πλατέαν",
+            "σιτία οἱ ἐνιαυτοῦ καταλείπουσι",
+            "γλιχόμενοι Αἰγύπτου",
+            "ἀπηλιώτῃ ἀνέμῳ",
+            "Ἡρακλέας στήλας διεκπερήσαντες",
+            "ἀπίκοντο ἐς Ταρτησσόν",
+            "θείῃ πομπῇ χρεώμενοι"
+          ],
+          "startTokens0": [
+            7,
+            15,
+            17,
+            21,
+            39,
+            50,
+            54,
+            62,
+            65,
+            68
+          ],
+          "textSha256": "164eaecb5eeefcb3b1dc3786cbf5fff795a40349d04f86aa9eb5e942f7369a5b"
+        },
+        "4.152.3": {
+          "reading": "Herodotus calls Tartessos an untapped trading place at that time. The returning Samians make the greatest profit from cargoes among Greeks known to him, except for Sostratos, son of Laodamas, of Aegina. The cargo is not named; the comparison does not place Sostratos on this voyage.",
+          "anchors": [
+            "τὸ δὲ ἐμπόριον τοῦτο ἦν ἀκήρατον",
+            "ἀπονοστήσαντες οὗτοι ὀπίσω",
+            "τῶν ἡμεῖς ἀτρεκείην ἴδμεν",
+            "ἐκ φορτίων ἐκέρδησαν",
+            "μετά γε Σώστρατον τὸν Λαοδάμαντος Αἰγινήτην"
+          ],
+          "startTokens0": [
+            0,
+            10,
+            17,
+            21,
+            24
+          ],
+          "textSha256": "547b81f4fd009dc056f30a1269792fd5ab44c66fe1c4517661c1e07a80c20d5b"
+        },
+        "4.152.4": {
+          "reading": "The Samians (plural), not Kolaios named as a sole donor, set aside a tithe of the profit, six talents. They make and dedicate an Argive-style bronze cauldron with projecting griffin heads at the Heraion, on three kneeling bronze figures seven cubits high. The six talents are the tithe, not a stated weight of the vessel or its supports; the material's provenance is not stated.",
+          "anchors": [
+            "οἱ δὲ Σάμιοι",
+            "τὴν δεκάτην τῶν ἐπικερδίων ἐξελόντες ἓξ τάλαντα",
+            "χαλκήιον κρητῆρος Ἀργολικοῦ τρόπον",
+            "γρυπῶν κεφαλαὶ πρόκροσσοί",
+            "ἀνέθηκαν ἐς τὸ Ἥραιον",
+            "τρεῖς χαλκέους κολοσσοὺς ἑπταπήχεας",
+            "τοῖσι γούνασι ἐρηρεισμένους"
+          ],
+          "startTokens0": [
+            0,
+            3,
+            11,
+            18,
+            23,
+            29,
+            33
+          ],
+          "textSha256": "be880621febd1295696028981f657fd9ea6c4cd8e16c231c249758c09033eab9",
+          "absentTokenPrefixes": [
+            "κωλαι"
+          ]
+        },
+        "4.152.5": {
+          "reading": "The narrator attributes the beginnings of friendship of Cyrenaeans and Therans with the Samians to this incident. The group names are not an independent foundation date.",
+          "anchors": [
+            "Κυρηναίοισι δὲ καὶ Θηραίοισι ἐς Σαμίους",
+            "ἀπὸ τούτου τοῦ ἔργου πρῶτα φιλίαι"
+          ],
+          "startTokens0": [
+            0,
+            6
+          ],
+          "textSha256": "ab1d4beb978c682cd7835fa35a76f4e4fca33478ba99a370ca5333a229e9ef96"
+        },
+        "4.153": {
+          "reading": "The Theran scouts return; the Therans choose settlers by lot and send Battus as leader and king in two fifty-oared ships to Plataia.",
+          "anchors": [
+            "τὸν Κορώβιον λιπόντες ἐν τῇ νήσῳ",
+            "ἀπήγγελλον",
+            "πάλῳ λαγχάνοντα",
+            "ἡγεμόνα καὶ βασιλέα Βάττον",
+            "δύο πεντηκοντέρους ἐς τὴν Πλατέαν"
+          ],
+          "startTokens0": [
+            4,
+            14,
+            30,
+            44,
+            51
+          ],
+          "textSha256": "b8c966b866ad4949fc07dca31077d02192cf37229ebd3fbc115f92e0a712a654"
+        },
+        "4.154": {
+          "reading": "Herodotus attributes the preceding account to the Therans. He presents agreement on the rest but explicitly introduces a divergent Cyrenaean account of Battus, beginning with Etearchus and Phronime in Crete. The two named traditions are not two attestations of the Tartessos voyage.",
+          "anchors": [
+            "ταῦτα δὲ Θηραῖοι λέγουσι",
+            "συμφέρονται ἤδη Θηραῖοι Κυρηναίοισι",
+            "τὰ περὶ Βάττον οὐδαμῶς ὁμολογέουσι Θηραίοισι",
+            "τῆς Κρήτης Ὀαξὸς",
+            "Ἐτέαρχος βασιλεύς",
+            "τῇ οὔνομα ἦν Φρονίμη",
+            "Θεμίσων ἀνὴρ Θηραῖος ἔμπορος",
+            "ἀνασπάσας δὲ ἀπίκετο ἐς τὴν Θήρην"
+          ],
+          "startTokens0": [
+            0,
+            9,
+            15,
+            25,
+            32,
+            38,
+            93,
+            165
+          ],
+          "textSha256": "d475afd359cb475668bc69e151abdbe00a2d278594429cf4d58869919b31e8e1"
+        },
+        "4.156": {
+          "reading": "The Pythia tells the Therans to found Cyrene with Battus. The expedition tries to return; the Therans refuse them landfall. They then settle the island off Libya. The pinned running text spells it Blatea here while explicitly referring back to the earlier Plataia, not introducing a second island.",
+          "anchors": [
+            "ἔπεμπον ἐς Δελφοὺς",
+            "συγκτίζουσι Βάττῳ Κυρήνην τῆς Λιβύης",
+            "δύο πεντηκοντέροισι",
+            "ὀπίσω ἀπαλλάσσοντο ἐς τὴν Θήρην",
+            "οὐκ ἔων τῇ γῇ προσίσχειν",
+            "ἔκτισαν νῆσον ἐπὶ Λιβύῃ κειμένην",
+            "ὡς καὶ πρότερον εἰρέθη",
+            "ἐστὶ Βλατέα"
+          ],
+          "startTokens0": [
+            17,
+            29,
+            43,
+            58,
+            69,
+            84,
+            91,
+            95
+          ],
+          "textSha256": "5e4714b7cd3f50f323ba7551856516559f831dd0419823bc8455b48b2c59fbda"
+        },
+        "4.157": {
+          "reading": "After two years on the island, the settlers consult Delphi, then settle Aziris on the Libyan mainland opposite the island. Ravines enclose the place, and a river runs by one side.",
+          "anchors": [
+            "ταύτην οἰκέοντες δύο ἔτεα",
+            "ἀπέπλεον ἐς Δελφούς",
+            "πρὶν δὴ ἀπίκωνται ἐς αὐτὴν Λιβύην",
+            "ἔκτισαν αὐτῆς τῆς Λιβύης χῶρον ἀντίον τῆς νήσου",
+            "ἦν Ἄζιρις",
+            "ποταμὸς τὰ ἐπὶ θάτερα παραρρέει"
+          ],
+          "startTokens0": [
+            0,
+            15,
+            74,
+            89,
+            99,
+            109
+          ],
+          "textSha256": "de6a304a052cac599a4ea7583067e14d42c8b5917c01fa49cff5222220b1e5e5"
+        },
+        "4.158": {
+          "reading": "After six years at Aziris, the Libyans persuade the settlers to leave in the seventh year and lead them west past Irasa to the so-called spring of Apollo. Two years on the island plus six at Aziris with a move in the seventh Aziris year is not nine full years, and does not date the earlier Samian voyage.",
+          "anchors": [
+            "τοῦτον οἴκεον τὸν χῶρον ἓξ ἔτεα",
+            "ἑβδόμῳ δὲ σφέας ἔτει",
+            "οἱ Λίβυες",
+            "ἀνέγνωσαν ἐκλιπεῖν",
+            "πρὸς ἑσπέρην",
+            "νυκτὸς παρῆγον",
+            "Ἴρασα",
+            "κρήνην λεγομένην εἶναι Ἀπόλλωνος"
+          ],
+          "startTokens0": [
+            0,
+            6,
+            11,
+            18,
+            27,
+            45,
+            53,
+            58
+          ],
+          "textSha256": "c287ea355b60e6660945b50594d50fa72befa78c5b41589e4effd5d867a88fb1"
+        },
+        "2.182": {
+          "reading": "Amasis dedicates two wooden images of himself to Hera on Samos, reported behind the doors of the great temple in Herodotus's time. Herodotus gives guest-friendship with Polycrates as the reason. This is a distinct Egyptian dedication, not evidence that the ship under Kolaios reached Egypt.",
+          "anchors": [
+            "ἀνέθηκε δὲ καὶ ἀναθήματα ὁ Ἄμασις",
+            "ἐς Σάμον τῇ Ἥρῃ",
+            "εἰκόνας ἑωυτοῦ διφασίας ξυλίνας",
+            "ἐν τῷ νηῷ τῷ μεγάλῳ",
+            "τὸ μέχρι ἐμεῦ",
+            "ὄπισθε τῶν θυρέων",
+            "κατὰ ξεινίην",
+            "Πολυκράτεος τοῦ Αἰάκεος"
+          ],
+          "startTokens0": [
+            0,
+            37,
+            41,
+            46,
+            54,
+            57,
+            65,
+            71
+          ],
+          "textSha256": "c7ee52823d5766049fbfee6a1aac586bdeb05c61342785be8d419d246318ff4d"
+        }
+      }
+    },
+    "Pausanias": {
+      "edition": "Friedrich Spiro, Pausaniae Graeciae Descriptio, 1903",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0525/tlg001/tlg0525.tlg001.perseus-grc2.xml",
+      "fileSha256": "6ceb113398cedf4814c9181a6f54c58db465c4943c80443f61fc6e225628b18f",
+      "checks": {
+        "6.19.1": {
+          "reading": "In the Altis at Olympia, the Sicyonian treasury stands among the treasuries north of the Heraion. Pausanias names it as Myron's dedication. This Heraion is not the Samian sanctuary.",
+          "anchors": [
+            "ἐν τῇ Ἄλτει πρὸς ἄρκτον τοῦ Ἡραίου",
+            "εἰσιν οἱ θησαυροί",
+            "ἐν Ὀλυμπίᾳ Σικυωνίων καλούμενος",
+            "Μύρωνος δὲ ἀνάθημα"
+          ],
+          "startTokens0": [
+            5,
+            23,
+            40,
+            44
+          ],
+          "textSha256": "05379e435b36c03518c884be201f3650377d501afcdb7048f07c7277169855df"
+        },
+        "6.19.2": {
+          "reading": "Myron builds the treasury after winning the chariot race at the 33rd Olympiad. Pausanias says he saw its two chambers (Doric and Ionian) made of bronze, but he does not know whether the metal was from Tartessos, as the Eleans report. The Olympiad dates the victory, not the metal, voyage or river mouths.",
+          "anchors": [
+            "ὁ Μύρων νικήσας ἅρματι τὴν τρίτην καὶ τριακοστὴν Ὀλυμπιάδα",
+            "θαλάμους δύο ἐποίησε",
+            "τὸν μὲν Δώριον",
+            "ἐργασίας τῆς Ἰώνων",
+            "χαλκοῦ μὲν δὴ αὐτοὺς ἑώρων εἰργασμένους",
+            "Ταρτήσσιος χαλκὸς λόγῳ τῷ Ἠλείων",
+            "οὐκ οἶδα"
+          ],
+          "startTokens0": [
+            2,
+            16,
+            19,
+            24,
+            27,
+            36,
+            42
+          ],
+          "textSha256": "be196a4eaf2b73dbb9bc7c072ad566fdb717f4ecb94f52b96465819ce0938972"
+        },
+        "6.19.3": {
+          "reading": "Pausanias reports an Iberian river reaching the sea by two mouths and a same-named town between them. Later people called the river Baetis; some say the Iberian town Carpia was earlier called Tartessos. These are attributed geographical traditions, not a dated observation of the estuary.",
+          "anchors": [
+            "Ταρτήσσιον δὲ εἶναι ποταμὸν ἐν χώρᾳ τῇ Ἰβήρων λέγουσι",
+            "στόμασιν ἐς θάλασσαν κατερχόμενον δυσὶ",
+            "ὁμώνυμον αὐτῷ πόλιν",
+            "ἐν μέσῳ τοῦ ποταμοῦ τῶν ἐκβολῶν",
+            "Βαῖτιν ὠνόμασαν οἱ ὕστερον",
+            "Καρπίαν Ἰβήρων πόλιν καλεῖσθαι νομίζουσι τὰ ἀρχαιότερα Ταρτησσόν"
+          ],
+          "startTokens0": [
+            0,
+            9,
+            15,
+            18,
+            37,
+            44
+          ],
+          "textSha256": "bb702857f49e85c5f3027fe8cc804b2ea5f4f87f4b6ef5f867eb51741f88cf57"
+        },
+        "6.19.4": {
+          "reading": "The inscriptions Pausanias reports on the smaller chamber give a bronze weight of 500 talents and name Myron and the Sicyonian people as dedicators. This is a reported inscription, not a weighing or an inscription naming Tartessos as the source of the metal.",
+          "anchors": [
+            "ἐπιγράμματα ἐπὶ τῷ ἐλάσσονί",
+            "ἐς μὲν τοῦ χαλκοῦ τὸν σταθμόν",
+            "πεντακόσια εἴη τάλαντα",
+            "ἐς δὲ τοὺς ἀναθέντας",
+            "Μύρωνα εἶναι καὶ τὸν Σικυωνίων δῆμον"
+          ],
+          "startTokens0": [
+            3,
+            10,
+            17,
+            20,
+            24
+          ],
+          "textSha256": "a4a96b406676087f856caf66733046a731256946837391cfb77b5ac9c3308045",
+          "absentTokenPrefixes": [
+            "ταρτησ"
+          ]
+        }
+      }
+    },
+    "Strabo": {
+      "edition": "August Meinecke, Strabonis Geographica, 1877",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+      "fileSha256": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a",
+      "checks": {
+        "3.2.11": {
+          "reading": "Strabo frames the Stesichorus quotation with an ancient naming tradition about Baetis/Tartessos and Erytheia. After the quotation, an anonymous report puts the former city Tartessos between two river outlets. Eratosthenes calls the district adjoining Calpe Tartessis; Artemidorus challenges his account. The two outlets and the intervening city are not in the quoted verse.",
+          "anchors": [
+            "οἱ παλαιοὶ καλεῖν τὸν Βαῖτιν Ταρτησσόν",
+            "τὰ δὲ Γάδειρα",
+            "Ἐρύθειαν",
+            "Στησίχορον περὶ τοῦ Γηρυόνος βουκόλου",
+            "διότι γεννηθείη",
+            "ἐν κευθμῶνι πέτρας",
+            "δυεῖν δὲ οὐσῶν ἐκβολῶν τοῦ ποταμοῦ",
+            "πόλιν ἐν τῷ μεταξὺ χώρῳ κατοικεῖσθαι πρότερον φασίν",
+            "Ταρτησσὸν ὁμώνυμον τῷ ποταμῷ",
+            "Ἐρατοσθένης δὲ τὴν συνεχῆ τῇ Κάλπῃ Ταρτησσίδα",
+            "Ἀρτεμίδωρος ἀντιλέγων"
+          ],
+          "startTokens0": [
+            55,
+            61,
+            69,
+            74,
+            79,
+            91,
+            94,
+            100,
+            110,
+            123,
+            138
+          ],
+          "textSha256": "cb62bbdb5e28bdbeb5075677e73ed101eb280ff9eee71a57d2a1b09de42b2415"
+        },
+        "3.2.11 quotation": {
+          "reading": "The marked Stesichorus quotation says near opposite famed Erytheia, beside the boundless silver-rooted springs of the river Tartessos, in a cleft in the rock. It says nothing about two mouths or an intervening city.",
+          "anchors": [
+            "σχεδὸν ἀντιπέρας κλεινᾶς Ἐρυθείας",
+            "Ταρτησσοῦ ποταμοῦ",
+            "παρὰ παγὰς ἀπείρονας ἀργυρορίζους",
+            "ἐν κευθμῶνι πέτρας"
+          ],
+          "startTokens0": [
+            0,
+            4,
+            6,
+            10
+          ],
+          "textSha256": "0cd82951f13e45047bfb76282931020670e40070648dc04cdb0568225279e659",
+          "absentTokenPrefixes": [
+            "εκβολ",
+            "στομα",
+            "πολι"
+          ]
+        },
+        "3.1.7": {
+          "reading": "Carteia is an old Iberian naval station 40 stades from Calpe. Timosthenes reports its former name as Heraclea. This passage does not call it Tartessos.",
+          "anchors": [
+            "ἡ Κάλπη",
+            "Καρτηία πόλις ἐν τετταράκοντα σταδίοις",
+            "ναύσταθμόν ποτε γενομένη τῶν Ἰβήρων",
+            "Τιμοσθένης",
+            "Ἡράκλειαν ὀνομάζεσθαι τὸ παλαιόν"
+          ],
+          "startTokens0": [
+            51,
+            83,
+            91,
+            106,
+            110
+          ],
+          "textSha256": "f73a35db6a84eaa726fe5ac96a9a9e3db0e8183c6ca383a4db0d627c77c974d4",
+          "absentTokenPrefixes": [
+            "ταρτησ"
+          ]
+        },
+        "3.2.7": {
+          "reading": "The marine-life discussion names Carteia but does not equate it with Tartessos.",
+          "anchors": [
+            "ἐν δὲ Καρτηίᾳ κήρυκας δεκακοτύλους καὶ πορφύρας φασίν"
+          ],
+          "startTokens0": [
+            112
+          ],
+          "textSha256": "0df041878d17f6eda15f8e924ac374cb7ad4a8543263ab18aa009d900af5294d",
+          "absentTokenPrefixes": [
+            "ταρτησ"
+          ]
+        },
+        "3.2.14": {
+          "reading": "The pinned Meineke Greek running text mentions Tartessos in Anacreon's verse and ends with Arganthonios. The Carteia equation is in its editorial note, not in this running text.",
+          "anchors": [
+            "Ταρτησσοῦ βασιλεῦσαι",
+            "Ἡρόδοτον",
+            "καλέσαντα Ἀργανθώνιον"
+          ],
+          "startTokens0": [
+            96,
+            98,
+            106
+          ],
+          "textSha256": "80361a3042a42b2faa4cc155f50a098b2e233b8898983ec108e74b984a820a21",
+          "absentTokenPrefixes": [
+            "καρτηι"
+          ]
+        },
+        "3.2.14 editorial note": {
+          "reading": "At the end of 3.2.14, the Teubner-tagged note includes the Greek clause attributing the Tartessos–Carteia equation to unnamed people. The note does not make it an identification by Strabo himself.",
+          "anchors": [
+            "post Ἀργανθώνιον",
+            "ἔνιοι δὲ Ταρτησσὸν τὴν νῦν Καρτηίαν προσαγορεύουσι"
+          ],
+          "startTokens0": [
+            0,
+            20
+          ],
+          "textSha256": "94da62d47fb04f5fed6c8f14a9204be35aad7a976bffca7c56b860c0a84e8439"
+        }
+      }
+    }
+  },
+  "editionComparison": {
+    "StraboHamiltonFalconer": {
+      "edition": "H. C. Hamilton and W. Falconer, The Geography of Strabo, 1854–1857",
+      "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "path": "data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml",
+      "fileSha256": "9323f71d6802b1987eefe1787e89491e6b194b435b73316cb7d2e8684e36ca69",
+      "checks": {
+        "3.2.14": {
+          "reading": "The translation's running text attributes a Tartessos–Carteia equation to unnamed writers. The corresponding Greek clause is in the pinned Meineke editorial note. This placement difference does not establish the manuscript history or two independent ancient witnesses.",
+          "anchors": [
+            "calls Arganthonius",
+            "Some writers are of opinion that Tartessus is the present Carteia"
+          ],
+          "startTokens0": [
+            134,
+            167
+          ],
+          "textSha256": "04aa82a59bfb5b080c5568629ee2be98252007cfb1de4b20793a66827971b619"
+        }
+      }
+    }
+  },
+  "limits": [
+    "Citation keys give the book, chapter and, where specified, section. Zero-based offsets and text hashes use the tokenized running text within each citation; case, accents and final sigma are folded. The quotation check uses only the marked quotation; editorial notes and deletions are not running text.",
+    "Negative checks cover only their cited passage and declared token prefixes. The Strabo comparison concerns the placement of a clause in two pinned editions, not a manuscript or variant-edition survey.",
+    "Do not combine the Herodotean tithe with the Olympian inscription, or link the Samian dedications to a recovered object from these readings. The texts do not establish an absolute voyage date, cargo identity, dated navigability, or historical independence of the parallel geographical traditions."
+  ]
+}

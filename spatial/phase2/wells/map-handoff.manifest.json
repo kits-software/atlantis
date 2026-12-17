@@ -1,0 +1,241 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 13,
+  "features": [
+    {
+      "featureId": "comic",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29774254,
+          36.53200553
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.532006%2C-6.297743",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Cine C\u00f3mico \u00b7 San Miguel / Javier de Burgos"
+    },
+    {
+      "featureId": "square",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29529,
+          36.531177
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.531177%2C-6.295290",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Candelaria \u00b7 plaza reference"
+    },
+    {
+      "featureId": "petri",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.20833333,
+          36.395
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.395000%2C-6.208333",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Sancti Petri \u00b7 tide reference"
+    },
+    {
+      "featureId": "cadiz",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.28666667,
+          36.54
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.540000%2C-6.286667",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "C\u00e1diz \u00b7 tide reference"
+    },
+    {
+      "featureId": "baliza",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.20833333,
+          36.38666667
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.386667%2C-6.208333",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Baliza \u00b7 1996 record"
+    },
+    {
+      "featureId": "castle",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.220068,
+          36.379746
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.379746%2C-6.220068",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Castillo de Sancti Petri"
+    },
+    {
+      "featureId": "retamar",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.21227,
+          36.399022
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.399022%2C-6.212270",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Retamar \u00b7 Urrutia reference"
+    },
+    {
+      "featureId": "catalina",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.308084,
+          36.532797
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.532797%2C-6.308084",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Santa Catalina \u00b7 coastal reference"
+    },
+    {
+      "featureId": "jara",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.298963,
+          36.534826
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.534826%2C-6.298963",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Plaza San Antonio \u00b7 water history"
+    },
+    {
+      "featureId": "lubet",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.30317089,
+          36.52903478
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529035%2C-6.303171",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Lubet / Peric\u00f3n"
+    },
+    {
+      "featureId": "abreu",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.29907473,
+          36.52893653
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.528937%2C-6.299075",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Abreu / Regimiento"
+    },
+    {
+      "featureId": "quay",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.296267,
+          36.529387
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.529387%2C-6.296267",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "San Juan \u00b7 public interpretation venue"
+    },
+    {
+      "featureId": "ward",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.27808615,
+          36.51950485
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.519505%2C-6.278086",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "San Severiano \u00b7 district reference"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.532006%2C-6.297743",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=36.532006%2C-6.297743",
+    "https://www.google.com/maps/search/?api=1&query=36.531177%2C-6.295290",
+    "https://www.google.com/maps/search/?api=1&query=36.395000%2C-6.208333",
+    "https://www.google.com/maps/search/?api=1&query=36.540000%2C-6.286667",
+    "https://www.google.com/maps/search/?api=1&query=36.386667%2C-6.208333",
+    "https://www.google.com/maps/search/?api=1&query=36.379746%2C-6.220068",
+    "https://www.google.com/maps/search/?api=1&query=36.399022%2C-6.212270",
+    "https://www.google.com/maps/search/?api=1&query=36.532797%2C-6.308084",
+    "https://www.google.com/maps/search/?api=1&query=36.534826%2C-6.298963",
+    "https://www.google.com/maps/search/?api=1&query=36.529035%2C-6.303171",
+    "https://www.google.com/maps/search/?api=1&query=36.528937%2C-6.299075",
+    "https://www.google.com/maps/search/?api=1&query=36.529387%2C-6.296267",
+    "https://www.google.com/maps/search/?api=1&query=36.519505%2C-6.278086"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 13,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "C\u00e1diz and Sancti Petri \u00b7 water, wells and harbour controls"
+}

@@ -1,0 +1,212 @@
+{
+  "input": "García Sanjuán et al. 2013, Tables 2 & 4 and pp. 626–627",
+  "columns": [
+    "E. antiquus",
+    "E. maximus",
+    "Loxodonta"
+  ],
+  "countUnit": "entries, allowing repeated printed labels",
+  "groups": {
+    "IES 402": [
+      [],
+      [
+        766,
+        767,
+        768,
+        769,
+        770
+      ],
+      []
+    ],
+    "PP4": [
+      [],
+      [
+        1466,
+        1470,
+        1729,
+        1730,
+        1731
+      ],
+      [
+        1064
+      ]
+    ],
+    "Montelirio tholos": [
+      [],
+      [],
+      [
+        1727,
+        1728
+      ]
+    ],
+    "Matarrubilla": [
+      [
+        154,
+        448,
+        449,
+        153,
+        153,
+        157
+      ],
+      [
+        151,
+        450,
+        450,
+        450,
+        452,
+        444
+      ],
+      []
+    ],
+    "Señorío de Guzmán": [
+      [
+        102
+      ],
+      [],
+      []
+    ],
+    "Cueva Antoniana": [
+      [],
+      [],
+      [
+        "x",
+        "x"
+      ]
+    ],
+    "Los Algarbes": [
+      [
+        "x"
+      ],
+      [
+        "x"
+      ],
+      []
+    ]
+  },
+  "counts": {
+    "IES 402": [
+      0,
+      5,
+      0
+    ],
+    "PP4": [
+      0,
+      5,
+      1
+    ],
+    "Montelirio tholos": [
+      0,
+      0,
+      2
+    ],
+    "Matarrubilla": [
+      6,
+      6,
+      0
+    ],
+    "Señorío de Guzmán": [
+      1,
+      0,
+      0
+    ],
+    "Cueva Antoniana": [
+      0,
+      0,
+      2
+    ],
+    "Los Algarbes": [
+      1,
+      1,
+      0
+    ]
+  },
+  "early": [
+    0,
+    10,
+    5
+  ],
+  "late": [
+    8,
+    7,
+    0
+  ],
+  "intactAllocationsTried": 128,
+  "matchingAllocations": [
+    {
+      "early": [
+        "IES 402",
+        "PP4",
+        "Montelirio tholos",
+        "Cueva Antoniana"
+      ],
+      "late": [
+        "Matarrubilla",
+        "Señorío de Guzmán",
+        "Los Algarbes"
+      ]
+    }
+  ],
+  "splitRowCountByNumberOfTenFromIESAndPP4": {
+    "3": 120,
+    "4": 1470,
+    "5": 5292,
+    "6": 7350,
+    "7": 4200,
+    "8": 945,
+    "9": 70,
+    "10": 1
+  },
+  "independentRowCombinations": 19448,
+  "limitations": "Assumes the same pool. Splits ignore archaeological dates. No animal or shipment counts.",
+  "datingSource": "García Sanjuán et al. 2018, Table 3, 402/403",
+  "reportedComparisonThreshold": 3.8,
+  "pairChecks": {
+    "radiocarbon_BP": {
+      "OxA-28285": [
+        4072,
+        27
+      ],
+      "OxA-30382": [
+        4131,
+        30
+      ],
+      "difference": 59,
+      "T": 2.1
+    },
+    "carbon_per_mille": {
+      "OxA-28285": [
+        -21.3,
+        0.2
+      ],
+      "OxA-30382": [
+        -20.2,
+        0.2
+      ],
+      "difference": 1.1,
+      "T": 15.1
+    },
+    "nitrogen_per_mille": {
+      "OxA-28285": [
+        7.6,
+        0.3
+      ],
+      "OxA-30382": [
+        9.0,
+        0.3
+      ],
+      "difference": 1.4,
+      "T": 10.9
+    }
+  },
+  "withinTuskExample": "de Flamingh et al. 2021 Table S4, B6082 at 14 and 6 mm",
+  "carbonNitrogenPerMille": [
+    [
+      -22.4,
+      6.8
+    ],
+    [
+      -18.7,
+      8.3
+    ]
+  ]
+}

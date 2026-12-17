@@ -1,0 +1,52 @@
+{
+  "inputSha256": "649d4c3ba3637f02108dcaf02cc46f64a35c2ed103eb4b03b1660b9c658f9e4e",
+  "perseusCommit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+  "Greek": {
+    "HerodotusBlob": "1a4f69f3cd43dd658ab7a857fdb18b5cd1b4f5b3",
+    "StraboSha256": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a",
+    "Herodotus4.86": {"anchors": ["μακρημεριη", "επτακισμυριας", "εξακισμυριας"], "startTokens0": [10, 12, 15], "textSha256": "ab1aca083807b073275357b3e5c5bd9bd5dbddefb5d7b77cb7d90371b8aa3d68"},
+    "Herodotus4.194": {"anchors": ["Γυζαντες"], "startTokens0": [2], "textSha256": "ef57533bef4f26334f5f0060e1d564c754ecb2c8b0464d89a4e6530252345cf2"},
+    "Herodotus4.195": {"anchors": ["κατα τουτους", "Κυραυιν", "διηκοσιων σταδιων", "διαβατον"], "startTokens0": [0, 10, 13, 18], "textSha256": "76253be93a7719b2b403bd8b299519950fb0eee8fd484d4f42249d40156dc898"},
+    "Herodotus4.196": {"anchors": ["λεγουσι δε και ταδε", "εξω Ηρακλεων στηλεων"], "startTokens0": [0, 12], "textSha256": "b55c5c6774dd8e49a08c4f3a138d4761b9466a6153d88c0ff7f46c45a475404d"},
+    "Strabo1.3.2": {"anchors": ["Κερνην τε νησον", "μηδαμου νυνι δεικνυμενους"], "startTokens0": [114, 122], "textSha256": "81182c08da6e9cab608affc8cf4c115fe0e8a98cfa61a7f961968fbb62972f98"},
+    "Hanno2-6": {"anchors": ["Θυμιατηριον", "Σολοεντα", "Ποσειδωνος", "λιμνην", "Λιξον"], "startTokens0": [18, 30, 38, 51, 104], "textSha256": "921f3ea23a25ad355593c0ce6f5cd8f8ff2b26eb7c063da6076eb2a067ab89db"},
+    "Hanno8": {
+      "anchors": ["δυο ημερας", "ημερας δρομον", "κυκλον", "σταδιων πεντε", "Κερνην", "κατ ευθυ", "Καρχηδονος επι Στηλας", "επι Κερνην"],
+      "startTokens0": [11, 19, 29, 31, 35, 43, 53, 57],
+      "textSha256": "8b2f3a62e8082d9fdf951147659744822d2dee159ec129013e002be06ce1e387"
+    },
+    "Hanno10-11": {"anchors": ["εις Κερνην", "δωδεκα ημερας"], "startTokens0": [19, 28], "textSha256": "5e1911b89ccc02ff5f415be289d98b88b04b5463150109201b22f638f597ffa9"},
+    "Hanno14-16": {"anchors": ["ημερας πεντε", "Εσπερου Κερας", "τετταρας", "θεων οχημα"], "startTokens0": [7, 21, 111, 142], "textSha256": "3e4a74c04ef2ced1057ed84c272e4847799d2836db7eda3b83e966f37b703c1d"},
+    "Skylax69": {"anchors": ["νυκτες αντι τουτων ημερας", "φ σταδιων", "ημεραιον"], "startTokens0": [21, 32, 34], "textSha256": "59f6b4304366807694c1c00963eeca09808dafc1e6b51313670059f1741a6338"},
+    "Skylax110": {"anchors": ["συρτιδι", "Τριτωνις", "λιμνη"], "startTokens0": [228, 232, 247], "textSha256": "840e519afbe35818edf670f316f63aa24918ff21c615a9a429856a0174736fc1"},
+    "Skylax111": {"anchors": ["καρχηδονος", "ημερων επτα και νυκτων επτα", "του λογισμου"], "startTokens0": [230, 240, 298], "textSha256": "fe8f12ef5dec45fe45aa8f426a549e890a39463beb03e1b250ca8f5d2ff14194"},
+    "Skylax112": {
+      "anchors": ["Λιξος", "Θυμιατηρια", "Σολοεντα", "Κερνη", "ημερων δυο", "ημερων τριων", "ημερων επτα", "ημερων δωδεκα", "επεκεινα", "πηλον και φυκος", "σκηνας", "ηπειρον"],
+      "startTokens0": [161, 186, 191, 256, 265, 275, 283, 297, 304, 312, 349, 363],
+      "textSha256": "2da969688d495bba8a2b61cb2c42fceae6bd6bf69dc9ffdee51b37c70a6bb7d6"
+    },
+    "Palaephatus31": {"anchors": ["Κερναιοι", "νησον την Κερνην", "Αννονα ποταμον", "κατ ευθυ Καρχηδονος"], "startTokens0": [357, 364, 376, 378], "textSha256": "7c54af08b0a09bfbeb24b1d929f9759df5367e0753022b3944b7ee1c90ddcb25"},
+    "Diodorus3.53": {"anchors": ["Εσπεραν", "Τριτωνιδι λιμνη", "Χερρονησον"], "startTokens0": [14, 20, 207], "textSha256": "7c926a156105124f5822863f84e337999d5d2544fc1994b27b095832a7428a28"},
+    "Diodorus3.54": {"anchors": ["Ατλαντιων χωραν", "Κερνην", "κατασκαψαι την πολιν", "αντι της κατασκαφεισης", "ομωνυμον"], "startTokens0": [7, 12, 49, 91, 94], "textSha256": "6814fdc013de62695c8f399584cdffe2bef943edc4b1a347e999abfcafd2aad4"},
+    "Diodorus3.55": {"anchors": ["Τριτωνιδα λιμνην", "σεισμων", "αφανισθηναι", "ωκεανον"], "startTokens0": [68, 70, 72, 78], "textSha256": "96f60d258ccbb1e202e1ff4033fc0c3ba10cadc5bfbd10c25a9f503d56efb4e1"},
+    "Diodorus3.60": {"anchors": ["υιους του Ουρανου", "Ατλαντα και Κρονον", "λαους Ατλαντιους", "θυγατερας επτα"], "startTokens0": [8, 17, 34, 158], "textSha256": "0b58fa51fa347caace7c740b14213ddebfd71fbfc5224cc6117cdd98ea39a38f"}
+  },
+  "Latin": {
+    "2.205": {"anchors": ["Atlanticum", "si Platoni credimus"], "startTokens0": [7, 10], "textSha256": "cd43c2dd5b26ce01234a6dd77bbb5a062c52f6e3109bd456d2ca2a56ff2f0995"},
+    "5.10": {"anchors": ["Theon Ochema", "Hesperu", "dierum ac noctium decem", "in medio eo spatio Atlantem"], "startTokens0": [49, 55, 57, 61], "textSha256": "40f6aacce35044e4db2faf8ddfa78314f6019f71c4aee9c4a6e47ff1f7101fe1"},
+    "6.197": {"anchors": ["Theon Ochema", "quadridui", "Hesperu Ceras"], "startTokens0": [26, 33, 36], "textSha256": "cffac2a148a1e9225edfa1cfb2db5b41bc1812feca5a58b879e3056e422a4973"},
+    "6.198": {"anchors": ["sinum Persicum Cerne"], "startTokens0": [40], "textSha256": "c17aff01b244524a3b0f2789d0c653e9411b68079a71017ce3cb27e729689a84"},
+    "6.199": {
+      "anchors": ["Ephorus", "Polybius", "stadia VIII", "Cernen", "Nepos", "circuitu II", "alia insula", "Atlantis appellata", "ab ea V dierum", "Hesperu Ceras"],
+      "startTokens0": [0, 21, 30, 34, 35, 47, 51, 58, 60, 73],
+      "textSha256": "91b7ca4d52156be547bb2086cd806af5575efea80e4bcb6d703efbdcd8915b98"
+    },
+    "6.199apparatus": "V Rad. quinque DFpv. II EszD",
+    "6.200": {"anchors": ["Gorgades", "in eas Hanno"], "startTokens0": [4, 20], "textSha256": "6b280ed6399e406918de7729df0629c5b41bf72f13ec6fc286d7665bf644eccb"},
+    "6.201": {"anchors": ["incerta", "praenavigatione Atlantis dierum XL"], "startTokens0": [11, 19], "textSha256": "c176fb6cb1955b8069bce0d500e49fb41a006f588f837a734ff7d7cae2f8e2a7"},
+    "6.199short": {"anchors": ["alia insula", "Atlantis appellata", "ad Aethiopas inde primum"], "startTokens0": [52, 59, 67], "textSha256": "08ee6c95f0cb8ba1aa15614b0a8f0779031cc192aa30b11e983a85d9830124a1"},
+    "Rackham": {"anchors": ["itself also called Atlantis", "two days", "past Mount Atlas"], "startTokens0": [6162, 6169, 6369], "textSha256": "f08afeff642710e86a2700cd73617edfa7f758f60249b74389865f0a3b410a6b"},
+    "PolybiusExcerpt": {"anchors": ["Cerne is an island", "Atlas", "8 miles distant"], "startTokens0": [6429, 6441, 6442], "textSha256": "a0044b41b94b2ef64bbbae5857a8d35f55d9fe0c31f64b6a34aac2092b2dba6a"}
+  },
+  "limits": "Ordered anchor checks only, accents folded. Apparatus not body. Source scans checked visually, not inferred from OCR. The controls do not establish historicity or independence."
+}

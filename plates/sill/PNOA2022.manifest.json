@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 2,
+    "fileName": "PNOA2022.json",
+    "sha256": "46397debf6b10fb9b933a4d99af0d5257e54a5526fe0151b0c16c222fbdbdfb7",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "PNOA2022.png",
+    "height": 2112,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "e0f4a21af7b0c3b7350bcb81450eb4589f68d98bbfe70a1eed383dd38f5b6f3c",
+    "width": 3144
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2022",
+    "attribution": "\u00a9 Instituto Geogr\u00e1fico Nacional de Espa\u00f1a \u00b7 scne.es \u00b7 Ortofotograf\u00edas IGN",
+    "imageFileName": "PNOA2022.png",
+    "imageSha256": "69a112c3ead6e7c88bdf125dfd294a7a3e6f2906d6de4f67933698e78b16d25a",
+    "license": "CC BY 4.0",
+    "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "product": "PNOA2022",
+    "provider": "IGN Spain",
+    "resolution": "0.22 m source GSD at A4",
+    "sensor": "Orthophotography",
+    "sourceId": "sill-PNOA2022",
+    "sourceRole": "analysis"
+  },
+  "title": "Surface change on the same footprint"
+}

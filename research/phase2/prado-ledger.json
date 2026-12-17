@@ -1,0 +1,450 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "prado",
+  "question": "Do stratigraphy, borehole positions and dates establish a pre-Platonic destruction and abrupt closure at the old settlement?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"early","originFamily":"excavation:Rocadillo","originKeys":["excavation:Rocadillo"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/145236135/Entre_Malaga_y_Tiro_una_travesia_mediterranea_en_memoria_de_la_profesora_Maria_Eugenia_Aubet_Semmler_Between_Malaga_and_Tyre_A_Mediterranean_voyage_in_memory_of_Professor_Maria_Eugenia_Aubet_Semmler_","accessedAt":"2026-12-12","coverage":{"spatial":"El Rocadillo","temporal":"Seventh to fourth centuries BCE","collection":"pp. 157–169","completeness":"Named entries, dates or passages only."},"limitations":["Small ceramic group; different cuts."]},
+    {"id":"summary","originFamily":"summary:Regional","originKeys":["summary:Regional"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/aaiicc/enclaves/noticias/carteia-puerto-p%C3%BAnico-y-ciudad-romana","accessedAt":"2026-12-12","coverage":{"spatial":"El Rocadillo","temporal":"Seventh to fourth centuries BCE","collection":"Site narrative","completeness":"Named entries, dates or passages only."},"limitations":["Visitor overview does not supersede sections."]},
+    {"id":"tejer","originFamily":"excavation:Tejera","originKeys":["excavation:Tejera"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/29474/1/Estudio%20hist%C3%B3rico-arqueol%C3%B3gico%20de%20la%20ciudad%20de%20Carteia.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cerro del Prado","temporal":"Seventh to fourth centuries BCE","collection":"pp. 92–111","completeness":"Named entries, dates or passages only."},"limitations":["Upper units and slope dump not a sealed end."]},
+    {"id":"rim","originFamily":"excavation:Tejera","originKeys":["excavation:Tejera"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/125277925/%C3%81nforas_griegas_y_sus_imitaciones_en_el_estrecho_de_Gibraltar_entre_Gadir_y_Carteia_apuntes_para_la_reflexi%C3%B3n","accessedAt":"2026-12-12","coverage":{"spatial":"Cerro del Prado","temporal":"Seventh to fourth centuries BCE","collection":"§§2.16–2.19","completeness":"Named entries, dates or passages only."},"limitations":["Regional comparison, incomplete catalogue."]},
+    {"id":"ships","originFamily":"project:Herakles","originKeys":["project:Herakles"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/176069616/Fondeo_y_tr%C3%A1fico_mar%C3%ADtimo_Avances_del_estudio_de_contextos_subacu%C3%A1ticos_de_%C3%A9poca_antigua_en_el_litoral_de_Carteia","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Seventh to fourth centuries BCE","collection":"pp. 259, 262–265","completeness":"Named entries, dates or passages only."},"limitations":["Bay material, not proof of passage to Prado."]},
+    {"id":"bay","originFamily":"project:Herakles","originKeys":["project:Herakles"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/176070610/Entre_las_columnas_de_H%C3%A9rcules_arqueolog%C3%ADa_subacu%C3%A1tica_de_un_espacio_privilegiado_La_Bah%C3%ADa_de_Algeciras_Primeros_resultados_del_Proyecto_Herakles","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Seventh to fourth centuries BCE","collection":"pp. 154–157","completeness":"Named entries, dates or passages only."},"limitations":["Overlapping field projects."]},
+    {"id":"quay","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/27194/1/AAA_2006_497_blanquezperezjuanjose_pgicarteiafaseii_cadiz.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cerro del Prado","temporal":"2008–2015","collection":"pp. 1–13","completeness":"Named entries, dates or passages only."},"limitations":["Reused stone does not date construction."]},
+    {"id":"first","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/4684/3/AAA_2008_192_blanquezperez_carteiafaseii_cadiz.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"2008–2015","collection":"pp. 334–337","completeness":"Named entries, dates or passages only."},"limitations":["Unknown datum and blank S-8."]},
+    {"id":"study","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8998/1/AAA_2011_505_roldangomez_pgicarteia_cadiz.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"2008–2015","collection":"pp. 10–12 fig. 9","completeness":"Named entries, dates or passages only."},"limitations":["Six plotted, four discussed."]},
+    {"id":"thesis","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/3179517/El_paisaje_antiguo_de_Carteia_San_Roque_C%C3%A1diz_Estudio_diacr%C3%B3nico_de_%C3%A9poca_fenicia_p%C3%BAnica_y_romana_Tesis_Doctoral_Universidad_Aut%C3%B3noma_de_Madrid","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"2008–2015","collection":"pp. 196, 338–339, 691, 763","completeness":"Named entries, dates or passages only."},"limitations":["Preliminary interpretations, no original box labels."]},
+    {"id":"table","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://repositorio.uam.es/bitstream/handle/10486/660382/jimenez_vialas_helena.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"2008–2015","collection":"Fig. 36","completeness":"Named entries, dates or passages only."},"limitations":["Indexed table only."]},
+    {"id":"paper","originFamily":"project:Carteia","originKeys":["project:Carteia"],"kind":"research record","capability":"direct","locator":"https://recyt.fecyt.es/index.php/CUGEO/article/download/31978/pdf_7","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"2008–2015","collection":"pp. 142, 145, 148–154","completeness":"Named entries, dates or passages only."},"limitations":["No direct radiometric confirmation."]},
+    {"id":"ind","originFamily":"engineering:Tower","originKeys":["engineering:Tower"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/11049/3476138x.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"2010","collection":"Annex pp. 1–5","completeness":"Named entries, dates or passages only."},"limitations":["Unrelated labels."]},
+    {"id":"firstcoast","originFamily":"survey:Bremen","originKeys":["survey:Bremen"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/14487/1/AAA_1985_116_ortegaoswaldo_andaluciamediterranea_malaga.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"1985","collection":"pp. 120–121","completeness":"Named entries, dates or passages only."},"limitations":["Preliminary count."]},
+    {"id":"dar","originFamily":"survey:Bremen","originKeys":["survey:Bremen"],"kind":"research record","capability":"direct","locator":"https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Guadarranque estuary","temporal":"Published 1988","collection":"pp. 20–21, 105–110, tables 18–19","completeness":"Named entries, dates or passages only."},"limitations":["Old carbon and mixed depositional histories."]},
+    {"id":"curve","originFamily":"calibration:Marine20","originKeys":["calibration:Marine20"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/journals/radiocarbon/article/marine20the-marine-radiocarbon-age-calibration-curve-055000-cal-bp/B3013899914A3198D4B884B7B6E5CE66","accessedAt":"2026-12-12","coverage":{"spatial":"Global","temporal":"Holocene","collection":"Method","completeness":"Named entries, dates or passages only."},"limitations":["Marine calibration only."]},
+    {"id":"analog","originFamily":"model:Guadiaro","originKeys":["model:Guadiaro"],"kind":"research record","capability":"direct","locator":"https://onlinelibrary.wiley.com/doi/full/10.1002/gea.21943","accessedAt":"2026-12-12","coverage":{"spatial":"Guadiaro","temporal":"Holocene","collection":"Dating method and Table 1","completeness":"Named entries, dates or passages only."},"limitations":["Not a local estimate."]},
+    {"id":"west","originFamily":"model:Atlantic","originKeys":["model:Atlantic"],"kind":"research record","capability":"direct","locator":"https://www.aequa.es/CyG/revista/volumen_39/CyG_39_3y4_conversion.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Andalusian Atlantic","temporal":"Holocene","collection":"Table 1","completeness":"Named entries, dates or passages only."},"limitations":["Not local; stress tests only."]}
+  ],
+  "claims": [
+    {
+      "id": "occupation",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "No material earlier than the mid-fourth-century city has been reported at El Rocadillo.",
+      "scope": {"spatial":"El Rocadillo","temporal":"Seventh to fourth centuries BCE","population":"Reported stratigraphy","source":["early","summary"]},
+      "evidence": [
+        {"sourceId":"early","locator":"pp. 163–167","note":"Phoenician pottery on first use surface.","relation":"contradicts"},
+        {"sourceId":"summary","locator":"history","note":"Older visitor narrative.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The stratified group is small."
+      ],
+      "alternatives": [
+        "Planned fourth-century reorganization with earlier use."
+      ],
+      "whatWouldChange": "A retraction or proven context error.",
+      "unsearched": [
+        "Full ceramic publication."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate pottery-free Area 113."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "overlap",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Both settlements remained continuously occupied through the fourth-century transition.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Seventh to fourth centuries BCE","population":"Associated settlement levels","source":["early","tejer"]},
+      "evidence": [
+        {"sourceId":"early","locator":"discussion","note":"Proposed early coexistence.","relation":"context"},
+        {"sourceId":"tejer","locator":"upper material","note":"Broad late horizon.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Eroded and disturbed upper deposits."
+      ],
+      "alternatives": [
+        "Hiatus or changing functions."
+      ],
+      "whatWouldChange": "Dated continuous last-use and first-use sequences.",
+      "unsearched": [
+        "Complete sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate contemporaneous manufacture from use."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Associated settlement levels",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "route",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The offshore records establish navigability up to the older landing after the shift.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Seventh to fourth centuries BCE","population":"Anchorage versus upriver approach","source":["ships","bay","quay"]},
+      "evidence": [
+        {"sourceId":"ships","locator":"pp. 262–265","note":"Bay and river mouth.","relation":"context"},
+        {"sourceId":"bay","locator":"wreck and anchorage","note":"Not a channel survey.","relation":"context"},
+        {"sourceId":"quay","locator":"p. 13","note":"Reused material.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The mouth is not the former upstream port."
+      ],
+      "alternatives": [
+        "Transshipment or offshore mooring."
+      ],
+      "whatWouldChange": "Dated passage and landing surface.",
+      "unsearched": [
+        "Contemporary sill."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep ship types distinct."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Anchorage versus upriver approach",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "samos",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The two proposed Samian-type workshops in §2.16 are Prado finds.",
+      "scope": {"spatial":"Cerro del Prado","temporal":"Seventh to fourth centuries BCE","population":"Regional amphora survey","source":["rim","tejer"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"§§2.16 and 2.18","note":"Different localities.","relation":"contradicts"},
+        {"sourceId":"tejer","locator":"nos. 40–41","note":"Actual entries for comparison.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Other Greek types occur at Prado."
+      ],
+      "alternatives": [
+        "Conflation of neighboring entries."
+      ],
+      "whatWouldChange": "Corrected catalogue with site IDs.",
+      "unsearched": [
+        "Fabric analyses."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read headings before grouping."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "registers",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Every attempted seven-row assignment leaves at least one pair over 1 km apart in measured length difference.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"2008–2015","population":"40,320 assignments per datum","source":["first","table"]},
+      "evidence": [
+        {"sourceId":"first","locator":"p. 335","note":"Seven angular positions.","relation":"supports"},
+        {"sourceId":"table","locator":"p. 196","note":"Eight surveyed positions in ED50.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The field positions may have changed."
+      ],
+      "alternatives": [
+        "An incomplete earlier scheme or errors."
+      ],
+      "whatWouldChange": "Corrected raw field list.",
+      "unsearched": [
+        "Original GPS observations."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Both ED50 and WGS84."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "plans",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The six later labels predict each omitted symbol to within 15 m against the thesis positions.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"2008–2015","population":"Two six-symbol plans","source":["study","paper","table"]},
+      "evidence": [
+        {"sourceId":"study","locator":"fig. 9","note":"Six plotted marks.","relation":"supports"},
+        {"sourceId":"paper","locator":"fig. 3","note":"Six symbols.","relation":"supports"},
+        {"sourceId":"table","locator":"fig. 36","note":"Later positions.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Shared plans and uncertain centres."
+      ],
+      "alternatives": [
+        "Common map lineage."
+      ],
+      "whatWouldChange": "Independent survey or re-digitization.",
+      "unsearched": [
+        "Raw GPS."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Hold out each plotted point in turn."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "s7",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The two S-7 entries refer to the same physical bore.",
+      "scope": {"spatial":"Cerro del Prado","temporal":"2008–2015","population":"Two coordinate registers","source":["first","table","ind"]},
+      "evidence": [
+        {"sourceId":"first","locator":"p. 335","note":"Dried marsh designation.","relation":"context"},
+        {"sourceId":"table","locator":"p. 196","note":"Cerro del Prado designation.","relation":"context"},
+        {"sourceId":"ind","locator":"annex","note":"Independent numbering control.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The same label occupies incompatible positions."
+      ],
+      "alternatives": [
+        "Relocated station or different work."
+      ],
+      "whatWouldChange": "A survey-to-box concordance.",
+      "unsearched": [
+        "Field diary."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep industrial S-7 separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two coordinate registers",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "miss",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The 2011 fig. 9 and 2015 fig. 3 do not show S-7 or S-8.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"2008–2015","population":"Two displayed plans","source":["study","paper","thesis"]},
+      "evidence": [
+        {"sourceId":"study","locator":"fig. 9","note":"Six marks.","relation":"fails-to-find"},
+        {"sourceId":"paper","locator":"fig. 3","note":"Six marks.","relation":"fails-to-find"},
+        {"sourceId":"thesis","locator":"fig. 68 caption","note":"A separate plan is referenced.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A separate plan for those cores is cited."
+      ],
+      "alternatives": [
+        "Different extent."
+      ],
+      "whatWouldChange": "Additional plotted identifiers in these plates.",
+      "unsearched": [
+        "Original sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Both include stations 5 and 6."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A marker for each station included in map extent.",
+        "expectationBasis": "A project-wide sheet could show the pair but maps are local.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different sheet",
+          "Extent",
+          "Pending analysis"
+        ],
+        "attempts": [
+          {
+            "sourceId": "study",
+            "date": "2026-12-12",
+            "operation": "Inspect station numerals on embedded original map 9",
+            "coverage": "Six plotted symbols.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Plan extent is limited."
+          },
+          {
+            "sourceId": "paper",
+            "date": "2026-12-12",
+            "operation": "Inspect station numerals on embedded original map 3",
+            "coverage": "Six plotted symbols.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Plan extent is limited."
+          }
+        ],
+        "contrast": {
+          "target": "A real inland core",
+          "rival": "A planned station",
+          "ifTarget": "May be on another sheet.",
+          "ifRival": "May be outside the map.",
+          "opportunity": "Local sheets only.",
+          "basis": "Either can lack a symbol here.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "layer",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Section 5.2.2 reports a second possible marine episode in UE 209b with a Punic-tradition fragment.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Before reported upper horizon; absolute age unknown","population":"S-2 text","source":["paper"]},
+      "evidence": [
+        {"sourceId":"paper","locator":"p. 150","note":"Reported depth and inclusions.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "English photograph caption says S-3 and figure 5 does not single out 209b."
+      ],
+      "alternatives": [
+        "Description based on reworked inclusions."
+      ],
+      "whatWouldChange": "Sample labels and section.",
+      "unsearched": [
+        "Laboratory sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep caption conflict."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "event",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "UE 209b demonstrates a pre-Platonic tsunami that ended use of the older settlement.",
+      "scope": {"spatial":"Cerro del Prado","temporal":"Seventh to fourth centuries BCE","population":"Two sites and an event candidate","source":["paper","tejer"]},
+      "evidence": [
+        {"sourceId":"paper","locator":"§5.2.2","note":"Undated fragment.","relation":"context"},
+        {"sourceId":"tejer","locator":"Stratum I","note":"Possible floor and collapse.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No same-event contact or direct age."
+      ],
+      "alternatives": [
+        "Transported sherd, storm or later disturbance."
+      ],
+      "whatWouldChange": "Brackets and demonstrated occupation contact.",
+      "unsearched": [
+        "Dates and sediment-source checks."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not import the Villa Victoria date."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two sites and an event candidate",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "surveys",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1985 preliminary report lists 20 holes and Hoffmann counts 26 in his broader description.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"1985–1988","population":"Two related surveys","source":["firstcoast","dar"]},
+      "evidence": [
+        {"sourceId":"firstcoast","locator":"p. 120","note":"20.","relation":"supports"},
+        {"sourceId":"dar","locator":"p. 105","note":"26.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both include the Guadarranque."
+      ],
+      "alternatives": [
+        "Different scope or revision."
+      ],
+      "whatWouldChange": "A complete borehole concordance.",
+      "unsearched": [
+        "Field books."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not add counts."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "pair",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The same-depth DAR 8 plant and oyster determinations differ by 2660 radiocarbon years.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Reported BP","population":"KIG 87/68 and 87/16","source":["dar"]},
+      "evidence": [
+        {"sourceId":"dar","locator":"pp. 107–109","note":"4850 and 2190 BP.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Old carbon flagged."
+      ],
+      "alternatives": [
+        "Reworking or mixing."
+      ],
+      "whatWouldChange": "Revised sample record.",
+      "unsearched": [
+        "Original lab sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Read Table 18 against the methods."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "timing",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "For the five stated marine scenarios, the oyster 95.45% HPD intervals do not reach before 347 BCE.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Model time","population":"One conditional assay","source":["dar","curve","analog","west"]},
+      "evidence": [
+        {"sourceId":"dar","locator":"Table 18 and p. 20","note":"Printed spread is twice SD.","relation":"supports"},
+        {"sourceId":"curve","locator":"Marine20","note":"Calibration.","relation":"supports"},
+        {"sourceId":"analog","locator":"ΔR","note":"Transferred analogue.","relation":"supports"},
+        {"sourceId":"west","locator":"Table 1","note":"Sensitivity.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "An atmospheric end-member gives earlier dates."
+      ],
+      "alternatives": [
+        "Nonmarine carbon or different normalization."
+      ],
+      "whatWouldChange": "Verified conventional age and local offset.",
+      "unsearched": [
+        "Water chemistry."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test atmospheric and doubled-error controls."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The older settlement and UE 209b identify a specific loss transmitted to Plato.",
+      "scope": {"spatial":"Guadarranque estuary","temporal":"Seventh to fourth centuries BCE","population":"Physical and historical chain","source":["paper","early","dar"]},
+      "evidence": [
+        {"sourceId":"paper","locator":"§5.2.2","note":"Potential event.","relation":"context"},
+        {"sourceId":"early","locator":"pp. 163–167","note":"Occupation in two places possible.","relation":"context"},
+        {"sourceId":"dar","locator":"p. 109","note":"No late infill sequence.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Date, same-event relationship and transmitted content unresolved."
+      ],
+      "alternatives": [
+        "Gradual change, commercial strategy or literary composition."
+      ],
+      "whatWouldChange": "Independent name, impact, persistent closure and witness.",
+      "unsearched": [
+        "Linked source chain."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Test for continued use at same landing."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Physical and historical chain",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "S-7 identity",
+    "UE 209b date",
+    "Landing level",
+    "Transmission"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

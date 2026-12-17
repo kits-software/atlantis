@@ -1,0 +1,461 @@
+{
+  "areaCount": 4,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 21,
+  "features": [
+    {
+      "featureId": "tower",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -9.32269,
+          38.67526
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.675260%2C-9.322690",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Praia da Torre"
+    },
+    {
+      "featureId": "cova",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -9.25672,
+          38.66455
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.664550%2C-9.256720",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Cova do Vapor"
+    },
+    {
+      "featureId": "santarem",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.6762,
+          39.23376
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.233760%2C-8.676200",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Santar\u00e9m \u00b7 Portas do Sol"
+    },
+    {
+      "featureId": "tapada",
+      "featureRole": "candidate-point",
+      "geometry": {
+        "coordinates": [
+          -8.65651,
+          39.23054
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.230540%2C-8.656510",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Tapada \u00b7 test centre"
+    },
+    {
+      "featureId": "almeirim",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.6261395,
+          39.2083701
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.208370%2C-8.626140",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Almeirim \u00b7 town reference"
+    },
+    {
+      "featureId": "lisbon",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -9.1337,
+          38.71
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.710000%2C-9.133700",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Lisbon \u00b7 Olisipo"
+    },
+    {
+      "featureId": "povoa",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -9.06424,
+          38.85932
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.859320%2C-9.064240",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "P\u00f3voa de Santa Iria \u00b7 station"
+    },
+    {
+      "featureId": "marsh",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.63367874367151,
+          39.26014245239145
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.260142%2C-8.633679",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0501.013 \u00b7 GrA-32586"
+    },
+    {
+      "featureId": "pot1",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.6290739551561,
+          39.256361376227396
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.256361%2C-8.629074",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0501.010 \u00b7 pottery 1"
+    },
+    {
+      "featureId": "pot2",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.621868769441715,
+          39.24916562886528
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.249166%2C-8.621869",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0501.012 \u00b7 pottery 2"
+    },
+    {
+      "featureId": "sev",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.646802203458616,
+          39.271149087017285
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.271149%2C-8.646802",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Santar\u00e9m Entre Valas \u00b7 SEV"
+    },
+    {
+      "featureId": "rib",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.745660487828589,
+          39.16613324062545
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.166133%2C-8.745660",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0501.042 \u00b7 GrA-32647"
+    },
+    {
+      "featureId": "bar",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.82878189759989,
+          39.03753530121023
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.037535%2C-8.828782",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0501.044 \u00b7 GrA-32645"
+    },
+    {
+      "featureId": "val",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.731486716025687,
+          39.1584601728054
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.158460%2C-8.731487",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0601.301 \u00b7 VAL"
+    },
+    {
+      "featureId": "bank",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.695673481740243,
+          39.145729801762066
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.145730%2C-8.695673",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0601.002 \u00b7 UtC-14745"
+    },
+    {
+      "featureId": "channel",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.71440938484576,
+          39.15124686504792
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.151247%2C-8.714409",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "0501.030 \u00b7 GrA-32650"
+    },
+    {
+      "featureId": "sea",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -9.289702654580939,
+          38.66990969261608
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.669910%2C-9.289703",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Mouth midpoint \u00b7 comparison only"
+    },
+    {
+      "featureId": "flood",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.742977373312739,
+              39.175775600546785
+            ],
+            [
+              -8.569395997446557,
+              39.17655479990144
+            ],
+            [
+              -8.570065800937055,
+              39.28464039824274
+            ],
+            [
+              -8.743913630159897,
+              39.283858212061446
+            ],
+            [
+              -8.742977373312739,
+              39.175775600546785
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@39.230208,-8.656655,12z",
+      "image": {
+        "imageCaption": "Observed flood polygons and two derived connection tests.",
+        "imagePath": "plates/tagus/flood.png",
+        "imageSourceId": "EMSR864-AOI03"
+      },
+      "locationClass": "ordinary",
+      "name": "Tapada \u00b7 flood and terrain frame"
+    },
+    {
+      "featureId": "route",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -9.361525868518635,
+              38.60792878161377
+            ],
+            [
+              -8.52348404276902,
+              38.613725780891954
+            ],
+            [
+              -8.527531197771893,
+              39.346942070378795
+            ],
+            [
+              -9.37425771921362,
+              39.34099237069353
+            ],
+            [
+              -9.361525868518635,
+              38.60792878161377
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@38.977435,-8.948871,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Tagus \u00b7 water occurrence grid"
+    },
+    {
+      "featureId": "patch",
+      "featureRole": "research-aoi",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.676747946217766,
+              39.20123399440922
+            ],
+            [
+              -8.634263213993524,
+              39.201424491934425
+            ],
+            [
+              -8.634532267023735,
+              39.2392541678655
+            ],
+            [
+              -8.677039805224378,
+              39.239063415063754
+            ],
+            [
+              -8.676747946217766,
+              39.20123399440922
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@39.220244,-8.655652,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Tapada \u00b7 7 February test envelope"
+    },
+    {
+      "featureId": "other",
+      "featureRole": "research-aoi",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.628163159482856,
+              39.23946155914286
+            ],
+            [
+              -8.592604646413648,
+              39.239607266980784
+            ],
+            [
+              -8.592881697629497,
+              39.28203050999232
+            ],
+            [
+              -8.628461648483364,
+              39.281884583234856
+            ],
+            [
+              -8.628163159482856,
+              39.23946155914286
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@39.260746,-8.610533,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "7 February \u00b7 comparison envelope"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.675260%2C-9.322690",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=38.675260%2C-9.322690",
+    "https://www.google.com/maps/search/?api=1&query=38.664550%2C-9.256720",
+    "https://www.google.com/maps/search/?api=1&query=39.233760%2C-8.676200",
+    "https://www.google.com/maps/search/?api=1&query=39.230540%2C-8.656510",
+    "https://www.google.com/maps/search/?api=1&query=39.208370%2C-8.626140",
+    "https://www.google.com/maps/search/?api=1&query=38.710000%2C-9.133700",
+    "https://www.google.com/maps/search/?api=1&query=38.859320%2C-9.064240",
+    "https://www.google.com/maps/search/?api=1&query=39.260142%2C-8.633679",
+    "https://www.google.com/maps/search/?api=1&query=39.256361%2C-8.629074",
+    "https://www.google.com/maps/search/?api=1&query=39.249166%2C-8.621869",
+    "https://www.google.com/maps/search/?api=1&query=39.271149%2C-8.646802",
+    "https://www.google.com/maps/search/?api=1&query=39.166133%2C-8.745660",
+    "https://www.google.com/maps/search/?api=1&query=39.037535%2C-8.828782",
+    "https://www.google.com/maps/search/?api=1&query=39.158460%2C-8.731487",
+    "https://www.google.com/maps/search/?api=1&query=39.145730%2C-8.695673",
+    "https://www.google.com/maps/search/?api=1&query=39.151247%2C-8.714409",
+    "https://www.google.com/maps/search/?api=1&query=38.669910%2C-9.289703",
+    "https://www.google.com/maps/@39.230208,-8.656655,12z",
+    "https://www.google.com/maps/@38.977435,-8.948871,12z",
+    "https://www.google.com/maps/@39.220244,-8.655652,12z",
+    "https://www.google.com/maps/@39.260746,-8.610533,12z"
+  ],
+  "imageLinkedFeatureCount": 1,
+  "kml": "map-handoff.kml",
+  "pointCount": 17,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Tagus: three flood observations and the island described by Strabo"
+}

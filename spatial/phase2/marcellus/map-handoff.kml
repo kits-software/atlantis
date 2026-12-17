@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Marcellus island measures · modern references only</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="m206">
+      <name>Tenerife</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.291638%2C-16.619607">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 206, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-16.61960700,28.29163800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m234">
+      <name>Fuerteventura</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.398319%2C-14.000038">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 234, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-14.00003800,28.39831900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m246">
+      <name>Gran Canaria</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=27.954569%2C-15.601510">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 246, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-15.60151000,27.95456900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m317">
+      <name>Santiago</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=15.116222%2C-23.644584">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 317, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-23.64458400,15.11622200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m368">
+      <name>Lanzarote</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=29.035819%2C-13.636687">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 368, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.63668700,29.03581900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m377">
+      <name>Santo Antão</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=17.059153%2C-25.178765">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 377, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-25.17876500,17.05915300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m386">
+      <name>São Miguel</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.806652%2C-25.473791">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 386, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-25.47379100,37.80665200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m391">
+      <name>Madeira</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=32.747903%2C-16.978118">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Madeira · GSHHG 2.3.7 full-resolution feature 391, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-16.97811800,32.74790300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m397">
+      <name>La Palma</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.652500%2C-17.850457">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 397, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-17.85045700,28.65250000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m435">
+      <name>Boa Vista</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.100403%2C-22.806270">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 435, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-22.80627000,16.10040300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m524">
+      <name>Samos</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.724986%2C26.819560">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Aegean · GSHHG 2.3.7 full-resolution feature 524, comparison only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.81956000,37.72498600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m531">
+      <name>Fogo</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=14.929972%2C-24.403750">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 531, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.40375000,14.92997200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m549">
+      <name>Pico</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.472056%2C-28.367929">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 549, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-28.36792900,38.47205600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m602">
+      <name>Terceira</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.720805%2C-27.218361">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 602, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-27.21836100,38.72080500,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m642">
+      <name>La Gomera</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.116264%2C-17.220855">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 642, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-17.22085500,28.11626400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m665">
+      <name>São Nicolau</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.581236%2C-24.093979">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 665, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.09397900,16.58123600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m753">
+      <name>Kos</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.793737%2C27.085840">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Aegean · GSHHG 2.3.7 full-resolution feature 753, comparison only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>27.08584000,36.79373700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m760">
+      <name>El Hierro</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=27.744139%2C-18.042959">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 760, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-18.04295900,27.74413900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m777">
+      <name>Maio</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=15.223737%2C-23.167296">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 777, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-23.16729600,15.22373700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m815">
+      <name>Ikaria</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=37.599972%2C26.151224">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Aegean · GSHHG 2.3.7 full-resolution feature 815, comparison only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.15122400,37.59997200,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m827">
+      <name>São Jorge</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.645000%2C-28.058347">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 827, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-28.05834700,38.64500000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m873">
+      <name>São Vicente</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.847903%2C-24.980437">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 873, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.98043700,16.84790300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m892">
+      <name>Sal</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.720389%2C-22.941055">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 892, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-22.94105500,16.72038900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m1038">
+      <name>Faial</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=38.580403%2C-28.712531">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 1038, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-28.71253100,38.58040300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m1195">
+      <name>Flores</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.447945%2C-31.194152">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 1195, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-31.19415200,39.44794500,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m1506">
+      <name>Santa Maria</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.972487%2C-25.102959">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 1506, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-25.10295900,36.97248700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m1957">
+      <name>Brava</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=14.849569%2C-24.719940">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 1957, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.71994000,14.84956900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m1984">
+      <name>Graciosa (Azores)</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.052889%2C-28.015014">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 1984, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-28.01501400,39.05288900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m2416">
+      <name>Porto Santo</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=33.063320%2C-16.332102">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Madeira · GSHHG 2.3.7 full-resolution feature 2416, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-16.33210200,33.06332000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m2692">
+      <name>Santa Luzia</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.767888%2C-24.767094">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 2692, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.76709400,16.76788800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m3115">
+      <name>La Graciosa</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=29.252069%2C-13.505424">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 3115, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.50542400,29.25206900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m4206">
+      <name>Corvo</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.696708%2C-31.102492">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Azores · GSHHG 2.3.7 full-resolution feature 4206, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-31.10249200,39.69670800,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m5239">
+      <name>Deserta Grande</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=32.521236%2C-16.506076">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Madeira · GSHHG 2.3.7 full-resolution feature 5239, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-16.50607600,32.52123600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m5418">
+      <name>Alegranza</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=29.397917%2C-13.509168">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 5418, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.50916800,29.39791700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m7395">
+      <name>Raso</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.615403%2C-24.598341">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 7395, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.59834100,16.61540300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m8798">
+      <name>Lobos</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=28.748306%2C-13.822102">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 8798, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.82210200,28.74830600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m9024">
+      <name>Bugio</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=32.430833%2C-16.484185">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Madeira · GSHHG 2.3.7 full-resolution feature 9024, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-16.48418500,32.43083300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m10211">
+      <name>Branco</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.655819%2C-24.680885">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 10211, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.68088500,16.65581900,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m11896">
+      <name>Selvagem Grande</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=30.143764%2C-15.865392">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Selvagens · GSHHG 2.3.7 full-resolution feature 11896, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-15.86539200,30.14376400,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m12836">
+      <name>Islet 12836</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=14.965403%2C-24.701509">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 12836, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.70150900,14.96540300,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m14835">
+      <name>Islet 14835</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=33.005417%2C-16.383776">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Madeira · GSHHG 2.3.7 full-resolution feature 14835, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-16.38377600,33.00541700,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m16742">
+      <name>Montaña Clara</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=29.296236%2C-13.533776">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Canaries · GSHHG 2.3.7 full-resolution feature 16742, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-13.53377600,29.29623600,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m19424">
+      <name>Islet 19424</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=14.969570%2C-24.646500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 19424, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-24.64650000,14.96957000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="m20427">
+      <name>Islet 20427</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=16.171222%2C-22.933950">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image: plates/marcellus/measures.png<br/>Image source: island-measures<br/>Image caption: Computed comparison of island references. No ancient shoreline or occupation inferred from these points.<br/>Observation: Cabo Verde · GSHHG 2.3.7 full-resolution feature 20427, size test only.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-22.93395000,16.17122200,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

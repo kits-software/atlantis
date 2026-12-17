@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Lower Vélez: two banks and an uncertain name</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="toscanos">
+      <name>Toscanos · Getty TGN 8723802, settlement reference, not the position of trench 44</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.735500%2C-4.114500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Getty TGN 8723802, settlement reference, not the position of trench 44]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.11450000,36.73550000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="cerro">
+      <name>Cerro del Mar · East-bank site reference, not the location of any excavation cut.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.735920%2C-4.108480">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: East-bank site reference, not the location of any excavation cut.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.10848000,36.73592000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="name">
+      <name>Mainake? · Uncertain gazetteer attribution; not a fourth-century location fix.</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=36.735200%2C-4.114300">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Uncertain gazetteer attribution; not a fourth-century location fix.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>-4.11430000,36.73520000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

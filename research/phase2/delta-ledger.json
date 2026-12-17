@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "delta",
+  "question": "Do these waterway and sanctuary records connect a specific loss to a pre-Platonic account?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"cat","originFamily":"assemblage:WellG","originKeys":["assemblage:WellG"],"kind":"research record","capability":"direct","locator":"https://www.amth.gr/sites/amth.gr/files/attachments/publications/ellines_kai_foinikes_sta_stayrodromia_tis_mesogeioy_low_.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 152 no. 94","completeness":"Named entries, dates or passages only."},"limitations":["Comparative attribution only."]},
+    {"id":"early","originFamily":"assemblage:WellG","originKeys":["assemblage:WellG"],"kind":"research record","capability":"direct","locator":"https://uvadoc.uva.es/bitstream/handle/10324/12496/BSAA-1978-44-MarfilesFeniciosBajoGuadalquivir.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 65 S.1","completeness":"Named entries, dates or passages only."},"limitations":["Indexed page only."]},
+    {"id":"niemeier","originFamily":"assemblage:WellG","originKeys":["assemblage:WellG"],"kind":"research record","capability":"direct","locator":"https://reichert-verlag.de/media/pdf/9783954903993_sample.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"pp. 8–9, entry 13","completeness":"Named entries, dates or passages only."},"limitations":["Contents, not voyage."]},
+    {"id":"webb","originFamily":"assemblage:WellG","originKeys":["assemblage:WellG"],"kind":"research record","capability":"direct","locator":"https://real.mtak.hu/237319/1/AePIX_Webb.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 326 nn. 34–35","completeness":"Named entries, dates or passages only."},"limitations":["Credits Niemeier through Henke."]},
+    {"id":"later","originFamily":"excavation:E158","originKeys":["excavation:E158"],"kind":"research record","capability":"direct","locator":"https://publications.dainst.org/books/dai/catalog/view/2085/2748/4944","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"IV 7, pp. 84–85, pl. 68","completeness":"Named entries, dates or passages only."},"limitations":["Not Well G."]},
+    {"id":"count","originFamily":"review:Comb","originKeys":["review:Comb"],"kind":"research record","capability":"direct","locator":"https://open.rstfen.cnr.it/index.php/rsf/article/download/14/67/327","accessedAt":"2026-12-12","coverage":{"spatial":"Samian Heraion","temporal":"Seventh century BCE","collection":"p. 71 n. 273","completeness":"Named entries, dates or passages only."},"limitations":["Cites 1966 catalogue."]},
+    {"id":"text","originFamily":"text:Herodotus","originKeys":["text:Herodotus"],"kind":"research record","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/91595f89e15b4d3000cd93efcf8990720c8be2b9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"Fifth to fourth centuries BCE","collection":"1.29–30; 2.28, 113–118, 177–179; 4.152","completeness":"Named entries, dates or passages only."},"limitations":["One edition, not independent depositions."]},
+    {"id":"lex","originFamily":"text:Herodotus","originKeys":["text:Herodotus"],"kind":"research record","capability":"direct","locator":"https://upload.wikimedia.org/wikipedia/commons/d/da/Lexicon_Herodoteum_quo_styli_Herodotei_universa_ratio_enucleate_explicatur_.._%28IA_lexiconherodoteu00schw%29.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"Editorial reception","collection":"Entry under aniēmi","completeness":"Named entries, dates or passages only."},"limitations":["Lexical quotation of same passages."]},
+    {"id":"tei","originFamily":"papyrus:P13446","originKeys":["papyrus:P13446"],"kind":"research record","capability":"direct","locator":"https://p612399.webspaceconfig.de/xml/elephantine_erc_db_306611.tei.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"Fifth to fourth centuries BCE","collection":"Palimpsest, both sides","completeness":"Named entries, dates or passages only."},"limitations":["Fragmentary, incomplete translation."]},
+    {"id":"year","originFamily":"papyrus:P13446","originKeys":["papyrus:P13446"],"kind":"research record","capability":"direct","locator":"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A17A7E6E69ECFB063209133CDCEA529C/S0017383525100533a.pdf/sotades-amazon-rhyton-a-case-study-in-cross-cultural-connectivity.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"Fifth to fourth centuries BCE","collection":"p. 42 n. 52","completeness":"Named entries, dates or passages only."},"limitations":["Same register, date ambiguity."]},
+    {"id":"route","originFamily":"review:Naukratis","originKeys":["review:Naukratis"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Egypt-Libya/NileDelta/Naukratis-Villing2014.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"Fifth to fourth centuries BCE","collection":"pp. 4, 6","completeness":"Named entries, dates or passages only."},"limitations":["Inference about destination."]},
+    {"id":"forecast","originFamily":"inference:Erman","originKeys":["inference:Erman"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/zeitschriftfr38brug/zeitschriftfr38brug_bw.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"1900","collection":"p. 133","completeness":"Named entries, dates or passages only."},"limitations":["Based on Naukratis stone before other recovery."]},
+    {"id":"pair","originFamily":"inscription:NeithOrder","originKeys":["inscription:NeithOrder"],"kind":"research record","capability":"direct","locator":"https://projects.arch.ox.ac.uk/files/0OCMA/decree%20of%20sais%20for%20web.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"ca. 380 BCE","collection":"pp. 5–12, 54, 80, 105–108, 115","completeness":"Named entries, dates or passages only."},"limitations":["Indexed excerpts; original host unavailable."]},
+    {"id":"port","originFamily":"inscription:NeithOrder","originKeys":["inscription:NeithOrder"],"kind":"research record","capability":"direct","locator":"https://egymonuments.gov.eg/collections/thonis-herakleion-stela/","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"ca. 380 BCE","collection":"Thonis object record","completeness":"Named entries, dates or passages only."},"limitations":["No master inventory."]},
+    {"id":"m8","originFamily":"excavation:M8","originKeys":["excavation:M8"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/68379731/Th%C3%B4nis_H%C3%A9racl%C3%A9ion_M%C3%A9moire_et_Reflets_de_L_Histoire_Sa%C3%AFte","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"Sixth century BCE and later","collection":"p. 173 nn. 13–14","completeness":"Named entries, dates or passages only."},"limitations":["Not a full sample register."]},
+    {"id":"collapse","originFamily":"excavation:Ship61","originKeys":["excavation:Ship61"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1111/1095-9270.12321","accessedAt":"2026-12-12","coverage":{"spatial":"Canopic network","temporal":"Second century BCE","collection":"pp. 327–328, fig. 3","completeness":"Named entries, dates or passages only."},"limitations":["Later collapse."]},
+    {"id":"track","originFamily":"survey:POS482","originKeys":["survey:POS482"],"kind":"research record","capability":"direct","locator":"https://maps.geomar.de/mapgen_ds/expeditions/POS482/track","accessedAt":"2026-12-12","coverage":{"spatial":"Gulf of Cádiz","temporal":"2015","collection":"Simplified route","completeness":"Named entries, dates or passages only."},"limitations":["No ping times."]},
+    {"id":"ship","originFamily":"survey:POS482","originKeys":["survey:POS482"],"kind":"research record","capability":"direct","locator":"https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Gulf of Cádiz","temporal":"2015","collection":"Fig. 1 + Table 3","completeness":"Named entries, dates or passages only."},"limitations":["Same cruise."]},
+    {"id":"frame","originFamily":"chart:Crop","originKeys":["chart:Crop"],"kind":"research record","capability":"direct","locator":"research/phase2/bar-check.json","accessedAt":"2026-12-12","coverage":{"spatial":"Gulf of Cádiz","temporal":"Historical fit","collection":"chartWindow","completeness":"Named entries, dates or passages only."},"limitations":["Analysis crop, not an ancient bar."]}
+  ],
+  "claims": [
+    {
+      "id": "object",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "E 89 and A 590 are catalogue references to the same Well G comb.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Object records","source":["cat","early"]},
+      "evidence": [
+        {"sourceId":"cat","locator":"94","note":"Explicit concordance.","relation":"supports"},
+        {"sourceId":"early","locator":"S.1","note":"Same dimensions, well and motifs except height.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Fragment counts and height differ."
+      ],
+      "alternatives": [
+        "Restoration or catalogue discrepancy."
+      ],
+      "whatWouldChange": "Museum separation of the two inventory numbers.",
+      "unsearched": [
+        "Conservation dossier."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare both faces and length."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "deposit",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Well G is reported with E 89 and Egyptian objects.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Well G inventory","source":["cat","niemeier","webb"]},
+      "evidence": [
+        {"sourceId":"cat","locator":"94","note":"Comb.","relation":"supports"},
+        {"sourceId":"niemeier","locator":"p. 8 n. 131","note":"Two statuettes.","relation":"supports"},
+        {"sourceId":"webb","locator":"p. 326","note":"Eastern objects.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The well is a secondary context."
+      ],
+      "alternatives": [
+        "Separate dedications in a common fill."
+      ],
+      "whatWouldChange": "A reassignment of the find group.",
+      "unsearched": [
+        "Fill log and bronze identifiers."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish other sanctuary contexts."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "clock",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Webb credits Niemeier’s chronology via Henke, despite different terminal ranges.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Well chronology","source":["niemeier","webb"]},
+      "evidence": [
+        {"sourceId":"niemeier","locator":"row 13","note":"640/630 endpoint.","relation":"supports"},
+        {"sourceId":"webb","locator":"n. 34","note":"630/620 and attribution.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Published endpoints differ."
+      ],
+      "alternatives": [
+        "Different stages of the same revision."
+      ],
+      "whatWouldChange": "A dated independent assay.",
+      "unsearched": [
+        "Individual sample records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check attribution, not just ranges."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "extra",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "E 158 is the 1958 Well G comb.",
+      "scope": {"spatial":"Samian Heraion","temporal":"1958–1991","population":"Excavations","source":["later","cat"]},
+      "evidence": [
+        {"sourceId":"later","locator":"IV 7","note":"1991 registration, other decoration.","relation":"contradicts"},
+        {"sourceId":"cat","locator":"94","note":"Well G.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both have lions."
+      ],
+      "alternatives": [
+        "Related style, distinct records."
+      ],
+      "whatWouldChange": "Documented museum refit.",
+      "unsearched": [
+        "Physical joins."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare border, width and inventory."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "donor",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "Kolaios carried E 89 from Iberia.",
+      "scope": {"spatial":"Samian Heraion","temporal":"Seventh century BCE","population":"Potential donors","source":["cat","count","text"]},
+      "evidence": [
+        {"sourceId":"cat","locator":"94","note":"Possible link.","relation":"context"},
+        {"sourceId":"count","locator":"p. 71","note":"Related comparison.","relation":"context"},
+        {"sourceId":"text","locator":"4.152","note":"Bronze dedication.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No inspected item-level dedication joins him to this comb."
+      ],
+      "alternatives": [
+        "Exchange through intermediaries or another voyage."
+      ],
+      "whatWouldChange": "Contemporary signed and securely associated record.",
+      "unsearched": [
+        "Join and conservation files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate the reported vessel from the hypothesized gifts."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Potential donors",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "echo",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The tested weather formulas occur in 2.113 and 4.152 only in the pinned running text.",
+      "scope": {"spatial":"Herodotus","temporal":"Fifth century BCE","population":"All nine books","source":["text","lex"]},
+      "evidence": [
+        {"sourceId":"text","locator":"delta-words.json coverage","note":"One singular and one plural.","relation":"supports"},
+        {"sourceId":"lex","locator":"aniēmi","note":"Editorial pairing.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Restricted literal stems and exclusions."
+      ],
+      "alternatives": [
+        "Wider shared idiom or variants."
+      ],
+      "whatWouldChange": "Another match under identical normalization.",
+      "unsearched": [
+        "Full manuscript families."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Expand to whole chapters and group lettered ranges."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "portname",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Herodotus 4.152 explicitly names Naukratis as the intended port.",
+      "scope": {"spatial":"Canopic network","temporal":"Fifth to fourth centuries BCE","population":"Two destination phrases","source":["text","route"]},
+      "evidence": [
+        {"sourceId":"text","locator":"4.152","note":"Egypt in each case.","relation":"contradicts"},
+        {"sourceId":"route","locator":"p. 4","note":"More specific retelling.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Other chapters support a plausible port."
+      ],
+      "alternatives": [
+        "Historical inference."
+      ],
+      "whatWouldChange": "A text variant naming it.",
+      "unsearched": [
+        "Manuscript collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare 2.179 separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "register",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The two palimpsest blocks share 347 line labels, making bare-label joins unsafe.",
+      "scope": {"spatial":"Canopic network","temporal":"Fifth to fourth centuries BCE","population":"Line tags","source":["tei"]},
+      "evidence": [
+        {"sourceId":"tei","locator":"edition blocks 3–4","note":"Bpal i09 has divergent content.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The last English block is also labelled Verso."
+      ],
+      "alternatives": [
+        "Repeated column numbering."
+      ],
+      "whatWouldChange": "A corrected release.",
+      "unsearched": [
+        "Photographic collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare Cpal ii04 and both Bpal i09."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "traffic",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The papyrus documents the voyage of Kolaios.",
+      "scope": {"spatial":"Canopic network","temporal":"Seventh to fifth centuries BCE","population":"Taxable traffic","source":["tei","year"]},
+      "evidence": [
+        {"sourceId":"tei","locator":"Cpal ii04","note":"Qualifier restored.","relation":"context"},
+        {"sourceId":"year","locator":"p. 42","note":"Both dates later.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different date and no secure port identification."
+      ],
+      "alternatives": [
+        "Unrelated recurring trade."
+      ],
+      "whatWouldChange": "An earlier explicit record naming ship, captain and destination.",
+      "unsearched": [
+        "Lost and untranslated entries."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate proposed dates from that of the reuse."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Taxable traffic",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "forecast",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Erman predicted a separate copy at the second tax town before the Thonis recovery.",
+      "scope": {"spatial":"Canopic network","temporal":"1900 vs 2001","population":"Prediction and discovery","source":["forecast","pair","port"]},
+      "evidence": [
+        {"sourceId":"forecast","locator":"p. 133","note":"Distinct copies.","relation":"supports"},
+        {"sourceId":"pair","locator":"pp. 11–12 and 54","note":"Recovery and local destination.","relation":"supports"},
+        {"sourceId":"port","locator":"record","note":"Confirms provenance.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Ancient copies depend on one order."
+      ],
+      "alternatives": [
+        "Local copies without a master."
+      ],
+      "whatWouldChange": "Change of find identification or chronology.",
+      "unsearched": [
+        "First sighting log."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate master from second copy."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "master",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A stone master stood in the Saïs temple.",
+      "scope": {"spatial":"Canopic network","temporal":"Fifth to fourth centuries BCE","population":"Ancient copies","source":["forecast","pair"]},
+      "evidence": [
+        {"sourceId":"forecast","locator":"p. 133","note":"Hypothesis.","relation":"context"},
+        {"sourceId":"pair","locator":"p. 115","note":"Still conjectural.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The order does not require this third object."
+      ],
+      "alternatives": [
+        "Papyrus exemplar or no surviving original."
+      ],
+      "whatWouldChange": "Securely identified master.",
+      "unsearched": [
+        "Saïs inventories."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require a separate find record."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Ancient copies",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "event",
+      "type": "causal",
+      "state": "not-supported",
+      "proposition": "The northern sanctuary was destroyed by a securely pre-Platonic sudden sinking.",
+      "scope": {"spatial":"Canopic network","temporal":"Before Plato","population":"M8 deformation","source":["m8","collapse"]},
+      "evidence": [
+        {"sourceId":"m8","locator":"p. 173","note":"Tilt follows clay seal.","relation":"context"},
+        {"sourceId":"collapse","locator":"fig. 3","note":"Later contact elsewhere.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Dating the abandonment does not date the tilt."
+      ],
+      "alternatives": [
+        "Relocation and later movement."
+      ],
+      "whatWouldChange": "Pre-Platonic date for a seal above deformation and direct occupation contact.",
+      "unsearched": [
+        "M8 sections and ages."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep Ship 61 separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "M8 deformation",
+      "causal": {"cause":"Sudden pre-Platonic sinking of the northern sanctuary","effect":"End of occupation at M8","temporalOrderEvidence":{"state":"contradicted","reason":"The observed tilt includes beds already deposited after abandonment."},"mechanismEvidence":{"state":"unknown","reason":"Undated tilt does not identify a trigger."},"sameEventEvidence":{"state":"not-supported","reason":"There are successive clays between abandonment and the observed movement."},"testableConsequence":"Damage at a last-use surface sealed immediately by independently dated material before Plato.","consequenceEvidence":{"state":"not-supported","reason":"No such bracket for this deformation; the direct ship contact belongs to another, later context."},"alternatives":["Relocation and plunder before tilt","Gradual settlement","Later sudden collapse"]},
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "miss",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The 393 published route segments do not cross the chart crop.",
+      "scope": {"spatial":"Gulf of Cádiz","temporal":"2015","population":"Digitized route","source":["track","frame","ship"]},
+      "evidence": [
+        {"sourceId":"track","locator":"geometry","note":"12.36 km separation.","relation":"fails-to-find"},
+        {"sourceId":"frame","locator":"chartWindow","note":"Analysis frame.","relation":"context"},
+        {"sourceId":"ship","locator":"Fig. 1 + Table 3","note":"Same cruise controls.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Coverage could differ from the simplified track."
+      ],
+      "alternatives": [
+        "An acquisition omitted in the display."
+      ],
+      "whatWouldChange": "A crossing under the pinned geometry.",
+      "unsearched": [
+        "Raw lines."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check 109 deployments and Figure 1."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A line inside the crop if a corresponding crossing is retained.",
+        "expectationBasis": "A retained route can display an intersection.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Generalization",
+          "Missing navigation",
+          "Unknown recording state"
+        ],
+        "attempts": [
+          {
+            "sourceId": "track",
+            "date": "2026-12-12",
+            "operation": "Segment intersection and projected distance",
+            "coverage": "All 393 published chords against one polygon.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Navigation, not acquisition."
+          }
+        ],
+        "contrast": {
+          "target": "Ancient channel",
+          "rival": "No ancient channel",
+          "ifTarget": "Coverage depends on cruise planning.",
+          "ifRival": "Coverage also depends on cruise planning.",
+          "opportunity": "One modern route derivative.",
+          "basis": "Either can go unsurveyed.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The Samian and Saïte records identify an Atlantic loss passed to Plato.",
+      "scope": {"spatial":"Mediterranean","temporal":"Fifth to fourth centuries BCE","population":"Named links","source":["text","pair","cat"]},
+      "evidence": [
+        {"sourceId":"text","locator":"2.113 and 4.152","note":"Related narratives.","relation":"context"},
+        {"sourceId":"pair","locator":"col. 13–14","note":"Administrative link.","relation":"context"},
+        {"sourceId":"cat","locator":"94","note":"Western parallel.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Neither cargo nor event tied to a narrator."
+      ],
+      "alternatives": [
+        "Ordinary exchange and literary composition."
+      ],
+      "whatWouldChange": "A diagnostic event and independent transmission record.",
+      "unsearched": [
+        "Original dispatches and linked destruction surface."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare actual forecast with inferred stories."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Named links",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Well G consignors",
+    "Saïs master",
+    "M8 tilt age",
+    "Acquisition footprints"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-12",
+  "goal_status": "active",
+  "goal_complete": false,
+  "claim_boundary": "This deterministic pilot uses previously selected and manually coded controls. Tail fractions are descriptive, not confirmatory p-values; selection and coding were not blinded.",
+  "inputs": {
+    "structural": "research/phase2/matched-structural-controls.json",
+    "transmission": "research/phase2/pre-platonic-transmission-matrix.json"
+  },
+  "named_composite": {
+    "ids": [
+      "homeric-phaeacia",
+      "herodotus-ecbatana",
+      "persian-war-memory",
+      "thucydides-orobiae-atalante"
+    ],
+    "score": {
+      "exact_union": 9,
+      "exact_or_similar_union": 10,
+      "weighted_union": 9.5,
+      "uncovered_exact": [
+        "inhabited_land_or_city_disappears"
+      ]
+    },
+    "leave_one_out": {
+      "homeric-phaeacia": {
+        "exact_union": 7,
+        "exact_or_similar_union": 9,
+        "weighted_union": 8.0,
+        "uncovered_exact": [
+          "remote_island_or_maritime_society",
+          "poseidon_link",
+          "inhabited_land_or_city_disappears"
+        ]
+      },
+      "herodotus-ecbatana": {
+        "exact_union": 8,
+        "exact_or_similar_union": 9,
+        "weighted_union": 8.5,
+        "uncovered_exact": [
+          "ringed_royal_capital",
+          "inhabited_land_or_city_disappears"
+        ]
+      },
+      "persian-war-memory": {
+        "exact_union": 6,
+        "exact_or_similar_union": 8,
+        "weighted_union": 7.0,
+        "uncovered_exact": [
+          "imperial_invasion_of_greece",
+          "athens_defends_greek_freedom",
+          "inhabited_land_or_city_disappears",
+          "hubris_or_decline_before_fall"
+        ]
+      },
+      "thucydides-orobiae-atalante": {
+        "exact_union": 8,
+        "exact_or_similar_union": 8,
+        "weighted_union": 8.0,
+        "uncovered_exact": [
+          "earthquake_marine_inundation",
+          "inhabited_land_or_city_disappears"
+        ]
+      }
+    }
+  },
+  "all_four_source_subsets": {
+    "exact_union": {
+      "named": 9,
+      "minimum": 3,
+      "median": 7.0,
+      "maximum": 9,
+      "equal_or_greater_count": 6,
+      "combination_count": 126,
+      "descriptive_tail_fraction": 0.047619047619047616,
+      "equal_count": 6
+    },
+    "exact_or_similar_union": {
+      "named": 10,
+      "minimum": 6,
+      "median": 8.0,
+      "maximum": 10,
+      "equal_or_greater_count": 19,
+      "combination_count": 126,
+      "descriptive_tail_fraction": 0.15079365079365079,
+      "equal_count": 19
+    },
+    "weighted_union": {
+      "named": 9.5,
+      "minimum": 4.5,
+      "median": 7.5,
+      "maximum": 9.5,
+      "equal_or_greater_count": 4,
+      "combination_count": 126,
+      "descriptive_tail_fraction": 0.031746031746031744,
+      "equal_count": 4
+    }
+  },
+  "four_subsets_blocked_to_distinct_source_families": {
+    "family_assignment": {
+      "homeric-phaeacia": "Homeric",
+      "thucydides-minos": "Thucydides",
+      "herodotus-ecbatana": "Herodotus",
+      "persian-war-memory": "Aeschylus-Persian",
+      "herodotus-potidaea": "Herodotus",
+      "deucalion-flood": "Pindar",
+      "homeric-achaean-wall": "Homeric",
+      "thucydides-orobiae-atalante": "Thucydides",
+      "thucydides-melos": "Thucydides"
+    },
+    "summary": {
+      "exact_union": {
+        "named": 9,
+        "minimum": 3,
+        "median": 7.0,
+        "maximum": 9,
+        "equal_or_greater_count": 3,
+        "combination_count": 40,
+        "descriptive_tail_fraction": 0.075
+      },
+      "exact_or_similar_union": {
+        "named": 10,
+        "minimum": 6,
+        "median": 9.0,
+        "maximum": 10,
+        "equal_or_greater_count": 10,
+        "combination_count": 40,
+        "descriptive_tail_fraction": 0.25
+      },
+      "weighted_union": {
+        "named": 9.5,
+        "minimum": 5.0,
+        "median": 8.0,
+        "maximum": 9.5,
+        "equal_or_greater_count": 3,
+        "combination_count": 40,
+        "descriptive_tail_fraction": 0.075
+      }
+    }
+  },
+  "minimal_cover": {
+    "exact_union": {
+      "size": 5,
+      "combination_count": 2,
+      "examples": [
+        [
+          "homeric-phaeacia",
+          "herodotus-ecbatana",
+          "persian-war-memory",
+          "homeric-achaean-wall",
+          "thucydides-orobiae-atalante"
+        ],
+        [
+          "thucydides-minos",
+          "herodotus-ecbatana",
+          "persian-war-memory",
+          "homeric-achaean-wall",
+          "thucydides-orobiae-atalante"
+        ]
+      ]
+    },
+    "exact_or_similar_union": {
+      "size": 3,
+      "combination_count": 2,
+      "examples": [
+        [
+          "herodotus-ecbatana",
+          "persian-war-memory",
+          "homeric-achaean-wall"
+        ],
+        [
+          "persian-war-memory",
+          "homeric-achaean-wall",
+          "thucydides-melos"
+        ]
+      ]
+    }
+  },
+  "western_source_family": {
+    "attribution_only_exclusions": [
+      "hellanicus-atlantis-poxy-1084"
+    ],
+    "unit": "Selected passage group. Several groups belong to one work.",
+    "secure_witness_ids": [
+      "homer-odyssey-1-52-54",
+      "hesiod-theogony-270-294",
+      "stesichorus-geryoneis-s7",
+      "pindar-olympian-3-43-45",
+      "herodotus-1-163-and-4-152",
+      "herodotus-1-202-203",
+      "herodotus-4-8",
+      "herodotus-4-42-44",
+      "herodotus-4-184-and-4-191"
+    ],
+    "maximum_present_in_one_witness": 3,
+    "maximum_high_specificity_in_one_witness": 0,
+    "secure_union_present": [
+      "atlas_or_atlantic_name",
+      "beyond_pillars_or_outer_ocean",
+      "gadeira_tartessos_lixus_geography",
+      "wealth_metals_elephants_or_plain",
+      "western_island"
+    ],
+    "secure_union_high_specificity_present": [],
+    "hanno_date_uncertain_sensitivity_union_present": [
+      "atlas_or_atlantic_name",
+      "beyond_pillars_or_outer_ocean",
+      "gadeira_tartessos_lixus_geography",
+      "naval_polity_or_empire",
+      "wealth_metals_elephants_or_plain",
+      "western_island"
+    ],
+    "hanno_date_uncertain_sensitivity_high_specificity_present": [
+      "naval_polity_or_empire"
+    ],
+    "unitary_witness_scores": [
+      {
+        "id": "herodotus-1-163-and-4-152",
+        "present_count": 3,
+        "high_specificity_present_count": 0,
+        "present": [
+          "beyond_pillars_or_outer_ocean",
+          "gadeira_tartessos_lixus_geography",
+          "wealth_metals_elephants_or_plain"
+        ]
+      },
+      {
+        "id": "herodotus-4-8",
+        "present_count": 3,
+        "high_specificity_present_count": 0,
+        "present": [
+          "beyond_pillars_or_outer_ocean",
+          "western_island",
+          "gadeira_tartessos_lixus_geography"
+        ]
+      },
+      {
+        "id": "hesiod-theogony-270-294",
+        "present_count": 3,
+        "high_specificity_present_count": 0,
+        "present": [
+          "beyond_pillars_or_outer_ocean",
+          "western_island",
+          "wealth_metals_elephants_or_plain"
+        ]
+      },
+      {
+        "id": "stesichorus-geryoneis-s7",
+        "present_count": 3,
+        "high_specificity_present_count": 0,
+        "present": [
+          "western_island",
+          "gadeira_tartessos_lixus_geography",
+          "wealth_metals_elephants_or_plain"
+        ]
+      },
+      {
+        "id": "herodotus-1-202-203",
+        "present_count": 2,
+        "high_specificity_present_count": 0,
+        "present": [
+          "atlas_or_atlantic_name",
+          "beyond_pillars_or_outer_ocean"
+        ]
+      },
+      {
+        "id": "herodotus-4-184-and-4-191",
+        "present_count": 2,
+        "high_specificity_present_count": 0,
+        "present": [
+          "atlas_or_atlantic_name",
+          "wealth_metals_elephants_or_plain"
+        ]
+      },
+      {
+        "id": "herodotus-4-42-44",
+        "present_count": 1,
+        "high_specificity_present_count": 0,
+        "present": [
+          "beyond_pillars_or_outer_ocean"
+        ]
+      },
+      {
+        "id": "homer-odyssey-1-52-54",
+        "present_count": 1,
+        "high_specificity_present_count": 0,
+        "present": [
+          "atlas_or_atlantic_name"
+        ]
+      },
+      {
+        "id": "pindar-olympian-3-43-45",
+        "present_count": 1,
+        "high_specificity_present_count": 0,
+        "present": [
+          "beyond_pillars_or_outer_ocean"
+        ]
+      }
+    ]
+  },
+  "decision": {
+    "unitary_western_source": "strongly_weakened",
+    "broader_greek_composite": "leading_inherited_material_model",
+    "literary_null": "not_rejected",
+    "atlantis_found": false
+  },
+  "next_test": "The target, exact witness/control CTS units, source lineages, seeded controls, and ten-group relation protocol are frozen. Review the existing metadata-masked Greek packets for leakage, seal independent packet orders, and only then run relation, coreference, and temporal-causal passes with qualified Greek-competent human or genuinely independent validation before any confirmatory claim.",
+  "fieldwork_authorized": false
+}

@@ -1,0 +1,337 @@
+{
+  "caseId": "attica",
+  "asOf": "2026-12-13",
+  "question": "Can a dated Agora find independently identify western production, or a transmitted report of the sea closing?",
+  "files": {
+    "delos.html": {"bytes":35232,"sha256":"1490f8bba06f7bf9f900538449484658944889d776fbbebe8b0e2f3427ad1581","url":"https://topostext.org/place/374253PDel"},
+    "naupaktos.html": {"bytes":21996,"sha256":"be6947993ef28ce652531dda8cff691814319e042857a8d4071fc3e372195e20","url":"https://topostext.org/place/384218UNau"},
+    "piraeus.html": {"bytes":22805,"sha256":"328c5c7381a23bb9f1cb7a4d61f918672db34b95a43d14a68a86112de21d6415","url":"https://topostext.org/place/379236HPei"},
+    "kommos.html": {"bytes":20595,"sha256":"43cb366da945c98e18abe5258b14195330cb62e8b0833e80bd2836d932374284","url":"https://topostext.org/place/350248UAmy"},
+    "animals-pages.pdf": {
+      "bytes": 114371,
+      "sha256": "12e4d81f3704dc51e9c9c91f50f07f5603a366993165d451655858ebd4d553ab",
+      "url": "https://www.paris-iea.fr/fr/component/cck/?collection=ev_document_x&file=ev_document&id=3931&task=download&xi=0"
+    },
+    "animals.pdf": {
+      "bytes": 3559529,
+      "sha256": "4ac45ae9b38deb4c2f8d365139268592771e2dfc896ffd208db37fdcbb7bdb29",
+      "url": "https://www.paris-iea.fr/fr/component/cck/?collection=ev_document_x&file=ev_document&id=3931&task=download&xi=0"
+    },
+    "boulter-pages.pdf": {
+      "bytes": 468290,
+      "sha256": "19a9b803bae4b5b0f81e7e397ea38d43895f87ced368d0a2ba0a1470562865fe",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146985.pdf"
+    },
+    "boulter.pdf": {
+      "bytes": 18024560,
+      "sha256": "56cf7c1cc2e5c8b25b25ef0beada34be1a93a4a397a1e51e3ffe93bd7274d008",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146985.pdf"
+    },
+    "c21992.jpg": {
+      "bytes": 296749,
+      "sha256": "0b64a001c626f8aa246c0df1ff7e8404be4e2f456f347f7c25b6c38bc731ded9",
+      "url": "https://agora.ascsa-net.gr/image?type=preview&id=Agora%3ACard%3AP-21992-1"
+    },
+    "c31689.jpg": {
+      "bytes": 268203,
+      "sha256": "6a7404708226247a08af43323b86b30c62fbf7032290132d75e39138ba77affa",
+      "url": "https://agora.ascsa-net.gr/image?type=preview&id=Agora%3ACard%3AP-31689-1"
+    },
+    "card21992.html": {
+      "bytes": 17468,
+      "sha256": "712b95c0c7cfbf45f67163568bae0174ec7c3505b352d31fe25ddfad9aedd181",
+      "url": "https://agora.ascsa-net.gr/id/agora/card/p-21992-1"
+    },
+    "card31689.html": {
+      "bytes": 17468,
+      "sha256": "2959f7e9a23c788ecab395f818408fa5112cc0f0361cb2396741cc8785692744",
+      "url": "https://agora.ascsa-net.gr/id/agora/card/p-31689-1"
+    },
+    "depositg.html": {
+      "bytes": 67727,
+      "sha256": "08572d3f326e3662e7e42fd1bf80350d2983a41b6b63a15f0d82cc0438a50e88",
+      "url": "https://agora.ascsa-net.gr/id/agora/deposit/g%206%3a3"
+    },
+    "depositg.kml": {
+      "bytes": 1629,
+      "sha256": "7259e4023120bc09e8008fb5e5102d92046d7274ee7a4b1e2028aa68d240165e",
+      "url": "https://agora.ascsa-net.gr/kml?q=id%3A%22Agora%3ADeposit%3AG%206%3A3%22"
+    },
+    "deposith.html": {
+      "bytes": 61880,
+      "sha256": "b4f415d929afeca332118622eb8bf4019991a491653ebbf31757eb120a8f99c1",
+      "url": "https://agora.ascsa-net.gr/id/agora/deposit/h%204%3a5"
+    },
+    "deposith.kml": {
+      "bytes": 1603,
+      "sha256": "a55edb848d4abc8e922844af185442030d403030e405a01b644efde3dd052cbc",
+      "url": "https://agora.ascsa-net.gr/kml?q=id%3A%22Agora%3ADeposit%3AH%204%3A5%22"
+    },
+    "depositn.html": {
+      "bytes": 61804,
+      "sha256": "c87123678a68fffd9166798879f573d0c9602d4108d3acf5c51f2f349480c8d0",
+      "url": "https://agora.ascsa-net.gr/id/agora/deposit/n%207%3a3"
+    },
+    "depositn.kml": {
+      "bytes": 1614,
+      "sha256": "679a225540710e07c57da98c366f705b4e308d3ac28e36bbd87b9a729ac756bb",
+      "url": "https://agora.ascsa-net.gr/kml?q=id%3A%22Agora%3ADeposit%3AN%207%3A3%22"
+    },
+    "gill-pages.pdf": {
+      "bytes": 256423,
+      "sha256": "e27541cc2d2a93667db1889eceef43d26de1d00d35f3d81c75e9ac4e60c910e3",
+      "url": "https://eclass.uoa.gr/modules/document/file.php/ARCH617/Gill-TempleAphaiaAegina-1993.pdf"
+    },
+    "gill.pdf": {
+      "bytes": 1458669,
+      "sha256": "2e445ca757c421dca1639605e5fcf701d611860fed015b37fdee258f174ac334",
+      "url": "https://eclass.uoa.gr/modules/document/file.php/ARCH617/Gill-TempleAphaiaAegina-1993.pdf"
+    },
+    "graffiti.pdf": {
+      "bytes": 16442750,
+      "sha256": "4219a4c91ec7783f843d7b64b1fcf799f28e7227e80803e5258272893dda4b52",
+      "url": "https://www.ascsa.edu.gr/uploads/media/oa_ebooks/oa_agora/Agora_XXI.pdf"
+    },
+    "grp0.html": {
+      "bytes": 196040,
+      "sha256": "968c74ebccab8df70a449f5371a737c5ef452d1bf4bb5d7a7719b8388bed209f",
+      "url": "https://grepure.us.es/map/athens/"
+    },
+    "grp1.html": {
+      "bytes": 195549,
+      "sha256": "5ce16157f54cc630d01e3c4bf8491a5560cab784e32d3d20e09bae51fa38a590",
+      "url": "https://grepure.us.es/map/piraeus/"
+    },
+    "grp2.html": {
+      "bytes": 191995,
+      "sha256": "bdabd785662849510bbafa5c872a69ec14e28b16f9017cc2ceded4104001ede2",
+      "url": "https://grepure.us.es/map/corinth/"
+    },
+    "grp3.html": {
+      "bytes": 59273,
+      "sha256": "4a157a5ef0ac6cc87714cc45b73a472b5db84ff0290577722ec9aa0d71e21355",
+      "url": "https://grepure.us.es/es/mapa/kommos/"
+    },
+    "grp4.html": {
+      "bytes": 56094,
+      "sha256": "f68546566715f3acd6bb7dd9f428a7ebda8707368161bd2693a21e82c52a1a4a",
+      "url": "https://grepure.us.es/es/mapa/olympia/"
+    },
+    "kleu.pdf": {
+      "bytes": 671861,
+      "sha256": "8091bf6bf25ae5ef3896e58b84a49540085906704f04e57c86fc17e7925303b6",
+      "url": "https://fantastischeantike.de/wp-content/uploads/2022/04/Platos_Atlantis_and_the_Post-Platonic_Tradition_in_Tolkiens_Downfall_of_Numenor.pdf"
+    },
+    "lamps.pdf": {
+      "bytes": 64603380,
+      "sha256": "3009d1839eda56480179057005ef937e02b7b3a61707258686182c5493817458",
+      "url": "https://www.ascsa.edu.gr/uploads/media/oa_ebooks/oa_agora/Agora_IV.pdf"
+    },
+    "lower.pdf": {
+      "bytes": 10982877,
+      "sha256": "cd9610b292b42640a6491f547e78fb3c37f97a817335d8c01c4ab0c0acad919c",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146579.pdf"
+    },
+    "man.html": {
+      "bytes": 246415,
+      "sha256": "b3cdaa668db4683a1684554cb9a09cef829fcb66444ed3b1dd2b877ddd97b37c",
+      "url": "https://www.man.es/man/en/actividades/cursos-y-conferencias/2026-2027-ciclo-arqueologia-exterior/19-20270309-comercio-punico.html"
+    },
+    "mirab.html": {
+      "bytes": 2929607,
+      "sha256": "56ebeaa08b9fa668319978ac9ae9107ed18f82c605ed56c52ff7e4bf79149292",
+      "url": "https://aristotle.johnhboyer.com/Mirab/book/1/?loc=844a%3A24"
+    },
+    "mirabile.pdf": {
+      "bytes": 117027,
+      "sha256": "c5f4a30b4c954c133894cae69e588d7015b03c72ae474ad87e9fe439836111c1",
+      "url": "https://users.ntua.gr/dimour/greats/aristoteles/peri_thaumasion_akousmaton.pdf"
+    },
+    "p21937.html": {
+      "bytes": 23006,
+      "sha256": "35db5d82f5e096007ee544fba37246e330965ac8d7b4b0f503ec8ca83c369672",
+      "url": "https://agora.ascsa-net.gr/id/agora/object/p%2021937"
+    },
+    "p21992.html": {
+      "bytes": 21848,
+      "sha256": "fcd6febd01b5b1f5d0cd2380b04ab57447ca3f93d0259c3c0f3441c5f7f32a43",
+      "url": "https://agora.ascsa-net.gr/id/agora/object/p%2021992"
+    },
+    "p21992.kml": {
+      "bytes": 1621,
+      "sha256": "45adbb114253e93613ad6af91674ee05c3ea187366f7d6fd476f94b50e13103f",
+      "url": "https://agora.ascsa-net.gr/kml?q=id%3A%22Agora%3AObject%3AP%2021992%22"
+    },
+    "p31689.html": {
+      "bytes": 22108,
+      "sha256": "43c89d56d7a585eff32423779594824d30be01634dd41ad149430e0817e6ad8b",
+      "url": "https://agora.ascsa-net.gr/id/agora/object/p%2031689"
+    },
+    "p31689.jpg": {
+      "bytes": 204934,
+      "sha256": "203474c71df4fd02c255635d53469ef069a336969a6b2bbeb824617b6005f873",
+      "url": "https://agora.ascsa-net.gr/image?type=preview&id=Agora%3AImage%3A2012.75.0707"
+    },
+    "p31689.kml": {
+      "bytes": 1625,
+      "sha256": "bc2e7c48354b7695215d13767b90be05879f2815bd09045c01771116190a364c",
+      "url": "https://agora.ascsa-net.gr/kml?q=id%3A%22Agora%3AObject%3AP%2031689%22"
+    },
+    "persian-pages.pdf": {
+      "bytes": 409329,
+      "sha256": "a6a9a233c94bef10ad5f796f3f536f23aaa71f0bdfabd37079ff17b70db3f952",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/148190.pdf"
+    },
+    "persian.pdf": {
+      "bytes": 17452204,
+      "sha256": "034002e60cee0585e6dd229fdcbd6959e34befbf6e6269555c401d1e413b48d8",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/148190.pdf"
+    },
+    "photo.html": {
+      "bytes": 18539,
+      "sha256": "500b053592634add909b26bd5252a8f558976c4e974a26acc7eae207ee92ab13",
+      "url": "https://agora.ascsa-net.gr/id/agora/image/2012.75.0707"
+    },
+    "pit-pages.pdf": {
+      "bytes": 156370,
+      "sha256": "60b152ad2a8abcb5b61c11d8aa3e44e776c531e554066203541d5d21a23e41f1",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147463.pdf"
+    },
+    "pit.pdf": {
+      "bytes": 2293107,
+      "sha256": "bb048e1e0a799ecdc05b338de2300ef59a41110f434b01ad20a171769ecf32d8",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147463.pdf"
+    },
+    "samples.xls": {
+      "bytes": 88064,
+      "sha256": "58495c28530896e52fb4198f0aada1f0418d10ee86b8d703f7469920bdf48aa0",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM2_ESM.xls"
+    },
+    "seec-pages.pdf": {
+      "bytes": 188864,
+      "sha256": "6bd42dfb15de9ba8b2f51299eae318be1b722922b43a4896050626c4ec974a31",
+      "url": "https://www.estudiosclasicos.org/wp-content/uploads/Libro-resumenes.pdf"
+    },
+    "seec.pdf": {
+      "bytes": 1573355,
+      "sha256": "00c424d973955160609322c1f82eaf7c7e6d741abf13574927889698635840da",
+      "url": "https://www.estudiosclasicos.org/wp-content/uploads/Libro-resumenes.pdf"
+    },
+    "seneca.html": {
+      "bytes": 37552,
+      "sha256": "cc780f52dc6c303bc3dda698a930033cb7c6e42244561f106b235f10851e099c",
+      "url": "https://www.thelatinlibrary.com/sen/sen.qn4.shtml"
+    },
+    "sites.xls": {
+      "bytes": 43008,
+      "sha256": "3dcaa3b491efb580864b0a61418d57a8f2b6c161437594460e30021a4c29e5b2",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-020-01093-3/MediaObjects/12520_2020_1093_MOESM1_ESM.xls"
+    },
+    "subg.html": {
+      "bytes": 64559,
+      "sha256": "eb17f8167fd9784cf2630b51803215fdaa8707c36c6a51adc4a0d556d92cb2fa",
+      "url": "https://agora.ascsa-net.gr/id/agora/deposit/g%206%3a3.1"
+    },
+    "tin-pages.pdf": {
+      "bytes": 220109,
+      "sha256": "599e2e3a3c49a5a0a5fa6b6aba7a1dd177b72daf1ec86486e7a8c6da2985976f",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/2668481.pdf"
+    },
+    "tin.pdf": {
+      "bytes": 3633774,
+      "sha256": "8aef8e743f4e5ff16eb60b12fbd907bb830badb68a26ba12e843cb2ad6703880",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/2668481.pdf"
+    },
+    "typo-pages.pdf": {
+      "bytes": 224201,
+      "sha256": "4ce4493540143f58a1ecba1601237d29d0615a754453a434d54a7cc5c27873b2",
+      "url": "https://e-book.fwf.ac.at/api/object/o%3A1422/download"
+    },
+    "typo.pdf": {
+      "bytes": 15667587,
+      "sha256": "61e1439b162973eec94fe7a0b43146fe96f928f3a2fda538bebec297afadb6c5",
+      "url": "https://e-book.fwf.ac.at/api/object/o%3A1422/download"
+    },
+    "upper-pages.pdf": {
+      "bytes": 177736,
+      "sha256": "79a688ef236f2b5656f658c4b1a55c85375dd8d777509c4462ac2a5221f9fd78",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146880.pdf"
+    },
+    "upper.pdf": {
+      "bytes": 27066515,
+      "sha256": "2b53fb2be794ef62870310ffe50b29abecafc89947796fed4f30f18b1fb5d508",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/146880.pdf"
+    },
+    "will-pages.pdf": {
+      "bytes": 412415,
+      "sha256": "a1882f52ff6601ed7ec4a19902c356d9df7fbf4ff6d21fbcb1c571fff8becf73",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147769.pdf"
+    },
+    "will.pdf": {
+      "bytes": 9611673,
+      "sha256": "fac8d5b929e3b93d0b6c6fc86101383b935886250fc24db7339cb9bb7d11551a",
+      "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147769.pdf"
+    }
+  },
+  "extracts": {
+    "tin-pages.pdf": [
+      "tin.pdf",
+      7,
+      8,
+      9
+    ],
+    "boulter-pages.pdf": [
+      "boulter.pdf",
+      1,
+      2,
+      35,
+      51,
+      52,
+      77
+    ],
+    "typo-pages.pdf": [
+      "typo.pdf",
+      113
+    ],
+    "pit-pages.pdf": [
+      "pit.pdf",
+      25,
+      26
+    ],
+    "persian-pages.pdf": [
+      "persian.pdf",
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "upper-pages.pdf": [
+      "upper.pdf",
+      1,
+      2
+    ],
+    "seec-pages.pdf": [
+      "seec.pdf",
+      174
+    ],
+    "will-pages.pdf": [
+      "will.pdf",
+      9,
+      13,
+      14,
+      45,
+      46
+    ],
+    "animals-pages.pdf": [
+      "animals.pdf",
+      28
+    ],
+    "gill-pages.pdf": [
+      "gill.pdf",
+      6,
+      7,
+      8
+    ]
+  }
+}

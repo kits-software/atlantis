@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-17T00:47:01Z",
+  "access": "Public read-only study. One existing Guadalete window. Licensed IGN and manual public Earth context only. No account, project, field action or capture.",
+  "extent": "[216000,4056600,219000,4059000] EPSG:25830. Coordinates below are approximate x,y pixels from upper left at 2 m.",
+  "earliest": {
+    "acq": "1956-57",
+    "observed": "A broad dark, nested band arcs from the left margin, over a crest near (400,530), descending southeast (730,700). A straight line crosses it near (820,810); to the east a paler broad bend continues down and right toward (1140,1010) and curves back NE near (1360,940). Smaller wiggly features south. A bright rectangular block in a hook immediately below northern road (~700,400).",
+    "prior": "Look for the sweeping NW crest and SE continuation, including where they approach or pass the straight line; control: straight line and angular block. No dating."
+  },
+  "later": "2004 and 2022 show a much narrower green-edged line following part of the upper curve toward (805,795). It turns at a long straight cross-line. In 1956–57 the band seems to continue across toward a lower lobe, now rectilinear fields. Examine that contrast at mapped ground scale. Control: upper parcel rows and narrow cross-line.",
+  "hypotheses": [
+    "A channel remnant predating present parcels, not necessarily ancient.",
+    "A bend in managed drainage, unrelated crop contrast farther south or photo seam."
+  ],
+  "order": "Independent visual reading in parallel. Next compare public Earth, earlier independent mapping and elevations if available. Stop at trace classification, not a reconstruction of past draught."
+}

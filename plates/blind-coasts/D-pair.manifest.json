@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 2,
+    "fileName": "D-marks.json",
+    "sha256": "811092385b31a62e119c8d4c9d6b33db9d5c6bba422eeece668e84c7298e8351",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "D-pair.png",
+    "height": 788,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "54812b9da0e1de04d7ffb7f7f6c66b2b58efc44b3c9abbee37f0e5645b50695e",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-05-20",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "D1.png",
+    "imageSha256": "c8cf6783f4cf51657b8fe884b5df290b9f5b14559ac1c7b1460ffe6e50727d61",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "Sentinel-D",
+    "sourceRole": "analysis"
+  },
+  "title": "Window D   /   Barbate"
+}

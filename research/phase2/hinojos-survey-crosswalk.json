@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-12",
+  "role": "Source reconciliation, no extraction of CSIC map pixels or redistribution. Public desk review only.",
+  "authorization": "Public unauthenticated pages and project archives. No contact, field access, raw third-party imagery publication or new archaeological pins.",
+  "originFamily": "OF-IB-HINOJOS for the project tests and their selection history; Kühne sets the claim. IGN aerial and terrain acquisitions are separate controls.",
+  "annualReports": [
+    {
+      "year": 2006,
+      "printedPages": "105-109",
+      "url": "https://web.archive.org/web/20090625191751id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2006.pdf",
+      "cache": "sources/cache/open-data/hinojos-csic/ebd2006.pdf",
+      "sha256": "b2be05f6178bf9c4c8b3271c801b4f8081ab9835b3b15d6ad9f8fb551e71a3b6"
+    },
+    {
+      "year": 2007,
+      "printedPages": "67-73",
+      "url": "https://web.archive.org/web/20090625191353id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2007.pdf",
+      "cache": "sources/cache/open-data/hinojos-csic/ebd2007.pdf",
+      "sha256": "3243c169b18c95fdda638dbe773fc0031a45a27aab2b638323d2a3bc552c62d2"
+    },
+    {
+      "year": 2008,
+      "printedPages": "42-48",
+      "url": "https://web.archive.org/web/20100406184254id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2008.pdf",
+      "cache": "sources/cache/open-data/hinojos-results-2008.pdf",
+      "sha256": "3aece1d615f4f8a7893494b848a605600eaf256c3a0034d1cb7cff0b703d1eab"
+    },
+    {
+      "year": 2009,
+      "printedPages": "141-143",
+      "url": "https://web.archive.org/web/20120130215125id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2009.pdf",
+      "cache": "sources/cache/open-data/hinojos-csic/ebd2009.pdf",
+      "sha256": "ea48a846f735b0347adb467cfe85e0f3a1eeb329f6dc650d5d21b02cb8525a05"
+    }
+  ],
+  "locators": [
+    {
+      "year": 2004,
+      "url": "https://antiquity.ac.uk/projgall/kuhne300",
+      "section": "Iberian peninsula, last coordinate paragraph",
+      "latitudeToleranceArcsec": 6,
+      "longitudeToleranceArcsec": 8,
+      "datum": null,
+      "shape": "230 x 140 m",
+      "interpretation": "plus/minus as bounds in the sensitivity only, uncertainty convention unspecified"
+    },
+    {
+      "year": 2011,
+      "url": "https://vixra.org/pdf/1104.0035v1.pdf#page=4",
+      "cache": "sources/cache/open-data/hinojos-csic/kuhne2011.pdf",
+      "sha256": "2abb9fa38d5ada4471e3b60e80f5c4151a3c7ffd287a0a6cc092d24d043b6782",
+      "section": "p. 4, northern Pacil",
+      "datum": null,
+      "shape": "230 x 140 m, reported relative relief about 30 cm",
+      "role": "author's later preprint, no independent archaeological verification"
+    }
+  ],
+  "cartography": {
+    "repository": "https://digital.csic.es/handle/10261/395781",
+    "catalogueYear": 2012,
+    "madeAvailable": "2025-07-24",
+    "provider": "CCHS-CSIC GIS unit, Proyecto Hinojos",
+    "terms": "Open for consultation; repository states all rights reserved unless otherwise specified. No map republishing. Temporary TIFFs and display previews removed after SHA-256 and manual review.",
+    "printedKey": "1999 Ortho, 2006 Images, European Datum 1950; unlabelled source resolution, 300 dpi is page sampling only",
+    "review": "Two documents manually read. Both label the same set. Distinct layouts, no independent feature count. No external control-point or world file among the two links.",
+    "files": [
+      {
+        "url": "https://digital.csic.es/bitstream/10261/395781/1/9_SIG_Georeferencedimages_Zone29_marzo2012.tif",
+        "printedZone": 29,
+        "sha256": "69e281db55f9d035bdb03b4f99796476967fb90163fab64836c32c22359f49ea",
+        "size": [
+          3509,
+          2481
+        ],
+        "bytes": 26120180,
+        "embeddedProjection": null,
+        "embeddedGeotransform": null
+      },
+      {
+        "url": "https://digital.csic.es/bitstream/10261/395781/2/9_SIG_Georeferencedimages_Zone30_abril2012.tif",
+        "printedZone": 30,
+        "sha256": "b26d8484da4483b3254974a2983b5086d3604cfdcbd21b63cf0bba1385f8e07b",
+        "size": [
+          3509,
+          2481
+        ],
+        "bytes": 26120180,
+        "embeddedProjection": null,
+        "embeddedGeotransform": null
+      }
+    ],
+    "labels": [
+      "R-1",
+      "R-2",
+      "R-3",
+      "R-4",
+      "R-5",
+      "R-6",
+      "R-7",
+      "R-8",
+      "C-1",
+      "C-2",
+      "A-1",
+      "A-2",
+      "A-3",
+      "A-4",
+      "T-1"
+    ],
+    "originalToProjectLabel": null,
+    "claim": "No label centres digitized. Printed grid ticks and text are neither surveyed polygons nor an original IRS-to-project identity key."
+  },
+  "s2Record": {
+    "url": "https://digital.csic.es/bitstream/10261/395706/1/1_VORSEVI_Informe_18jul2006.pdf",
+    "sha256": "b3444171050234d8f1b780b20f82295bf4a91e494e4d1fb2411fa54065aa7ff7",
+    "cache": "sources/cache/open-data/hinojos-csic/vor.pdf",
+    "pdfPages": [12,16],
+    "coordinateFieldsPopulated": false,
+    "unitBasesM": [0.6,5.9,6.9,12.0],
+    "originalFigureId": null,
+    "sensitivity": "hinojos-relief.json geometry.secondOutline"
+  },
+  "profiles2006": {
+    "artifact": "hinojos-profile-lengths.json",
+    "R1": "Additional feature at Pacil del Mal Tiempo, separate from principal rectangles. TE-1 / TE-2.",
+    "circleSector": "Initially C-1 collectively, later C-1 and C-2. GR-7/8 and MG-7/8 cross schematic pair. TE-5/6 outside.",
+    "source": "IGT figs 5–6 and section 5.2, both plans, 2006 and 2008 annual reports",
+    "electricalLinesAcrossPair": 0,
+    "depthLimit": "GPR rarely exceeded 1 m per printed p. 27."
+  },
+  "profiles2009": {
+    "publication": "2010-11-25",
+    "url": "https://digital.csic.es/bitstream/10261/395760/1/6_WorleyParsons_FinalReport_Revised.pdf",
+    "cache": "sources/cache/open-data/hinojos-csic/wp.pdf",
+    "sha256": "2af452130a7a0f9fcb5be31ab6ab7c11cc93b9f619fd5a58e0f63225538123a5",
+    "projection": "ED50 UTM 29N per methods. Do not assume the same datum for other authors.",
+    "source": "pp. 2–6, compare EBD 2009 p. 142",
+    "electrical": [
+      [
+        "DON01",
+        "R-8",
+        120
+      ],
+      [
+        "DON02",
+        "C-1",
+        160
+      ],
+      [
+        "DON03",
+        "A-4",
+        160
+      ]
+    ],
+    "targetSpecificDepthM": 12,
+    "radar": "Cabannas I, upper few decimetres; not an original rectangle test",
+    "limitation": "No registration of an original rectangle with an actual cross-section. Figure and appendix dividers without sections in supplied 13-page PDF."
+  },
+  "archiveStatement": "https://web.archive.org/web/20160303212603id_/http://blogs.courant.com/roger_catlin_tv_eye/2011/03/muddying-up-atlantis.html",
+  "projectSynthesis": "https://proyectohinojos.es/en/proyecto/",
+  "coverageLimits": [
+    "R-2 size resemblance alone is not a map concordance.",
+    "S2 core reported next to an unnamed original figure.",
+    "Do not count R-1 or the tangent circles as original temples.",
+    "Project and contractor differ on meaning of ambiguous geophysics.",
+    "No deep archaeological exclusion, no situated ancient capital, no fieldwork."
+  ]
+}

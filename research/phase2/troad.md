@@ -1,0 +1,75 @@
+# The two disappearances
+
+**13 December 2026 · A stronger case for a literary source complex, no identification.** The most informative comparison with Atlantis in this pass was not a place. It was another description of the world by Plato, read alongside an ancient commentary that explicitly connects the two. The strongest historical connection remains the Persian campaigns as remembered by Greeks. Troy is a **control**: there is evidence that Plato knew the relevant story-world, not that Troy went under the Atlantic.
+
+[The Trojan water tests and map](troad-water.md) · [Greek matches](troad-greek.json) · [Evidence ledger](troad-ledger.json) · [Audit](troad-audit.json) · [Journal](../expedition-journal.md)
+
+![Places in Plato's texts compared with three historical spring measurements at Pınarbaşı](../../plates/troad/currents.png)
+
+## First the island disappears. Then the deeds disappear.
+
+In [*Timaeus* 25c–d](https://topostext.org/work/552#25d) the island sinks and vanishes. In [*Critias* 109d–e](https://topostext.org/work/553#109d) the names of the early Athenians survive, but the **deeds** vanish with the people who could pass them on. Same Greek form, ἠφανίσθη. Different subject. One loss is physical; the next concerns memory. The surviving population is described as mountainous and illiterate. The story thereby explains why its audience knows names without knowing the war.
+
+This is not evidence that an archive actually existed or vanished. Compare [*Timaeus* 22d–23b](https://topostext.org/work/552#22d): herders survive floods on the heights; writing is lost; the priests say records survive in Egypt. In [*Laws* III 677b–678a, 681e–682c](https://plato.johnhboyer.com/Laws/book/3/#677b), Plato asks us to suppose lowland and coastal cities perish while mountain herders survive without the skills of cities. Much later, the people founding **Ilium** trust a low hill below many rivers. Their willingness to do so is presented as evidence of how completely the old destruction has been forgotten. Here Troy follows the flood; it is not the city destroyed by it.
+
+**Control.** In 36 works transmitted under Plato, the other occurrence of this exact normalized form is [*Phaedrus* 245a](https://adfonteslibrary.org/work-plato-phaedrus): sober poetry eclipsed by inspired poetry. In the 255-edition comparison there are eight in total. Outside the Platonic collection: simplicity ridiculed out of existence (Thucydides 3.83.1), a man in an underground room (Herodotus 4.95.4), the missing Herodes (Antiphon 5.26), [a commander falling into the sea](sicily-route.md) (Xenophon 1.6.33), and Heracles in a funeral speech. A verb is not a destruction mechanism. This was a follow-up after reading the examples.
+
+## A world large enough for Atlantis
+
+The [*Phaedo* 109b–111e](https://chs.harvard.edu/primary-source/plato-phaedo-sb/) shrinks the familiar sea between the Phasis and the Pillars of Heracles to a pond in a hollow of a much larger Earth. Imagine coming **up** from the seabed. The apparent surface gives way to another world. There are sand and mud below (110a), precious materials above (110e), and islands beside a mainland (111a). Air flows around these islands. There are divine groves (111b), then hot and cold water and fluid mud in subterranean passages (111d). Sicily supplies the comparison at 111e. At 114d Socrates cautions against insisting on every detail.
+
+The [*Timaeus* 24e–25a](https://topostext.org/work/552#24e) asks us to go **out** across water: Atlantis, other islands, opposite mainland. The familiar sea becomes a harbour beside the true ocean. The mud at 25d obstructs shipping. In [*Critias* 113e and 117a–c](https://topostext.org/work/553#113e), Poseidon brings hot and cold water up from underground. People build baths and water his grove. Bridges conduct the excess outward. The rings around the city are not the stepping stones across the ocean. None of these texts turns a real present shoal into an identified wreck of a kingdom.
+
+### An ancient reader makes two connections
+
+I checked [Diehl's Greek, volume I, printed pp. 179–182](https://archive.org/download/proclidiadochii04procgoog/proclidiadochii04procgoog.pdf#page=238), including the apparatus, against [the digital text](https://eulogikon.org/works/proclus-timaeus-commentary-book-1-uqy-by). These are pages of one commentary, not independent witnesses.
+
+1. At **180.25–181.1** Proclus explicitly invokes Socrates in the *Phaedo*, other inhabited regions and a larger Earth to explain the scale of the island and mainland in the outer sea. At 181.26–182.2 he returns to the hollow and to the credibility of the size. **Textual trap:** at 181.26 Diehl prints *in a hollow* (ἐν κοίλῳ). The apparatus reports κύκλῳ in C, M and N and an emendation from *Phaedo* 109d. Do not count the corrected phrase as independent confirmation. The explicit earlier reference survives without it.
+2. [At 190.4–11 and 21–26](https://archive.org/download/proclidiadochii04procgoog/proclidiadochii04procgoog.pdf#page=249), Proclus resists the analogy with Homer's Phaeacians and the Greek wall, accepts inundation as possible, and does not limit the account to literal history. He explicitly interprets the mud through the *Phaedo* and subterranean places. The edition inserts **[110 A]**, where Plato actually compares conditions on the seabed. The underground rivers of mud occur separately at 111d–e. Proclus names the dialogue, not a modern section number.
+
+[Damascius I, discussion of 109a](https://ancientlibrary.net/damascius-commentary-on-the-phaedo-version-i/3/) reasons back the other way: Atlantis supports the scale of the Earth. The displayed Greek gives Libya and **Europe**, against Libya and **Asia** at *Timaeus* 24e and *Critias* 108e. [Version II §125](https://ancientlibrary.net/damascius-commentary-on-the-phaedo-version-ii/) instead refers to the inhabited world. This is a difference between received texts, not a warrant to emend Plato. The two versions are not two geographical sources. The web edition names Westerink as a reference; its full apparatus and manuscript genealogy were not recovered here. See also [Görgemanns, p. 413, item 2 and n. 14](https://www.jstor.org/stable/4477385) and [Herter, p. 238](https://doi.org/10.18716/ojs/rhm/1944.92.9146) for precedent. I do not claim priority for this reading.
+
+## What the search found and missed
+
+The [design](troad-design.json) was frozen after the passages had been seen and before scanning the wider panel. This is **exploration**, not a blind test. In the same 255 selected editions (2,629,309 normalized Greek tokens) as [the canal study](canal.md), I looked for five cues: Heracles beside pillars; island near mainland; hot and cold near water vocabulary; grove; mud. The rules count token positions, not shared causes. Reference ranges include editorial divisions. We do not splice works together.
+
+| Required groups | 250 tokens | 500 | 1,000 | 2,000 | 4,000 |
+|---|---:|---:|---:|---:|---:|
+| Pillars and island/mainland | 2 | 2 | 3 | 3 | 3 |
+| Water temperature contrast and mud | 1 | 1 | 1 | 2 | 2 |
+| Island/mainland, waters and mud | 1 | 1 | 1 | 1 | 1 |
+| All five | 0 | 0 | 1 | 1 | 1 |
+
+The only five-group span is **951 tokens**, *Phaedo* 109b–111d. Removing the grove or dropping the water requirement does not add another edition. The three-group span in that text is just 250 tokens. Compare the 1,642 tokens between the mud and hot–cold water cues in *Critias*. The full test misses **both** target works individually. In *Timaeus* the Pillars and island/mainland cues span 31 tokens. [Herodotus 4.195–196](kerne.md) spans 187: Kyrauis and an unnamed trading coast beyond the Pillars are adjacent reports, not a stated common place. This control catches a false join. A unique hit is not a probability, and an omission is not proof of absence.
+
+## What Plato actually quotes about Troy
+
+A blind explorer independently nominated the wall, not a second ancient source. The best check is to put what Plato quotes beside **what he stops short of quoting**.
+
+| Passage in Plato | Homeric setting | Limit |
+|---|---|---|
+| [*Ion* 539b–d](https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg027.perseus-grc2:537-539/) | Names the wall battle and quotes the eagle and snake, *Iliad* 12.200–207. | Not the earlier forecast of erasure. Some wording recurs at 12.218–221. |
+| [*Protagoras* 340a](https://adfonteslibrary.org/work-plato-protagoras) | Names Scamander, Simois and Achilles. Seven matching tokens from [21.308–309](https://folio2.furman.edu/dramaturg/Iliad/pages/chunk_442.html), stopping after “let us hold him back.” Plato then jokes about Protagoras “sacking” Simonides, echoing the verb for sacking Priam's city at 21.310. | Not the speech's later threat to cover gear with silt and bury Achilles in sand. He survives the river. |
+| [*Republic* 388c and 391b](https://topostext.org/work/768#391b) | Hector being pursued at 22.168–169, shortly after the twin springs; Achilles ready to fight a river god. | Proximity is not quotation of 22.147–156. |
+| [*Laws* 681e–682c](https://plato.johnhboyer.com/Laws/book/3/) | Dardania before Ilium, 20.216–218. Plato adds the low hill and the loss of fear of floods. | The epic is cited for earlier habitation, not the age of a flood. |
+| [*Laws* 706d–707c](https://topostext.org/work/484#706d) | Odysseus opposing the launch of the ships, 14.96–102, followed by a debate over the Persian Wars. | A real association in one Platonic argument, neither a common event nor a travel itinerary. |
+
+At [*Iliad* 12.17–33](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:12.1/) Apollo directs eight rivers, including Scamander and Simois, against a fortification for nine days. Poseidon sends away its foundations, smooths the shore, covers it in sand and restores the rivers. The same three-word expression **φιτρῶν καὶ λάων**, timbers and stones, occurs only at 12.29 and 21.314 in this edition. What the river threatens against Achilles is done to the Greek fortification. The Greeks have gone home. Troy has been sacked, not drowned. Compare the mud in *Timaeus*: it **obstructs** rather than restores a passage.
+
+The screen aligns maximal runs of identical tokens in the *Iliad* and the Platonic collection (36 works; 574,550 tokens). Minimum lengths of 4, 5, 6, 8 and 12 yield 155, 73, 57, 37 and 15 aligned runs. One quote can fragment into several runs or match repeated verses. Neither target dialogue returned a four-token run; the tool also misses the recognizable paraphrase at *Republic* 391b. At *Phaedo* 112a it does recover eight words of *Iliad* 8.14 on the great abyss. These checks are edition-specific and weak against paraphrase.
+
+### Did Aristotle already say Atlantis was invented?
+
+[Strabo 13.1.36](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13A2%2A.html#1.36) explicitly names Aristotle in the comment on Homer's **camp wall**. [Strabo 2.3.6](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/2C%2A.html#p393) reports Posidonius considering the possibility that the island was real rather than accepting a comparison with the wall. The comparison's author is **not named** there. The Greek checks find the Aristotle stem once and zero times respectively. These are one transmitter. A collected fragment copied from Strabo does not add a witness. Compare [Porter's texts T1–T6](https://classics-at.chs.harvard.edu/wp-content/uploads/2021/05/porter.pdf#page=28), [Tarrant's case for attribution](https://aaia.gr/wp-content/uploads/2025/05/Bulletin-4-web.pdf#page=16) and [Nesselrath's reservations](https://www.uni-goettingen.de/de/document/download/568ae410e4d5fd3191e6e7f323918fb2.pdf/Jahresheft%2016-2017.pdf#page=24). Even [Casaubon's note, reprint p. 140](https://www.e-rara.ch/download/pdf/15721324.pdf#page=41) points to Aristotle *on the wall*. A plausible inference is not a recorded verdict by Plato's pupil. Nor does the missing name establish belief.
+
+## A more specific historical route into the story
+
+In [*Laws* IV 706d–707d](https://plato.johnhboyer.com/Laws/book/4/) the speaker says the possibility of retreat to ships can weaken resolve. A Cretan protests that Salamis saved Greece. The Athenian gives Marathon and Plataea priority for moral improvement, while acknowledging the role of Salamis and Artemisium. Plato can place Homeric ships and Persian-War memory together to **debate the merits of naval power**. In [*Laws* III](canal.md) he knows the king who remade land and sea. We need not settle the dialogues’ composition order to establish that these subjects belonged to the same writer's repertoire.
+
+The [funeral speech transmitted under Lysias](https://topostext.org/work/463#44) is particularly revealing. In §§44–47 the naval battle and Plataea move from freedom for others to freedom for Europe and leadership of Greece. Section 48 changes scene with **ὑστέρῳ δὲ χρόνῳ** (“at a later time”). [*Timaeus* 25c](https://topostext.org/work/552#25c) uses exactly that transition after liberation. In the speech another war follows; in Plato earthquakes and floods follow. **The disaster is later than the victory.** No interval is specified.
+
+Two earlier episodes in that speech are easy to import by mistake. At §§4–6 defeated Amazons never take news home and leave their homeland nameless. At [§11](https://lyceum.quest/read/tlg0540.tlg002.perseus-grc2) the same time marker precedes the disappearance of **Heracles**, not the disappearance of the Amazons or their homeland. The speech's [attribution and setting are contested](https://www.cambridge.org/core/books/abs/athenian-funeral-oration/authorship-and-ideology-in-lysias-funeral-oration/067EE5CD04E91FCFDB81BE3083B253B7); this is a civic idiom, not proof of a particular speaker, delivery or direct copying.
+
+**Post-hoc sensitivity.** The exact three-token transition occurs four times: those two passages, Xenophon *Hellenica* 2.4.43 and *Timaeus* 25c. Only §11 and Plato follow it within 50 positions with that exact “disappeared” form, at offsets 8 and 33. A wider rule also takes reversed order, elision and “later, however” (see script). Of 93 markers, seven have a word containing λευθερ within 100 tokens before. Three are in the speech (§§44 and 48) or Plato. The others concern Brasidas' soldiers, two claims involving freedmen and the deposition about Pittalacus in Aeschines 1.66. The broader search demonstrates why neither vocabulary nor closeness establishes a common event.
+
+**Decision.** Raise the value of the linked literary explanation relative to a geographic match based on springs and mud alone. Retain the [western historical setting](current-finding.md) as a live question. What would change the balance is a pre-Platonic witness independent of this Greek family, joining a named western polity, defeat and subsequent maritime obstruction, plus a dated break at the same passage. Do not treat a later commentator defending possibility as that witness.

@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "bar",
+  "question": "Does the charted entrance identify a pre-Platonic closure and the settlement behind it?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"pilots","originFamily":"survey:1720","originKeys":["survey:1720"],"kind":"research record","capability":"direct","locator":"https://www.bibliotecadigitaldeandalucia.es/catalogo/es/catalogo_imagenes/grupo.do?path=1005585&posicion=1","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"1720","collection":"pp. 77–79; printed collection","completeness":"Named entries, dates or passages only."},"limitations":["Different tidal stages and units."]},
+    {"id":"mbar","originFamily":"synthesis:Menanteau","originKeys":["synthesis:Menanteau"],"kind":"research record","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/20282/03-Menanteau-OK.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"pp. 25–28","completeness":"Named entries, dates or passages only."},"limitations":["Historical reconstruction, not ancient measurements."]},
+    {"id":"hist","originFamily":"synthesis:Menanteau","originKeys":["synthesis:Menanteau"],"kind":"research record","capability":"direct","locator":"https://repositorio.iaph.es/bitstream/11532/330117/1/Paisaje%20Cultural%20Maritimo%20Sanlucar%20Marquez_Alonso_Magallinica_2019.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"2019 quotation of p. 26","completeness":"Named entries, dates or passages only."},"limitations":["Repeats Ménanteau."]},
+    {"id":"map","originFamily":"map:Comision","originKeys":["map:Comision"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"S1-35-N-28 and chart title block","completeness":"Named entries, dates or passages only."},"limitations":["Survey 1923; not necessarily unmodified 1923 buoy positions."]},
+    {"id":"marks","originFamily":"agency:PortSeville","originKeys":["agency:PortSeville"],"kind":"research record","capability":"direct","locator":"https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"2021","collection":"pp. 3–4 and 7","completeness":"Named entries, dates or passages only."},"limitations":["Positions in a dated port publication."]},
+    {"id":"third","originFamily":"locator:Jeronimo","originKeys":["locator:Jeronimo"],"kind":"research record","capability":"direct","locator":"https://es.wikipedia.org/wiki/Faro_de_San_Jer%C3%B3nimo","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"Coordinate control","completeness":"Named entries, dates or passages only."},"limitations":["Possible mapping error; test sensitivity."]},
+    {"id":"fit","originFamily":"map:Comision","originKeys":["map:Comision","agency:PortSeville"],"kind":"research record","capability":"direct","locator":"research/phase2/bar-check.json","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"Two similarity fits","completeness":"Named entries, dates or passages only."},"limitations":["Georeferencing residual of order 100 m."]},
+    {"id":"wcs","originFamily":"model:EMODnet","originKeys":["model:EMODnet"],"kind":"research record","capability":"direct","locator":"https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCapabilities","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"Three related rasters","completeness":"Named entries, dates or passages only."},"limitations":["Sign and near-coast source changes."]},
+    {"id":"src","originFamily":"model:EMODnet","originKeys":["model:EMODnet"],"kind":"research record","capability":"direct","locator":"https://ows.emodnet-bathymetry.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet%3Asource_references&outputFormat=application%2Fjson&srsName=CRS%3A84&bbox=-6.52,36.70,-6.29,36.85,CRS%3A84","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"19 matched 2024 polygons in the envelope","completeness":"Named entries, dates or passages only."},"limitations":["Not bathymetric measurements."]},
+    {"id":"point","originFamily":"model:EMODnet","originKeys":["model:EMODnet"],"kind":"research record","capability":"direct","locator":"https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.38227583333333,36.79272416666667,-6.381265833333329,36.79373416666667&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Historical surveys","collection":"G4 centre query","completeness":"Named entries, dates or passages only."},"limitations":["Index resolution and boundary effects."]},
+    {"id":"air","originFamily":"flight:AMS","originKeys":["flight:AMS"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"1956–1957","collection":"Malandar","completeness":"Named entries, dates or passages only."},"limitations":["No tide height."]},
+    {"id":"air2","originFamily":"flight:PNOA2004","originKeys":["flight:PNOA2004"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"2004","collection":"Malandar","completeness":"Named entries, dates or passages only."},"limitations":["Not a depth check."]},
+    {"id":"air3","originFamily":"flight:PNOA2022","originKeys":["flight:PNOA2022"],"kind":"research record","capability":"direct","locator":"https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"2022","collection":"Malandar","completeness":"Named entries, dates or passages only."},"limitations":["Mosaic changes."]},
+    {"id":"ship","originFamily":"survey:POS482","originKeys":["survey:POS482"],"kind":"research record","capability":"direct","locator":"https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Gulf of Cádiz","temporal":"2015","collection":"§4.2.3 and Tables 2–3","completeness":"Named entries, dates or passages only."},"limitations":["Valley survey is not automatically sampled."]},
+    {"id":"age","originFamily":"survey:POS482","originKeys":["survey:POS482"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1016/j.scitotenv.2018.04.352","accessedAt":"2026-12-12","coverage":{"spatial":"Gulf of Cádiz","temporal":"Late Holocene","collection":"Table 2","completeness":"Named entries, dates or passages only."},"limitations":["Same cores, not independent surveys."]},
+    {"id":"sherd","originFamily":"survey:CuestaBlanca","originKeys":["survey:CuestaBlanca"],"kind":"research record","capability":"direct","locator":"https://www.revistagargoris.es/wp-content/uploads/2021/07/ACTAS-IV-JORNADAS-ARQUEOLOGIA-BAJO-GUADALQUIVIR_Web.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Bonanza to Chipiona","temporal":"800–350 BCE","collection":"Riesco pp. 95–97","completeness":"Named entries, dates or passages only."},"limitations":["Surface material."]},
+    {"id":"strabo","originFamily":"tradition:Baetis","originKeys":["tradition:Baetis"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3A%2A.html","accessedAt":"2026-12-12","coverage":{"spatial":"Guadalquivir outer bar","temporal":"Early empire","collection":"3.1.9","completeness":"Named entries, dates or passages only."},"limitations":["Later geographic account."]},
+    {"id":"plato","originFamily":"text:Plato","originKeys":["text:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-12","coverage":{"spatial":"Outer sea","temporal":"Fourth century BCE","collection":"Tim. 24e–25d","completeness":"Named entries, dates or passages only."},"limitations":["Narrative, not a local chart."]},
+    {"id":"ebora","originFamily":"study:Ebora","originKeys":["study:Ebora"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/43038770/EL_TESORO_DE_EBORA_CONJUNTO_SACRO_DE_UN_SANTUARIO_TURDETANO","accessedAt":"2026-12-12","coverage":{"spatial":"Upstream marsh edge","temporal":"Iron Age","collection":"pp. 105–106","completeness":"Named entries, dates or passages only."},"limitations":["Reports Rouillard, earlier primary attribution unverified."]}
+  ],
+  "claims": [
+    {
+      "id": "navigable",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1720 account distinguishes the sounded channel from nearby rock and reports several bed materials.",
+      "scope": {"spatial":"Guadalquivir outer bar","temporal":"1720","population":"Reported summer soundings","source":["pilots"]},
+      "evidence": [
+        {"sourceId":"pilots","locator":"pp. 77–79","note":"Depths in codos; sand, mud and rock contrasts.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The observations are not simultaneous."
+      ],
+      "alternatives": [
+        "Time-varying access."
+      ],
+      "whatWouldChange": "Original survey map and registers.",
+      "unsearched": [
+        "Off-axis depth coverage."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate channel from adjoining shoal."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "origins",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The two modern descriptions of the three converging passages share an origin.",
+      "scope": {"spatial":"Guadalquivir outer bar","temporal":"Early modern reconstruction","population":"Textual dependence","source":["mbar","hist"]},
+      "evidence": [
+        {"sourceId":"mbar","locator":"p. 26","note":"Three branches.","relation":"supports"},
+        {"sourceId":"hist","locator":"p. 38","note":"Explicit attribution.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Similar geography can be independently observed."
+      ],
+      "alternatives": [
+        "Independent observations elsewhere in the later work."
+      ],
+      "whatWouldChange": "Primary basis independent of the cited paragraph.",
+      "unsearched": [
+        "Underlying maps."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Preserve one weight here."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "shift",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Both tested historical chart alignments put G4 over 1 km from the 2021 reference line.",
+      "scope": {"spatial":"Guadalquivir outer bar","temporal":"1942 print vs 2021","population":"Two transformations from shared anchor","source":["fit","map","marks","third"]},
+      "evidence": [
+        {"sourceId":"fit","locator":"G4","note":"1024 m and 1085 m.","relation":"supports"},
+        {"sourceId":"map","locator":"pairs 13 / 16","note":"Digitized marks.","relation":"context"},
+        {"sourceId":"marks","locator":"pp. 3–4","note":"Port positions.","relation":"context"},
+        {"sourceId":"third","locator":"locator","note":"Alternative fit.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The omitted light misses by 104–110 m."
+      ],
+      "alternatives": [
+        "Local chart distortion and changed buoys."
+      ],
+      "whatWouldChange": "Better georeferencing, soundings or surveyed profiles.",
+      "unsearched": [
+        "Original hydrographic notebook."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Omit each northern light in turn."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "change",
+      "type": "causal",
+      "causal": {"cause":"Sediment closed the former passage near G4","effect":"Depth estimates change sign between published releases","temporalOrderEvidence":{"state":"unknown","reason":"Edition dates are not dates of new surveys."},"mechanismEvidence":{"state":"not-supported","reason":"No repeated raw local sections or volume change."},"sameEventEvidence":{"state":"unknown","reason":"Released cells may combine different inputs."},"testableConsequence":"Independent dated soundings would show shoaling and a persistent obstruction on a common datum.","consequenceEvidence":{"state":"not-supported","reason":"The centre lacks a 2024 source polygon, and the aerial frames show apparent water at unrecorded stages."},"alternatives":["Coastal interpolation","Different surveys or vertical references","Change at another position"]},
+      "state": "not-supported",
+      "proposition": "The change between depth grids at G4 measures physical channel closure.",
+      "scope": {"spatial":"Guadalquivir outer bar","temporal":"2018–2024 releases","population":"Grid products and aerial context","source":["wcs","air","air2","air3","src"]},
+      "evidence": [
+        {"sourceId":"wcs","locator":"mean layers","note":"Conflicting signs after convention adjustment.","relation":"context"},
+        {"sourceId":"air","locator":"window","note":"Water appearance.","relation":"context"},
+        {"sourceId":"air2","locator":"window","note":"Water appearance.","relation":"context"},
+        {"sourceId":"air3","locator":"window","note":"Water appearance.","relation":"context"},
+        {"sourceId":"src","locator":"polygons","note":"No coverage tie at cell centre.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different editions and uncertain nearshore lineage."
+      ],
+      "alternatives": [
+        "Gridding, coverage, tide or vertical datum."
+      ],
+      "whatWouldChange": "Co-registered raw soundings and tide data.",
+      "unsearched": [
+        "Survey point provenance."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not subtract releases as a depth time series."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Grid products and aerial context",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "gap",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The fine source query at the nominal G4 cell returned no feature.",
+      "scope": {"spatial":"Guadalquivir outer bar","temporal":"2024 reference layer","population":"One grid-centre probe","source":["point","src"]},
+      "evidence": [
+        {"sourceId":"point","locator":"features","note":"Empty result.","relation":"fails-to-find"},
+        {"sourceId":"src","locator":"2024 polygon cross-check","note":"Same catalogue.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Coarser support returns GEBCO."
+      ],
+      "alternatives": [
+        "Neighbouring geometry or a coverage gap."
+      ],
+      "whatWouldChange": "A matching 2024 polygon at that precise point.",
+      "unsearched": [
+        "Original agency data."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["G1 positive control."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A source ID covering the centre",
+        "expectationBasis": "A matching polygon could give an ID; interpolation may have none.",
+        "preservation": "variable",
+        "detectability": "high",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Catalogue gap",
+          "Interpolation",
+          "Resolution-sensitive selection"
+        ],
+        "attempts": [
+          {
+            "sourceId": "point",
+            "date": "2026-12-12",
+            "operation": "Centre fine WMS query on column 132 row 54; compare WFS polygon intersection.",
+            "coverage": "One cell centre, 19 release polygons in the region.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "The source layer is not direct survey data."
+          }
+        ],
+        "contrast": {
+          "target": "A real shallow feature",
+          "rival": "Gridding artefact",
+          "ifTarget": "Agency data may not be indexed.",
+          "ifRival": "Interpolation may lack a source polygon.",
+          "opportunity": "Catalogue coverage only.",
+          "basis": "Either can lack an ID.",
+          "traceMoreLikelyUnder": "similar"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "river",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "POS482 stations 19522–25 were designated Guadalquivir valley fill.",
+      "scope": {"spatial":"Gulf of Cádiz","temporal":"2015","population":"Table 2 station rows","source":["ship"]},
+      "evidence": [
+        {"sourceId":"ship","locator":"Table 2 and §4.2.3","note":"They are Guadiana.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "The cruise did survey a Guadalquivir palaeovalley."
+      ],
+      "alternatives": [
+        "Two similar names and a common survey."
+      ],
+      "whatWouldChange": "Revised ship log.",
+      "unsearched": [
+        "Unpublished sections."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare station names rather than adjacent pages."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "date",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The dated offshore shell proves an open Iron Age channel across this bar.",
+      "scope": {"spatial":"Guadalquivir outer bar","temporal":"800–350 BCE","population":"Stations 19518–20","source":["ship","age"]},
+      "evidence": [
+        {"sourceId":"ship","locator":"Table 2","note":"Mud wedge.","relation":"context"},
+        {"sourceId":"age","locator":"Table 2","note":"In-situ offshore sample.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The date and outlet record are not co-located."
+      ],
+      "alternatives": [
+        "Normal shelf accumulation."
+      ],
+      "whatWouldChange": "Sediment ties tracking a channel across the bar with dated brackets.",
+      "unsearched": [
+        "Track and acoustic records."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not promote a regional date."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Stations 19518–20",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "landing",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The coastal survey material came from a pre-Platonic maritime landing.",
+      "scope": {"spatial":"Bonanza to Chipiona","temporal":"800–350 BCE","population":"Surface and marsh-edge leads","source":["sherd","ebora"]},
+      "evidence": [
+        {"sourceId":"sherd","locator":"Cuesta Blanca","note":"Reported material, not quay.","relation":"context"},
+        {"sourceId":"ebora","locator":"105–106","note":"Not the same place.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The shoreline connection is unestablished."
+      ],
+      "alternatives": [
+        "Inland movement and disturbed deposition."
+      ],
+      "whatWouldChange": "Sealed waterfront or occupation linked to a dated shore.",
+      "unsearched": [
+        "Excavation archive and survey file 79."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate artefact and depositional dates."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Surface and marsh-edge leads",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The modern outer bar identifies the mud barrier and site of Atlantis.",
+      "scope": {"spatial":"Guadalquivir outer bar","temporal":"800–350 BCE","population":"Geometry, use, loss and transmission","source":["strabo","mbar","plato"]},
+      "evidence": [
+        {"sourceId":"strabo","locator":"3.1.9","note":"Shoals with passage.","relation":"context"},
+        {"sourceId":"mbar","locator":"pp. 25–28","note":"Later modification.","relation":"context"},
+        {"sourceId":"plato","locator":"25d","note":"Narrated destruction and obstruction.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No same-event link."
+      ],
+      "alternatives": [
+        "Natural sediment, engineering or literary construction."
+      ],
+      "whatWouldChange": "Period transect with a relevant loss and an independent name and narrative.",
+      "unsearched": [
+        "Geophysics and early text."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep later navigable hazard separate from permanent ancient closure."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Geometry, use, loss and transmission",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Outer channel age",
+    "Occupational association",
+    "POS482 sections",
+    "Prior source"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

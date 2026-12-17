@@ -1,0 +1,148 @@
+{
+  "authorization": {
+    "authenticatedPlatforms": [],
+    "fieldActions": false,
+    "publicWeb": true,
+    "writeActions": false
+  },
+  "candidates": [],
+  "caseId": "ij_326df769b208",
+  "claims": [
+    {
+      "id": "depth",
+      "state": "supported",
+      "proposition": "The photographed grape has conflicting printed depths. The table separately identifies directly dated grape material.",
+      "ledger": "epistemic-ledger.json"
+    },
+    {
+      "id": "match",
+      "state": "unknown",
+      "proposition": "The pip in Figure 9c supplied Beta-509384.",
+      "ledger": "epistemic-ledger.json"
+    }
+  ],
+  "createdAt": "2026-12-12T08:38:06Z",
+  "decisionLog": [
+    {
+      "stage": "interpretation",
+      "choice": "Use the laboratory row for the reported date, hold identity open.",
+      "rationale": "All three papers draw on one drilling campaign.",
+      "alternativesConsidered": [
+        "Another shallow pip or caption error."
+      ],
+      "targetLabelsState": "visible"
+    }
+  ],
+  "derivedArtifacts": [
+    {
+      "path": "README.md",
+      "sha256": "f2295e96e68ba34d26dd2575c39e0b2fedece4d29ff1bcfd9965efd057d3e24c"
+    },
+    {
+      "path": "fig8.png",
+      "sha256": "c90622c8d6dfe832580403ee6c9a90c45a3b5bce2729cafc3c6dd09f2a802a5a"
+    },
+    {
+      "path": "checked-documents.sha256",
+      "sha256": "12282a0d4819a4ff27468a9b9eee204617b612ce264b8842d07c150563c65a3b"
+    }
+  ],
+  "missingEvidence": [
+    "Photo-to-laboratory concordance",
+    "Preservation and custody",
+    "Correction history and unindexed publications"
+  ],
+  "question": "Can a published Atlantic harbour sequence support a surprising but falsifiable historical interpretation?",
+  "rejectedExplanations": [],
+  "researchFrame": {
+    "alternativeExplanations": [
+      "Reworking, dumping, datum error or sampling bias"
+    ],
+    "decisionRule": "Advance a specific clue if identifiable measurements distinguish competing readings or yield a decisive test",
+    "expectedProxy": "Depth, dating, character and distribution of human material in published cores",
+    "falsifier": "A stronger mundane explanation or prior resolution in the primary literature",
+    "interpretivePrior": "Known-site reinterpretation. Existing western geography study prompts the choice. No presumed link to Plato.",
+    "targetScale": "Individual sedimentary units within the former strait",
+    "visibilityConditions": [
+      "Traceable depth datums and sampling boundaries"
+    ]
+  },
+  "schemaVersion": "1.1",
+  "scope": {
+    "disclosure": "public",
+    "intent": "known-site reinterpretation",
+    "publicPrecision": "Public reference point only. Academic groups and published stratigraphic levels are the units under study.",
+    "studyArea": "Cádiz, Spain, old town and former Bahía-Caleta strait. Compare Atlantic material first, keep wider alternatives open."
+  },
+  "sources": [
+    {
+      "sourceId": "BC20",
+      "kind": "Bernal-Casasola et al. 2020",
+      "locator": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2020.pdf",
+      "license": "Springer, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "2018-cores",
+      "role": "analysis",
+      "notes": "PDF pp. 9–10, 12, 14, figs. 6, 9"
+    },
+    {
+      "sourceId": "S20",
+      "kind": "Salomon et al. 2020",
+      "locator": "https://sd.copernicus.org/articles/27/35/2020/",
+      "license": "CC BY 4.0",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "2018-cores",
+      "role": "analysis",
+      "notes": "Table 1, §§4.1–4.2 and 7.3"
+    },
+    {
+      "sourceId": "BC21",
+      "kind": "Bernal-Casasola et al. 2021",
+      "locator": "https://rodin.uca.es/bitstream/handle/10498/25695/2021_653.pdf?isAllowed=y&sequence=1",
+      "license": "CC BY 4.0",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "2018-cores",
+      "role": "analysis",
+      "notes": "Figures 4B and 8A"
+    },
+    {
+      "sourceId": "G26",
+      "kind": "Pérez-Jordà et al. 2026",
+      "locator": "https://doi.org/10.1016/j.cub.2026.08.039",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "Iberian-grapes",
+      "role": "manual-reference",
+      "notes": "Indexed abstract"
+    },
+    {
+      "sourceId": "WM",
+      "kind": "Wikidata Q43094372",
+      "locator": "https://www.wikidata.org/wiki/Q43094372",
+      "license": "Public reading, link only",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "originFamily": "building",
+      "role": "manual-reference",
+      "notes": "Public building reference"
+    }
+  ],
+  "status": "bounded desk review",
+  "title": "What could an ancient harbour preserve under a modern city?",
+  "queryRecord": {
+    "date": "2026-12-12",
+    "source": "Public web search and original publications, English and Spanish",
+    "terms": [
+      "VAL-18 Gadir grape seed",
+      "509384 Cádiz Valcárcel",
+      "pepita de uva Gadir M-2",
+      "erratum Deeper Than Expected Gadir",
+      "PalaeoCadix vigne"
+    ],
+    "limits": "Targeted review. No access to private catalogues or sample registers. Search retrieval failures do not establish absence."
+  }
+}

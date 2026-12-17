@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Test Plato's Atlantis bundle against independently available structural and event controls.",
+  "codes": {
+    "E": "exact or close match",
+    "S": "structural or motif-level analogue",
+    "N": "not present",
+    "U": "uncertain, disputed, or later-source dependent"
+  },
+  "features": [
+    "remote_island_or_maritime_society",
+    "poseidon_link",
+    "royal_wealth_or_metals",
+    "naval_power",
+    "ringed_royal_capital",
+    "imperial_invasion_of_greece",
+    "athens_defends_greek_freedom",
+    "earthquake_marine_inundation",
+    "inhabited_land_or_city_disappears",
+    "hubris_or_decline_before_fall"
+  ],
+  "controls": [
+    {
+      "id": "homeric-phaeacia",
+      "availability": "securely_pre_platonic",
+      "vector": ["E", "E", "E", "E", "N", "N", "N", "N", "N", "S"],
+      "limit": "One ship is petrified and enclosing the city with a mountain remains an averted threat; Phaeacians are hosts, not aggressors."
+    },
+    {
+      "id": "thucydides-minos",
+      "availability": "securely_pre_platonic",
+      "vector": ["E", "N", "U", "E", "N", "N", "N", "N", "N", "N"],
+      "limit": "Island thalassocracy and Cycladic colonies without the west, Athens war, capital geometry, or catastrophe."
+    },
+    {
+      "id": "herodotus-ecbatana",
+      "availability": "securely_pre_platonic",
+      "vector": ["N", "N", "E", "N", "E", "N", "N", "N", "N", "S"],
+      "limit": "Seven concentric walls rise to a palace; they are not alternating land and water and the seven-ring plan is not archaeologically confirmed."
+    },
+    {
+      "id": "persian-war-memory",
+      "availability": "securely_pre_platonic",
+      "vector": ["S", "N", "E", "E", "N", "E", "E", "N", "N", "E"],
+      "limit": "The imperial aggressor comes from the east; no natural destruction ends the empire."
+    },
+    {
+      "id": "herodotus-potidaea",
+      "availability": "securely_pre_platonic",
+      "vector": ["N", "E", "N", "N", "N", "S", "N", "S", "N", "E"],
+      "limit": "Sea retreat and exceptional return kill Persian attackers and are attributed to Poseidon; the city survives and no earthquake is reported."
+    },
+    {
+      "id": "deucalion-flood",
+      "availability": "securely_pre_platonic",
+      "vector": ["N", "N", "N", "N", "N", "N", "N", "S", "S", "U"],
+      "limit": "Flood survival and repopulation, not an urban or imperial catastrophe."
+    },
+    {
+      "id": "homeric-achaean-wall",
+      "availability": "securely_pre_platonic",
+      "vector": ["N", "E", "N", "N", "N", "N", "N", "S", "E", "E"],
+      "limit": "Diverted rivers and rain erase a fortification and cover the beach with sand; no polity disappears."
+    },
+    {
+      "id": "thucydides-orobiae-atalante",
+      "availability": "securely_pre_platonic",
+      "vector": ["S", "N", "N", "N", "N", "N", "N", "E", "S", "N"],
+      "limit": "Atalante was a previously uninhabited fortified island; its name is a false friend and not an Atlas-derived Atlantis tradition."
+    },
+    {
+      "id": "thucydides-melos",
+      "availability": "securely_pre_platonic",
+      "vector": ["S", "N", "N", "N", "S", "N", "N", "N", "N", "S"],
+      "limit": "A long-inhabited island city argues for freedom against imperial Athens and is enclosed by a circular siege wall; the roles are reversed and no marine disappearance occurs."
+    },
+    {
+      "id": "helike-373-bce",
+      "availability": "event_predates_dialogues_detailed_surviving_narratives_later",
+      "vector": ["N", "E", "U", "N", "N", "N", "N", "U", "U", "U"],
+      "limit": "A buried Classical horizon, earthquake, and rapid coastal change are supported; giant-tsunami scale, permanent submergence, and later narrative amplification are disputed."
+    },
+    {
+      "id": "timaeus-narrative-frame",
+      "availability": "internal_to_target",
+      "vector": ["N", "N", "N", "N", "N", "E", "E", "N", "N", "N"],
+      "limit": "Direct evidence of philosophical narrative function, not independent history."
+    },
+    {
+      "id": "plato-atlantis-target",
+      "availability": "circa_360s_bce",
+      "vector": ["E", "E", "E", "E", "E", "E", "E", "E", "E", "E"],
+      "limit": "First reviewed source assembling the full feature vector."
+    }
+  ],
+  "result": {
+    "full_bundle_outside_plato_found": false,
+    "maximum_exact_matches_in_one_independent_control": 5,
+    "selective_resemblance_is_discriminating": false,
+    "single_historical_metropolis": "demoted",
+    "pure_invention_without_inherited_material": "demoted",
+    "composite_historical_literary_source_complex": "leading_model",
+    "geographic_source_zone": "Atlantic approaches centered on Gades-Tartessos and Lixus-Lower Loukkos",
+    "goal_status": "active"
+  },
+  "independent_review": {
+    "agreement": "same_control_ranking",
+    "ranking": [
+      "persian_war_memory",
+      "herodotus_ecbatana_and_homeric_phaeacia",
+      "thucydides_orobiae_atalante",
+      "helike_373_bce"
+    ],
+    "corrections": [
+      "Phaeacian city is not destroyed.",
+      "Atalante was not an inhabited city.",
+      "Herodotus' seven Ecbatana circuits are not archaeologically confirmed."
+    ]
+  },
+  "reversal_tests": [
+    "One securely dated site combines several high-specificity features in one context.",
+    "Quantitative intertextual controls show proposed analogues are no closer to Plato than random Greek controls."
+  ],
+  "matched_negative_control_audit": {
+    "artifact": "research/phase2/matched-negative-controls.json",
+    "effect": "Individual motifs are weak identifiers; the composite survives only as a conjunction-and-sequence hypothesis.",
+    "historical_atlantis_identified": false
+  },
+  "greek_original_concordance": {
+    "artifact": "research/phase2/preplatonic-greek-concordance.json",
+    "maximum_lexical_modules": 6,
+    "maximum_passage": "thucydides_5_111_114",
+    "semantic_full_bundle_found": false,
+    "effect": "Rare-join absences survive the language change; Melos is retained as a reversal control, not a place candidate."
+  }
+}

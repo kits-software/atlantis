@@ -1,0 +1,120 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "387231PKyn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.0622,
+          38.7234
+        ]
+      },
+      "properties": {
+        "name": "Kynos · Pyrgos settlement reference; not the southern cliff or any assay location",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.723400%2C23.062200",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "ToposText reference as printed. No surveyed accuracy claimed.",
+        "observation": "Pyrgos settlement reference; not the southern cliff or any assay location",
+        "sourceCredit": "ToposText 387231PKyn",
+        "sourceUrl": "https://topostext.org/place/387231PKyn",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "388233IAta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.095,
+          38.674
+        ]
+      },
+      "properties": {
+        "name": "Atalante · Talandonisi island reference; not a fort, channel or wall",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.674000%2C23.095000",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "ToposText reference as printed. No surveyed accuracy claimed.",
+        "observation": "Talandonisi island reference; not a fort, channel or wall",
+        "sourceCredit": "ToposText 388233IAta",
+        "sourceUrl": "https://topostext.org/place/388233IAta",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "388232POro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2243,
+          38.8169
+        ]
+      },
+      "properties": {
+        "name": "Orobiai · Town reference, not the drowned ground",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.816900%2C23.224300",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "ToposText reference as printed. No surveyed accuracy claimed.",
+        "observation": "Town reference, not the drowned ground",
+        "sourceCredit": "ToposText 388232POro",
+        "sourceUrl": "https://topostext.org/place/388232POro",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "391237PPep",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7285,
+          39.1246
+        ]
+      },
+      "properties": {
+        "name": "Peparethos · Skopelos town reference, not the port or a flood line",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.124600%2C23.728500",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "ToposText reference as printed. No surveyed accuracy claimed.",
+        "observation": "Skopelos town reference, not the port or a flood line",
+        "sourceCredit": "ToposText 391237PPep",
+        "sourceUrl": "https://topostext.org/place/391237PPep",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "388229PAlo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9484,
+          38.7478
+        ]
+      },
+      "properties": {
+        "name": "Alope · Settlement reference; not the 05/1 coin or sample position",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.747800%2C22.948400",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "ToposText reference as printed. No surveyed accuracy claimed.",
+        "observation": "Settlement reference; not the 05/1 coin or sample position",
+        "sourceCredit": "ToposText 388229PAlo",
+        "sourceUrl": "https://topostext.org/place/388229PAlo",
+        "fieldwork_authorized": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-12",
+  "case": "Hinojos, public remote-sensing interpretation, contested 230 x 140 m outline only",
+  "decision": "Can a present-day low rise distinguish the outline from adjacent marsh relief? No archaeological identification from topography alone.",
+  "prior": "Two author locations, four historical survey documents, the CSIC map sheets and a prior orthophoto interpretation known. Frozen before reading any elevation cells in this pass. A retrospective claim test, not blind discovery.",
+  "source2004": "https://antiquity.ac.uk/projgall/kuhne300",
+  "source2011": "https://vixra.org/pdf/1104.0035v1.pdf#page=4",
+  "authorNominalDms2004": {
+    "latitude": [
+      36,
+      57,
+      25
+    ],
+    "west": [
+      6,
+      22,
+      58
+    ]
+  },
+  "printedPlusMinusArcseconds": {
+    "latitude": 6,
+    "longitude": 8
+  },
+  "authorLaterDms2011": {
+    "latitude": [
+      36,
+      57,
+      27
+    ],
+    "west": [
+      6,
+      23,
+      6
+    ]
+  },
+  "claimDimensionsM": [
+    230,
+    140
+  ],
+  "reportedRiseM": 0.3,
+  "locationModels": [
+    "Interpret both unqualified positions as WGS84 (ETRS89-equivalent at this resolution).",
+    "Interpret both as ED50, transformed with Spanish IGN SPED2ETV2 grid."
+  ],
+  "source": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(197200,200200)&SUBSET=y(4094000,4097000)&FORMAT=image/tiff",
+  "raster": "Public Spain IGN PNOA LiDAR MDT05 WCS Elevacion25830_5 in projected metres. Record the actual returned grid, nodata and quantization. If loss of precision or gaps defeat a 0.3 m test, report limited capability or test the same positions with an unrounded licensed terrain model.",
+  "measurement": {
+    "orientationDegreesFromGridEast": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170
+    ],
+    "innerInsetM": 10,
+    "outerGapM": 10,
+    "outerWidthM": 40,
+    "minimumFiniteFraction": 0.9,
+    "statistic": "Median inset interior terrain minus median exterior strip separately on each side. Trim each strip at the inset corners. Also report the contrast with the pooled exterior and the weakest (minimum) side. Use grid-cell centres and raw heights, no interpolation or smoothing.",
+    "sensitivity": "Also report the strongest contrast on any single side. A one-sided rise or high point can exist without a raised rectangular footprint.",
+    "selection": "For each author position and datum independently maximize the weakest side over all 18 orientations. Keep the corresponding pooled contrast, and best pooled contrast separately. Do not equate elevation with wall height or original authors’ unspecified measurement."
+  },
+  "controls": {
+    "offsetsM": [
+      -900,
+      -450,
+      0,
+      450,
+      900
+    ],
+    "rule": "All 24 nonzero offset pairs relative to each test centre. Same shape, filters and orientation search. Nearby landscape controls may cross channels, known labels or boundaries. No exclusions except invalid coverage. Descriptive only."
+  },
+  "sensitivityGrid": "Every integer arcsecond in the full plus/minus box for each datum, same orientations. This is post-selection exploration. Report counts and maxima as a location sensitivity, never compare a best-of-box score as if it were fixed.",
+  "falsifier": "If no sampled angle at a stated location attains 0.30 m above surroundings on every side, with adequate coverage, that model fails a strict present-day 30 cm plateau screen there. This cannot exclude lower, uneven, buried or eroded relief. Even a strong pass needs cross-date directional edges, subsurface and dating evidence.",
+  "prohibition": "No new site pins, site access or field action. Do not redistribute CSIC images. Public author coordinates are claim locators only."
+}

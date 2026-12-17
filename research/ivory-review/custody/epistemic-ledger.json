@@ -1,0 +1,597 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "ij_fb300cddb842",
+  "question": "Can any of Elf 766–770 be linked to a current custodian or to a later species test?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {
+      "id": "TH",
+      "originFamily": "MLT",
+      "kind": "Luciáñez Triviño, doctoral thesis, 2018",
+      "capability": "authoritative-record",
+      "locator": "https://idus.us.es/server/api/core/bitstreams/f28f703d-673a-4f99-b7bf-4c6ac48db8f1/content",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina IES 402/403",
+        "temporal": "Copper Age, excavated 2005–06",
+        "collection": "Printed pp. 87, 159–160, 192, 195–196, 201, 208, 448, 494–495, 693–694, 717–737",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Oral account cited in n.89. Five versus four internal count. No Elf concordance. Printed numbering diverges from PDF index after omitted pages."
+      ],
+      "sha256": "890778f1cb8503cabbcc91e4013f2aaa5ba8935344160ef728196437395fa90d"
+    },
+    {
+      "id": "LAB",
+      "originFamily": "Mainz",
+      "kind": "Schuhmacher and Banerjee 2012",
+      "capability": "authoritative-record",
+      "locator": "https://elearning.uniroma1.it/pluginfile.php/397232/mod_folder/content/0/Ivory%20and%20Amber/289-298_Schuhmacher_%282%29-libre.pdf?forcedownload=1",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina IES 402/403",
+        "temporal": "Copper Age, excavated 2005–06",
+        "collection": "pp. 289–292 and Fig. 1a",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Isotope method consumes sample portion. No complete individual disposal records."
+      ]
+    },
+    {
+      "id": "GS",
+      "originFamily": "Mainz",
+      "kind": "García Sanjuán et al. 2013",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.1179/1461957113Y.0000000037",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina IES 402/403",
+        "temporal": "Copper Age, excavated 2005–06",
+        "collection": "Tables 1 and 2, Fig. 12, typeset copy academia.edu/3406550",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "The isotope table covers four of the five lab codes."
+      ]
+    },
+    {
+      "id": "OX",
+      "originFamily": "ToTL",
+      "kind": "García Sanjuán et al. 2018",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.1007/s10963-018-9114-2",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina IES 402/403",
+        "temporal": "Copper Age, excavated 2005–06",
+        "collection": "Table 3, 402/403 and 402/403.b",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Two chips, no published Elf match."
+      ]
+    },
+    {
+      "id": "J",
+      "originFamily": "MLT",
+      "kind": "Junta de Andalucía, AAA_2017_378",
+      "capability": "authoritative-record",
+      "locator": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/26950",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina IES 402/403",
+        "temporal": "Copper Age, excavated 2005–06",
+        "collection": "2017 study pp. 2–5, plate 1",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Overlaps thesis. Microscopy does not identify a re-tested Elf sample."
+      ]
+    },
+    {
+      "id": "M",
+      "originFamily": "MLT",
+      "kind": "Luciáñez-Triviño 2023",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.3989/tp.2023.12323",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina IES 402/403",
+        "temporal": "Copper Age, excavated 2005–06",
+        "collection": "pp. 3, 6, 12",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Technical re-examination. Overlaps thesis."
+      ]
+    },
+    {
+      "id": "E",
+      "originFamily": "EAA",
+      "kind": "Luciáñez Triviño and Díaz-Zorita Bonilla, EAA 2020",
+      "capability": "authoritative-record",
+      "locator": "https://pure.au.dk/ws/portalfiles/portal/201383493/EAA2020virtual_Abstract_Book_19_August.pdf",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina, unspecified sectors",
+        "temporal": "Copper Age, excavated 2005–06",
+        "collection": "Session 92 talk 1",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Abstract does not name tested fragments."
+      ]
+    },
+    {
+      "id": "MU",
+      "originFamily": "town",
+      "kind": "Municipal archaeology office",
+      "capability": "authoritative-record",
+      "locator": "https://www.valencinadelaconcepcion.es/es/patrimonio-y-turismo/oficina-arquologica-y-museo/",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "manual-reference",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina",
+        "temporal": "2026 lookup",
+        "collection": "Officer, research remit and telephone",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "No inventory provided."
+      ]
+    },
+    {
+      "id": "DAI",
+      "originFamily": "institution",
+      "kind": "DAI Madrid biography",
+      "capability": "authoritative-record",
+      "locator": "https://www.dainst.org/wer-wir-sind/mitarbeitende/thomas-schuhmacher/551",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "manual-reference",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Madrid",
+        "temporal": "2026 lookup",
+        "collection": "Professional contact, prior ivory research",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "No storage claim."
+      ]
+    },
+    {
+      "id": "LB",
+      "originFamily": "LB",
+      "kind": "Navero Rosales et al. 2026",
+      "capability": "authoritative-record",
+      "locator": "https://doi.org/10.1038/s41598-026-44569-3",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "negative-control",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "La Beleña",
+        "temporal": "2026 publication",
+        "collection": "Paper, supplementary data, Zenodo 16885952, ENA PRJEB95946. Checksums and URLs in checks.json.",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Different archaeological site, data contradict article on identification success."
+      ]
+    },
+    {
+      "id": "T24",
+      "originFamily": "town",
+      "kind": "Museum restoration announcement",
+      "capability": "authoritative-record",
+      "locator": "https://www.valencinadelaconcepcion.es/es/patrimonio-y-turismo/noticias/Valencina-de-la-Concepcion-restaura-su-tesoro-arqueologico-con-el-apoyo-de-la-Diputacion-de-Sevilla/",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "analysis",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Valencina",
+        "temporal": "2024",
+        "collection": "25 objects, including ivory",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "No Elf or pit identifiers."
+      ]
+    },
+    {
+      "id": "DAIC",
+      "originFamily": "Mainz",
+      "kind": "DAI volume III",
+      "capability": "authoritative-record",
+      "locator": "https://publications.dainst.org/books/dai/catalog/book/1238",
+      "accessedAt": "2026-12-12",
+      "accessBasis": "public",
+      "workflowRole": "manual-reference",
+      "license": "Public reading, link only",
+      "coverage": {
+        "spatial": "Western Mediterranean",
+        "temporal": "Prehistory",
+        "collection": "Public catalogue and contents",
+        "completeness": "Only the cited passages and linked records"
+      },
+      "limitations": [
+        "Full item tables unavailable."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "consumption",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The author reports complete consumption of small loose IES material submitted for identification, citing J. M. Vargas Jiménez.",
+      "scope": "Valencina IES 402/403",
+      "evidence": [
+        {
+          "sourceId": "TH",
+          "locator": "PDF p. 385, printed p. 495, n.89",
+          "note": "Account of loose splinters and destruction.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "LAB",
+          "locator": "p. 291",
+          "note": "Isotope testing is destructive for the portion used.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Note switches to singular. No item list."
+      ],
+      "alternatives": [
+        "Individual fragments could have been treated differently."
+      ],
+      "whatWouldChange": "Receipt or clarification by the excavator.",
+      "unsearched": [
+        "Mainz analysis sheets and disposal or return register"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Original PDF visually checked against text and author mirror.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      }
+    },
+    {
+      "id": "series",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The species table contains five Elf entries. Its isotope table contains four. The thesis gives both counts.",
+      "scope": "Valencina IES 402/403",
+      "evidence": [
+        {
+          "sourceId": "GS",
+          "locator": "pp. 622–623",
+          "note": "766 to 769 in both tables, 770 in the species table.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "TH",
+          "locator": "PDF pp. 201, 338, 384–385",
+          "note": "Five reported in prose twice, four in synthesis relying on 2013.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "No per-code inventory concordance."
+      ],
+      "alternatives": [
+        "Differences in sample accounting or copy error."
+      ],
+      "whatWouldChange": "Original submission ledger.",
+      "unsearched": [
+        "Mainz analysis sheets and disposal or return register"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Use original five-code table as positive check.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      }
+    },
+    {
+      "id": "status",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "All five individually numbered samples are gone.",
+      "scope": "Valencina IES 402/403",
+      "evidence": [
+        {
+          "sourceId": "TH",
+          "locator": "Printed p. 495, n.89",
+          "note": "Group-level statement only.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "GS",
+          "locator": "Tables 1–2",
+          "note": "Mismatched counts.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "No code-specific destruction account and no 770 row in isotope table."
+      ],
+      "alternatives": [
+        "Material retained for one or more identifiers."
+      ],
+      "whatWouldChange": "Check individual assay and transfer sheets.",
+      "unsearched": [
+        "Mainz analysis sheets and disposal or return register"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Do not assign missing isotope result to survival or loss.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      },
+      "referenceClass": "Valencina IES 402/403",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Exploratory selection, no representative sampling.",
+        "implication": "No frequency or probability inference."
+      }
+    },
+    {
+      "id": "stock",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "IES holdings were documented at Museo de Valencina. Twelve inventory rows give 35.5 grams of definite proboscidean ivory.",
+      "scope": "Valencina IES 402/403",
+      "evidence": [
+        {
+          "sourceId": "TH",
+          "locator": "Fig. 5.9 and printed pp. 693–694",
+          "note": "Storage image and twelve transcribed row weights.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "J",
+          "locator": "pp. 4–5",
+          "note": "Aggregate agrees, same author.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "T24",
+          "locator": "Restoration note",
+          "note": "Not object-specific.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "Detailed entry 14-5 differs from list on the technological class."
+      ],
+      "alternatives": [
+        "Later transfers possible."
+      ],
+      "whatWouldChange": "Registrar confirmation and a revised object list.",
+      "unsearched": [
+        "Current museum loan and custody records"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Exclude four possible ivory entries and compare the weight with the aggregate.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      }
+    },
+    {
+      "id": "retest",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "No new independent species assay tied to any of the five lab codes was located in the records reviewed.",
+      "scope": "Valencina IES 402/403",
+      "evidence": [
+        {
+          "sourceId": "J",
+          "locator": "Methods and IES section",
+          "note": "Macroscopic and microscope review of the pit.",
+          "relation": "fails-to-find"
+        },
+        {
+          "sourceId": "M",
+          "locator": "pp. 3, 6, 12",
+          "note": "Method critique and production techniques.",
+          "relation": "fails-to-find"
+        },
+        {
+          "sourceId": "OX",
+          "locator": "Table 3",
+          "note": "Two dated pieces without tie to Elf numbers.",
+          "relation": "fails-to-find"
+        },
+        {
+          "sourceId": "E",
+          "locator": "Session 92",
+          "note": "No feature or sample list.",
+          "relation": "fails-to-find"
+        },
+        {
+          "sourceId": "LB",
+          "locator": "Public data",
+          "note": "La Beleña rather than Valencina.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": [
+        "The work announced in 2020 needs its sample list."
+      ],
+      "alternatives": [
+        "Research under other numbers may exist."
+      ],
+      "whatWouldChange": "A dated assay plus an explicit identifier or material record.",
+      "unsearched": [
+        "Project archive and unindexed tests"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Exclude recycled species labels, same-pit dates and other-site laboratory results.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      },
+      "silence": {
+        "expectedObservation": "A repeat species result naming an Elf code or giving the matching sample key.",
+        "expectationBasis": "Study tables often record laboratory or site IDs.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "access": "partial",
+        "coverage": "partial",
+        "missingnessMechanisms": [
+          "Changed identifiers",
+          "Unpublished reports",
+          "No searchable copy of all laboratory catalogues"
+        ],
+        "attempts": [
+          {
+            "sourceId": "J",
+            "date": "2026-12-12",
+            "operation": "Read indicated section and check codes and methods",
+            "coverage": "Methods and IES section",
+            "result": "Macroscopic and microscope review of the pit.",
+            "limitations": "Only public records, no current lab register."
+          },
+          {
+            "sourceId": "M",
+            "date": "2026-12-12",
+            "operation": "Read indicated section and check codes and methods",
+            "coverage": "pp. 3, 6, 12",
+            "result": "Method critique and production techniques.",
+            "limitations": "Only public records, no current lab register."
+          },
+          {
+            "sourceId": "OX",
+            "date": "2026-12-12",
+            "operation": "Read indicated section and check codes and methods",
+            "coverage": "Table 3",
+            "result": "Two dated pieces without tie to Elf numbers.",
+            "limitations": "Only public records, no current lab register."
+          },
+          {
+            "sourceId": "E",
+            "date": "2026-12-12",
+            "operation": "Read indicated section and check codes and methods",
+            "coverage": "Session 92",
+            "result": "No feature or sample list.",
+            "limitations": "Only public records, no current lab register."
+          }
+        ],
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "correction",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The two versions of the published La Beleña sample table give 15 genus calls and four failures.",
+      "scope": "La Beleña only",
+      "evidence": [
+        {
+          "sourceId": "LB",
+          "locator": "Supplementary Materials 2, spreadsheet rows 4–22, Zenodo Tab.S.xlsx rows 2–20",
+          "note": "IDs and family and genus compared directly in check.py.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": [
+        "Article text reports 19."
+      ],
+      "alternatives": [
+        "Version discrepancy or error in prose."
+      ],
+      "whatWouldChange": "Revised per-sample data.",
+      "unsearched": [
+        "Unpublished corrected data"
+      ],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": "Match keys across both versions, counted as one origin.",
+        "stoppingRule": "Stop at reproducible published evidence and an explicit unresolved archival or specialist test."
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Current museum loan and custody records",
+    "Mainz analysis sheets and disposal or return register",
+    "Project archive and unindexed tests"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "resolve-consumption",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "consumption"
+        ]
+      },
+      {
+        "id": "resolve-series",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "series"
+        ]
+      },
+      {
+        "id": "resolve-status",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "status"
+        ]
+      },
+      {
+        "id": "resolve-stock",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "stock"
+        ]
+      },
+      {
+        "id": "resolve-retest",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "retest"
+        ]
+      },
+      {
+        "id": "resolve-correction",
+        "state": "supported",
+        "evidenceClaimIds": [
+          "correction"
+        ]
+      }
+    ]
+  }
+}

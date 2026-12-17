@@ -1,0 +1,389 @@
+{
+  "inputsSha256": "2f785120e3025f7bf54a639ecd918db57b8dabae27787896e67cd2da5df57d73",
+  "referencesSha256": "afef9fd9990f1164752b5f28b64930a68a63fc6b0c836b8ddc8147baaecf7bd4",
+  "credit": "© Instituto Geográfico Nacional de España · Historical planimetry, first-edition maps and aerial orthoimagery. CC BY 4.0 scne.es for orthophotos. Source: © NC Geological Survey of Spain (IGME) for index summaries.",
+  "section": {
+    "upperPanel": {
+      "rulerStartRows": [
+        185,
+        278,
+        370,
+        462,
+        554,
+        646,
+        738
+      ],
+      "detailLengths": {
+        "A1": {
+          "bottomRow": 806,
+          "lengthM": 26.99
+        },
+        "A2": {
+          "bottomRow": 852,
+          "lengthM": 28.99
+        }
+      }
+    },
+    "rulerBands": [
+      [
+        "clay",
+        285,
+        318
+      ],
+      [
+        "clay",
+        349,
+        382
+      ],
+      [
+        "clay",
+        413,
+        446
+      ],
+      [
+        "clay",
+        477,
+        510
+      ],
+      [
+        "clay",
+        542,
+        574
+      ],
+      [
+        "clay",
+        606,
+        639
+      ],
+      [
+        "clay",
+        670,
+        703
+      ]
+    ],
+    "pxPerM": 16.0417,
+    "zeroRow": 378,
+    "logs": {
+      "A4": {
+        "bandsExclusive": [
+          [
+            "yellow",
+            287,
+            349
+          ],
+          [
+            "clay",
+            350,
+            445
+          ],
+          [
+            "grey",
+            445,
+            508
+          ],
+          [
+            "older",
+            511,
+            605
+          ]
+        ],
+        "reportedLengthM": 14,
+        "graphicLengthM": 19.82,
+        "toOlderContactM": 13.96,
+        "baseElevationByZeroM": -8.29,
+        "impliedTopIfEndsAtContact": 6,
+        "graphicTopM": 5.67,
+        "graphicBottomM": -14.15
+      },
+      "A1": {
+        "bandsExclusive": [
+          [
+            "yellow",
+            287,
+            526
+          ],
+          [
+            "grey",
+            529,
+            632
+          ],
+          [
+            "older",
+            634,
+            735
+          ]
+        ],
+        "reportedLengthM": 27,
+        "graphicLengthM": 27.93,
+        "toOlderContactM": 21.63,
+        "baseElevationByZeroM": -15.96,
+        "impliedTopIfEndsAtContact": 11.5,
+        "graphicTopM": 5.67,
+        "graphicBottomM": -22.25
+      },
+      "A2": {
+        "bandsExclusive": [
+          [
+            "yellow",
+            285,
+            569
+          ],
+          [
+            "grey",
+            572,
+            671
+          ],
+          [
+            "older",
+            671,
+            733
+          ]
+        ],
+        "reportedLengthM": 29,
+        "graphicLengthM": 27.93,
+        "toOlderContactM": 24.06,
+        "baseElevationByZeroM": -18.26,
+        "impliedTopIfEndsAtContact": 11,
+        "graphicTopM": 5.8,
+        "graphicBottomM": -22.13
+      },
+      "A3": {
+        "bandsExclusive": [
+          [
+            "clay",
+            327,
+            466
+          ],
+          [
+            "older",
+            467,
+            530
+          ]
+        ],
+        "reportedLengthM": 10,
+        "graphicLengthM": 12.65,
+        "toOlderContactM": 8.73,
+        "baseElevationByZeroM": -5.55,
+        "impliedTopIfEndsAtContact": 4,
+        "graphicTopM": 3.18,
+        "graphicBottomM": -9.48
+      }
+    },
+    "limit": "Lengths from run boundaries in a schematic; neither ruler precision nor extra coloured substrate proves surveyed depth."
+  },
+  "strabo": {
+    "edition": "Meineke 1877, Perseus Greek",
+    "revision": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "sha256": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a",
+    "3.1.9": {
+      "anchors": [
+        "Ἄσταν",
+        "Νάβρισσαν",
+        "ἀναχύσεις",
+        "αἱ ἐκβολαὶ τοῦ Βαίτιος διχῆ σχιζόμεναι",
+        "ἀπολαμβανομένη νῆσος",
+        "ἑκατόν",
+        "Καιπίωνος",
+        "βραχέα ποιεῖ",
+        "ὁ τοῦ Βαίτιος ἀνάπλους",
+        "ὁ Ἄνας ποταμός",
+        "δίστομος καὶ οὗτος",
+        "ὁ ἐξ αὐτῶν ἀνάπλους"
+      ],
+      "startTokens0": [
+        10,
+        13,
+        16,
+        40,
+        48,
+        53,
+        74,
+        98,
+        114,
+        141,
+        144,
+        148
+      ],
+      "textSha256": "47fd92343ce03db592620b6e285464682071cf326751702bc1a08b8cfb55ae45"
+    },
+    "3.2.11": {
+      "anchors": [
+        "Στησίχορον",
+        "Ταρτησσοῦ ποταμοῦ",
+        "ἐν κευθμῶνι πέτρας",
+        "δυεῖν δὲ οὐσῶν ἐκβολῶν",
+        "πόλιν ἐν τῷ μεταξὺ χώρῳ",
+        "κατοικεῖσθαι πρότερον φασίν"
+      ],
+      "startTokens0": [
+        74,
+        85,
+        91,
+        94,
+        100,
+        105
+      ],
+      "textSha256": "cb62bbdb5e28bdbeb5075677e73ed101eb280ff9eee71a57d2a1b09de42b2415"
+    },
+    "limit": "Order and scope control. The ascent from them follows the Anas, not the Baetis."
+  },
+  "coverage": {
+    "distinctWaterIds": 61,
+    "identicalAcrossScales": true,
+    "missingDepth": 12,
+    "depthsEqual10or14": 0,
+    "byType": {
+      "Sondeo": 3,
+      "Pozo": 39,
+      "Sondeo de pequeño diámetro, piezómetro": 7,
+      "Zanjas y Socavones": 12
+    },
+    "countsByService": {
+      "sig0": 2,
+      "sig3": 24,
+      "sig4": 0,
+      "sig5": 6,
+      "sig11": 0,
+      "iry": 0
+    },
+    "msInventory": [
+      "MS1",
+      "MS2",
+      "MS3",
+      "MS4",
+      "MS5",
+      "MS6",
+      "MS7",
+      "MS8",
+      "MS9",
+      "MS10",
+      "MS11",
+      "MS12",
+      "MS13",
+      "MS14",
+      "MS15"
+    ],
+    "cores": {
+      "A1": {
+        "WGS84": {
+          "nearestWaterId": "1143-7-0004",
+          "offsetM": 1505.5,
+          "type": "Pozo",
+          "reportedDepthM": 2.98,
+          "nearestMS": "MS9",
+          "distanceMSM": 1084,
+          "medianMDT05mAcross105m": 4.0,
+          "within500m": 0
+        },
+        "ED50": {
+          "nearestWaterId": "1143-7-0004",
+          "offsetM": 1466.7,
+          "type": "Pozo",
+          "reportedDepthM": 2.98,
+          "nearestMS": "MS9",
+          "distanceMSM": 1156,
+          "medianMDT05mAcross105m": 4.0,
+          "within500m": 0
+        }
+      },
+      "A2": {
+        "WGS84": {
+          "nearestWaterId": "1143-7-0001",
+          "offsetM": 234.8,
+          "type": "Pozo",
+          "reportedDepthM": 3.9,
+          "nearestMS": "MS10",
+          "distanceMSM": 439,
+          "medianMDT05mAcross105m": 3.0,
+          "within500m": 3
+        },
+        "ED50": {
+          "nearestWaterId": "1143-7-0001",
+          "offsetM": 369.0,
+          "type": "Pozo",
+          "reportedDepthM": 3.9,
+          "nearestMS": "MS10",
+          "distanceMSM": 558,
+          "medianMDT05mAcross105m": 3.0,
+          "within500m": 2
+        }
+      },
+      "A3": {
+        "WGS84": {
+          "nearestWaterId": "1143-7-0002",
+          "offsetM": 865.4,
+          "type": "Pozo",
+          "reportedDepthM": 2.95,
+          "nearestMS": "MS10",
+          "distanceMSM": 1064,
+          "medianMDT05mAcross105m": 1.0,
+          "within500m": 0
+        },
+        "ED50": {
+          "nearestWaterId": "1143-7-0002",
+          "offsetM": 692.9,
+          "type": "Pozo",
+          "reportedDepthM": 2.95,
+          "nearestMS": "MS10",
+          "distanceMSM": 895,
+          "medianMDT05mAcross105m": 1.0,
+          "within500m": 0
+        }
+      },
+      "A4": {
+        "WGS84": {
+          "nearestWaterId": "1144-3-0020",
+          "offsetM": 112.0,
+          "type": "Zanjas y Socavones",
+          "reportedDepthM": 3.5,
+          "nearestMS": "MS8",
+          "distanceMSM": 1123,
+          "medianMDT05mAcross105m": 5.0,
+          "within500m": 1
+        },
+        "ED50": {
+          "nearestWaterId": "1144-3-0020",
+          "offsetM": 297.2,
+          "type": "Zanjas y Socavones",
+          "reportedDepthM": 3.5,
+          "nearestMS": "MS8",
+          "distanceMSM": 1308,
+          "medianMDT05mAcross105m": 3.0,
+          "within500m": 2
+        }
+      }
+    },
+    "limit": "Not a census of construction logs. MS positions are map-derived. Distances are grid distances, not identity thresholds."
+  },
+  "wellSymbols": {
+    "minutas": {
+      "point25830": [
+        203651,
+        4081777
+      ],
+      "nearest": "1143-7-0006",
+      "distanceM": 54.3,
+      "secondNearestM": 549.4
+    },
+    "catastrones": {
+      "point25830": [
+        203591,
+        4081829
+      ],
+      "nearest": "1143-7-0006",
+      "distanceM": 86.6,
+      "secondNearestM": 626.8
+    },
+    "MTN50": {
+      "point25830": [
+        203683,
+        4081829
+      ],
+      "nearest": "1143-7-0006",
+      "distanceM": 7.2,
+      "secondNearestM": 576.1
+    }
+  },
+  "equivalentCutM": 0.797,
+  "limit": "Equivalent cut if distributed across all nominal navazo hectares. Not an elevation correction."
+}

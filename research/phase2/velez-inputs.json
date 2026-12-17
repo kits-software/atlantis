@@ -1,0 +1,640 @@
+{
+  "caseId": "velez",
+  "asOf": "2026-12-13",
+  "files": {
+    "igme-guaro-2007.pdf": {"bytes":2449328,"sha256":"0bbceb776a050d86853b64d7bec2f71f874dfed7b32f3926396f36cfba3b0a65","url":"https://info.igme.es/SidPDF/130000/236/130236_0000001.pdf"},
+    "arteaga-hoffmann-1999.pdf": {"bytes":10582922,"sha256":"5d52d56426ed7b27c86c338032750937e9b0a95e0d9a07d34db06f09965ba688","url":"https://hdl.handle.net/10498/8973"},
+    "malvarez-lario-1998.pdf": {"bytes":1768585,"sha256":"0ce2855bde7eb4ef5da5c991ce2c98a46e31ac21d269dc25d30be1a609e50c86","url":"https://oai.e-spacio.uned.es/server/api/core/bitstreams/413187aa-38c9-4c37-bce8-5c49d724b924/content"},
+    "carayon-2008-v3.pdf": {"bytes":53998245,"sha256":"b9ecb4a3a3dfac1c7f267335087eecdd35d522e167452777126405e3ebbdb09c","url":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques-Vol3.pdf"},
+    "alcantara-2016.pdf": {"bytes":8008360,"sha256":"4fa2857e1345845bd872bcc131e2632a667dc083393512769fd5fa482741f12a","url":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/9567/1/AAA_2016_168_alcantaravegas_parcela116pol23velez_malaga.pdf"},
+    "aquifer.pdf": {
+      "bytes": 186942,
+      "sha256": "cce0eb214216998ea72e1290ed0fc80f753ec31e15b33ebd79ffe4e94404622f",
+      "url": "https://sge.usal.es/archivos/geogacetas/Geo37/Geo37-32.pdf"
+    },
+    "arteaga.pdf": {
+      "bytes": 378224,
+      "sha256": "faf5fb218acc84948fb855391c3e3e94db0fc1256cc569414b814538ed6098f8",
+      "url": "https://aeaa.es/wp-content/uploads/2021/05/baja-epoca-cultura-iberica.pdf"
+    },
+    "book.html": {
+      "bytes": 21455,
+      "sha256": "5225b29c12953e65f9462c1a34c3aef7da74ce618acc5445d674a6918a3b0e94",
+      "url": "https://publications.dainst.org/books/dai/catalog/book/1690"
+    },
+    "bremen-170.pdf": {
+      "bytes": 75059,
+      "sha256": "48f4cb7554e3bc7b5b37948b5dfc4fddee1b923bc0a55a37a26d45e715688f3c",
+      "url": "https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf"
+    },
+    "bremen-86.pdf": {
+      "bytes": 75247,
+      "sha256": "cf6c442dc228c8cb8d577c51fb167726df2fa4a2d21ff09277b85b177e340308",
+      "url": "https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf"
+    },
+    "bremen-87.pdf": {
+      "bytes": 64604,
+      "sha256": "cbcd2368b9d57e3cd303710e78b773ff340db048626125e25cf75538fdf3f0e6",
+      "url": "https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf"
+    },
+    "bremen.pdf": {
+      "bytes": 12035431,
+      "sha256": "a83e0195e82379b38d1c3d777e9171c808eb89fa2c110e7cb62ecb0673c2935a",
+      "url": "https://media.suub.uni-bremen.de/bitstream/elib/3700/1/00010141.pdf"
+    },
+    "cig-east.pdf": {
+      "bytes": 902877,
+      "sha256": "00d1bec210ad9188d751131136041482c8a285f6e4ea43fd52af580e3809bb06",
+      "url": "https://bd.iberiagraeca.net/yacimientos/94/reportPDF"
+    },
+    "cig-west.pdf": {
+      "bytes": 921302,
+      "sha256": "7eb7a9e0a3bc37f451a7fdaf039e18f6787da716ef8e4b9fc3e287eefcfbf81a",
+      "url": "https://bd.iberiagraeca.net/yacimientos/24/reportPDF"
+    },
+    "cig11890.html": {
+      "bytes": 18721,
+      "sha256": "36dc08ebc2474757b0a7580e957558569cff86c719603c2871161e88ee330aa5",
+      "url": "https://bd.iberiagraeca.net/fichas/11890"
+    },
+    "cig1443.html": {
+      "bytes": 16306,
+      "sha256": "b040bdf70698c146a33f1d9fa4754688e1b1e72773f26c1590df70aec067b128",
+      "url": "https://bd.iberiagraeca.net/fichas/1443"
+    },
+    "cig1984.html": {
+      "bytes": 15752,
+      "sha256": "3b7c48a3ac49207f255ff28a71edafeee919d6f6206cdb314f3b6d793d2d7738",
+      "url": "https://bd.iberiagraeca.net/fichas/1984"
+    },
+    "cig1984.jpg": {
+      "bytes": 46409,
+      "sha256": "565f9dd1619637cf53fe2de222c3c53b99a25aa31b948b1d25ee8535cb1cc0c3",
+      "url": "https://bd.iberiagraeca.net/storage/bfotos/cerro_del_mar,_s-n_1a.jpg"
+    },
+    "cig1985.html": {
+      "bytes": 17193,
+      "sha256": "c1577e0c7f894c97d43307abd75074067ef687f1443120864632331d905ec13c",
+      "url": "https://bd.iberiagraeca.net/fichas/1985"
+    },
+    "cig1985.jpg": {
+      "bytes": 90714,
+      "sha256": "4d13afc5ffe8f718a3df982c6f18b279adec60c0a1f2bb32be90ff7e6752e860",
+      "url": "https://bd.iberiagraeca.net/storage/bfotos/cerro_del_mar,_s-n_1.jpg"
+    },
+    "cig1994.html": {
+      "bytes": 18048,
+      "sha256": "f29b075b7b55c8ad15f08a30ead0dfeede09fe531e8d040e0afcee5cda21bc74",
+      "url": "https://bd.iberiagraeca.net/fichas/1994"
+    },
+    "cig1995.html": {
+      "bytes": 16625,
+      "sha256": "59eaa449895a5f9645e4aafcec2fb0631c09ca97a73a360beeb5a83d89fec1c3",
+      "url": "https://bd.iberiagraeca.net/fichas/1995"
+    },
+    "cig1996.html": {
+      "bytes": 17112,
+      "sha256": "ade354703fcb8e78991464a5618001b4efde75a255cae66777160c21dfe251e1",
+      "url": "https://bd.iberiagraeca.net/fichas/1996"
+    },
+    "cig212.html": {
+      "bytes": 20437,
+      "sha256": "8f2f8451eab2f0badc24ec7cc5a979609fa3c3d9f18e2bc406207760d787ee4a",
+      "url": "https://bd.iberiagraeca.net/fichas/212"
+    },
+    "cig213.html": {
+      "bytes": 22790,
+      "sha256": "75fafad26acae47cdeb2ecb2abb3b9c5250a4c0a3b1b6e6cdd0d256f831d8641",
+      "url": "https://bd.iberiagraeca.net/fichas/213"
+    },
+    "cig2244.html": {
+      "bytes": 21517,
+      "sha256": "72b2013c3906e0b274477110d06aa1897e4f350edb3e262d9730af27e711231d",
+      "url": "https://bd.iberiagraeca.net/fichas/2244"
+    },
+    "cig2245.html": {
+      "bytes": 16494,
+      "sha256": "4558ac865066bc3134b22f587c2011912fd5b118339ec05ef67be95f0b1df3b1",
+      "url": "https://bd.iberiagraeca.net/fichas/2245"
+    },
+    "cig2246.html": {
+      "bytes": 15765,
+      "sha256": "b22e2862f562da25f088733b3524c3b9d324d7e8ad8831316c09b3f53cf331db",
+      "url": "https://bd.iberiagraeca.net/fichas/2246"
+    },
+    "cig2247.html": {
+      "bytes": 16934,
+      "sha256": "63b24d3c54a43d1f011284202fb57a6f2c07e32ce4a6b8106afe45c96cb6c8bf",
+      "url": "https://bd.iberiagraeca.net/fichas/2247"
+    },
+    "cig2248.html": {
+      "bytes": 16938,
+      "sha256": "fe179f8b3cb8f968ac17991c89454a7b2dc350ccf8fa06cc07dedf792a11278c",
+      "url": "https://bd.iberiagraeca.net/fichas/2248"
+    },
+    "cig2249.html": {
+      "bytes": 16938,
+      "sha256": "73b849220bdc5041822db6b9160e6553f651b33a9150467e4338919279144ed5",
+      "url": "https://bd.iberiagraeca.net/fichas/2249"
+    },
+    "cig2250.html": {
+      "bytes": 16944,
+      "sha256": "edd2fc7fe950dd1e5d0987d3a1d744513823e32c4d441b557fa2d972f2e680c9",
+      "url": "https://bd.iberiagraeca.net/fichas/2250"
+    },
+    "cig2251.html": {
+      "bytes": 16938,
+      "sha256": "f4a758c2072b7617834c458115a1ead5ace2b2d8d90c5ea4853c38ace5830aff",
+      "url": "https://bd.iberiagraeca.net/fichas/2251"
+    },
+    "cig2263.html": {
+      "bytes": 17239,
+      "sha256": "4ec873997a6e09271148983937d54a910dab8fd27f61927606f0f1c30e90205d",
+      "url": "https://bd.iberiagraeca.net/fichas/2263"
+    },
+    "cig2264.html": {
+      "bytes": 17240,
+      "sha256": "73ec089fca78216cbaa0d4b211addb43c78aed84590e5dcee829013edb4874dc",
+      "url": "https://bd.iberiagraeca.net/fichas/2264"
+    },
+    "cig2265.html": {
+      "bytes": 17244,
+      "sha256": "8173f6a43a2f14e920ce86504f1d91b6a1298d42a972b4bccb4ee92bcb7db751",
+      "url": "https://bd.iberiagraeca.net/fichas/2265"
+    },
+    "cig2269.html": {
+      "bytes": 17244,
+      "sha256": "f00d7154fd843b9bc75fbea9dc84ba153b91dc89342585533c88e64e7142feaa",
+      "url": "https://bd.iberiagraeca.net/fichas/2269"
+    },
+    "cig2270.html": {
+      "bytes": 17241,
+      "sha256": "6ccf9b9423923e8b14fbebd43a20a5ff38e7e1aae9fbd8bfe0efd05d3a77fcd0",
+      "url": "https://bd.iberiagraeca.net/fichas/2270"
+    },
+    "cig2271.html": {
+      "bytes": 17244,
+      "sha256": "144208f28dd7ce7866c9f801a17e6ca4fd155b5334d8c9546eb2e676322b6715",
+      "url": "https://bd.iberiagraeca.net/fichas/2271"
+    },
+    "cig2272.html": {
+      "bytes": 17231,
+      "sha256": "64f7c4cf6352a39dd50f744ae2a5cd9a9d7b3e37804c9115dc5f7306b6f0bf10",
+      "url": "https://bd.iberiagraeca.net/fichas/2272"
+    },
+    "cig2273.html": {
+      "bytes": 18764,
+      "sha256": "c16a0417bbf7a8dae33d7a5d29dcc46b7b05dff8e3e801a44b6d621b4a3cc9cf",
+      "url": "https://bd.iberiagraeca.net/fichas/2273"
+    },
+    "cig2274.html": {
+      "bytes": 16983,
+      "sha256": "e3fdbde4e9c5f73df739e6804b75d050c30ba4814d46d8f1b3534de02bfce6f2",
+      "url": "https://bd.iberiagraeca.net/fichas/2274"
+    },
+    "cig2276.html": {
+      "bytes": 17008,
+      "sha256": "761c4dd1636dfb9bfc86a55534ef31b1b3fe30e3bbfd87455ac438496f429e3d",
+      "url": "https://bd.iberiagraeca.net/fichas/2276"
+    },
+    "cig2278.html": {
+      "bytes": 16512,
+      "sha256": "d5a06af22bc6dc7dfe1e58222038b5569406e3fcb76e611bdd7fa5b1bd278688",
+      "url": "https://bd.iberiagraeca.net/fichas/2278"
+    },
+    "cig2280.html": {
+      "bytes": 21881,
+      "sha256": "85ddafdc8b344406a5c72dc76cd0cb8d3245315023c1c12621083db0fa8fd388",
+      "url": "https://bd.iberiagraeca.net/fichas/2280"
+    },
+    "cig2282.html": {
+      "bytes": 23180,
+      "sha256": "312a66da2ef4a8012d9bd066e412937d7a38f4b8e21e0d962da4ef9a1edcca3b",
+      "url": "https://bd.iberiagraeca.net/fichas/2282"
+    },
+    "cig2288.html": {
+      "bytes": 23018,
+      "sha256": "63352bf75061d27ab1e379aa0e1272710c0d6a6da0821875067eb1a0a9ba9ff6",
+      "url": "https://bd.iberiagraeca.net/fichas/2288"
+    },
+    "cig2290.html": {
+      "bytes": 21012,
+      "sha256": "b9e9082cc909eed5360a57a61fc75ee4a39c84411d145895a0a750768dd402d2",
+      "url": "https://bd.iberiagraeca.net/fichas/2290"
+    },
+    "cig2467.html": {
+      "bytes": 18698,
+      "sha256": "77c4fbb9a8a71d8a3ee3bca07c9212cc378a1ca039adba2af7823f11b710a573",
+      "url": "https://bd.iberiagraeca.net/fichas/2467"
+    },
+    "cig2539.html": {
+      "bytes": 18181,
+      "sha256": "5d185ae765244ec916823800337803230fae9bc30338b55cd68978908acb8a41",
+      "url": "https://bd.iberiagraeca.net/fichas/2539"
+    },
+    "cig2542.html": {
+      "bytes": 18195,
+      "sha256": "70f0fe2d2075a2f9d9fa250ca85efc2f07403712f9f4e9713cb663d99cc0f9e0",
+      "url": "https://bd.iberiagraeca.net/fichas/2542"
+    },
+    "cig2544.html": {
+      "bytes": 18185,
+      "sha256": "0b35e8b8742576dcd1738583bc61be4414c0be883928ce56b6d8046180378150",
+      "url": "https://bd.iberiagraeca.net/fichas/2544"
+    },
+    "cig2550.html": {
+      "bytes": 17256,
+      "sha256": "32ec694c989b4bf28ab8b79a9613456b61ff2bbb102ac36e64b3805acf304d07",
+      "url": "https://bd.iberiagraeca.net/fichas/2550"
+    },
+    "cig2551.html": {
+      "bytes": 17246,
+      "sha256": "1cdb0ef98ddb67724e5c305468a8ee2c8443628f694b5bb606170be513d2c948",
+      "url": "https://bd.iberiagraeca.net/fichas/2551"
+    },
+    "cig2552.html": {
+      "bytes": 18982,
+      "sha256": "3b29ebe24b8689ac01ed3f42ef2ce91981f2dbb70f9e751e743260b8dd2ad90a",
+      "url": "https://bd.iberiagraeca.net/fichas/2552"
+    },
+    "cig2553.html": {
+      "bytes": 18506,
+      "sha256": "3e0abbbe52da7079d88d4dfece467fb9d6557eeb614d5f405d129d14a0488876",
+      "url": "https://bd.iberiagraeca.net/fichas/2553"
+    },
+    "cig2554.html": {
+      "bytes": 17241,
+      "sha256": "499e6f06aa1899d4b2e44ba250229adba8595dc631a792755667798535f0eb92",
+      "url": "https://bd.iberiagraeca.net/fichas/2554"
+    },
+    "cig2579.html": {
+      "bytes": 18571,
+      "sha256": "e712fefb704becf0700e95ca44a8dc7316531af0143d122fcdea30cd6ba38af8",
+      "url": "https://bd.iberiagraeca.net/fichas/2579"
+    },
+    "cig2579.jpg": {
+      "bytes": 109888,
+      "sha256": "0df439b2c7b3ed4d7beffcb1b10a8bb235949f1d3dd62446f55292c98afec07b",
+      "url": "https://bd.iberiagraeca.net/storage/bfotos/toscanos,_tm_67-152-1018_y_67-120-134.jpg"
+    },
+    "cig2579.pdf": {
+      "bytes": 167248,
+      "sha256": "dd2bc8764c76ee919e47800da833b5b4757cc36392940734b48b1dbf45297500",
+      "url": "https://bd.iberiagraeca.net/pdf/2579"
+    },
+    "cig2683.html": {
+      "bytes": 16359,
+      "sha256": "5cdc95270c1c61b73c3c1d82c5acf11c91dfedfc8bd125f7889c1a2c8850f3f0",
+      "url": "https://bd.iberiagraeca.net/fichas/2683"
+    },
+    "cig2683.jpg": {
+      "bytes": 64687,
+      "sha256": "eadcca3722661d9408c63c4b2c47eb64fb5d6455d480eafd956cd52e69c32604",
+      "url": "https://bd.iberiagraeca.net/storage/bfotos/toscanos,_s-n_1.jpg"
+    },
+    "cig2684.html": {
+      "bytes": 16299,
+      "sha256": "03d46e7205f5f538a82ebeb5907f916de26c83ccdc5002d012b5cbb5dadf5e02",
+      "url": "https://bd.iberiagraeca.net/fichas/2684"
+    },
+    "cig2684.jpg": {
+      "bytes": 45662,
+      "sha256": "8c0474e3f75e248cb2ad61a6d889a2cbd17074bbfb2ea258064fa9d60e90bbe2",
+      "url": "https://bd.iberiagraeca.net/storage/bfotos/toscanos,_s-n_2.jpg"
+    },
+    "cig2685.html": {
+      "bytes": 16295,
+      "sha256": "8a19144492ac0df1b8d0ef1fffd51c8faa90933ef3f22a0cb5e1433eb3814e40",
+      "url": "https://bd.iberiagraeca.net/fichas/2685"
+    },
+    "cig2685.jpg": {
+      "bytes": 39521,
+      "sha256": "bddab78fb73c71f0fcd73cf3e4592dc20b67f818b1037cabf03fdf1bb2bf9652",
+      "url": "https://bd.iberiagraeca.net/storage/bfotos/toscanos,_s-n_3.jpg"
+    },
+    "cig2763.html": {
+      "bytes": 14650,
+      "sha256": "e5f31ce5566af78d51194b0f8670399459bfde196dd6f6688279e9dd4e67dfad",
+      "url": "https://bd.iberiagraeca.net/fichas/2763"
+    },
+    "cig2764.html": {
+      "bytes": 14161,
+      "sha256": "5889a715efbf722dd9bbf850433d96ba589cc28c85e7afe5476b463eb1c0c5a2",
+      "url": "https://bd.iberiagraeca.net/fichas/2764"
+    },
+    "cig2765.html": {
+      "bytes": 14161,
+      "sha256": "19dcb76e0eed2687b9eeb541d4fb71cc33f3f8e5e0a94ded8849b44a16317b9c",
+      "url": "https://bd.iberiagraeca.net/fichas/2765"
+    },
+    "cig2766.html": {
+      "bytes": 14184,
+      "sha256": "9fc23670276ad900e10d4a2a7315af96b71a595519e87d06cde236391ebd9484",
+      "url": "https://bd.iberiagraeca.net/fichas/2766"
+    },
+    "cig2767.html": {
+      "bytes": 14434,
+      "sha256": "0f542ed0b877333861a323974e7ec1c2333bda9a2a7e8f20e0de5ee2acc34f36",
+      "url": "https://bd.iberiagraeca.net/fichas/2767"
+    },
+    "cig2768.html": {
+      "bytes": 14139,
+      "sha256": "76c82b39b2fb6243fa0b9cef95d83379c500604d13deda464ce9fa772ee74ba8",
+      "url": "https://bd.iberiagraeca.net/fichas/2768"
+    },
+    "cig2769.html": {
+      "bytes": 14905,
+      "sha256": "cb5872367a22272c3510a0add7768d50926c636cefbb2f42bbf563639c77c6e2",
+      "url": "https://bd.iberiagraeca.net/fichas/2769"
+    },
+    "cig2770.html": {
+      "bytes": 14906,
+      "sha256": "677385697e7655f5a8f254254daec3fe5e041931c22e1d577d335b73478dc679",
+      "url": "https://bd.iberiagraeca.net/fichas/2770"
+    },
+    "cig2771.html": {
+      "bytes": 14133,
+      "sha256": "2d3a92fdf4d6655b8aa898ef927684b97f03bc742c0f94024637e546e8251f33",
+      "url": "https://bd.iberiagraeca.net/fichas/2771"
+    },
+    "cig2772.html": {
+      "bytes": 14154,
+      "sha256": "fb2be8a86ba37e21555800409916a478e6588ba1184b30e245740460443f215a",
+      "url": "https://bd.iberiagraeca.net/fichas/2772"
+    },
+    "cig2773.html": {
+      "bytes": 14152,
+      "sha256": "a6927e721c683e91477f29be7e5f3623c1e11dd1d7221e7c0b716681b95b983a",
+      "url": "https://bd.iberiagraeca.net/fichas/2773"
+    },
+    "cig2774.html": {
+      "bytes": 14104,
+      "sha256": "84bb7a8c21a65869ed469615582fef46d6f836aef99c691cfc259340b884f1ce",
+      "url": "https://bd.iberiagraeca.net/fichas/2774"
+    },
+    "cig3145.html": {
+      "bytes": 17158,
+      "sha256": "9d3e21f4a708b48a8943f142d131b1a7394364a37a497bc775b7b5d1b446fdd7",
+      "url": "https://bd.iberiagraeca.net/fichas/3145"
+    },
+    "cig3153.html": {
+      "bytes": 17461,
+      "sha256": "7d7551d461f895d2e5ef8aadd7d9ee1f292464d245cb640df9b3a57ca3c87a10",
+      "url": "https://bd.iberiagraeca.net/fichas/3153"
+    },
+    "cig3154.html": {
+      "bytes": 16189,
+      "sha256": "d6044147ac795284ddda120559dc0da672adc4bd85e5236ec386ac0cc780d756",
+      "url": "https://bd.iberiagraeca.net/fichas/3154"
+    },
+    "cig3155.html": {
+      "bytes": 17461,
+      "sha256": "32a3b07642e8b8611032669dbf4b6bb5c82929e93827b80d321cc223fe1fa1aa",
+      "url": "https://bd.iberiagraeca.net/fichas/3155"
+    },
+    "cig3156.html": {
+      "bytes": 17175,
+      "sha256": "adefa6743573935afaab4a6fac2e4cd7a3fda2d316dff643de4b953070c41fc2",
+      "url": "https://bd.iberiagraeca.net/fichas/3156"
+    },
+    "cig3157.html": {
+      "bytes": 16189,
+      "sha256": "070ce0ba7278535c0e6d72fc7d3b39926e48092b575368d069fccad001452bfb",
+      "url": "https://bd.iberiagraeca.net/fichas/3157"
+    },
+    "cig3158.html": {
+      "bytes": 17151,
+      "sha256": "a00ea8425d430224d76f59c9d3c905c5b4d10a8057f705e8a8a2a88ac0949cab",
+      "url": "https://bd.iberiagraeca.net/fichas/3158"
+    },
+    "cig3159.html": {
+      "bytes": 17183,
+      "sha256": "b5510b8e6c3935e7044170178b089791ab5967a0e71a7a35bd1bd3c71662e36f",
+      "url": "https://bd.iberiagraeca.net/fichas/3159"
+    },
+    "cig3160.html": {
+      "bytes": 16243,
+      "sha256": "381dfff3e4ca28ad0bfeb7d1a08f3deb1b6e8d298de0a39727032c257f1333e0",
+      "url": "https://bd.iberiagraeca.net/fichas/3160"
+    },
+    "cig3161.html": {
+      "bytes": 16244,
+      "sha256": "e4ce023d0d04ac51db5352a3fa1de7e1ca050ad1126d0e318466821486daf185",
+      "url": "https://bd.iberiagraeca.net/fichas/3161"
+    },
+    "cig3162.html": {
+      "bytes": 16243,
+      "sha256": "ad9b83059fa61df8455c7224ec367e13a5531217a8e566a4d45ca26d04397608",
+      "url": "https://bd.iberiagraeca.net/fichas/3162"
+    },
+    "cig3168.html": {
+      "bytes": 16652,
+      "sha256": "7c49a8a314643895bbbe445b7eabb124e5c0197b2fd8e08299ebeb5e8303a229",
+      "url": "https://bd.iberiagraeca.net/fichas/3168"
+    },
+    "cig3169.html": {
+      "bytes": 16648,
+      "sha256": "c10ececee83e84aa74e47ae1a2acd50953f5ed2de0d4bcdcb3edb41e3264fcb7",
+      "url": "https://bd.iberiagraeca.net/fichas/3169"
+    },
+    "cig3170.html": {
+      "bytes": 16648,
+      "sha256": "32ebe2f7d6a0c44f262bc28c0aecd0a9d1737b51a17eb66bcc5189fac22aebd5",
+      "url": "https://bd.iberiagraeca.net/fichas/3170"
+    },
+    "cig3171.html": {
+      "bytes": 16645,
+      "sha256": "4bba06df3193dbd32202fe0cae5901d7646d1657106de5f555e4042c9f1bb4a5",
+      "url": "https://bd.iberiagraeca.net/fichas/3171"
+    },
+    "city.pdf": {
+      "bytes": 1300736,
+      "sha256": "a0d5a8e90931a529420b0223929ffb365e9b9debda7bea33cbe78833341e6ad9",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/21189/1/AAA_2014_312_martinezruiz_lopezdevega8_malaga.pdf"
+    },
+    "dig67-74.pdf": {
+      "bytes": 206698,
+      "sha256": "eff146a4cc2c3e12b07826451bc603b90884e1b21fea822127745f0f64c604bf",
+      "url": "https://publications.dainst.org/books/dai/catalog/download/1690/1838/3086"
+    },
+    "dig67.pdf": {
+      "bytes": 25062543,
+      "sha256": "f16bfd41ba0e034fa3ad1db97c9d023261d6bd339cc07e1cae8b3f8ca4ac59c3",
+      "url": "https://publications.dainst.org/books/dai/catalog/download/1690/1838/3086"
+    },
+    "east.html": {
+      "bytes": 91079,
+      "sha256": "37115a98d33bc393ed86396f2e7aeb8b257aff4b62931ebb70be12f38772eb98",
+      "url": "https://turismo.velezmalaga.es/visitas/monumentos/cerro-del-mar"
+    },
+    "east.pdf": {
+      "bytes": 9575399,
+      "sha256": "2d786df24b506cb56ff6c7928f925dff494a5d31cb069fdbdf0b2a8eacd70cc9",
+      "url": "https://aeaa.es/wp-content/uploads/2021/05/baja-epoca-cultura-iberica.pdf"
+    },
+    "hek-128.pdf": {
+      "bytes": 59225,
+      "sha256": "b07e104143696fb78079cca8e8c9c4724ca5227fc91b5db6a1d0c5844c83cad6",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/20/39/_ebook.pdf"
+    },
+    "hek.pdf": {
+      "bytes": 8721367,
+      "sha256": "237a351e9eacaffa59b51449c4c806dc510b0d12d8d16968ae1646a7e1718ae4",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/20/39/_ebook.pdf"
+    },
+    "herit.html": {
+      "bytes": 94822,
+      "sha256": "d79e061ba33e1b3abd54ed34495e1d79f2cf1f35a852ffe54a846a5948ba556a",
+      "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/areas/cultura/bienes-culturales/catalogo-pha/consulta/detalle/004044002831.html"
+    },
+    "hydro.pdf": {
+      "bytes": 2630124,
+      "sha256": "d957a7c6ff4418ba124d40ab33194ff3fc6d6d682c1aae001af6eaf51437792b",
+      "url": "https://cehiuma.uma.es/wp-content/uploads/Guia_Hidrogeodia_2022.pdf"
+    },
+    "maen.html": {
+      "bytes": 33151,
+      "sha256": "aa1e0a47140d76257beca53ee7e6d5201bad3f77300574d45045974829ae19eb",
+      "url": "https://tesauros.cultura.gob.es/tesauros/toponimiahistorica/1211448.html"
+    },
+    "mark.pdf": {
+      "bytes": 373661,
+      "sha256": "bb3448c6dd02874d2703e4eb2682d28bc2ea44ea7197d436e10d5e4460afb20f",
+      "url": "https://riull.ull.es/xmlui/bitstream/handle/915/22058/F_32_%282020%29_02.pdf"
+    },
+    "names.pdf": {
+      "bytes": 8701165,
+      "sha256": "d1755ba9d175bed1a865e681fdd4c78a4975eccb060df2a9e7a74b8c788c3056",
+      "url": "https://stephanos.symmachus.org/stephanos_ethnika_translations.pdf"
+    },
+    "nieme.pdf": {
+      "bytes": 1237704,
+      "sha256": "16e9cf0c6d59317e3227f26aa1529340e3187c762c5d2b2689e263ee9eda438d",
+      "url": "https://idus.us.es/server/api/core/bitstreams/c15fd967-9347-4630-9a7e-e771d9c0c2f3/content"
+    },
+    "pin.html": {
+      "bytes": 19868,
+      "sha256": "31ec980d93a07bf09555a4f3850a72780fe3c2aa405ef43ff33cb2c73fa922a7",
+      "url": "https://topostext.org/place/367-41UMai"
+    },
+    "roza.pdf": {
+      "bytes": 1247955,
+      "sha256": "7c97e8783b4ae8ef61bcf6be0a22bcd1ed0db6eb5611c4f41c22dbc29c226348",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17224/1/AAA_1998_092_suarezpadilla_asentamientofenicioderoza_malaga.pdf"
+    },
+    "siege.pdf": {
+      "bytes": 11188260,
+      "sha256": "635456c30c4600d046972f50015b1d0450559ac5dc9fe36afd926ad84d760854",
+      "url": "https://riuma.uma.es/xmlui/bitstream/10630/11576/1/TD_FERNANDEZ_CAMACHO.pdf"
+    },
+    "strabo.html": {
+      "bytes": 624487,
+      "sha256": "a9e2fc32147499dddb2693109e15847d7ae8bfbf1f56a793c9371ddabf070cfb",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-eng4%3A3.4/"
+    },
+    "trade-oil.pdf": {
+      "bytes": 836016,
+      "sha256": "2d33961984b8e27e4dc7cf2b128700663f14cbd81138d7bd58b0322b5eae7fe7",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/6009757.pdf"
+    },
+    "trade.pdf": {
+      "bytes": 1833817,
+      "sha256": "d1536d5f38d22260a7eb5cf06f8ca324b66e7c2767fd936b1bdd7e46efe714f1",
+      "url": "https://www.exofficinahispana.org/wp-content/uploads/2025/01/SECAH3_5_Corralesetal.pdf"
+    },
+    "west.pdf": {
+      "bytes": 541514,
+      "sha256": "f1d1897b1a098a7a3f663723a43d4f2c8b8c0ef8b579b791d8fa4c80ec065165",
+      "url": "https://oai.e-spacio.uned.es/server/api/core/bitstreams/c707668a-7564-4764-8025-f1473e0feedf/content"
+    }
+  },
+  "extracts": {
+    "arteaga.pdf": [
+      "velez/east.pdf",
+      60,
+      61,
+      62,
+      72,
+      73
+    ],
+    "west.pdf": [
+      "myous/velez.pdf",
+      47,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "hek-128.pdf": [
+      "velez/hek.pdf",
+      128
+    ],
+    "dig67-74.pdf": [
+      "velez/dig67.pdf",
+      74
+    ],
+    "bremen-86.pdf": [
+      "velez/bremen.pdf",
+      86
+    ],
+    "bremen-87.pdf": [
+      "velez/bremen.pdf",
+      87
+    ],
+    "bremen-170.pdf": [
+      "velez/bremen.pdf",
+      170
+    ]
+  },
+  "reports": {
+    "west": [
+      "Toscanos",
+      24,
+      58
+    ],
+    "east": [
+      "Cerro del Mar",
+      94,
+      14
+    ]
+  },
+  "cropExplanation": "Hand-picked painted outlines in the rotated published drawings, not physical measurements. Pixel rectangles (left,top,right,bottom), on 1080px-long-side spread p.146 and original CIG images. Turn the spread crops clockwise using one quarter turn for comparison.",
+  "drawings": [
+    [
+      "a",
+      1984,
+      [
+        228,
+        531,
+        316,
+        610
+      ],
+      [
+        165,
+        350,
+        323,
+        534
+      ]
+    ],
+    [
+      "b",
+      1985,
+      [
+        100,
+        101,
+        288,
+        327
+      ],
+      [
+        222,
+        117,
+        505,
+        354
+      ]
+    ]
+  ],
+  "question": "Can we date an obstruction at the mouth, not merely the abandonment of one landing, before Plato? Did any Greek text originate locally?"
+}

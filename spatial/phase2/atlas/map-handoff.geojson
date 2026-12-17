@@ -1,0 +1,107 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -13.820524,
+          28.750218
+        ],
+        "type": "Point"
+      },
+      "id": "lobos",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=28.750218%2C-13.820524",
+        "imageCaption": "NASA/GSFC/JPL MISR Team, 29 February 2000, regional context only; no artefact visibility inferred.",
+        "imageSourceId": "NASA-PIA02602",
+        "imageUrl": "https://science.nasa.gov/photojournal/multi-angle-view-of-the-canary-islands/",
+        "locationClass": "ordinary",
+        "name": "Lobos",
+        "observation": "Roman workshop evidence; island reference only.",
+        "precision": "Gazetteer representative point, island-scale precision only.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.geonames.org/search.html?country=ES&q=&startRow=1250"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -13.641,
+          29.01
+        ],
+        "type": "Point"
+      },
+      "id": "lanzarote",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=29.010000%2C-13.641000",
+        "imageCaption": "NASA/GSFC/JPL MISR Team, 29 February 2000, regional context only; no artefact visibility inferred.",
+        "imageSourceId": "NASA-PIA02602",
+        "imageUrl": "https://science.nasa.gov/photojournal/multi-angle-view-of-the-canary-islands/",
+        "locationClass": "ordinary",
+        "name": "Lanzarote",
+        "observation": "Buenavista dating comparison; island reference only.",
+        "precision": "Gazetteer representative point, island-scale precision only.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.geonames.org/2515699/lanzarote.html"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -13.510536,
+          29.249618
+        ],
+        "type": "Point"
+      },
+      "id": "graciosa",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=29.249618%2C-13.510536",
+        "imageCaption": "NASA/GSFC/JPL MISR Team, 29 February 2000, regional context only; no artefact visibility inferred.",
+        "imageSourceId": "NASA-PIA02602",
+        "imageUrl": "https://science.nasa.gov/photojournal/multi-angle-view-of-the-canary-islands/",
+        "locationClass": "ordinary",
+        "name": "La Graciosa",
+        "observation": "Beachrock pottery comparison; island reference only.",
+        "precision": "Gazetteer representative point, island-scale precision only.",
+        "sensitivity": "public",
+        "sourceRecord": "https://www.geonames.org/advanced-search.html?q=Otoki%2F&startRow=150"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          9.17,
+          4.203
+        ],
+        "type": "Point"
+      },
+      "id": "cameroon",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=4.203000%2C9.170000",
+        "imageCaption": "Smithsonian GVP catalogue context; not a new image observation.",
+        "imageSourceId": "GVP-224010",
+        "imageUrl": "https://volcano.si.edu/volcano.cfm?vn=224010",
+        "locationClass": "ordinary",
+        "name": "Mount Cameroon",
+        "observation": "GVP 224010 catalogue point, not a dated deposit or a demonstrated ancient waypoint.",
+        "precision": "Catalogue reference at supplied precision.",
+        "sensitivity": "public",
+        "sourceRecord": "https://volcano.si.edu/volcano.cfm?vn=224010"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-07-30",
+  "goal_status": "active",
+  "goal_complete": false,
+  "question": "Do western Iberian Copper Age ditched settlements join the diagnostic Atlantis feature bundle in one dated context?",
+  "claim_boundary": "These are public archaeological controls and source-region AOIs, not Atlantis identifications or fieldwork targets.",
+  "controls": [
+    {
+      "id": "valencina",
+      "name": "Valencina de la Concepcion-Castilleja",
+      "public_locator": {
+        "latitude": 37.420994,
+        "longitude": -6.073565,
+        "precision": "official public museum and archaeological-site visitor locator, not excavation centroid or protected boundary",
+        "source": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/valencina-de-la-concepcion-museo-municipal-y-yacimientos-arqueologicos"
+      },
+      "chronology": "approximately 3300/3200-2200 cal BCE, with sparse Early Bronze Age remains approximately 1900-1700 cal BCE",
+      "scale_ha": 460,
+      "positive_features": [
+        "western Lower Guadalquivir palaeoestuary setting",
+        "exceptional aggregation scale",
+        "Copper Age metallurgy",
+        "exotic and high-value materials",
+        "successive provisional plans now number enclosures 1-9",
+        "excavated cuts recuts and intersections demonstrate a multi-phase sequence"
+      ],
+      "failed_identity_gates": [
+        "approximately six millennia later than Plato's literal date",
+        "not a submerged city",
+        "latest plan contains intersecting incomplete and differently shaped circuits rather than synchronous concentric rings",
+        "no demonstrated water-filled navigable function",
+        "reviewed reports do not document a tsunami or marine-inundation horizon or a site-wide terminal destruction surface despite a coeval regional Doñana marine-event interval",
+        "no independent pre-Platonic Atlantis transmission"
+      ],
+      "phase_sequence": [
+        "ditch 10 cuts older structures and ditches 11-12",
+        "ditch 1 has an older narrow V-section and a later broad U-section",
+        "enclosure 9 is cut by the double ditch of enclosure 5"
+      ],
+      "functional_limit": "A water-filled or navigable function is not demonstrated in the reviewed reports.",
+      "evidence_grade": {
+        "large_multi_phase_settlement_and_local_excavated_sequence": "E4",
+        "complete_enclosure_reconstruction": "E2",
+        "atlantis_identity": "E0"
+      },
+      "origin_family": {
+        "id": "OF-IB-VALENCINA-NORTH",
+        "independent_for_atlantis_corroboration": false,
+        "reason": "The 2019, TABULA, and 2022-campaign publications are successive outputs from one excavation and geomagnetic program."
+      },
+      "status": "retained_western_archaeological_source_control_not_atlantis",
+      "sources": [
+        "https://doi.org/10.34780/52hm-323h",
+        "https://doi.org/10.30827/cpag.v33i0.28338",
+        "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/34907",
+        "https://doi.org/10.30827/cpag.v35i0.34985",
+        "https://doi.org/10.1007/s10963-018-9114-2",
+        "https://doi.org/10.3390/min14020194",
+        "https://doi.org/10.3390/min10110956",
+        "https://www.juntadeandalucia.es/boja/2010/44/45"
+      ]
+    },
+    {
+      "id": "marroquies-bajos",
+      "name": "Marroquies Bajos",
+      "public_locator": {
+        "latitude": 37.78325,
+        "longitude": -3.78567,
+        "precision": "public community locator, not official protected polygon or excavation centroid",
+        "source": "OpenStreetMap community map"
+      },
+      "chronology": "third millennium BCE into the first half of the second millennium BCE; aggregation peak approximately 2450 cal BCE",
+      "scale_ha": 113,
+      "positive_features": [
+        "at least six concentric enclosure ditches",
+        "large inner settlement",
+        "outer storage and field zone",
+        "associated walls palisades and bastions",
+        "published irrigation and water-supply interpretation"
+      ],
+      "failed_identity_gates": [
+        "approximately seven millennia later than Plato's literal date",
+        "inland rather than Atlantic or maritime",
+        "no marine destruction or submergence",
+        "multi-phase use and remodelling rather than one terminal event",
+        "no independent pre-Platonic Atlantis transmission"
+      ],
+      "status": "retained_ring_and_hydraulic_control_not_atlantis",
+      "sources": [
+        "https://doi.org/10.1017/eaa.2024.42",
+        "https://doi.org/10.1017/eaa.2020.4",
+        "https://doaj.org/article/56c6f05bc4e14c05a9873e69934a9826",
+        "https://www.juntadeandalucia.es/boja/1997/95/7"
+      ]
+    }
+  ],
+  "comparison": {
+    "feature_fragmentation": {
+      "valencina": "western palaeoestuary, scale, metallurgy, exotic wealth, and multiple enclosures",
+      "marroquies_bajos": "six concentric ditches and possible hydraulic function",
+      "missing_joint_features": [
+        "western maritime polity",
+        "synchronous concentric water-ring urban plan",
+        "coeval site-level marine destruction and abandonment",
+        "independent pre-Platonic diagnostic transmission"
+      ]
+    },
+    "single_site_bundle_found": false,
+    "effect": "Supplies real split-feature controls compatible with deliberate source combination or a broader literary construction while rejecting both sites as Atlantis; it does not distinguish those literary alternatives."
+  },
+  "reversal_tests": [
+    "Build a phase-resolved plan and directly demonstrate any contemporaneous water-and-land circuit function.",
+    "Synchronize a marine or seismic destruction surface with occupation loss.",
+    "Demonstrate maritime polity evidence in the same phase.",
+    "Find a diagnostic pre-Platonic name or transmission chain independent of Plato."
+  ],
+  "fieldwork_authorized": false
+}

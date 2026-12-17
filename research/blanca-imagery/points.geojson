@@ -1,0 +1,456 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "crest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16689841,
+          36.62549022
+        ]
+      },
+      "properties": {
+        "name": "Bend in the narrow strip",
+        "featureRole": "candidate-point",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "IGN-MULTI",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62549022%2C-6.16689841",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cross",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.15763753,
+          36.62045579
+        ]
+      },
+      "properties": {
+        "name": "Strip near railway corridor",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "IGN-MULTI",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62045579%2C-6.15763753",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.15138765,
+          36.61741349
+        ]
+      },
+      "properties": {
+        "name": "Southern tonal band · comparison only",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "IGN-MULTI",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.61741349%2C-6.15138765",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "db",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.161250482,
+          36.62710848
+        ]
+      },
+      "properties": {
+        "name": "Castillo de Doña Blanca · public site label",
+        "featureRole": "known-site",
+        "sensitivity": "public",
+        "locationClass": "known-public",
+        "precision": "Existing published site reference",
+        "imageSourceId": "IGN-MULTI",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62710848%2C-6.161250482",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16639161,
+          36.6133839
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 1 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.6133839%2C-6.16639161",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16761613,
+          36.61326121
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 2 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.61326121%2C-6.16761613",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.15162121,
+          36.62945507
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 3 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62945507%2C-6.15162121",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16273756,
+          36.62789866
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 4 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62789866%2C-6.16273756",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16493523,
+          36.61603582
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 5 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.61603582%2C-6.16493523",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16630973,
+          36.62230697
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 6 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62230697%2C-6.16630973",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.1665401,
+          36.61428105
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 7 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.61428105%2C-6.1665401",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16452173,
+          36.6168578
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 8 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.6168578%2C-6.16452173",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.16920304,
+          36.61925635
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 9 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.61925635%2C-6.16920304",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rx10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.17450864,
+          36.62596332
+        ]
+      },
+      "properties": {
+        "name": "Spectral check 10 · no site identification",
+        "featureRole": "control",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Approximate display or 10 m cell locator; not survey accuracy.",
+        "imageSourceId": "S2C-2025",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.62596332%2C-6.17450864",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frame",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.17535946,
+              36.61264942
+            ],
+            [
+              -6.14186285,
+              36.61353819
+            ],
+            [
+              -6.14274062,
+              36.63514157
+            ],
+            [
+              -6.17624656,
+              36.63425211
+            ],
+            [
+              -6.17535946,
+              36.61264942
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Common 3 × 2.4 km study and image window",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Projected window, not a feature boundary",
+        "imageSourceId": "IGN-MULTI",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.6238965%2C-6.15905244",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "range",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.1718022,
+              36.6213047
+            ],
+            [
+              -6.15840218,
+              36.62166101
+            ],
+            [
+              -6.15863747,
+              36.62742182
+            ],
+            [
+              -6.17203847,
+              36.62706544
+            ],
+            [
+              -6.1718022,
+              36.6213047
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Middle kilometre, 21 test positions and flanks",
+        "featureRole": "research-aoi",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Projected window, not a feature boundary",
+        "imageSourceId": "IGN-MULTI",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.6238965%2C-6.15905244",
+        "fieldwork_authorized": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crop",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.17412221,
+              36.61518558
+            ],
+            [
+              -6.14899904,
+              36.61585282
+            ],
+            [
+              -6.14959804,
+              36.63056291
+            ],
+            [
+              -6.17472597,
+              36.62989532
+            ],
+            [
+              -6.17412221,
+              36.61518558
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Printed comparison window",
+        "featureRole": "image-footprint",
+        "sensitivity": "public",
+        "locationClass": "ordinary",
+        "precision": "Projected window, not a feature boundary",
+        "imageSourceId": "IGN-MULTI",
+        "imagePath": "plates/blanca17/compare.html",
+        "imageCaption": "Full extent in comparison viewer. Some check pixels outside summary crop.",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.6238965%2C-6.15905244",
+        "fieldwork_authorized": false
+      }
+    }
+  ]
+}

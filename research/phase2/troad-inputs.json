@@ -1,0 +1,480 @@
+{
+  "caseId": "troad",
+  "asOf": "2026-12-13",
+  "files": {
+    "chev.pdf": {
+      "bytes": 9474952,
+      "sha256": "f5f91a0cc935aedbae0b0629f23d9eadf5126ec9ae563c899ff4854e10cfdccf",
+      "url": "https://archive.org/download/descriptionofpla00lech/descriptionofpla00lech.pdf"
+    },
+    "chois.pdf": {
+      "bytes": 25865113,
+      "sha256": "5bb2b4b589434a335d477a79abcdec64d45bdc77d37b73cac759aa0df94893b4",
+      "url": "https://archive.org/download/gri_33125008279693/gri_33125008279693.pdf"
+    },
+    "clarke.pdf": {
+      "bytes": 29753220,
+      "sha256": "d3e3fe45572b8bb7ecf6b14bfc93866afabc84ef9f8b9e813607dd7a8b85eb65",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Travels_in_various_countries_of_Europe%2C_Asia_and_Africa_%28pt.2-sec.1%29_%28IA_32882019067704-travelsinvariou%29.pdf"
+    },
+    "die0.pdf": {
+      "bytes": 9507898,
+      "sha256": "943789ed646a7107783d44ab340105b4769cd9976a0cab17b8507df4220ad827",
+      "url": "https://archive.org/download/proclidiadochii00diehgoog/proclidiadochii00diehgoog.pdf"
+    },
+    "die1.pdf": {
+      "bytes": 13206947,
+      "sha256": "3d63d8470263446122a9685c26e6574a254f0af816ef52a8456139863dc44875",
+      "url": "https://archive.org/download/proclidiadochii04procgoog/proclidiadochii04procgoog.pdf"
+    },
+    "dsi.pdf": {
+      "bytes": 15120649,
+      "sha256": "ad532095884613b381085eab9aa7adc2d7517407bf1c82912694cb23a2658b04",
+      "url": "https://webdosya.csb.gov.tr/v2/ced/2026/11/ANAKKALE-2025-L-DR-20261111144244.pdf"
+    },
+    "iv.html": {
+      "bytes": 2510259,
+      "sha256": "ffd070fe58e403366351361a3fe13b0fa91196aa8c7317bf838e65cef2ec2a65",
+      "url": "https://plato.johnhboyer.com/Laws/book/4/"
+    },
+    "kay91.pdf": {
+      "bytes": 6344318,
+      "sha256": "e0321bdd187aead9b1c8ceba7783b129de7d509441fbf57cdeeac7c0123e99f3",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Troy-Kayan1991.pdf"
+    },
+    "kst.pdf": {
+      "bytes": 4705332,
+      "sha256": "8d78001a6cf269b63b9383e4dee6d2420c960cfe74e5c5f5b29fc80079313bce",
+      "url": "https://dergipark.org.tr/tr/download/article-file/956386"
+    },
+    "laws.html": {
+      "bytes": 3334264,
+      "sha256": "0607e3bab12fce8fc1106ea3ceb57ec394f03453d4f924b28f098454b6fca65a",
+      "url": "https://plato.johnhboyer.com/Laws/book/3/"
+    },
+    "ports.pdf": {
+      "bytes": 1197721,
+      "sha256": "bd179f745aea43eb76f772058fa3fca460eddc5fe660b6154b9e0159b8eb885a",
+      "url": "https://luwianstudies.org/?jet_download=e2067605156535d685ac9ece58469e339eab0191"
+    },
+    "protagoras.html": {
+      "bytes": 1253869,
+      "sha256": "453cde41e97547dd1dc50f61871fd98a7fe5df2759a3574b1761041a15a2dede",
+      "url": "https://adfonteslibrary.org/work-plato-protagoras"
+    },
+    "schliemann.html": {
+      "bytes": 1322916,
+      "sha256": "e1872227ac63b0c43a36245b90c7955853cd916f39eb4c79888594c274ed5121",
+      "url": "https://www.gutenberg.org/files/45190/45190-h/45190-h.htm"
+    },
+    "tarr.pdf": {
+      "bytes": 2916970,
+      "sha256": "2ceb7fad9a7b5d4e2ecd916a509422a008579bb593f0ce6154bb776720a83072",
+      "url": "https://aaia.gr/wp-content/uploads/2025/05/Bulletin-4-web.pdf"
+    },
+    "unesco.pdf": {
+      "bytes": 20815771,
+      "sha256": "bd9596d0e9ab953fcf0fccb5296d6a612243293b62dc2d4776b39bdac0cb3e12",
+      "url": "https://whc.unesco.org/uploads/nominations/849.pdf"
+    },
+    "vir.pdf": {
+      "bytes": 11352594,
+      "sha256": "c6f6b8d7d09f1548eb1470055f2efe978490b89fad40e804ba5931131487913e",
+      "url": "https://archive.org/download/bub_gb_soXUAAAAMAAJ/bub_gb_soXUAAAAMAAJ.pdf"
+    },
+    "zang.pdf": {
+      "bytes": 20658703,
+      "sha256": "6991c16b26374170aa8d3c68f92d1e6aee48d905adf3c23be14f581beeaa44e3",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Troy-Zangger1999.pdf"
+    },
+    "zdiag.pdf": {
+      "bytes": 39713654,
+      "sha256": "2e7af5af7d1b107edbc4f4a5aeba2cc634bb7c97a32b1e6a636a095b2de01312",
+      "url": "https://www.e-rara.ch/download/pdf/15721324.pdf"
+    },
+    "aia.pdf": {
+      "bytes": 47660,
+      "sha256": "1ab4e5359c7f7dd082be4162aa8bc40f4be0a05e3cda4aac08e7e3c5b624d77a",
+      "url": "https://www.archaeological.org/pdfs/papers/AIA_Troy.pdf"
+    },
+    "franke.pdf": {
+      "bytes": 126751,
+      "sha256": "fd905bf52ba60de5531c92401229e0e81102df9a66e65735013edf198f08835c",
+      "url": "https://www.atlantis-scout.de/Franke_2017_Aristotle-and-Platos-Atlantis_C.pdf"
+    },
+    "kayan.pdf": {
+      "bytes": 895838,
+      "sha256": "1333d5ebc28a7919a40a476041af6953800ee4b50da1e22d12a023a643421a15",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Troy-Kayan2023.pdf"
+    },
+    "ness.pdf": {
+      "bytes": 589597,
+      "sha256": "04c25a04e93f1a3bc35a2d8275403701d1a7faff0d0c31dca26531ecbdd1e794",
+      "url": "https://www.uni-goettingen.de/de/document/download/568ae410e4d5fd3191e6e7f323918fb2.pdf/Jahresheft%2016-2017.pdf"
+    },
+    "porter.pdf": {
+      "bytes": 506957,
+      "sha256": "f13e2be2761dc7950a7df66ce3ab49d77eee96192e8aa79bbedff0e04a51ce02",
+      "url": "https://classics-at.chs.harvard.edu/wp-content/uploads/2021/05/porter.pdf"
+    },
+    "ach.html": {
+      "bytes": 20452,
+      "sha256": "212f2bcffcb4b130753f4ca6d0b424b0ec105c4b08315f8004c04abd6fd82508",
+      "url": "https://topostext.org/place/399262UAch"
+    },
+    "dam1.html": {
+      "bytes": 534207,
+      "sha256": "c09578f75305222f3c1fbfba4c76b2e67d6c053f5d5a253f99b2273f5ad99354",
+      "url": "https://ancientlibrary.net/damascius-commentary-on-the-phaedo-version-i/3/"
+    },
+    "dam2.html": {
+      "bytes": 823651,
+      "sha256": "878e8731261bb0dfdb892c3cdeb77fec403b8dcaeef475efd00cd3dc1049406e",
+      "url": "https://ancientlibrary.net/damascius-commentary-on-the-phaedo-version-ii/"
+    },
+    "dumrek.html": {
+      "bytes": 218539,
+      "sha256": "0e27e39d83395a6b0aecab34747b046f82ec499a07b8da9d360511bb3c266bd4",
+      "url": "https://koyumuz.com.tr/koy/canakkale/dumrek-merkez"
+    },
+    "eulo.html": {
+      "bytes": 718333,
+      "sha256": "fea77203ada1face1b16a4a55e47da7a8208f320c0cbce7594d2b465500add73",
+      "url": "https://eulogikon.org/works/proclus-timaeus-commentary-book-1-uqy-by"
+    },
+    "herodotus.html": {
+      "bytes": 7908,
+      "sha256": "87c7a9d114c18f1866ec38de8ca02a9968c98871847aa3354ac0255741fb0215",
+      "url": "https://lexundria.com/hdt/4.195/mcly"
+    },
+    "il21.html": {
+      "bytes": 752986,
+      "sha256": "1f9c4f9efcfa85f3dcd45e3181219cfb05216b77e39d70fe273317a2723b2253",
+      "url": "https://folio2.furman.edu/dramaturg/Iliad/pages/chunk_442.html"
+    },
+    "iliad14.html": {
+      "bytes": 60514,
+      "sha256": "8b91e11c02647fe8c70621fa85661a3316f2910e08204ed286472d9e501b1d47",
+      "url": "https://www.theoi.com/Text/HomerIliad14.html"
+    },
+    "kestan.html": {
+      "bytes": 59858,
+      "sha256": "74ec681b8be72133cf91aaa872a91bf639dc22e7d9b1f9ebd0c46d4efa600506",
+      "url": "https://mapcarta.com/27352446"
+    },
+    "ph.html": {
+      "bytes": 234675,
+      "sha256": "27cee4b19a08176e373f66de9d89e0ba4a58ef4b1466b22742a821fe47c0b4ea",
+      "url": "https://chs.harvard.edu/primary-source/plato-phaedo-sb/"
+    },
+    "pinar.html": {
+      "bytes": 227022,
+      "sha256": "98c4431e376e01d1916cc6031ea8e5cc53b1d2fd4836be9faa04b614750d34ce",
+      "url": "https://koyumuz.com.tr/koy/canakkale/pinarbasi-ezine"
+    },
+    "troy.html": {
+      "bytes": 22847,
+      "sha256": "d647c0898304f6769ea1b5447303d190b1bdca9c04362d1eb5208769726f93e7",
+      "url": "https://topostext.org/place/400262UIli"
+    },
+    "yeni.html": {
+      "bytes": 226645,
+      "sha256": "861bd448b0268bd654e09a023bc5f8c646641b3fcaf1f4f2c07e5d5dcefdcc62",
+      "url": "https://koyumuz.com.tr/koy/canakkale/yenikoy-ezine"
+    },
+    "degrees.pdf": {
+      "bytes": 386491,
+      "sha256": "ad95e5c384d40daf7f830b480cba9a47c3435822510f017d3036e3c67fb09e7b",
+      "url": "https://archive.org/download/gri_33125008279693/gri_33125008279693.pdf",
+      "extractOf": "chois.pdf",
+      "pdfPages": "349,350,351"
+    },
+    "guide.pdf": {
+      "bytes": 210526,
+      "sha256": "8a83177d04d5d831e413d6860461fb2af552ce9bb9d9f00c12c461b482424526",
+      "url": "https://archive.org/download/descriptionofpla00lech/descriptionofpla00lech.pdf",
+      "extractOf": "chev.pdf",
+      "pdfPages": "53,54"
+    },
+    "clark.pdf": {
+      "bytes": 129834,
+      "sha256": "fa70bcba4d770954e5063ef6a5e1d784159f303f39ad000e70ab49d830576ca9",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Travels_in_various_countries_of_Europe%2C_Asia_and_Africa_%28pt.2-sec.1%29_%28IA_32882019067704-travelsinvariou%29.pdf",
+      "extractOf": "clarke.pdf",
+      "pdfPages": "81,82"
+    },
+    "field.pdf": {
+      "bytes": 414119,
+      "sha256": "f4ea2c41b3b378d844164736cce113e9f79fe3accda4b281dbd2e633fa227576",
+      "url": "https://archive.org/download/bub_gb_soXUAAAAMAAJ/bub_gb_soXUAAAAMAAJ.pdf",
+      "extractOf": "vir.pdf",
+      "pdfPages": "16,17,18,19,26,28,29,30,31"
+    },
+    "spring.pdf": {
+      "bytes": 269555,
+      "sha256": "f825b6aff94a894c98a1454aa4d84448f53ef4c2330e73807c3bc01c02139d38",
+      "url": "https://webdosya.csb.gov.tr/v2/ced/2026/11/ANAKKALE-2025-L-DR-20261111144244.pdf",
+      "extractOf": "dsi.pdf",
+      "pdfPages": "49"
+    },
+    "hot.pdf": {
+      "bytes": 99309,
+      "sha256": "4442e0e501437d54f20bacac982fb677a4bbd6662d7879bf849db5b602135354",
+      "url": "https://dergipark.org.tr/tr/download/article-file/956386",
+      "extractOf": "kst.pdf",
+      "pdfPages": "8"
+    },
+    "note.pdf": {
+      "bytes": 625243,
+      "sha256": "d0cfc52a6df212c60aeb717c99cfbeac758b7ee2ecd3b530f5072fbc03cf9116",
+      "url": "https://www.e-rara.ch/download/pdf/15721324.pdf",
+      "extractOf": "zdiag.pdf",
+      "pdfPages": "41"
+    },
+    "ridge.pdf": {
+      "bytes": 319275,
+      "sha256": "52074b3bc7ca84c5b9ec95fe8843ad76a0e50efb106bd2df5b44af7ef5ae619b",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Troy-Zangger1999.pdf",
+      "extractOf": "zang.pdf",
+      "pdfPages": "8"
+    },
+    "bay.pdf": {
+      "bytes": 439338,
+      "sha256": "7e80419a01ab9f6a841e2d75072bc00390e4f482e5efb229e8d967a516cb0e4a",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Troy-Kayan1991.pdf",
+      "extractOf": "kay91.pdf",
+      "pdfPages": "12,13"
+    },
+    "model.pdf": {
+      "bytes": 67067,
+      "sha256": "25d105cf2f6ba4cab5c04813736282001bf423b9c4a92d2b4594a7a6cd713158",
+      "url": "https://luwianstudies.org/?jet_download=e2067605156535d685ac9ece58469e339eab0191",
+      "extractOf": "ports.pdf",
+      "pdfPages": "2,12,17,18"
+    },
+    "att.pdf": {
+      "bytes": 216915,
+      "sha256": "92a3bc5a267979ef2e819224541b15e6e849637ebc9dacfbd38f7a35a09b8a24",
+      "url": "https://aaia.gr/wp-content/uploads/2025/05/Bulletin-4-web.pdf",
+      "extractOf": "tarr.pdf",
+      "pdfPages": "16,17"
+    },
+    "diehl.pdf": {
+      "bytes": 194121,
+      "sha256": "545a44425ab0987b595814c275c8f878ebc678da4312895b3fcbb4f827991eca",
+      "url": "https://archive.org/download/proclidiadochii04procgoog/proclidiadochii04procgoog.pdf",
+      "extractOf": "die1.pdf",
+      "pdfPages": "236,238,239,240,241,248,249"
+    }
+  },
+  "archiveReferences": [
+    "gades/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "syracuse/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml",
+    "syracuse/data/tlg0059/tlg034/tlg0059.tlg034.perseus-grc2.xml",
+    "syracuse/data/tlg0032/tlg007/tlg0032.tlg007.perseus-grc2.xml",
+    "syracuse/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml"
+  ],
+  "web": {
+    "Kesik": "https://hsbiblio.uni-tuebingen.de/xmlui/bitstream/handle/10900/86560/StTr18_Kayan.pdf?isAllowed=y&sequence=1",
+    "synthesis": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/73574/StTrMonograph5_Kayan.pdf?isAllowed=y&sequence=1",
+    "temperatures": "https://www.researchgate.net/profile/Christian-Wolkersdorfer/publication/262535977_Hydrogeologie_der_Troianischen_Landschaft_-_Eine_Bestandsaufnahme/links/5e71e3fa4585152cdbfa96d1/Hydrogeologie-der-Troianischen-Landschaft-Eine-Bestandsaufnahme.pdf",
+    "regional": "https://doi.org/10.1016/j.catena.2020.105070",
+    "regionalText": "https://www.academia.edu/93672642/Hydrochemical_investigations_to_locate_Homer_s_hot_and_cold_springs_of_Troia_Troy_Turkey"
+  },
+  "historical": {
+    "site": "Pınarbaşı",
+    "feb1787": {
+      "scale": "Réaumur",
+      "air": 10,
+      "water": [
+        22,
+        8
+      ],
+      "reference": "Choiseul-Gouffier II, pp. 269–270"
+    },
+    "mar1801": {
+      "scale": "Fahrenheit",
+      "air": [
+        46,
+        48
+      ],
+      "water": [
+        62,
+        62
+      ],
+      "reference": "Clarke 1814, pp. 67–68"
+    },
+    "jan1815": {
+      "scale": "Réaumur",
+      "air": null,
+      "relative": [
+        [
+          2,
+          5
+        ],
+        [
+          -1,
+          -0.5
+        ]
+      ],
+      "reference": "Note to Choiseul-Gouffier II p. 270. Difference to air only; original missing."
+    },
+    "apr1879": {
+      "scale": "Celsius",
+      "airTable": 21.5,
+      "airProse": 21.1,
+      "water": [
+        17.4,
+        16.8,
+        16.8,
+        17
+      ],
+      "reference": "Virchow p. 16 V.1–4, pp. 26–28. Air discrepancy retained."
+    }
+  },
+  "crosswalk": {
+    "source": "Wolkersdorfer & Göbel 2004 table 1 p. 160, selected rows; ranges in C, null means reported dry.",
+    "dates": [
+      "April 1879",
+      "July 2001",
+      "August 2002",
+      "August 2003"
+    ],
+    "rows": {
+      "R16": [
+        "I.4",
+        [
+          14.6,
+          14.6
+        ],
+        null,
+        null,
+        null
+      ],
+      "QET": [
+        "I.5",
+        [
+          14.6,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          17.7,
+          18.1
+        ],
+        [
+          17.5,
+          17.5
+        ]
+      ],
+      "QEE": [
+        "I.6",
+        [
+          14.3,
+          14.6
+        ],
+        [
+          16.7,
+          16.7
+        ],
+        [
+          17.6,
+          17.6
+        ],
+        [
+          16.3,
+          16.3
+        ]
+      ],
+      "QKP": [
+        "V.4",
+        [
+          17,
+          17
+        ],
+        [
+          18.2,
+          18.2
+        ],
+        [
+          18.2,
+          18.2
+        ],
+        [
+          18.1,
+          18.1
+        ]
+      ]
+    }
+  },
+  "regional": {
+    "source": "Wolkersdorfer et al. 2021 pp. 4–8, figs. 5–7. Mixed sources; not all are springs or independent.",
+    "locations": 227,
+    "detailedChemistry": 47,
+    "readings": 625,
+    "allTypesRange": [
+      12,
+      34
+    ],
+    "kirkGoz": [
+      17.4,
+      18.5,
+      18
+    ],
+    "qwkPeriodLevels": [
+      17.3,
+      17.4,
+      17.9
+    ]
+  },
+  "positive": {
+    "source": "Marmara et al. table 1 p. 104. Different campaign at Kestanbol, surface water temperature, degrees C.",
+    "K2": [
+      63.1,
+      59.5,
+      60.6
+    ],
+    "K3": [
+      69.5,
+      69.4,
+      68.9
+    ]
+  },
+  "kesik": {
+    "source": "Kayan 2009 pp. 123–127 (Supplement 5); Zangger et al. 1999 p. 94; Zangger and Mutlu 2015 pp. 583, 593, 598–599.",
+    "rockM": 13,
+    "reportedHighM": 13.7,
+    "colluviumM": [
+      2,
+      2.5
+    ],
+    "horizontalApproachM": 150,
+    "proposedOtherSideM": 300,
+    "lengthDescriptionsM": [
+      400,
+      500
+    ],
+    "relativeSeaSensitivityM": [
+      -2,
+      0,
+      2
+    ],
+    "core201": [
+      {
+        "depthCm": 600,
+        "roundedBP": 2500
+      },
+      {
+        "depthCm": 530,
+        "roundedBP": 2350
+      }
+    ],
+    "coastalCore18RoundedBP": 4200,
+    "assayCodes": null,
+    "calendarAges": null
+  },
+  "scope": "Greek corpus is a separate pinned replay. Displayed water numbers are published data, not independent samples of an ancient state."
+}

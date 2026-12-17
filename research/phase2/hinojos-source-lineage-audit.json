@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-12",
+  "goal_status": "active",
+  "goal_complete": false,
+  "decision": {
+    "hinojos_measurements_retained": true,
+    "hinojos_independent_atlantis_corroboration": false,
+    "original_imagery_city_claim": "rejected",
+    "el_abalario_role": "priority_one_provenance_and_primary_context_test",
+    "atlantis_found": false,
+    "reason": "The Hinojos program produced useful measurements after being selected to test an Atlantis-Tartessos imagery claim. The combined surface survey, later material, age-depth conflict, and independent historical imagery reject the visible-city interpretation. Tomography is ambiguous and radar penetration was shallow. Transported prehistoric material leaves a provenance question, not a located settlement."
+  },
+  "origin_family": {
+    "parent_id": "OF-IB-HINOJOS",
+    "selection_prior": "Wickboldt-Kuhne satellite-imagery Atlantis-Tartessos hypothesis",
+    "independent_for_atlantis_corroboration": false,
+    "children": [
+      "Wickboldt-Kuhne imagery claim",
+      "Hinojos Phase I annual reports and field program",
+      "Hinojos Phase II annual reports and field program",
+      "Rodriguez-Ramirez et al. 2014",
+      "Rodriguez-Ramirez et al. 2015",
+      "Lopez-Saez et al. 2018",
+      "Public DIGITAL.CSIC field, laboratory, geophysics, pollen and map records",
+      "Celestino et al. 2016 Carrizosa group photograph"
+    ],
+    "measurement_policy": "Child sources retain method and sample provenance, but the complete chain counts once when evaluating Atlantis support."
+  },
+  "original_imagery_hypothesis": {
+    "target": "large geometric outlines in the Marsh of Hinojos",
+    "proposed_identity": [
+      "Tartessus",
+      "Atlantis political-religious center",
+      "one place behind both names"
+    ],
+    "tests": {
+      "central_prehistoric_structure_demonstrated": false,
+      "surface_exceptions": "2009 p. 142 reports brick at C-2 and A-4 plus separate mixed Cabañas I material",
+      "profile_coverage": "research/phase2/hinojos-survey-crosswalk.json",
+      "igt2006_electrical_lines_crossing_circle_pair": 0,
+      "r1_material": "no earlier than Islamic-medieval on public report evidence",
+      "tomography_r8_c1_a4": "ambiguous_anomalies_compatible_with_sedimentary_processes",
+      "radar_cabannas_i": "penetrated_only_a_few_decimetres_in_saline_sediment",
+      "separate_terrace_magnetics": "shallow_possibly_cultural_anomalies_without_secure_date",
+      "deeper_archaeology_ruled_out": false,
+      "age_depth_compatible_with_tartessian_or_older_surface_marks": false
+    },
+    "status": "rejected_as_ancient_city_evidence"
+  },
+  "public_archives": [
+    {
+      "id": "HIN-REP-2006",
+      "title": "Resultados de la investigacion en el Espacio Natural de Donana 2006",
+      "pages": "105-109",
+      "url": "https://web.archive.org/web/20090625191751id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2006.pdf",
+      "archive_timestamp": "20090625191751",
+      "original_url": "http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2006.pdf"
+    },
+    {
+      "id": "HIN-REP-2007",
+      "title": "Resultados de la investigacion en el Espacio Natural de Donana 2007",
+      "pages": "67-73",
+      "url": "https://web.archive.org/web/20090625191353id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2007.pdf",
+      "archive_timestamp": "20090625191353",
+      "original_url": "http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2007.pdf"
+    },
+    {
+      "id": "HIN-REP-2008",
+      "title": "Resultados de la investigacion en el Espacio Natural de Donana 2008",
+      "pages": "42-48",
+      "url": "https://web.archive.org/web/20100406184254id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2008.pdf",
+      "archive_timestamp": "20100406184254",
+      "original_url": "http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2008.pdf"
+    },
+    {
+      "id": "HIN-REP-2009",
+      "title": "Resultados de la investigacion en el Espacio Natural de Donana 2009",
+      "pages": "141-143",
+      "url": "https://web.archive.org/web/20120130215125id_/http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2009.pdf",
+      "archive_timestamp": "20120130215125",
+      "original_url": "http://www.ebd.csic.es/website1/Parque/Documentos/Resultados2009.pdf"
+    }
+  ],
+  "public_project_author_review": {
+    "reviewed_as_of": "2026-12-12",
+    "listing": "https://digital.csic.es/browse?type=author&value=Proyecto+Hinojos%2C+Tesoro+de+Do%C3%B1ana&authority_lang=es_ES",
+    "deposit_count": 9,
+    "inventory": "research/phase2/hinojos-csic-records.json",
+    "certificate_comparison": "research/phase2/hinojos-certificate-comparison.json",
+    "result": "The separate project-author route yielded field logs, laboratory certificates, geophysics, pollen reports, and map products. This supersedes the earlier route-limited lack of public logs, not the status of the four restricted reports. It does not date a new release."
+  },
+  "identifier_reconciliation": {
+    "sample_alias": {
+      "sample_id": "B-287646",
+      "2014_label": "S6",
+      "2015_label": "CV1",
+      "laboratory_submission_label": "S6",
+      "laboratory_submission_depth_cm": 500,
+      "published_2014_depth_cm": 50,
+      "published_2015_depth_cm": 50,
+      "depth_m": null,
+      "resolved_depth_cm": null,
+      "conventional_age_bp": "4370 +/- 40",
+      "old_calibration_2sigma_cal_bp": [
+        4706,
+        4071
+      ],
+      "status": "shared_lab_id_context_unresolved",
+      "physical_context_equivalence": false,
+      "source_ids": ["HIN-BETA-NOV-2010", "HIN-VORSEVI-AUG-2009", "HIN-2014", "HIN-2015"],
+      "limit": "The laboratory label and both printed tables share one assay, not a resolved depth, borehole or deposit. In the 12 m S6 log, 50 cm and 500 cm fall in different core boxes. A literal 5 m collection cannot fit CV1's reported drilling depth under 3 m. Do not assign this shell age to the Carrizosa pottery."
+    },
+    "label_warning": "S labels are geologic cores. So labels are archaeological test centers."
+  },
+  "public_coordinates": {
+    "coordinate_policy": "Preserve published raw coordinates and contradictions. DMS values are converted to decimal degrees for public desk research. UTM Zone 29N values without a published datum are not represented as exact WGS84 points.",
+    "points": [
+      {
+        "id": "S6_CV1_CONTEXT",
+        "label": "S6 published geological core (legacy ID)",
+        "physical_context_equivalence": false,
+        "published_dms": "36 58 33 N, 6 24 41 W",
+        "latitude": 36.975833,
+        "longitude": -6.411389,
+        "raw_utm_zone_29n": [
+          730636,
+          4095665
+        ],
+        "utm_datum": "not_published",
+        "precision": "public S6 DMS sediment-core representation with 500 m desk uncertainty; not a CV1 coordinate, archaeological boundary or item-level sherd coordinate",
+        "raw_utm_if_wgs84_assumed": {
+          "latitude": 36.978856,
+          "longitude": -6.408851
+        },
+        "dms_to_assumed_wgs84_utm_separation_m": 408,
+        "coordinate_conflict": "The UTM datum is unpublished and the two representations do not converge at metre-level precision."
+      },
+      {
+        "id": "S7",
+        "published_dms": "36 56 37 N, 6 24 41 W",
+        "latitude": 36.943611,
+        "longitude": -6.411389,
+        "precision": "public annual-report DMS core representation, not an archaeological locator",
+        "alternate_related_paper_dms": "36 56 30 N, 6 24 48 W",
+        "alternate_latitude": 36.941667,
+        "alternate_longitude": -6.413333,
+        "coordinate_conflict_separation_m": 277
+      },
+      {
+        "id": "So2",
+        "published_dms": "36 58 33 N, 6 24 30 W",
+        "latitude": 36.975833,
+        "longitude": -6.408333,
+        "precision": "published archaeological test center, not a site boundary"
+      },
+      {
+        "id": "So3",
+        "published_dms": "36 59 14 N, 6 23 57 W",
+        "latitude": 36.987222,
+        "longitude": -6.399167,
+        "precision": "published archaeological test center, not a site boundary"
+      },
+      {
+        "id": "So4",
+        "published_dms": "37 00 21 N, 6 22 50 W",
+        "latitude": 37.005833,
+        "longitude": -6.380556,
+        "precision": "published archaeological test center, not a site boundary"
+      }
+    ],
+    "label_and_coordinate_conflicts": [
+      {
+        "id": "CV",
+        "conflict": "The 2014 map has a separate Vetalengua point CV; it is not CV1."
+      },
+      {
+        "id": "S11",
+        "conflict": "A related paper prints an invalid DMS longitude; retain the raw UTM value without exact WGS84 conversion."
+      },
+      {
+        "id": "S6_CV1",
+        "conflict": "Legacy identifier only. The lab ID is shared, but depth and physical equivalence of the S6 and CV1 operations are unresolved. The mapped coordinate is independently published for S6 only."
+      }
+    ],
+    "raw_utm_zone_29n_datum_unpublished": [
+      {
+        "id": "S9",
+        "x": 730173,
+        "y": 4092611,
+        "elevation_m_msl": 2
+      },
+      {
+        "id": "S11",
+        "x": 731841,
+        "y": 4094679,
+        "elevation_m_msl": 1.5
+      },
+      {
+        "id": "PN",
+        "x": 737503,
+        "y": 4092111,
+        "elevation_m_msl": 2.5
+      },
+      {
+        "id": "ML",
+        "x": 737222,
+        "y": 4100866,
+        "elevation_m_msl": 1.5
+      }
+    ]
+  },
+  "independent_origin_families": [
+    {
+      "id": "OF-IB-CAMPOS-DONANA",
+      "role": "pre-Hinojos surface archaeology control",
+      "supports": "dispersed prehistoric use of the wider Donana-El Abalario landscape",
+      "does_not_support": [
+        "Carrizosa settlement",
+        "Event A destruction",
+        "large polity",
+        "Atlantis transmission"
+      ],
+      "sources": [
+        "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/8229/1/AAA_1991_033_camposcarrasco_huelva.pdf",
+        "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/29481"
+      ]
+    },
+    {
+      "id": "OF-IB-BAR-4KA",
+      "role": "independent regional high-energy process control",
+      "supports": "a separate circa-4-ka coastal high-energy deposit",
+      "same_event_as_donana": "unresolved"
+    },
+    {
+      "id": "OF-IB-DONANA-HERITAGE-CATALOG",
+      "role": "separate 1992-1993 heritage verification family",
+      "supports": "known Hinojos records were re-located and surface-delimited",
+      "does_not_support": "a prehistoric site until entry-level observations and genealogy are recovered",
+      "fully_independent_of_campos_records": false
+    }
+  ],
+  "claim_independence": [
+    {
+      "claim": "Event A occurs in several Donana cores",
+      "status": "within_program_spatial_replication"
+    },
+    {
+      "claim": "A circa-4-ka high-energy process occurred elsewhere on the Gulf coast",
+      "status": "independently_supported_by_barbate_zahara"
+    },
+    {
+      "claim": "Barbate and Donana record the same event",
+      "status": "unresolved"
+    },
+    {
+      "claim": "Prehistoric activity occurred in the wider landscape",
+      "status": "independently_supported_by_pre_hinojos_survey"
+    },
+    {
+      "claim": "CV1 pottery came from one nearby settlement",
+      "status": "unsupported"
+    },
+    {
+      "claim": "Event A destroyed a settlement",
+      "status": "unresolved_author_inference_without_primary_context"
+    },
+    {
+      "claim": "The published visible structures are stable ancient foundations",
+      "status": "rejected_by_independent_1956_to_2022_official_orthophoto_series",
+      "origin_family": "OF-IB-PNOA-HIST",
+      "buried_context_limit": "not_tested"
+    },
+    {
+      "claim": "Hinojos independently corroborates Atlantis",
+      "status": "rejected_circular_origin_family"
+    }
+  ],
+  "catalogue_gap": {
+    "public_item_level_cv1_catalogue_found": false,
+    "carrizosa_group_photo": {
+      "published": true,
+      "source_id": "HIN-CEL-2016",
+      "locator": "pp. 90-91, Figure 4",
+      "visible_groups": 6,
+      "scale_cm": [0, 2],
+      "item_level_key_found": false,
+      "assay_link_found": false,
+      "limit": "The illustrated groups are not a sherd count, refit record or item-by-item provenience. The separate Vera find is not part of this group."
+    },
+    "public_prehistoric_hinojos_record_found": false,
+    "public_hinojos_archaeological_record": "La Alqueria, Middle Ages",
+    "protection_catalogue_entry_list_public": false,
+    "original_hinojos_site_cards_public": false,
+    "missing": [
+      "1992-1993 protection catalogue Hinojos entry metadata",
+      "original provincial site-card genealogy",
+      "sherd count",
+      "inventory or accession numbers",
+      "item provenience and depth",
+      "fabric and petrography",
+      "vessel form and decoration table",
+      "individually keyed photographs and profile drawings",
+      "joins and refitting",
+      "analyst determinations",
+      "chain of custody"
+    ],
+    "restricted_reports_identified": true
+  },
+  "sources": [
+    {
+      "id": "HIN-RETRO",
+      "url": "https://proyectohinojos.es/wp-content/uploads/2018/01/RodriguezVillarias_Longhand_11Jan2018.pdf"
+    },
+    {
+      "id": "HIN-2014",
+      "url": "https://diposit.ub.edu/items/db31d5d2-9a8b-4ad7-a67f-35de9adf3fed"
+    },
+    {
+      "id": "HIN-2015",
+      "url": "https://doi.org/10.1016/j.yqres.2014.08.005"
+    },
+    {
+      "id": "HIN-BETA-NOV-2010",
+      "url": "https://digital.csic.es/bitstream/10261/395772/3/8_BetaAnalytic_Datings_Nov2010.pdf#page=2"
+    },
+    {
+      "id": "HIN-VORSEVI-AUG-2009",
+      "url": "https://digital.csic.es/bitstream/10261/395726/1/5_VORSEVI_Informe_21ago2009.pdf#page=18"
+    },
+    {
+      "id": "HIN-WORLEY-2010",
+      "url": "https://digital.csic.es/bitstream/10261/395760/1/6_WorleyParsons_FinalReport_Revised.pdf"
+    },
+    {
+      "id": "HIN-CEL-2016",
+      "url": "https://proyectohinojos.es/wp-content/uploads/2018/02/Celestinoetal_RazonesConservDonnana_2016.pdf#page=8"
+    },
+    {
+      "id": "HIN-BIB",
+      "url": "https://www.ih.csic.es/sites/default/files/2023-07/VillariasRobles_TodasLasPublicaciones_04jul2023.pdf"
+    },
+    {
+      "id": "DONANA-CATALOG-1993",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/8584"
+    },
+    {
+      "id": "IAPH-PUBLIC-GUIDE",
+      "url": "https://guiadigital.iaph.es/"
+    }
+  ],
+  "fieldwork_authorized": false
+}

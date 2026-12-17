@@ -1,0 +1,515 @@
+{
+  "authorization": {
+    "authenticatedPlatforms": [],
+    "fieldActions": false,
+    "publicWeb": true,
+    "writeActions": false
+  },
+  "candidates": [
+    {
+      "candidateId": "A",
+      "publicLocation": {
+        "label": "Sado · Abul",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=38.439816%2C-8.668015"
+      },
+      "observations": [
+        "4 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "Four readers picked the same wedge. The base and corner recur; scrub and tracks are enough to explain it. Nobody picked the earlier reader’s water streak."
+      ]
+    },
+    {
+      "candidateId": "B",
+      "publicLocation": {
+        "label": "Mesas de Asta",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.792180%2C-6.191011"
+      },
+      "observations": [
+        "5 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "All five picked the long straight strip. It is also visible in the 1956–57 aerial. A second cluster follows the lobed field margin. Neither shape dates the fields."
+      ]
+    },
+    {
+      "candidateId": "C",
+      "publicLocation": {
+        "label": "Loukkos · Lixus",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=35.202672%2C-6.117941"
+      },
+      "observations": [
+        "5 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "All five picked the same grid first. It is still visible on the second date. The earlier desk check located saltworks in this bend; the cells are not individually dated."
+      ]
+    },
+    {
+      "candidateId": "D",
+      "publicLocation": {
+        "label": "Barbate",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=36.198474%2C-5.899415"
+      },
+      "observations": [
+        "5 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "All five picked the striped enclosure first. It is still present on the second date. The earlier aerials show that this layout replaced branching ground. Nobody picked the old reader’s fork."
+      ]
+    },
+    {
+      "candidateId": "E",
+      "publicLocation": {
+        "label": "Tinto · Domingo Rubio",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=37.209353%2C-6.882394"
+      },
+      "observations": [
+        "4 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "Four picked the dark oval at the far right. The pale rim recurs; the 2022 aerial looks like a banked pond. Two noticed parts of the old creek, not a majority."
+      ]
+    },
+    {
+      "candidateId": "F",
+      "publicLocation": {
+        "label": "Aiguillon, France",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=46.309088%2C-1.168688"
+      },
+      "observations": [
+        "3 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "Three boxes overlap on the elbow. A fourth reader described a tighter part of the same trace. The check date shows the bend with different exposure of the surrounding flat."
+      ]
+    },
+    {
+      "candidateId": "G",
+      "publicLocation": {
+        "label": "Santander Bay, Spain",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=43.436508%2C-3.798909"
+      },
+      "observations": [
+        "5 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "All five marked this line first and suggested a wake. It recurs in August. A 2023 aerial and the local university identify the Elechas pier, in service since 1966."
+      ]
+    },
+    {
+      "candidateId": "H",
+      "publicLocation": {
+        "label": "Seudre, France",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=45.789385%2C-1.069159"
+      },
+      "observations": [
+        "3 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "Three readers picked the eastern fan of strips and two picked another to its west. A finer aerial shows a widespread network of divided basins. The second image is partly masked."
+      ]
+    },
+    {
+      "candidateId": "I",
+      "publicLocation": {
+        "label": "Vilaine estuary, France",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=47.495444%2C-2.422596"
+      },
+      "observations": [
+        "2 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "Only two readers marked the faint margin; three passed. A slanted line is partly visible on the check date, but the boundary of the wedge remains uncertain."
+      ]
+    },
+    {
+      "candidateId": "J",
+      "publicLocation": {
+        "label": "Authie, France",
+        "precision": "Median reading rectangle centre, not surveyed",
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=50.358655%2C1.600614"
+      },
+      "observations": [
+        "5 readers in the largest geometric match"
+      ],
+      "sensitivity": "public",
+      "alternatives": [
+        "Modern or natural contrast."
+      ],
+      "interpretations": [
+        "Five readers picked the bright green plot. Much of its interior is masked on the later date. A finer aerial shows a banked, pond-like enclosure. The cause of the colour remains open."
+      ]
+    }
+  ],
+  "caseId": "ij_160bc6699069",
+  "claims": [],
+  "createdAt": "2026-12-17T12:04:05Z",
+  "decisionLog": [
+    {
+      "stage": "framing",
+      "choice": "Shuffle ten sealed image windows before independent reading.",
+      "rationale": "Compare salience without supplied subjects.",
+      "targetLabelsState": "withheld",
+      "alternativesConsidered": [
+        "Single directed reading."
+      ],
+      "affectedArtifacts": [
+        "sha256:e27eabae38cc21e1235f01cec20ae58463d865ba39940fd7596b11104d036ab8"
+      ]
+    }
+  ],
+  "derivedArtifacts": [],
+  "missingEvidence": [],
+  "question": "Where do five isolated readers agree and is that different from random control landscapes?",
+  "rejectedExplanations": [],
+  "researchFrame": {
+    "alternativeExplanations": [
+      "Conspicuous modern or natural geometry and same-model bias."
+    ],
+    "decisionRule": "At least three pairwise-overlapping votes at IoU 0.20. No identification on salience.",
+    "expectedProxy": "Overlapping independent first-view boxes.",
+    "falsifier": "Equivalent convergence in independent control windows undermines specificity.",
+    "interpretivePrior": "Frame and score designed before reader responses. Coordinator knew original places. Administrative summary entered afterward.",
+    "targetScale": "10 m pixels, landscape geometry only.",
+    "visibilityConditions": [
+      "Usable masked optical views."
+    ]
+  },
+  "schemaVersion": "1.1",
+  "scope": {
+    "disclosure": "public",
+    "intent": "candidate survey",
+    "publicPrecision": "case-defined",
+    "studyArea": "Ten 5.2 × 4.2 km geographic windows; see design and draw."
+  },
+  "sources": [
+    {
+      "sourceId": "A1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250525T112626_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "b5f48ef282420cfae003622adb9eb59d8093ca1f94028596bf7c17ffd8fd5eae",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-05-25T11:31:00.730000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "A2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SNC_20250803T112951_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "fe936dc769ed86ffd2c522de8c811f1899895b9f6c4e0b9abe8ca2bbfee9153d",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-03T11:31:00.640000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "B1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250522T112020_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "33cf2c78d99d46cfeca83c012cbeb385283b247ed492f67b4357d53f8eb27a5a",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-05-22T11:21:26.493000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "B2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T29SQA_20250830T112018_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "268ddbc956d9382e2393d7c06d86bd3865ff8522bd126a2c833a7e4ca1c50431",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-30T11:21:24.605000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "C1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "bdb6581309f3b69d848a7dfb6f13a5db9222420f258839a4fba00f81c74b81ad",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-05-25T11:21:25.874000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "C2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250902T111924_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "09606c7b0d1e331ee4a615fb5920e58a1e91fe9980e7b8591d00fe3bc789ff46",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-09-02T11:21:24.499000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "D1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250520T110940_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "c8cf6783f4cf51657b8fe884b5df290b9f5b14559ac1c7b1460ffe6e50727d61",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-05-20T11:21:26.688000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "D2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T30STF_20250808T111812_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "2eb47b87df3a1e877cabd5c848d4fa9d8ed1c393a143097abd7f098cd9f15ffd",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-08T11:21:27.021000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "E1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250525T111321_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "f3bdf8b66324d73a35649a338674835fef1a6252ffe92cac0a98fdec9aac58a4",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-05-25T11:20:59.958000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "E2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SPB_20250803T111812_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "8058437a36e702fa0b6e3d68ff26113c4d9cb22fae5b1d267188e4c69fb0b9eb",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-03T11:20:59.305000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32629",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "F1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250429T110413_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "a8cea11279877247219950ecb562b046c26b649728e80ea7aeb3b124fbbc753f",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-04-29T11:08:32.951000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "F2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXS_20250807T110049_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "3ecaa0b6132ecb198070e151367ff02503fb7095e58d948aad7e28ce4f61454f",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-07T11:08:33.969000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "G1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250425T111809_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "0843a857eb5dbde844bb4a0affc025c2e59e4317f3f53674c9e8ce2056501f7f",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-04-25T11:19:06.550000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "G2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T30TVP_20250823T111814_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "be83c07b7deeac61e7a6c95d6cab69e48c5bee3167b0bae5605194cb704785ee",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-23T11:19:07.958000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "H1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXR_20250429T110413_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "d1e6c05997a06bd238a02fc52f9a78ebfd2c44d27ce6ba360b731be23864beec",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-04-29T11:08:47.339000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "H2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TXR_20250807T110049_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "a8565f932d2b3b1405fb7c94bbd16228aa05c1e713cbd372ede18f08045d5aa9",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-07T11:08:48.371000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "I1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TWT_20250402T111240_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "22d807938ebc3b194bf64d6538d852cf6cf29cc7579789138e6a42a6176538d0",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-04-02T11:18:15.587000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "I2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TWT_20250810T111159_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "7d16bca8df09a6b706aa3190a4f8f10ea1134e4d5fa8816af353d6b46a9a37f9",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-10T11:18:18.526000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32630",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "J1",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T31UCR_20250429T110413_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "26a5abf856ed8922cdef1a0af373db7ddb4b7ca337d062f9bef8be0b512b4189",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-04-29T11:07:29.629000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32631",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    },
+    {
+      "sourceId": "J2",
+      "kind": "primary-measurement",
+      "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T31UCR_20250817T110342_L2A",
+      "accessBasis": "public",
+      "accessedAt": "2026-12-17",
+      "sha256": "61e626e0506375158d406e1d28b3458d9432817eb74fca6b59cac7218eb34797",
+      "license": "Copernicus Sentinel Data Legal Notice",
+      "acquiredAt": "2025-08-17T11:07:28.670000Z",
+      "sensor": "Sentinel-2 MSI C1 L2A",
+      "crs": "EPSG:32631",
+      "resolution": "10 m",
+      "notes": "Hash of masked RGB. Full source and mask records in linked image records."
+    }
+  ],
+  "status": "research-active",
+  "title": "Shared frames, shuffled readers"
+}

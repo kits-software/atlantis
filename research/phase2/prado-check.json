@@ -1,0 +1,26 @@
+{
+  "inputSha256": "83021d271502fc932931f5b5f2a155a4a1604ffdbd691836c4c3a825e900509f",
+  "question": "Are the numbered arrays interchangeable? Do not use any output as a borehole locator.",
+  "survey": {
+    "WGS84": {"sameLabelsM": [482.5, 346.4, 257.9, 264.7, 276.3, 164.7, 1262.7], "distance12_23_17M": [56.7, 146.1, 90.4], "diameterM": 460.0, "arrangements": 40320, "bestMaximumPairErrorM": 1129.7},
+    "ED50": {"sameLabelsM": [303.8, 160.3, 73.1, 83.1, 344.7, 162.6, 1351.5], "distance12_23_17M": [56.7, 146.1, 90.4], "diameterM": 460.0, "arrangements": 40320, "bestMaximumPairErrorM": 1129.7},
+    "thesisGrid": {"distance12_23_17M": [184.5, 191.7, 1400.0], "distance78M": 537.5, "shortestSevenRowDiameterM": 1561.8},
+    "plans": {
+      "fig9": {
+        "later": {"mPerPixel": 0.7121, "rotationDeg": 0.22, "fitErrorM": [5.0, 4.8, 4.7, 10.7, 4.5, 9.6], "withheldErrorM": [13.2, 6.3, 6.3, 14.5, 7.0, 13.2]},
+        "earlier": {"mPerPixel": 0.3943, "rotationDeg": -64.41, "fitErrorM": [24.2, 60.2, 78.2, 119.8, 187.7, 130.4], "withheldErrorM": [63.5, 78.1, 104.9, 162.2, 293.0, 180.0]}
+      },
+      "fig3": {
+        "later": {"mPerPixel": 0.5585, "rotationDeg": 0.13, "fitErrorM": [5.2, 4.1, 5.1, 10.9, 5.4, 9.0], "withheldErrorM": [13.7, 5.4, 6.9, 14.8, 8.5, 12.4]},
+        "earlier": {"mPerPixel": 0.3097, "rotationDeg": -64.23, "fitErrorM": [23.3, 60.1, 78.1, 119.7, 187.7, 130.2], "withheldErrorM": [61.5, 78.0, 104.7, 162.3, 292.7, 179.6]}
+      }
+    }
+  },
+  "comparison": {
+    "thesisMinusFigureHeadsM": [0.35, 0.24, 0.46, 0.3],
+    "S2depthsBelow2015HeadM": {"ue203TopM": 2.4, "ue203BottomM": 2.57, "ue209bTextM": 4.42, "ue210TopM": 4.7, "baseM": 6.0},
+    "deeperToUpperMarginsM": [1.85, 2.02],
+    "deeperToMarshTopM": 0.28,
+    "reportedDirectAge": null
+  }
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Troy: springs and ridge comparisons</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="troy">
+      <name>Troy · Ilion</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.957500%2C26.238900">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Public archaeological site; not the Achaean camp.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.23890000,39.95750000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="pinar">
+      <name>Pınarbaşı</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.888900%2C26.272500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Village reference for the Kırk Göz observations; not an individual outlet.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.27250000,39.88890000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="dumrek">
+      <name>Dümrek</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.975800%2C26.338200">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Village reference; QWK is east of the village.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.33820000,39.97580000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="yeni">
+      <name>Yeniköy</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.934200%2C26.164200">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Village for the ridge comparison, not the Kesik cut, basin or cores.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.16420000,39.93420000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="ach">
+      <name>Achilleion</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.915000%2C26.152500">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Beşik area comparison, not evidence for the anchorage or a heroic burial.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.15250000,39.91500000,0</coordinates></Point>
+    </Placemark>
+    <Placemark id="kestan">
+      <name>Kestanbol</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.742520%2C26.188910">Open in Google Maps</a><br/>Feature role: control<br/>Location class: known-public<br/>Observation: Regional hot spring comparison, not individual sampling points.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.18891000,39.74252000,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

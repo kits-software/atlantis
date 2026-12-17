@@ -1,0 +1,587 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "troad",
+  "question": "Do the Trojan wall, the larger world of Phaedo and the mapped springs establish a source or a site?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"tim","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Tim. 22d–25d","completeness":"Named entries, dates or passages only."},"limitations":["Dialogue, not a surviving Egyptian record."]},
+    {"id":"crit","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/553","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Criti. 108e–117c","completeness":"Named entries, dates or passages only."},"limitations":["Companion account, not independent."]},
+    {"id":"ph","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://chs.harvard.edu/primary-source/plato-phaedo-sb/","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Phaedo 109–114","completeness":"Named entries, dates or passages only."},"limitations":["A different cosmological and ethical argument."]},
+    {"id":"other","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://adfonteslibrary.org/work-plato-phaedrus","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Phaedrus 245a","completeness":"Named entries, dates or passages only."},"limitations":["Poetry comparison."]},
+    {"id":"law","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://plato.johnhboyer.com/Laws/book/3/","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Laws 677b–682c","completeness":"Named entries, dates or passages only."},"limitations":["Historical conjecture and Homer citation."]},
+    {"id":"war","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://plato.johnhboyer.com/Laws/book/4/","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Laws 706d–707d","completeness":"Named entries, dates or passages only."},"limitations":["Ethical assessment of ships, not a place identification."]},
+    {"id":"prot","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://adfonteslibrary.org/work-plato-protagoras","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Protagoras 340a","completeness":"Named entries, dates or passages only."},"limitations":["Adaptation in debate."]},
+    {"id":"ion","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg027.perseus-grc2:537-539/","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Ion 539b–d","completeness":"Named entries, dates or passages only."},"limitations":["Eagle and snake, not erasure."]},
+    {"id":"rep","originFamily":"author:Plato","originKeys":["author:Plato"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/768","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Republic 388c, 391b","completeness":"Named entries, dates or passages only."},"limitations":["Discussion of exemplary stories."]},
+    {"id":"epic","originFamily":"epic:Iliad","originKeys":["epic:Iliad"],"kind":"research record","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:12.1/","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Iliad 7, 12, 14, 20–22","completeness":"Named entries, dates or passages only."},"limitations":["Scenes of one epic, not independent finds."]},
+    {"id":"burial","originFamily":"epic:Iliad","originKeys":["epic:Iliad"],"kind":"research record","capability":"direct","locator":"https://folio2.furman.edu/dramaturg/Iliad/pages/chunk_442.html","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Il. 21.306–323","completeness":"Named entries, dates or passages only."},"limitations":["Threat, not completed burial."]},
+    {"id":"ships","originFamily":"epic:Iliad","originKeys":["epic:Iliad"],"kind":"research record","capability":"direct","locator":"https://www.theoi.com/Text/HomerIliad14.html","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Il. 14.29–36","completeness":"Named entries, dates or passages only."},"limitations":["Beaching does not identify a cut."]},
+    {"id":"lys","originFamily":"speech:Lysias2","originKeys":["speech:Lysias2"],"kind":"research record","capability":"direct","locator":"https://topostext.org/work/463","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Lysias 2.4–6,11,44–48","completeness":"Named entries, dates or passages only."},"limitations":["Attribution and delivery disputed."]},
+    {"id":"hdt","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://lexundria.com/hdt/4.195/mcly","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Histories 4.195","completeness":"Named entries, dates or passages only."},"limitations":["Adjacent reports, location not equated."]},
+    {"id":"trade","originFamily":"author:Herodotus","originKeys":["author:Herodotus"],"kind":"research record","capability":"direct","locator":"https://lexundria.com/hdt/4.196/mcly","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Histories 4.196","completeness":"Named entries, dates or passages only."},"limitations":["Adjacent reports, location not equated."]},
+    {"id":"panel","originFamily":"corpus:panel","originKeys":["author:Plato","epic:Iliad","speech:Lysias2","author:Herodotus","corpus:panel"],"kind":"research record","capability":"direct","locator":"research/phase2/troad-greek.json","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"255 editions; Homer vs Plato and geographical probes","completeness":"Named entries, dates or passages only."},"limitations":["Exploratory; not independent of source works."]},
+    {"id":"str2","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/2C%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"2.3.6","completeness":"Named entries, dates or passages only."},"limitations":["Posidonius through Strabo."]},
+    {"id":"str13","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13A2%2A.html","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"13.1.36","completeness":"Named entries, dates or passages only."},"limitations":["Aristotle through Strabo."]},
+    {"id":"notes","originFamily":"author:Strabo","originKeys":["author:Strabo"],"kind":"research record","capability":"direct","locator":"https://www.uni-goettingen.de/de/document/download/568ae410e4d5fd3191e6e7f323918fb2.pdf/Jahresheft%2016-2017.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"pp. 22–24","completeness":"Named entries, dates or passages only."},"limitations":["Discussion, not another ancient attribution."]},
+    {"id":"die","originFamily":"author:Proclus","originKeys":["author:Proclus"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/proclidiadochii04procgoog/proclidiadochii04procgoog.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Diehl I pp. 179–182, 190","completeness":"Named entries, dates or passages only."},"limitations":["Late commentary and editorial apparatus."]},
+    {"id":"digital","originFamily":"author:Proclus","originKeys":["author:Proclus"],"kind":"research record","capability":"direct","locator":"https://eulogikon.org/works/proclus-timaeus-commentary-book-1-uqy-by","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Book I, same passages","completeness":"Named entries, dates or passages only."},"limitations":["Not another ancient witness."]},
+    {"id":"dam","originFamily":"lectures:Damascius","originKeys":["lectures:Damascius"],"kind":"research record","capability":"direct","locator":"https://ancientlibrary.net/damascius-commentary-on-the-phaedo-version-i/3/","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Version I, discussion of Phaedo 109a","completeness":"Named entries, dates or passages only."},"limitations":["Reading in online text; apparatus not checked."]},
+    {"id":"dam2","originFamily":"lectures:Damascius","originKeys":["lectures:Damascius"],"kind":"research record","capability":"direct","locator":"https://ancientlibrary.net/damascius-commentary-on-the-phaedo-version-ii/","accessedAt":"2026-12-13","coverage":{"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","collection":"Version II 125","completeness":"Named entries, dates or passages only."},"limitations":["Overlapping lecture traditions."]},
+    {"id":"first","originFamily":"report:Choiseul","originKeys":["report:Choiseul"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/gri_33125008279693/gri_33125008279693.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Pınarbaşı","temporal":"1787 and 1815","collection":"II pp. 269–271","completeness":"Named entries, dates or passages only."},"limitations":["Single conflicting report; later note lacks original sheet."]},
+    {"id":"clarke","originFamily":"observer:Clarke","originKeys":["observer:Clarke"],"kind":"research record","capability":"direct","locator":"https://upload.wikimedia.org/wikipedia/commons/b/b1/Travels_in_various_countries_of_Europe%2C_Asia_and_Africa_%28pt.2-sec.1%29_%28IA_32882019067704-travelsinvariou%29.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Pınarbaşı","temporal":"1801","collection":"pp. 67–68","completeness":"Named entries, dates or passages only."},"limitations":["Different campaign and season."]},
+    {"id":"vir","originFamily":"campaign:Virchow","originKeys":["campaign:Virchow"],"kind":"research record","capability":"direct","locator":"https://archive.org/download/bub_gb_soXUAAAAMAAJ/bub_gb_soXUAAAAMAAJ.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Trojan plain","temporal":"1879","collection":"pp. 16, 24–29","completeness":"Named entries, dates or passages only."},"limitations":["Outlet identity and inconsistent air value."]},
+    {"id":"groups","originFamily":"survey:Wolk","originKeys":["survey:Wolk","campaign:Virchow"],"kind":"research record","capability":"direct","locator":"https://www.researchgate.net/profile/Christian-Wolkersdorfer/publication/262535977_Hydrogeologie_der_Troianischen_Landschaft_-_Eine_Bestandsaufnahme/links/5e71e3fa4585152cdbfa96d1/Hydrogeologie-der-Troianischen-Landschaft-Eine-Bestandsaufnahme.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Trojan plain","temporal":"1879 and 2001–03","collection":"Table 1 p.160","completeness":"Named entries, dates or passages only."},"limitations":["Historical rows repeat Virchow."]},
+    {"id":"wolk","originFamily":"survey:Wolk","originKeys":["survey:Wolk"],"kind":"research record","capability":"direct","locator":"https://doi.org/10.1016/j.catena.2020.105070","accessedAt":"2026-12-13","coverage":{"spatial":"Trojan plain","temporal":"2001–06","collection":"pp. 4–8","completeness":"Named entries, dates or passages only."},"limitations":["Overlapping campaigns; no raw logger replay."]},
+    {"id":"hot","originFamily":"survey:Kestanbol","originKeys":["survey:Kestanbol"],"kind":"research record","capability":"direct","locator":"https://dergipark.org.tr/tr/download/article-file/956386","accessedAt":"2026-12-13","coverage":{"spatial":"Kestanbol","temporal":"2018–19","collection":"Table 1 p.104","completeness":"Named entries, dates or passages only."},"limitations":["Other catchment and campaign."]},
+    {"id":"kay","originFamily":"cores:Kesik","originKeys":["cores:Kesik"],"kind":"research record","capability":"direct","locator":"https://hsbiblio.uni-tuebingen.de/xmlui/bitstream/handle/10900/86560/StTr18_Kayan.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-13","coverage":{"spatial":"Trojan plain","temporal":"Holocene","collection":"pp. 117–118, 123–127","completeness":"Named entries, dates or passages only."},"limitations":["Rounded age summaries and incomplete trench coverage."]},
+    {"id":"ridge","originFamily":"cores:Kesik","originKeys":["cores:Kesik"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Troy-Zangger1999.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Trojan plain","temporal":"Holocene","collection":"p. 94","completeness":"Named entries, dates or passages only."},"limitations":["Draws on Kayan work."]},
+    {"id":"slip","originFamily":"cores:Kesik","originKeys":["cores:Kesik"],"kind":"research record","capability":"direct","locator":"https://luwianstudies.org/?jet_download=e2067605156535d685ac9ece58469e339eab0191","accessedAt":"2026-12-13","coverage":{"spatial":"Trojan plain","temporal":"Holocene","collection":"pp. 583, 593, 598–599","completeness":"Named entries, dates or passages only."},"limitations":["Working hypothesis; not a new drill core."]}
+  ],
+  "claims": [
+    {
+      "id": "disappear",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The same verb form links the disappearance of Atlantis and the loss of early Athenian deeds from memory.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Tim. and Criti.","source":["tim","crit","other"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"25d","note":"Island vanishes.","relation":"supports"},
+        {"sourceId":"crit","locator":"109d","note":"Deeds vanish; names remain.","relation":"supports"},
+        {"sourceId":"other","locator":"245a","note":"Poetry eclipsed.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Common verb also used outside history."
+      ],
+      "alternatives": [
+        "Ordinary change of subject."
+      ],
+      "whatWouldChange": "Different transmitted readings.",
+      "unsearched": [
+        "Full apparatus."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check Phaedrus before inferring a deliberate link."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "forget",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Plato describes mountain survivors and loss of knowledge in both the flood narrative and the Laws.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Flood narratives","source":["tim","crit","law"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"22d–23b","note":"Herders survive.","relation":"supports"},
+        {"sourceId":"crit","locator":"109d–e","note":"Knowledge loss.","relation":"supports"},
+        {"sourceId":"law","locator":"677b–678a,682b–c","note":"Forgetting before the foundation of Ilium.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The date and causes differ."
+      ],
+      "alternatives": [
+        "Reusable account of social development."
+      ],
+      "whatWouldChange": "Contrary text or different relative sequence.",
+      "unsearched": [
+        "Sources behind the account."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Troy follows the earlier flood."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "five",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Only Phaedo in this panel groups the five selected cues within 1000 tokens.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"255 editions","source":["panel","ph"]},
+      "evidence": [
+        {"sourceId":"panel","locator":"spans.PIHMG","note":"951 tokens.","relation":"supports"},
+        {"sourceId":"ph","locator":"109b–111d","note":"Wording and context.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Target dialogues individually fail."
+      ],
+      "alternatives": [
+        "Selection after reading and narrative segmentation."
+      ],
+      "whatWouldChange": "Another verified match using frozen rules.",
+      "unsearched": [
+        "Other authors and lost works."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Report all five window sizes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "geometry",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Air surrounds Phaedo islands but water is crossed in the outer itinerary.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Two geographies","source":["ph","tim","crit"]},
+      "evidence": [
+        {"sourceId":"ph","locator":"111a","note":"Air by mainland.","relation":"supports"},
+        {"sourceId":"tim","locator":"24e–25a","note":"Sea route.","relation":"supports"},
+        {"sourceId":"crit","locator":"117a–c","note":"Interior rings distinct.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Similar vocabulary and ordinal sequence."
+      ],
+      "alternatives": [
+        "Different uses of world-scale contrast."
+      ],
+      "whatWouldChange": "A named equivalence in the text.",
+      "unsearched": [
+        "Interpretation of enclosure."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Retain vertical and horizontal viewpoints."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "join",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The Herodotus match crosses from an island report to a distinct trading account.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Histories","source":["hdt","trade","panel"]},
+      "evidence": [
+        {"sourceId":"hdt","locator":"4.195","note":"Kyrauis.","relation":"supports"},
+        {"sourceId":"trade","locator":"4.196","note":"Unnamed trading people beyond the Pillars.","relation":"supports"},
+        {"sourceId":"panel","locator":"spans.PI","note":"Different chapters.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both reports use a Carthaginian source label."
+      ],
+      "alternatives": [
+        "Same group of informants on different sites."
+      ],
+      "whatWouldChange": "Earlier text explicitly equating the places.",
+      "unsearched": [
+        "Informant histories."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the single Timaeus route."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "scale",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Proclus invokes Phaedo on the scale of Atlantis and the mainland.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"In Timaeum","source":["die","digital"]},
+      "evidence": [
+        {"sourceId":"die","locator":"180.25–181.1 and apparatus 181.26","note":"Explicit title before emendation.","relation":"supports"},
+        {"sourceId":"digital","locator":"1.180–182","note":"Parallel rendering.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The hollow wording in line 26 is editorial."
+      ],
+      "alternatives": [
+        "Exegesis without external geographical information."
+      ],
+      "whatWouldChange": "Contrary manuscript sequence.",
+      "unsearched": [
+        "Manuscript collation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Remove the emended line from the support."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "mud",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Proclus also reads the mud through Phaedo in the passage that discusses Homer's wall.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"In Timaeum","source":["die","digital"]},
+      "evidence": [
+        {"sourceId":"die","locator":"190.4–11,21–26","note":"Flooding, Homer and mud.","relation":"supports"},
+        {"sourceId":"digital","locator":"1.190","note":"Explicit dialogue title.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The printed 110a marker is editorial."
+      ],
+      "alternatives": [
+        "Allegory with acceptance of possible history."
+      ],
+      "whatWouldChange": "A materially different collation.",
+      "unsearched": [
+        "Manuscript apparatus."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare 110a and 111d separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "europe",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The displayed Damascius I gives Libya and Europe unlike Plato's Libya and Asia.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Geographical comparison","source":["dam","dam2","tim","crit"]},
+      "evidence": [
+        {"sourceId":"dam","locator":"Discussion of 109a","note":"Europe.","relation":"supports"},
+        {"sourceId":"dam2","locator":"125","note":"Inhabited world.","relation":"context"},
+        {"sourceId":"tim","locator":"24e","note":"Asia.","relation":"supports"},
+        {"sourceId":"crit","locator":"108e","note":"Asia.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Different textual traditions."
+      ],
+      "alternatives": [
+        "Scribal, editorial or lecture variation."
+      ],
+      "whatWouldChange": "Different critical apparatus.",
+      "unsearched": [
+        "Witness transmission."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not emend the dialogues."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "attribution",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Only the wall discussion in the two Strabo passages explicitly attributes a remark to Aristotle.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Strabo sections","source":["str13","str2","notes"]},
+      "evidence": [
+        {"sourceId":"str13","locator":"13.1.36","note":"Named speaker.","relation":"supports"},
+        {"sourceId":"str2","locator":"2.3.6","note":"No name for the analogy.","relation":"supports"},
+        {"sourceId":"notes","locator":"pp. 22–24","note":"History of interpretation.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The two phrases closely resemble each other."
+      ],
+      "alternatives": [
+        "Aristotle could still have made the comparison."
+      ],
+      "whatWouldChange": "An independent named attribution.",
+      "unsearched": [
+        "Lost Aristotelian discussion."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare grammatical objects."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "epic",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The epic uses the same timbers and stones phrase for the wall and the proposed flood against Achilles.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Two episodes","source":["epic","burial"]},
+      "evidence": [
+        {"sourceId":"epic","locator":"12.17–33","note":"Wall erased.","relation":"supports"},
+        {"sourceId":"burial","locator":"21.308–323","note":"Threat only.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Different objects and chronology."
+      ],
+      "alternatives": [
+        "Recurring epic formula."
+      ],
+      "whatWouldChange": "New critical text.",
+      "unsearched": [
+        "Other formula recensions."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep the survival of Achilles."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "quotes",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Plato quotes the wall battle and river appeal but the quoted spans are not the erasure verses.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Named citations","source":["prot","ion","epic","rep"]},
+      "evidence": [
+        {"sourceId":"prot","locator":"340a","note":"River appeal.","relation":"supports"},
+        {"sourceId":"ion","locator":"539b–d","note":"Omen.","relation":"supports"},
+        {"sourceId":"epic","locator":"12.200–207,21.308–309","note":"Quoted locations.","relation":"supports"},
+        {"sourceId":"rep","locator":"391b","note":"River paraphrase.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Echo of the next verb suggests broader familiarity."
+      ],
+      "alternatives": [
+        "Memory of a larger scene."
+      ],
+      "whatWouldChange": "A quotation extending into the removal passages.",
+      "unsearched": [
+        "Allusion beyond literal runs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Repeated eagle lines and river paraphrase."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "wars",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Plato brings Homeric ship withdrawal and Persian-War battle comparisons into one political argument.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Laws IV","source":["war"]},
+      "evidence": [
+        {"sourceId":"war","locator":"706d–707d","note":"Debate over naval power.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Speakers differ over the battle ranking."
+      ],
+      "alternatives": [
+        "Moral example rather than a historical reconstruction."
+      ],
+      "whatWouldChange": "Different sequence or speakers.",
+      "unsearched": [
+        "Composition history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Not a common war."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "later",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The funeral oration and Timaeus both move from freedom to a later event using the same three words.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Time markers","source":["lys","tim","panel"]},
+      "evidence": [
+        {"sourceId":"lys","locator":"44–48","note":"Transition to another war.","relation":"supports"},
+        {"sourceId":"tim","locator":"25c–d","note":"Transition to disaster.","relation":"supports"},
+        {"sourceId":"panel","locator":"afterScreenVariantCounts","note":"Full panel and variants.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Heracles disappears in a separate episode."
+      ],
+      "alternatives": [
+        "Shared rhetorical formula."
+      ],
+      "whatWouldChange": "New critical readings.",
+      "unsearched": [
+        "Other speeches and delivery history."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Broader rules also match individuals released from bondage."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "copy",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Plato adapted that specific speech to compose the Atlantis catastrophe.",
+      "scope": {"spatial":"Plato and the Greek literary tradition","temporal":"Classical and later transmission","population":"Compositional hypotheses","source":["lys","tim"]},
+      "evidence": [
+        {"sourceId":"lys","locator":"6,11,47–48","note":"Details dispersed.","relation":"context"},
+        {"sourceId":"tim","locator":"25c–d","note":"Different outcome.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No named quotation of the speech."
+      ],
+      "alternatives": [
+        "Common commemorative tradition."
+      ],
+      "whatWouldChange": "Specific early manuscript dependency.",
+      "unsearched": [
+        "Compositional drafts."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check sequence and actors."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Compositional hypotheses",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "conflict",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "At Pınarbaşı the 1787 reported 17.5 C contrast is not repeated in the 1801 or 1879 readings.",
+      "scope": {"spatial":"Pınarbaşı","temporal":"1787–1879","population":"Surface groups","source":["first","clarke","vir"]},
+      "evidence": [
+        {"sourceId":"first","locator":"pp. 269–271","note":"Réaumur values.","relation":"supports"},
+        {"sourceId":"clarke","locator":"pp. 67–68","note":"Fahrenheit values.","relation":"supports"},
+        {"sourceId":"vir","locator":"pp. 16,26","note":"Celsius table and prose.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Same openings are not guaranteed."
+      ],
+      "alternatives": [
+        "Different outlets, seasons or instruments."
+      ],
+      "whatWouldChange": "Original station log identifying the joints.",
+      "unsearched": [
+        "Dubois observation sheet."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep relative readings separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "local",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The three named Ilion rows permit no period spread above 1.2 C among wet readings.",
+      "scope": {"spatial":"Trojan plain","temporal":"1879 and 2001–03","population":"I.4–6","source":["groups","vir","wolk"]},
+      "evidence": [
+        {"sourceId":"groups","locator":"table 1","note":"Crosswalk.","relation":"supports"},
+        {"sourceId":"vir","locator":"p.16","note":"Original early table.","relation":"supports"},
+        {"sourceId":"wolk","locator":"figs. 5–7","note":"Programme context.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "One group dry in three rounds."
+      ],
+      "alternatives": [
+        "Broader seasonal variation."
+      ],
+      "whatWouldChange": "Raw synchronized series.",
+      "unsearched": [
+        "Historical outlet locations."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Exclude the separate V.4 row."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "missing",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "No large hot and cold pair was recorded within those four Ilion survey periods.",
+      "scope": {"spatial":"Trojan plain","temporal":"April 1879 and three summers","population":"I.4–6","source":["groups","hot"]},
+      "evidence": [
+        {"sourceId":"groups","locator":"table 1","note":"Surface values and dry cases.","relation":"fails-to-find"},
+        {"sourceId":"hot","locator":"table 1","note":"Regional thermal comparison.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "An older separate thermal claim elsewhere."
+      ],
+      "alternatives": [
+        "An outlet buried before observation."
+      ],
+      "whatWouldChange": "Matched warm and cold mineral deposits at the city.",
+      "unsearched": [
+        "Ancient springs buried by alluvium."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Kestanbol is a positive regional example, not local coverage."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A large contrast would be conspicuous if both outlets still flowed in the observed periods.",
+        "expectationBasis": "Measured surface readings and a regional thermal comparison.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Burial",
+          "Mixing",
+          "Seasonal drying",
+          "Outlet misidentification"
+        ],
+        "attempts": [
+          {
+            "sourceId": "groups",
+            "date": "2026-12-13",
+            "operation": "Compare wet intervals and dry records by campaign",
+            "coverage": "Three named outlets over four periods.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Not a continuous record or an ancient survey."
+          }
+        ],
+        "contrast": {
+          "target": "Ancient thermal pair",
+          "rival": "Ordinary springs",
+          "ifTarget": "Both flows might no longer be reachable.",
+          "ifRival": "Ordinary flows can vary by season.",
+          "opportunity": "One group dry in all three summer rounds.",
+          "basis": "Ancient surface preservation not measured.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "sill",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The tested levels leave the Kesik saddle above water even in the lower stress case.",
+      "scope": {"spatial":"Trojan plain","temporal":"Reported topography and hypothetical levels","population":"Kesik route","source":["kay","ridge","slip"]},
+      "evidence": [
+        {"sourceId":"kay","locator":"pp.123–124","note":"Rock at about 13 m.","relation":"supports"},
+        {"sourceId":"ridge","locator":"p.94","note":"13.7 m high point and fill.","relation":"supports"},
+        {"sourceId":"slip","locator":"p.593","note":"Not interpreted as navigable.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The height descriptions may refer to different surfaces."
+      ],
+      "alternatives": [
+        "Dry way or fault-controlled depression."
+      ],
+      "whatWouldChange": "Dated lower breach through the saddle.",
+      "unsearched": [
+        "Modern tied section and ancient surface."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not subtract overburden twice."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "port",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Ships used a dry slipway at Kesik in the Late Bronze Age.",
+      "scope": {"spatial":"Trojan plain","temporal":"Late Bronze Age","population":"Land routes","source":["ships","slip","kay"]},
+      "evidence": [
+        {"sourceId":"ships","locator":"14.29–36","note":"Crowded beach.","relation":"context"},
+        {"sourceId":"slip","locator":"pp.598–599","note":"Proposed route.","relation":"context"},
+        {"sourceId":"kay","locator":"pp.123–127","note":"Wetland and rounded ages.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The poem does not name this crossing."
+      ],
+      "alternatives": [
+        "Natural gully with later land use."
+      ],
+      "whatWouldChange": "Dated surface and functioning contemporary terminals.",
+      "unsearched": [
+        "Basal path chronology."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate the adjacent mill ditch."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Land routes",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "The Troad evidence identifies a historical Atlantis.",
+      "scope": {"spatial":"Trojan plain","temporal":"Classical and later transmission","population":"Historical candidates","source":["ph","tim","epic","kay"]},
+      "evidence": [
+        {"sourceId":"ph","locator":"109b–111e","note":"World scale.","relation":"context"},
+        {"sourceId":"tim","locator":"24e–25d","note":"Outer location.","relation":"context"},
+        {"sourceId":"epic","locator":"12.17–33","note":"Greek shore fortification.","relation":"context"},
+        {"sourceId":"kay","locator":"pp.123–127","note":"Wetland change.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Different actors and no matched loss, polity or route."
+      ],
+      "alternatives": [
+        "An author combines a civic pattern, a cosmological geography and catastrophe stories."
+      ],
+      "whatWouldChange": "Independent pre-Platonic account joining a specified western polity and loss to dated local change.",
+      "unsearched": [
+        "Event identification and transmission."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate unbuilt, destroyed and merely threatened objects."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Historical candidates",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Transmission beyond Plato",
+    "Composition order",
+    "Grade of the channel not measured",
+    "Ancient spring regime",
+    "Chronology of the two ends of the proposed haulway"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

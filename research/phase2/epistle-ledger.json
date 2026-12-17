@@ -1,0 +1,535 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "epistle",
+  "question": "Do commercial lead documents connect a named Atlantic loss with Greek memory before Plato?",
+  "asOf": "2026-12-13",
+  "sources": [
+    {"id":"emp","originFamily":"object:IGEP129","originKeys":["object:IGEP129"],"kind":"research record","capability":"direct","locator":"https://inscriptions.packhum.org/text/337037?hs=568-572","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"SEG 53.1153","completeness":"Named entries, dates or passages only."},"limitations":["Gaps and editorial completions."]},
+    {"id":"early","originFamily":"object:IGEP129","originKeys":["object:IGEP129"],"kind":"research record","capability":"direct","locator":"https://inscriptions.packhum.org/text/331787?hs=621-624","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"SEG 37.838","completeness":"Named entries, dates or passages only."},"limitations":["Same lead, earlier reading."]},
+    {"id":"room","originFamily":"object:IGEP129","originKeys":["object:IGEP129","campaign:Neapolis"],"kind":"research record","capability":"direct","locator":"https://www.persee.fr/doc/ran_0557-7705_1988_num_21_1_1322?pageId=T1_9","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"RAN 21 pp. 5–9","completeness":"Named entries, dates or passages only."},"limitations":["Find context; not necessarily writing date."]},
+    {"id":"santiago","originFamily":"object:IGEP129","originKeys":["object:IGEP129"],"kind":"research record","capability":"direct","locator":"https://revistes.uab.cat/faventia/article/download/sup2-santiago6/12/36","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 215–222","completeness":"Named entries, dates or passages only."},"limitations":["Damaged edges; photographs and edition of same letter."]},
+    {"id":"sdate","originFamily":"object:IGEP129","originKeys":["object:IGEP129"],"kind":"research record","capability":"direct","locator":"https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/104pdf/104111.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 112–113","completeness":"Named entries, dates or passages only."},"limitations":["Dating argument, not independent copy."]},
+    {"id":"other","originFamily":"object:IGF135","originKeys":["object:IGF135"],"kind":"research record","capability":"direct","locator":"https://inscriptions.packhum.org/text/331886","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"SEG 38.1036","completeness":"Named entries, dates or passages only."},"limitations":["Damaged beginning; river unnamed."]},
+    {"id":"south","originFamily":"object:IGF135","originKeys":["object:IGF135"],"kind":"research record","capability":"direct","locator":"https://www.persee.fr/doc/ran_0557-7705_1988_num_21_1_1323?pageId=T1_20","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"RAN 21 pp. 19–20","completeness":"Named entries, dates or passages only."},"limitations":["Reported recovery; precise stratigraphy lacking."]},
+    {"id":"older","originFamily":"object:IGF135","originKeys":["object:IGF135"],"kind":"research record","capability":"direct","locator":"https://nottingham-repository.worktribe.com/index.php/OutputFile/44422445","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"p. 154","completeness":"Named entries, dates or passages only."},"limitations":["Palaeographic estimates, not absolute dating."]},
+    {"id":"rival","originFamily":"object:IGF135","originKeys":["object:IGF135"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/28365635/2016_Trade_in_a_liminal_zone_commercial_encounter_and_transformation_in_the_Iron_Age_North_West_Mediterranean","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 199–201","completeness":"Named entries, dates or passages only."},"limitations":["Model of the place of transaction."]},
+    {"id":"names","originFamily":"object:IGEP129","originKeys":["object:IGEP129"],"kind":"research record","capability":"direct","locator":"https://revue-etudes-anciennes.fr/wp-content/uploads/2020/03/article-REA_Pena.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 6–8","completeness":"Named entries, dates or passages only."},"limitations":["Name resemblance not continuity."]},
+    {"id":"civera","originFamily":"object:Sagunt55","originKeys":["object:Sagunt55","object:GV02","object:IGEP129"],"kind":"research record","capability":"direct","locator":"https://centroarqueologicosaguntino.es/wp-content/uploads/2025/08/Arse_58-16-45.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 17–26","completeness":"Named entries, dates or passages only."},"limitations":["Proposed attributions and itinerary; no find register."]},
+    {"id":"chance","originFamily":"object:Sagunt55","originKeys":["object:Sagunt55"],"kind":"research record","capability":"direct","locator":"https://www.centroarqueologicosaguntino.es/uploads/descargas/424_01_Plomo_iberico_en_escritura_jonia_procedente_de_Sagunto_26.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"no. 55 pp. 1, 5–6","completeness":"Named entries, dates or passages only."},"limitations":["Out of context in municipality."]},
+    {"id":"doubt","originFamily":"object:Sagunt55","originKeys":["object:Sagunt55"],"kind":"research record","capability":"direct","locator":"https://publicaciones.unirioja.es/ojs/index.php/iberia/es/article/download/256/238/240","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"p. 21 n. 10","completeness":"Named entries, dates or passages only."},"limitations":["Authenticity questioned, not disproved."]},
+    {"id":"hesp","originFamily":"object:GV02","originKeys":["object:GV02"],"kind":"research record","capability":"direct","locator":"Hesperia, Banco de Datos de Lenguas Paleohispánicas, BDHesp V.04.61, record 3091, Generalidades","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"V.04.61 Generalidades; Ilustraciones","completeness":"Named entries, dates or passages only."},"limitations":["Plain HTTP; illustrations credited to earlier publications."]},
+    {"id":"cyps","originFamily":"object:GV02","originKeys":["object:GV02"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/26278455/Novetats_epigr%C3%A0fiques_ib%C3%A8riques_dels_segles_V_IV_aC_del_Mas_Castellar_Pont%C3%B3s_Alt_Empord%C3%A0_","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 135–136, fig. 19","completeness":"Named entries, dates or passages only."},"limitations":["Internal A/B discrepancy; not a transfer receipt."]},
+    {"id":"gv","originFamily":"object:GV02","originKeys":["object:GV02"],"kind":"research record","capability":"direct","locator":"https://ifc.dpz.es/recursos/publicaciones/28/40/19velaza.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 303–304","completeness":"Named entries, dates or passages only."},"limitations":["Excavated lead, not no. 55."]},
+    {"id":"receipt","originFamily":"object:GV02","originKeys":["object:GV02"],"kind":"research record","capability":"direct","locator":"https://ifc.dpz.es/recursos/publicaciones/38/10/04ferrer.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"p. 41 n. 6","completeness":"Named entries, dates or passages only."},"limitations":["Museum lookup in January 2018 only."]},
+    {"id":"bonet","originFamily":"object:GV02","originKeys":["object:GV02"],"kind":"research record","capability":"direct","locator":"https://ifc.dpz.es/recursos/publicaciones/33/39/23bonet.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"p. 388","completeness":"Named entries, dates or passages only."},"limitations":["Commercial reading contextual."]},
+    {"id":"pot","originFamily":"campaign:Neapolis","originKeys":["campaign:Neapolis","object:IGEP129"],"kind":"research record","capability":"direct","locator":"https://revistas.usal.es/uno/index.php/0514-7336/es/article/download/zephyrus20208579108/22685/80801","accessedAt":"2026-12-13","coverage":{"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","collection":"pp. 86–87, 90, 93","completeness":"Named entries, dates or passages only."},"limitations":["Figure not underlying counts."]},
+    {"id":"basin","originFamily":"cores:PSME","originKeys":["cores:PSME"],"kind":"research record","capability":"direct","locator":"https://recercat.cat/bitstream/handle/2072/527673/54.63_tarracobiennal5_br.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Empúries","temporal":"Antiquity and later","collection":"pp. 113–118","completeness":"Named entries, dates or passages only."},"limitations":["Rock level not draught."]},
+    {"id":"lagoon","originFamily":"core:SC03","originKeys":["core:SC03"],"kind":"research record","capability":"direct","locator":"https://www.academia.edu/13988348/Pal%C3%A9og%C3%A9ographie_et_dynamique_du_syst%C3%A8me_fluviolagunaire_de_la_Berre_Aude_durant_l_Holoc%C3%A8ne","accessedAt":"2026-12-13","coverage":{"spatial":"Berre lagoon","temporal":"Holocene","collection":"pp. 802–805","completeness":"Named entries, dates or passages only."},"limitations":["Unobserved interval; age reversals."]},
+    {"id":"rim","originFamily":"campaign:David97","originKeys":["campaign:David97"],"kind":"research record","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/17439/1/AAA_2000_019_clavaingonzalez_residencialdavidfase2_cadiz.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Bay of Cádiz","temporal":"Sixth to fourth centuries BCE","collection":"pp. 177–181","completeness":"Named entries, dates or passages only."},"limitations":["Square V disturbed."]},
+    {"id":"pair","originFamily":"campaign:David97","originKeys":["campaign:David97"],"kind":"research record","capability":"direct","locator":"https://www.man.es/man/dam/jcr%3A060797d7-c633-4bf4-986f-8c065c42e097/abantos-hpc2.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Bay of Cádiz","temporal":"Sixth to fourth centuries BCE","collection":"pp. 260–261","completeness":"Named entries, dates or passages only."},"limitations":["Drawings compiled, not new finds."]},
+    {"id":"neck","originFamily":"campaign:David97","originKeys":["campaign:David97"],"kind":"research record","capability":"direct","locator":"https://www.exofficinahispana.org/wp-content/uploads/2023/08/2_secah_14.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Bay of Cádiz","temporal":"Sixth to fourth centuries BCE","collection":"pp. 11–12","completeness":"Named entries, dates or passages only."},"limitations":["Typological attribution provisional."]},
+    {"id":"tyre","originFamily":"object:RS18031","originKeys":["object:RS18031"],"kind":"research record","capability":"direct","locator":"https://mnamon.sns.it/index.php?id=30&lang=en&page=Esempi","accessedAt":"2026-12-13","coverage":{"spatial":"Levant","temporal":"Late Bronze Age","collection":"KTU 2.38","completeness":"Named entries, dates or passages only."},"limitations":["Disputed words and route."]},
+    {"id":"rs","originFamily":"object:RS18031","originKeys":["object:RS18031"],"kind":"research record","capability":"direct","locator":"https://www.mission-ougarit.fr/wp-content/pdf/mission_ougarit_publication_rso_0510.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Levant","temporal":"Late Bronze Age","collection":"p. 158","completeness":"Named entries, dates or passages only."},"limitations":["Index, not second letter."]},
+    {"id":"reading","originFamily":"object:RS18031","originKeys":["object:RS18031"],"kind":"research record","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Navires/Documents/Tammuz2005-SailingSeasons.pdf","accessedAt":"2026-12-13","coverage":{"spatial":"Levant","temporal":"Late Bronze Age","collection":"pp. 148–149","completeness":"Named entries, dates or passages only."},"limitations":["Competing reconstructions."]}
+  ],
+  "claims": [
+    {
+      "id": "lead",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1985 letter gives a condition involving Saiganthe and a reference to Emporitans.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"IGEP 129","source":["emp","early","santiago"]},
+      "evidence": [
+        {"sourceId":"emp","locator":"2–3","note":"Locative and dative.","relation":"supports"},
+        {"sourceId":"early","locator":"2–3","note":"Earlier edition.","relation":"supports"},
+        {"sourceId":"santiago","locator":"pp. 215–217","note":"Edition and photograph.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both edges broken."
+      ],
+      "alternatives": [
+        "Place of action need not be the point of origin."
+      ],
+      "whatWouldChange": "A different secure reading of the strings.",
+      "unsearched": [
+        "Original surface microscopy."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the same sequences across editions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "ship",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The proposed ship noun after Basped- is supplied after pi in SEG 53.1153.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"Line 5","source":["emp","santiago"]},
+      "evidence": [
+        {"sourceId":"emp","locator":"5, 9","note":"Partial word and probable towing.","relation":"supports"},
+        {"sourceId":"santiago","locator":"pp. 215–216","note":"Parallel reading.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Conveying and towing are plausible."
+      ],
+      "alternatives": [
+        "Another object or word beginning with pi."
+      ],
+      "whatWouldChange": "New join preserving the letters.",
+      "unsearched": [
+        "Lost edges."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Intact river clause on the other lead."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "room",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The N-1086 association dates material around the letter rather than fixing the date of the transaction.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"Northern deposit","source":["room","pot","sdate"]},
+      "evidence": [
+        {"sourceId":"room","locator":"pp. 5–9","note":"Rolled sheet by a wall.","relation":"supports"},
+        {"sourceId":"pot","locator":"p. 86","note":"Fill from earlier construction.","relation":"supports"},
+        {"sourceId":"sdate","locator":"pp. 112–113","note":"Different proposed writing dates.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Found low in debris."
+      ],
+      "alternatives": [
+        "Residual letter incorporated into wall material."
+      ],
+      "whatWouldChange": "Secure primary context linking writing and deposit.",
+      "unsearched": [
+        "Original section diary."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate stratigraphy from letter shapes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "mooring",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The Pech Maho lead mentions Emporitans, river payment and a small-boat mooring.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"IGF 135","source":["other","south","rival"]},
+      "evidence": [
+        {"sourceId":"other","locator":"1–10","note":"Ethnic genitive, mooring and witnesses.","relation":"supports"},
+        {"sourceId":"south","locator":"pp. 19–20","note":"Provenance limits.","relation":"supports"},
+        {"sourceId":"rival","locator":"pp. 199–201","note":"Transaction elsewhere.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Findspot does not identify river."
+      ],
+      "alternatives": [
+        "Transaction at Emporion."
+      ],
+      "whatWouldChange": "A named river in a secure continuation.",
+      "unsearched": [
+        "Exact recovery layer."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Payment terminology remains readable despite missing subject."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "contact",
+      "type": "inference",
+      "state": "supported",
+      "proposition": "Two different written transactions place Emporitans in a pre-Platonic trading network.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"Two leads","source":["emp","other","older"]},
+      "evidence": [
+        {"sourceId":"emp","locator":"2–9","note":"Instructions including the ethnic.","relation":"supports"},
+        {"sourceId":"other","locator":"1–9","note":"Purchase, ethnic and witnesses.","relation":"supports"},
+        {"sourceId":"older","locator":"p. 154","note":"Fifth-century handwriting estimate.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No shared traveller or proven sailing."
+      ],
+      "alternatives": [
+        "One group dealing at home, documents moving later."
+      ],
+      "whatWouldChange": "Revised dates or readings of ethnics.",
+      "unsearched": [
+        "Sender archive."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare independent find histories and grammars."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Two leads",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "saiganthe",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Saiganthe designates the port of Sagunt.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"Named port hypotheses","source":["emp","names","civera"]},
+      "evidence": [
+        {"sourceId":"emp","locator":"2","note":"Name only.","relation":"context"},
+        {"sourceId":"names","locator":"pp. 6–8","note":"Northern alternative.","relation":"context"},
+        {"sourceId":"civera","locator":"pp. 17–25","note":"Southern attribution.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No ancient bilingual equivalence."
+      ],
+      "alternatives": [
+        "Sigean or an unidentified locality."
+      ],
+      "whatWouldChange": "Dated local equivalence independent of the letter.",
+      "unsearched": [
+        "Ancient name series."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not choose by modern phonetics."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Named port hypotheses",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "chance",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The 1991 publication offers no excavated port context for no. 55.",
+      "scope": {"spatial":"Sagunt","temporal":"Sixth to fourth centuries BCE","population":"No. 55","source":["chance","doubt","civera"]},
+      "evidence": [
+        {"sourceId":"chance","locator":"pp. 1, 5–6","note":"Municipal provenance and conjectural number.","relation":"supports"},
+        {"sourceId":"doubt","locator":"n. 10","note":"Challenge to script and authenticity.","relation":"context"},
+        {"sourceId":"civera","locator":"p. 24 n. 13","note":"Later attribution.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Subsequent assignment to Grau Vell."
+      ],
+      "alternatives": [
+        "Unrecorded provenance inside the port area."
+      ],
+      "whatWouldChange": "Contemporary field sheet fixing the find.",
+      "unsearched": [
+        "Acquisition file."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Distinguish excavated 2002 object."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "register",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Published labels conflict for the inscribed 2002 sheet.",
+      "scope": {"spatial":"Grau Vell","temporal":"Sixth to fourth centuries BCE","population":"V.04.61","source":["gv","receipt","bonet","hesp","cyps"]},
+      "evidence": [
+        {"sourceId":"gv","locator":"pp. 303–304","note":"GV 02/2065-265.","relation":"supports"},
+        {"sourceId":"receipt","locator":"n. 6","note":"Museum comparison with GV 02/2057.","relation":"supports"},
+        {"sourceId":"bonet","locator":"p. 388","note":"Chronology.","relation":"context"},
+        {"sourceId":"hesp","locator":"V.04.61","note":"2065-265 repeated; not a new inspection.","relation":"supports"},
+        {"sourceId":"cyps","locator":"fig. 19 and adjacent text","note":"2057 and 2065 grouped; A/B disagreement.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Later use of 2057."
+      ],
+      "alternatives": [
+        "Different identifier systems or reassignment."
+      ],
+      "whatWouldChange": "Paired register entries and labelled photographs.",
+      "unsearched": [
+        "Post-2018 custody record."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare the uninscribed object too."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "numbers",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The plotted N-1086 proportions fit 33 Iberian and two Punic minimum individuals out of 44.",
+      "scope": {"spatial":"Empúries","temporal":"Sixth to fourth centuries BCE","population":"Ten deposits","source":["pot"]},
+      "evidence": [
+        {"sourceId":"pot","locator":"figs. 5, 9b; p. 90","note":"Graphic inversion, one pooled failure.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Prose prints 72 percent here; plotted 75."
+      ],
+      "alternatives": [
+        "Weighting or different data versions."
+      ],
+      "whatWouldChange": "Raw counts and classification rules.",
+      "unsearched": [
+        "Rim register and fabrics."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Nine stable rows; retain pooled failure."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "rock",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Two rock contacts are about 7.55 and 6.55 m below present sea level.",
+      "scope": {"spatial":"Empúries","temporal":"Modern datum","population":"PSME1 and 2","source":["basin"]},
+      "evidence": [
+        {"sourceId":"basin","locator":"p. 114 fig. 5","note":"Subtract depths from +1.75 m.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Earlier sediment may lie above rock."
+      ],
+      "alternatives": [
+        "Shallow entrance to deep pool."
+      ],
+      "whatWouldChange": "Contemporary bed elevation and sill transect.",
+      "unsearched": [
+        "Entrance depths."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check both cores and datum."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "gap",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "A higher basal shell is reported 800 calibrated years older across 21 cm.",
+      "scope": {"spatial":"Plaine du Lac","temporal":"Holocene","population":"SC03","source":["lagoon"]},
+      "evidence": [
+        {"sourceId":"lagoon","locator":"pp. 802–805","note":"Two shells, two bulk sediment ages and interval without observations.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Protected lagoon plausible higher up."
+      ],
+      "alternatives": [
+        "Reworking or mixed reservoir effects."
+      ],
+      "whatWouldChange": "New continuous dated core.",
+      "unsearched": [
+        "Independent terrestrial controls."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare within material first."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "closure",
+      "type": "causal",
+      "state": "unknown",
+      "proposition": "A sudden pre-Platonic obstruction ended access at either trading centre.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"Passage histories","source":["lagoon","basin"]},
+      "evidence": [
+        {"sourceId":"lagoon","locator":"pp. 804–805","note":"Protected lagoon.","relation":"context"},
+        {"sourceId":"basin","locator":"pp. 114–117","note":"Late infill; earlier shore separate.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Dating gap and much later samples."
+      ],
+      "alternatives": [
+        "Gradual accumulation or shift of moorings."
+      ],
+      "whatWouldChange": "Bracketing dates for a blocked threshold with matched occupation break.",
+      "unsearched": [
+        "Ancient sills."
+      ],
+      "causal": {"cause":"Sudden obstruction","effect":"Loss of navigation","temporalOrderEvidence":{"state":"unknown","reason":"No paired last voyage and entrance dates."},"mechanismEvidence":{"state":"unknown","reason":"No dated limiting depth."},"sameEventEvidence":{"state":"unknown","reason":"No disruption matched to settlement."},"testableConsequence":"Bracketing dates for a blocked threshold and a contemporary change of landing.","consequenceEvidence":{"state":"not-supported","reason":"Basin depth and later sand do not supply a dated obstruction."},"alternatives":["Gradual infill","Change of landing","Local reworking"]},
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not use basin depth as controlling depth."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Passage histories",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "profiles",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Two different profiles enter the Bay of Cádiz trade argument.",
+      "scope": {"spatial":"San Fernando","temporal":"Sixth to fourth centuries BCE","population":"David profiles","source":["rim","pair","neck"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"fig. 5","note":"Upper level V rim.","relation":"supports"},
+        {"sourceId":"pair","locator":"fig. 5.14–15","note":"Shown separately.","relation":"supports"},
+        {"sourceId":"neck","locator":"fig. 2.2","note":"Possible MGS II from II–III.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "No accession-level match for all redrawn profiles."
+      ],
+      "alternatives": [
+        "Local imitation or different vessel of similar form."
+      ],
+      "whatWouldChange": "Inventory numbers and fabric samples.",
+      "unsearched": [
+        "Catalogue joins."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check excavation square as well as silhouette."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "route",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The two profiles identify a direct Gadir–Emporion voyage by the letter writer.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"Itineraries","source":["rim","emp","pot"]},
+      "evidence": [
+        {"sourceId":"rim","locator":"pp. 180–181","note":"Several routes.","relation":"context"},
+        {"sourceId":"emp","locator":"2–9","note":"No secure Gadir leg.","relation":"context"},
+        {"sourceId":"pot","locator":"fig. 9b","note":"Punic classification not workshop.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Unlinked finds and cargoes."
+      ],
+      "alternatives": [
+        "Transshipment through another port."
+      ],
+      "whatWouldChange": "Dated itinerary with cargo and independently provenanced objects.",
+      "unsearched": [
+        "Transport sequence."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check proposed route in both directions."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Itineraries",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "positive",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "RS 18.031 preserves places and interrupted shipping in one message.",
+      "scope": {"spatial":"Levant","temporal":"Late Bronze Age","population":"One tablet","source":["tyre","rs","reading"]},
+      "evidence": [
+        {"sourceId":"tyre","locator":"10–15, 24–25","note":"Storm and place names.","relation":"supports"},
+        {"sourceId":"rs","locator":"p. 158","note":"Same tablet.","relation":"supports"},
+        {"sourceId":"reading","locator":"pp. 148–149","note":"Competing reconstructions.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Number of ships and degree of loss disputed."
+      ],
+      "alternatives": [
+        "Temporary interruption."
+      ],
+      "whatWouldChange": "Revised collation of key terms.",
+      "unsearched": [
+        "Sender archive."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not pool this royal message with Greek accounts."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "missing",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "Neither extant Greek text examined here reports an identifiable Atlantic loss.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"The two fragmentary texts","source":["emp","other","tyre"]},
+      "evidence": [
+        {"sourceId":"emp","locator":"1–15","note":"No joined loss in surviving instructions.","relation":"fails-to-find"},
+        {"sourceId":"other","locator":"1–12","note":"No joined loss in extant account.","relation":"fails-to-find"},
+        {"sourceId":"tyre","locator":"10–25","note":"A different genre can preserve disruption.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both mention maritime operations."
+      ],
+      "alternatives": [
+        "The loss was reported in a missing message."
+      ],
+      "whatWouldChange": "An independently dated join naming place and event.",
+      "unsearched": [
+        "Other letters, oral traffic and broken edges."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Compare mooring vocabulary and Levantine interruption separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A report transmitting this story might link a western name to a catastrophe or blocked sea.",
+        "expectationBasis": "Specific local details survive here and a storm in another genre; selection is not representative.",
+        "preservation": "variable",
+        "detectability": "moderate",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Broken edges",
+          "Different genre",
+          "Selective survival and recycling"
+        ],
+        "attempts": [
+          {
+            "sourceId": "emp",
+            "operation": "Read instructions with brackets and photograph",
+            "date": "2026-12-13",
+            "coverage": "Surviving edited lines only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Neither a complete letter archive nor an event narrative."
+          },
+          {
+            "sourceId": "other",
+            "operation": "Read purchase and witnesses",
+            "date": "2026-12-13",
+            "coverage": "Surviving edited lines only.",
+            "outcome": "no-match",
+            "result": "no-match",
+            "limitations": "Neither a complete letter archive nor an event narrative."
+          }
+        ],
+        "contrast": {
+          "target": "A western loss known to merchants in this network",
+          "rival": "No such loss known to these merchants",
+          "ifTarget": "Merchants can know of a disaster yet discuss ordinary transactions.",
+          "ifRival": "Ordinary transactions need no such conjunction.",
+          "opportunity": "Low even for a real regional event.",
+          "basis": "Apply to surviving content only.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation"
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "These documents identify a historical source of Atlantis.",
+      "scope": {"spatial":"NW Mediterranean","temporal":"Sixth to fourth centuries BCE","population":"Proposed historical sources","source":["emp","other","lagoon","rim"]},
+      "evidence": [
+        {"sourceId":"emp","locator":"2–9","note":"Contact.","relation":"context"},
+        {"sourceId":"other","locator":"2–10","note":"Commerce.","relation":"context"},
+        {"sourceId":"lagoon","locator":"pp. 802–805","note":"Protected water.","relation":"context"},
+        {"sourceId":"rim","locator":"fig. 5","note":"Indirect comparison.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "No jointly dated place, loss and transmission."
+      ],
+      "alternatives": [
+        "Ordinary trade and a literary construction."
+      ],
+      "whatWouldChange": "Independent western document connecting a named loss to a Greek chain plus local archaeology.",
+      "unsearched": [
+        "Matched disruption and transmission."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate commerce from message content."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Proposed historical sources",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Saiganthe",
+    "River name",
+    "Grau Vell label history",
+    "Workshop origins",
+    "Coastal thresholds",
+    "Message chain"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}

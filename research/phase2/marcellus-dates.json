@@ -1,0 +1,121 @@
+{
+  "moreno": {
+    "url": "https://revistas.usal.es/uno/index.php/0514-7336/it/article/download/30029/28492/110990",
+    "sha256": "95344cd31895dd519ecbe6793c675651b2647c93ec4714eaa50b4cab2313098c",
+    "pages": "2–3, ordered material, age BP, sigma and printed range",
+    "duplicateSuffixes": {"041796": [["hueso animal", 483, 21, "1321-1449"], ["óseo humano", 1487, 21, "550-640"]], "041797": [["hueso animal", 566, 21, "1321-1422"], ["óseo humano", 1114, 21, "891-991"]]}
+  },
+  "sheet": "Santana et al. 2024, Dataset 1!A2:AA715, column C = Gran Canaria.",
+  "counts": {"3": 30, "2": 209, "1": 110},
+  "publishedTable2": {"n": 322, "start95CE": [490, 530]},
+  "bySection": {
+    "6.2.5.": {
+      "counts": {"Marine": 6, "Terrestrial": 173, "Mixed": 140},
+      "sheetOnlyIDs": ["Beta-317651", "Beta-510720", "Gro-1189", "Gro-1191", "Gro-190"],
+      "codeOnlyIDs": ["9 Gro-1191", "Beta-510722", "Beta317651", "GRO 1189", "GRO 1190"],
+      "disagreements": {"Beta-481938": {"sheet": [690, 30, "Mixed"], "code": [680, 30, "Mixed"]}, "D-AMS-041796": {"sheet": [1487, 21, "Mixed"], "code": [483, 21, "Terrestrial"]}},
+      "exact": 312
+    },
+    "6.4.3.": {
+      "counts": {"Marine": 6, "Terrestrial": 172, "Mixed": 141},
+      "sheetOnlyIDs": ["Beta-317651", "Beta-510720", "Gro-1189", "Gro-1191", "Gro-190"],
+      "codeOnlyIDs": ["9 Gro-1191", "Beta-510722", "Beta317651", "GRO 1189", "GRO 1190"],
+      "disagreements": {"Beta-481938": {"sheet": [690, 30, "Mixed"], "code": [680, 30, "Mixed"]}},
+      "exact": 313
+    },
+    "6.5.3.": {
+      "counts": {"Marine": 6, "Terrestrial": 172, "Mixed": 141},
+      "sheetOnlyIDs": ["Beta-317651", "Beta-510720", "Gro-1189", "Gro-1191", "Gro-190"],
+      "codeOnlyIDs": ["9 Gro-1191", "Beta-510722", "Beta317651", "GRO 1189", "GRO 1190"],
+      "disagreements": {"Beta-481938": {"sheet": [690, 30, "Mixed"], "code": [680, 30, "Mixed"]}},
+      "exact": 313
+    }
+  },
+  "D-AMS-041796_page_and_age": [[18, 1487], [29, 1487], [39, 1487], [52, 1487], [61, 1487], [66, 483], [89, 1487], [102, 1487], [127, 1487]],
+  "earlier": {
+    "dataSha256": "eb81d3253a6f68b77b2aa24b1fb3c757042af674b7af367e226386504b632af0",
+    "sheet": "Supplementary Data 1",
+    "granCanariaAtLeast1600BP": {
+      "Beta-571821": {
+        "row": 12,
+        "BP": 1650,
+        "sigma": 30,
+        "published95": "262-537",
+        "sameIDinAccepted2024": [301, 1650, 40],
+        "byMarinePercent": {"0": {"440": 0.69527838, "485": 0.81381956}, "3": {"440": 0.57266265, "485": 0.74723203}, "13": {"440": 0.27159057, "485": 0.59360149}, "23": {"440": 0.13645666, "485": 0.48664603}, "33": {"440": 0.06565603, "485": 0.33937838}},
+        "intcalMassInPrintedRange": {"continuous": 0.99211804, "wholeYear": 0.99320403}
+      },
+      "Beta-571823": {
+        "row": 16,
+        "BP": 1720,
+        "sigma": 27,
+        "published95": "250-411",
+        "sameIDinAccepted2024": [307, 1720, 30],
+        "byMarinePercent": {"0": {"440": 0.99989157, "485": 0.99992267}, "3": {"440": 0.99970347, "485": 0.99979969}, "13": {"440": 0.98995283, "485": 0.99438606}, "23": {"440": 0.82952906, "485": 0.91569209}, "33": {"440": 0.43668282, "485": 0.71808102}},
+        "intcalMassInPrintedRange": {"continuous": 0.98438626, "wholeYear": 0.98611943}
+      },
+      "Beta-510948": {
+        "row": 17,
+        "BP": 1640,
+        "sigma": 30,
+        "published95": "380-428",
+        "sameIDinAccepted2024": null,
+        "byMarinePercent": {"0": {"440": 0.53866523, "485": 0.72272578}, "3": {"440": 0.43059933, "485": 0.66726193}, "13": {"440": 0.20920654, "485": 0.55338677}, "23": {"440": 0.10557988, "485": 0.44296736}, "33": {"440": 0.0471544, "485": 0.28006988}},
+        "intcalMassInPrintedRange": {"continuous": 0.37720926, "wholeYear": 0.38396567}
+      }
+    }
+  },
+  "screen": {
+    "class1": {
+      "n": 110,
+      "thresholds": {
+        "440": {"highest": "Beta-477343", "row": 161, "material": "Seed/fruit", "ageBP": 1470, "error": 30, "mass": 0.00010777, "next": "Beta-457376", "nextMass": 3.163e-05, "aboveHalf": 0, "atLeast95": 0},
+        "485": {"highest": "Beta-477343", "row": 161, "material": "Seed/fruit", "ageBP": 1470, "error": 30, "mass": 0.00155899, "next": "Beta-457376", "nextMass": 0.00050452, "aboveHalf": 0, "atLeast95": 0}
+      }
+    },
+    "direct1": {
+      "n": 83,
+      "thresholds": {
+        "440": {"highest": "Beta-457376", "row": 166, "material": "Bone", "ageBP": 1460, "error": 30, "mass": 3.163e-05, "next": "Beta-600224", "nextMass": 2.21e-06, "aboveHalf": 0, "atLeast95": 0},
+        "485": {"highest": "Beta-457376", "row": 166, "material": "Bone", "ageBP": 1460, "error": 30, "mass": 0.00050452, "next": "Beta-600224", "nextMass": 4.268e-05, "aboveHalf": 0, "atLeast95": 0}
+      }
+    },
+    "mixed0": {
+      "n": 141,
+      "thresholds": {
+        "440": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.99958928, "next": "Beta-571821", "nextMass": 0.63483701, "aboveHalf": 2, "atLeast95": 1},
+        "485": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.99971775, "next": "Beta-571821", "nextMass": 0.78324168, "aboveHalf": 4, "atLeast95": 1}
+      }
+    },
+    "mixed3": {
+      "n": 141,
+      "thresholds": {
+        "440": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.99902085, "next": "Beta-571821", "nextMass": 0.54261128, "aboveHalf": 2, "atLeast95": 1},
+        "485": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.99935933, "next": "Beta-571821", "nextMass": 0.73281672, "aboveHalf": 3, "atLeast95": 1}
+      }
+    },
+    "mixed13": {
+      "n": 141,
+      "thresholds": {
+        "440": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.98081748, "next": "Beta-571821", "nextMass": 0.29665076, "aboveHalf": 1, "atLeast95": 1},
+        "485": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.98934499, "next": "Beta-571821", "nextMass": 0.59384575, "aboveHalf": 2, "atLeast95": 1}
+      }
+    },
+    "mixed23": {
+      "n": 141,
+      "thresholds": {
+        "440": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.79875197, "next": "Beta-571821", "nextMass": 0.16461613, "aboveHalf": 1, "atLeast95": 0},
+        "485": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.89879783, "next": "Beta-571821", "nextMass": 0.48222824, "aboveHalf": 1, "atLeast95": 0}
+      }
+    },
+    "mixed33": {
+      "n": 141,
+      "thresholds": {
+        "440": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.43484667, "next": "Beta-571821", "nextMass": 0.08888626, "aboveHalf": 0, "atLeast95": 0},
+        "485": {"highest": "Beta-571823", "row": 307, "material": "Enamel", "ageBP": 1720, "error": 30, "mass": 0.7111194, "next": "Beta-571821", "nextMass": 0.35124712, "aboveHalf": 1, "atLeast95": 0}
+      }
+    }
+  },
+  "maxAbsChangeHighestOneVsHalfYear": 2.778e-05,
+  "limits": "Individual calibrated mass at or before the two calendar cutoffs, flat calendar-time prior. No phase model or joint site probability. Mixed suffix = fixed marine carbon percentage, not an estimate of individual diet. No pooled chronology from duplicated IDs."
+}

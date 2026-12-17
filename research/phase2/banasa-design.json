@@ -1,0 +1,43 @@
+{
+  "caseId": "banasa",
+  "stage": "exploratory modern flood comparison",
+  "frozenUTC": "2026-12-13 06:01:38 UTC",
+  "priorInspection": "Known site, riverbank and southern-core positions. Read 2010 report, 2026 flood notices and STAC scene metadata before choosing this test; no flood pixels yet examined. Not a blind test of an unknown site.",
+  "comparison": "Do the published town, southern district and riverbank share one water history even during a documented modern regional flood? Compare a large region and matched dry/wet scenes. A spatial mismatch tests the inference from nearby water, not ancient coverage.",
+  "grid": {
+    "epsg": 32629,
+    "extent": [
+      759000,
+      3828000,
+      771000,
+      3838000
+    ],
+    "resolutionM": 20
+  },
+  "points": {
+    "city": [
+      -6.1154,
+      34.6019
+    ],
+    "BAN": [
+      -6.11305525,
+      34.60299173
+    ],
+    "BANQS": [
+      -6.11719587,
+      34.60004721
+    ],
+    "BANCardoMerchich": [
+      434228,
+      444918
+    ]
+  },
+  "controlRule": "Sample modern land-water across all azimuths. Report 100, 250 and 500 m discs from each published point. Background ring 1–3 km from town. Include a river-centre control chosen from dry-date pixels only. Retain all cloud, missing and edge counts. Overlapping discs are not independent.",
+  "targets": [
+    "S2C_29SQU_20250808_0_L2A",
+    "S2C_29SQU_20260214_0_L2A",
+    "S2C_29SQU_20260224_0_L2A"
+  ],
+  "selection": "All same craft, orbit and full tile coverage if available; least-cloudy full dry August 2025 and two least-cloudy fully covered February 2026 dates from saved query. Inspect SCL and green/SWIR1 contrast, report unusable dates; no substitution. Not a maximum extent.",
+  "mask": "Use SCL 4/5/6 as interpretable, 6 water. Independently recompute MNDWI=(green-SWIR1)/(green+SWIR1) on native 20 m cells with green aggregated, over cutoffs -0.1, 0, +0.2; ambiguous areas and class disagreement visible. Same satellite product, not independent evidence. Persistence or absence now cannot determine ancient flows."
+}

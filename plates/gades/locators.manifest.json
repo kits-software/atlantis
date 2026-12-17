@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 10,
+    "fileName": "locators.json",
+    "sha256": "c88fc73dcea723d72e09182b6f5ef2882154668c23ac133251139fb264da22a2",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "locators.png",
+    "height": 2732,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "d2805eb870a43c95fa2ec5044635b2a156c0751e4b25bd3f65eedc58e982cc0c",
+    "width": 6285
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-06",
+    "attribution": "PNOA MA \u00b7 IGN / CNIG \u00b7 CC BY 4.0 scne.es",
+    "imageFileName": "cadiz.jpg",
+    "imageSha256": "1be6547824bc44203dc2b6e6f53eb2b6ec10463c95fc1270052496e3be783a1f",
+    "license": "CC BY 4.0 scne.es",
+    "locator": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/jpeg",
+    "product": "PNOA MA OI.OrthoimageCoverage",
+    "provider": "IGN / CNIG Spain",
+    "resolution": "0.5 m output grid; mosaic record 0.15 m at market",
+    "sensor": "Orthophoto mosaic, camera unverified",
+    "sourceId": "cadiz-pnoa",
+    "sourceRole": "analysis"
+  },
+  "title": "C\u00e1diz \u2022 Ten modern terrain checks, not surveyed drill positions"
+}

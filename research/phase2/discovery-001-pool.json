@@ -1,0 +1,19 @@
+{
+  "id": "D001",
+  "frozenUTC": "2026-12-12 19:30 UTC",
+  "stage": "exploratory",
+  "inclusion": "Purposive list of eight regional leads at a coastal, island or lagoon interface with a plausible pre-347 BCE question about loss or transmission; none has a dedicated place report in phase2. Not a complete or representative sample. Freeze list and method before one draw; no replacement for a miss.",
+  "prompt": "Independently identify the strongest earlier local episode or tradition and the best argument against. Seek a dated relation joining a named place to an identifiable physical loss and a plausible route into Greek writing. Do not select by resemblance alone.",
+  "pool": [
+    "Black Sea: Phanagoria and the Cimmerian Bosporus",
+    "Thracian Sea: Samothrace and its flood tradition",
+    "Sicily: Motya and the Stagnone lagoon",
+    "North Africa: the Lake Tritonis traditions",
+    "Aegean: Lemnos, Chryse and the offshore islands",
+    "Crete: Phalasarna and the western coast",
+    "Sardinia: Nora and its coastal plain",
+    "Gulf of Corinth: Lechaion and its harbour"
+  ],
+  "seedRule": "Generate one 64-bit random seed from the system after saving the pool. Index = unsigned big-endian hex seed modulo 8, zero based. Eight divides 2^64. Publish seed, pool digest, resulting choice and all outcomes. Never redraw to avoid a miss.",
+  "independence": "No favoured location in the explorer brief; no existing case notes before return. Separate discovery from an independent check, not a blinded confirmation test."
+}

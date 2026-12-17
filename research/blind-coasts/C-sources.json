@@ -1,0 +1,80 @@
+{
+  "frames": [
+    {
+      "scene": {
+        "itemId": "S2B_T29SQV_20250525T111321_L2A",
+        "itemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250525T111321_L2A",
+        "assets": {
+          "red": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/5/S2B_T29SQV_20250525T111321_L2A/B04.tif"
+          },
+          "green": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/5/S2B_T29SQV_20250525T111321_L2A/B03.tif"
+          },
+          "blue": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/5/S2B_T29SQV_20250525T111321_L2A/B02.tif"
+          },
+          "nir": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/5/S2B_T29SQV_20250525T111321_L2A/B08.tif"
+          }
+        },
+        "collection": "sentinel-2-c1-l2a",
+        "accessBasis": "public",
+        "accessedAt": "2026-12-17T11:21:30Z",
+        "acquiredAt": "2025-05-25T11:21:25.874000Z",
+        "processingVersion": "05.11",
+        "license": "Copernicus Sentinel Data Legal Notice; contains modified Copernicus Sentinel data 2025"
+      },
+      "classification": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/5/S2B_T29SQV_20250525T111321_L2A/SCL.tif",
+      "valid": 216764,
+      "size": 218400,
+      "catalogue": "6ebda6c7c1e20dfbdb116e025f415c488377337b62143f1994787b18501499cd",
+      "png": "bdb6581309f3b69d848a7dfb6f13a5db9222420f258839a4fba00f81c74b81ad",
+      "windows": {
+        "red": "1536c9a76957e48ef6dd822d8df309787d4f1df0cca29298805965a80a163096",
+        "green": "6fa603870b4846b263f02e66a44eacb682e7c0466c433572ddd5e198c3b21892",
+        "blue": "3de02f13668385e3a51294191804e77992b4fa4f230021c78687e4a54fbdac7c",
+        "nir": "ea56d232cd77e623facd19cc0e32d1f88120438c54c5c7d8f25290ed3f74d3f2",
+        "scl": "a256e96a26de7e5edb1aa24a5b13f3971fd8c6af73afb6341f9ca9b244a1e891"
+      }
+    },
+    {
+      "scene": {
+        "itemId": "S2B_T29SQV_20250902T111924_L2A",
+        "itemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T29SQV_20250902T111924_L2A",
+        "assets": {
+          "red": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/9/S2B_T29SQV_20250902T111924_L2A/B04.tif"
+          },
+          "green": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/9/S2B_T29SQV_20250902T111924_L2A/B03.tif"
+          },
+          "blue": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/9/S2B_T29SQV_20250902T111924_L2A/B02.tif"
+          },
+          "nir": {
+            "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/9/S2B_T29SQV_20250902T111924_L2A/B08.tif"
+          }
+        },
+        "collection": "sentinel-2-c1-l2a",
+        "accessBasis": "public",
+        "accessedAt": "2026-12-17T11:21:30Z",
+        "acquiredAt": "2025-09-02T11:21:24.499000Z",
+        "processingVersion": "05.11",
+        "license": "Copernicus Sentinel Data Legal Notice; contains modified Copernicus Sentinel data 2025"
+      },
+      "classification": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/29/S/QV/2025/9/S2B_T29SQV_20250902T111924_L2A/SCL.tif",
+      "valid": 213284,
+      "size": 218400,
+      "catalogue": "0ae859e336c48996231f26ed51b67b95a05760424f3a6f1859ff4c89b35e4372",
+      "png": "09606c7b0d1e331ee4a615fb5920e58a1e91fe9980e7b8591d00fe3bc789ff46",
+      "windows": {
+        "red": "56d79e8b9c3d3164dcaa10ab4e2d2bf457ad1c64f0bd8a815ce04bce8a7fe533",
+        "green": "94eaed13903cbdf7dcceb98e2efc1ab533248fd0244f51a84dd33e5c28d8646a",
+        "blue": "6ff74143d99041d8bdc6203aec1d11bdbbaaad1f3ef71c834adc76626b766621",
+        "nir": "5bf939a7755b5d483fea86f46097ad3dc8b315f9e1d37847310161db416f02b9",
+        "scl": "aa3241a767ea8f5be829cb76688082ad7d5955abbfb4ee861655ba81c655b918"
+      }
+    }
+  ]
+}

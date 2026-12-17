@@ -1,0 +1,43 @@
+{
+  "asOf": "2026-12-12",
+  "scope": {
+    "question": "Before Plato, is an actual western catastrophe in southern Iberia or Gades, with a specific destruction, named polity and aftermath, independently attested? Test the strongest potential inherited physical explanation for Plato’s impassable mud and distinguish western shoals from a remembered disaster.",
+    "scope": "Public published texts, existing western source-complex and named Huelva objects, no authenticated sources or contact. Exploratory, not a change to the frozen Greek corpus. Stop when attribution chains, topographic scope, dates and counterexamples are resolved or specific missing witnesses remain."
+  },
+  "status": "exploratory; salient parallels known before specification. Not an independent blind test. Do not edit the frozen textual target, masked packets or earlier comparison.",
+  "screen": "Walk the unchanged Greek inventory, not translations. Test word spacing in a single work for three groups: terrain/material, navigability/search and catastrophe. Separately test a western anchor plus the first two, and all four. Keep spans up to 60/125/250 whitespace tokens, no edges across works. Record all hits at the anchor level before interpretation. Preselected reading controls include Pindar Nemean 3.20–26, Herodotus 2.102, 4.43, 4.179, 8.129, Plato Timaeus 24e–25d and Critias 108e–109a. Form-level flagging includes homonyms deliberately; split compounds, spelling variants, synonomy and source loss limit recall. No frequency or probability claim.",
+  "families": {
+    "substrate": "(?:πηλ(?:ω|ου|ον|οι|ουσ|ων|οισ|οισι|οισιν|ωι|ε|οσ)|ιλυ(?:σ|ν|οσ|ι|α|ο|ων|εσ|ε|σι|σιν)?|τεναγ\\w*|βραχε\\w*|βραχυ\\w*|βραχεα|βραχη\\w*|βραχοσ|ρηχι\\w*|προσχω\\w*|προσεχωσ\\w*|εγχωσ\\w*|εκχωσ\\w*)",
+    "passage": "(?:απορ(?:οσ|ον|οι|ου|ω|α|ων|ουσ|οισ|οισι|ε)|απλο\\w*|πλωτ\\w*|πλωιμ\\w*|πορευσιμ\\w*|αβατ\\w*|αδιερευν\\w*|διερευν\\w*|εξερευν\\w*|ενισχεσθαι|κωλυτ\\w*|διεκπλο\\w*|διεκπλω\\w*)",
+    "loss": "(?:σεισμ\\w*|εσεισ\\w*|κατακλυσ\\w*|επικλυσ\\w*|κατεκλυσ\\w*|καταποντι\\w*|κατεποντι\\w*|αφανι\\w*|ηφανι\\w*|δυσ(?:α|αν|ησ|αι|ασ)|εδυν|κατεδυ\\w*|καταδυ\\w*|καταπο\\w*|κατεπι\\w*|κατεπον\\w*|επικλυζ\\w*|κατακλυζ\\w*|πλημμυρ\\w*|αμπωτ\\w*)",
+    "west": "(?:ταρτησσ\\w*|γαδ(?:ει|ι|η)ρ\\w*|ατλαν\\w*|ατλασ|ιβηρ\\w*|ερυθει\\w*|στηλ\\w*|στυλ\\w*|κιον\\w*|ωκεαν\\w*|ηρακλ\\w*)"
+  },
+  "spans": [
+    60,
+    125,
+    250
+  ],
+  "groups": {
+    "navigation": [
+      "substrate",
+      "passage"
+    ],
+    "aftereffect": [
+      "substrate",
+      "passage",
+      "loss"
+    ],
+    "western": [
+      "substrate",
+      "passage",
+      "west"
+    ],
+    "all": [
+      "substrate",
+      "passage",
+      "loss",
+      "west"
+    ]
+  },
+  "sourceChronology": "Inherited 62-work inventory is not uniformly earlier than Plato. Test dates and speaker individually, including later Isocrates. 'west' includes non-western instances of pillars and Heracles, 'substrate' includes shortness. Widest spans are recall probes, not historical propositions."
+}

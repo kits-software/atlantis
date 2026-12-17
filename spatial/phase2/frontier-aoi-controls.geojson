@@ -1,0 +1,497 @@
+{
+  "type": "FeatureCollection",
+  "name": "phase2_frontier_aoi_controls",
+  "as_of": "2026-12-12",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lixus-site",
+      "properties": {
+        "name": "Lixus",
+        "role": "new_historical_substrate",
+        "grade": "E4_site_E2_substrate_E0_literal_atlantis",
+        "precision": "published_public_point",
+        "source": "Morocco Ministry of Culture / published study",
+        "googleMapsLink": "https://www.google.com/maps/@35.199807,-6.110210,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.110210, 35.199807]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower-loukkos-study-aoi",
+      "properties": {
+        "name": "Lower Loukkos–Lixus study AOI",
+        "role": "published_study_bbox",
+        "grade": "comparison_aoi_not_site_boundary",
+        "precision": "about_1_arcminute",
+        "source": "Belkhayat lower Loukkos study",
+        "googleMapsLink": "https://www.google.com/maps/@35.191667,-6.125000,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-6.166667, 35.150000],
+          [-6.083333, 35.150000],
+          [-6.083333, 35.233333],
+          [-6.166667, 35.233333],
+          [-6.166667, 35.150000]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mogador-island",
+      "properties": {
+        "name": "Mogador Island",
+        "role": "new_historical_substrate",
+        "grade": "E4_outpost_E2_substrate_E0_literal_atlantis",
+        "precision": "published_public_point",
+        "source": "DAI–INSAP / public gazetteer",
+        "googleMapsLink": "https://www.google.com/maps/@31.495120,-9.785190,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.785190, 31.495120]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carla-11",
+      "properties": {
+        "name": "CARLA-11 core",
+        "role": "published_high_energy_core_control",
+        "grade": "E3_layer_E1_process_attribution_E0_atlantis",
+        "precision": "published_GPS_minutes_converted_to_decimal_degrees",
+        "source": "Belkhayat 2019 appendix I",
+        "core_length_cm": 523,
+        "googleMapsLink": "https://www.google.com/maps/@35.180100,-6.095250,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.095250, 35.180100]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mogador-bay-context-aoi",
+      "properties": {
+        "name": "Mogador–Essaouira Bay context AOI",
+        "role": "analyst_defined_context_bbox",
+        "grade": "comparison_aoi_not_site_boundary",
+        "precision": "reproducible_bbox",
+        "source": "analyst-defined around published island",
+        "googleMapsLink": "https://www.google.com/maps/@31.500000,-9.785000,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-9.820000, 31.470000],
+          [-9.750000, 31.470000],
+          [-9.750000, 31.530000],
+          [-9.820000, 31.530000],
+          [-9.820000, 31.470000]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tahaddart-kouass-study-aoi",
+      "properties": {
+        "name": "Tahaddart–Kouass study AOI",
+        "role": "new_reconnaissance_aoi",
+        "grade": "E4_kouass_E3_high_energy_E1_substrate_E0_literal_atlantis",
+        "precision": "published_study_bbox",
+        "source": "Khalfaoui et al. 2020",
+        "googleMapsLink": "https://www.google.com/maps/@35.583334,-5.966667,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-6.016667, 35.500000],
+          [-5.916667, 35.500000],
+          [-5.916667, 35.666667],
+          [-6.016667, 35.666667],
+          [-6.016667, 35.500000]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tah17-1",
+      "properties": {
+        "name": "TAH17-1 core",
+        "role": "published_core_control",
+        "grade": "E3_palaeocatastrophe_record",
+        "precision": "published_seconds",
+        "source": "Khalfaoui et al. 2020",
+        "googleMapsLink": "https://www.google.com/maps/@35.575261,-5.985497,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.985497, 35.575261]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tah17-3",
+      "properties": {
+        "name": "TAH17-3 core",
+        "role": "published_core_control",
+        "grade": "E3_palaeocatastrophe_record",
+        "precision": "published_decimal_degrees",
+        "source": "Khalfaoui et al. 2023 appendix 1",
+        "core_length_m": 5,
+        "googleMapsLink": "https://www.google.com/maps/@35.567261,-5.985666,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.985666, 35.567261]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tah17-4",
+      "properties": {
+        "name": "TAH17-4 core",
+        "role": "published_core_control",
+        "grade": "E3_palaeocatastrophe_record",
+        "precision": "published_decimal_degrees",
+        "source": "Khalfaoui et al. 2023 appendix 1",
+        "core_length_m": 7,
+        "googleMapsLink": "https://www.google.com/maps/@35.570596,-5.976271,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.976271, 35.570596]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tah17-5",
+      "properties": {
+        "name": "TAH17-5 core",
+        "role": "published_core_control",
+        "grade": "E3_palaeocatastrophe_record",
+        "precision": "published_decimal_degrees",
+        "source": "Khalfaoui et al. 2023 appendix 1",
+        "core_length_m": 3,
+        "googleMapsLink": "https://www.google.com/maps/@35.574855,-5.984493,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.984493, 35.574855]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atlit-yam-control",
+      "properties": {
+        "name": "Atlit-Yam",
+        "role": "positive_drowned_settlement_control",
+        "grade": "E4_settlement_E0_atlantis",
+        "precision": "approximate_peer_reviewed_point",
+        "desk_radius_m": 500,
+        "source": "Friesem et al. 2022",
+        "googleMapsLink": "https://www.google.com/maps/@32.708333,34.933333,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.933333, 32.708333]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pantelleria-vecchia-control",
+      "properties": {
+        "name": "Pantelleria Vecchia Bank",
+        "role": "natural_remote_sensing_control",
+        "grade": "E1_anomaly_leaning_natural_E0_atlantis",
+        "precision": "public_locator_not_feature_boundary",
+        "source": "Lodolo and Ben-Avraham 2015; Galili et al. 2024",
+        "googleMapsLink": "https://www.google.com/maps/@37.166667,12.105556,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.105556, 37.166667]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "western-sinop-control",
+      "properties": {
+        "name": "Western Sinop shelf study area",
+        "role": "unresolved_submerged_habitation_control",
+        "grade": "E1_E0_atlantis",
+        "precision": "published_regional_search_box_not_site_82",
+        "source": "Ballard et al. 2001",
+        "googleMapsLink": "https://www.google.com/maps/@42.200000,34.300000,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [33.800000, 42.000000],
+          [34.800000, 42.000000],
+          [34.800000, 42.400000],
+          [33.800000, 42.400000],
+          [33.800000, 42.000000]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "troy-control",
+      "properties": {
+        "name": "Troy",
+        "role": "known_name_transmission_control",
+        "grade": "E4_city_E0_atlantis",
+        "precision": "UNESCO_public_point",
+        "source": "UNESCO World Heritage Centre",
+        "googleMapsLink": "https://www.google.com/maps/@39.956440,26.238999,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [26.238999, 39.956440]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-nuraxi-control",
+      "properties": {
+        "name": "Su Nuraxi",
+        "role": "monumentality_chronology_control",
+        "grade": "E4_monument_E0_atlantis",
+        "precision": "UNESCO_public_point",
+        "source": "UNESCO World Heritage Centre",
+        "googleMapsLink": "https://www.google.com/maps/@39.705833,8.991389,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.991389, 39.705833]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sais-documentary-control",
+      "properties": {
+        "name": "Sais / Sa el-Hagar",
+        "role": "documentary_transmission_null_test",
+        "grade": "E4_city_E0_independent_atlantis_record",
+        "precision": "ToposText_high_confidence_public_point",
+        "desk_radius_m": 2000,
+        "source": "ToposText; Egypt Exploration Society-Durham Sais project",
+        "googleMapsLink": "https://www.google.com/maps/@30.966600,30.769300,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.769300, 30.966600]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "valencina-archaeological-control",
+      "properties": {
+        "name": "Valencina de la Concepción public visitor locator",
+        "role": "western_ditched_settlement_control",
+        "grade": "E4_site_E2_source_tradition_E0_atlantis",
+        "precision": "official_public_visitor_locator_not_excavation_centroid_or_boundary",
+        "source": "Junta de Andalucía cultural visitor page; DAI fieldwork report",
+        "googleMapsLink": "https://www.google.com/maps/@37.420994,-6.073565,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.073565, 37.420994]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marroquies-bajos-ring-control",
+      "properties": {
+        "name": "Marroquíes Bajos public locator",
+        "role": "concentric_ditch_and_hydraulic_control",
+        "grade": "E4_site_E0_atlantis",
+        "precision": "public_community_locator_not_official_polygon_or_excavation_centroid",
+        "source": "OpenStreetMap community map; Junta de Andalucía heritage registration",
+        "googleMapsLink": "https://www.google.com/maps/@37.783250,-3.785670,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.785670, 37.783250]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "donana-pln-context-control",
+      "properties": {
+        "name": "Palacio de las Nuevas near Doñana core PLN",
+        "role": "regional_marine_event_chronology_control",
+        "grade": "E2_same_sample_event_interpretation_E0_valencina_causation_E0_atlantis",
+        "precision": "public_landmark_near_core_not_core_coordinate",
+        "source": "Pozo et al. 2020; Romero et al. 2025; public OpenStreetMap landmark",
+        "event": "TSU-1",
+        "sample_id": "B-228881",
+        "event_2015_2sigma_cal_bp": "4269-3665",
+        "event_2020_2sigma_cal_bp": "4400-4090",
+        "event_2025_2sigma_cal_bp": "4256-3845",
+        "chronology_limit": "The published ranges are three calibrations of one shell assay, not independent event dates. Scenario overlap is not synchronization or evidence of destruction at Valencina.",
+        "calibration_sensitivity": "research/phase2/donana-calibration-sensitivity.json",
+        "googleMapsLink": "https://www.google.com/maps/@36.943650,-6.334450,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.334450, 36.943650]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-abalario-carrizosa-search-zone",
+      "properties": {
+        "name": "Carrizosa-Vetalarena published S6 sediment core",
+        "role": "priority_provenance_and_primary_context_test",
+        "grade": "E2_hinojos_family_correlated_event_E1_displaced_archaeology_E0_atlantis",
+        "precision": "published_DMS_S6_core_representation_with_500m_desk_uncertainty_not_CV1_sherd_coordinate_or_site_boundary",
+        "desk_radius_m": 500,
+        "source": "Hinojos 2009 official annual report (S6 coordinate); Rodríguez-Ramírez et al. 2014 and 2015; November 2010 Beta certificate",
+        "archaeology": "reworked and transported Neolithic-Copper Age sherds reported at CV1",
+        "primary_occupation_context_found": false,
+        "sample_alias": null,
+        "shared_assay": {
+          "sample_id": "B-287646",
+          "laboratory_submission_label": "S6",
+          "laboratory_submission_depth_cm": 500,
+          "published_2014_label": "S6",
+          "published_2014_depth_cm": 50,
+          "published_2015_label": "CV1",
+          "published_2015_depth_cm": 50,
+          "resolved_depth_cm": null,
+          "physical_context_equivalence": false,
+          "artifact": "research/phase2/hinojos-source-lineage-audit.json"
+        },
+        "pottery_photo_limit": "The 2016 Carrizosa group photograph has no item key, find depths or link to B-287646.",
+        "coordinate_conflict": "2014 raw UTM without a published datum converts about 408 m away if WGS84 is assumed",
+        "googleMapsLink": "https://www.google.com/maps/@36.975833,-6.411389,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.411389, 36.975833]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carrizosa-archaeological-test-centers",
+      "properties": {
+        "name": "Carrizosa-La Arena So-2, So-3, and So-4 test centers",
+        "role": "provenance_and_primary_context_test",
+        "grade": "E1_mixed_and_transported_archaeological_material_E0_atlantis",
+        "precision": "published_DMS_archaeological_test_centers_not_site_boundaries",
+        "source": "Hinojos 2009 official annual report",
+        "labels": ["So-2", "So-3", "So-4"],
+        "label_warning": "So archaeological-test labels are distinct from S geologic-core labels",
+        "googleMapsLink": "https://www.google.com/maps/@36.989630,-6.396019,14z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [-6.408333, 36.975833],
+          [-6.399167, 36.987222],
+          [-6.380556, 37.005833]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "donana-event-a-s7-process-control",
+      "properties": {
+        "name": "Doñana Event A S7 core",
+        "role": "hinojos_family_process_control_not_site_search",
+        "grade": "E2_hinojos_family_correlated_event_interpretation_E0_archaeology_E0_atlantis",
+        "precision": "published_annual_report_DMS_geologic_core_coordinate_not_archaeological_locator",
+        "source": "Hinojos 2009 official annual report; Rodríguez-Ramírez et al. 2015",
+        "coordinate_conflict": "a related pollen paper prints an alternate S7 DMS point about 277 m away",
+        "chronology_limit": "Beta and field records place B-285002 at 800 cm in sand. Shell survival before deposition is unknown and the five Event A shells do not support simple pooling.",
+        "googleMapsLink": "https://www.google.com/maps/@36.943611,-6.411389,16z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.411389, 36.943611]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hinojos-original-imagery-negative-control",
+      "properties": {
+        "name": "Original Wickboldt-Kühne and Hinojos imagery AOI",
+        "role": "modern_imagery_and_confirmation_bias_negative_control",
+        "grade": "E0_ancient_city",
+        "precision": "bbox_published_in_2008_annual_report_not_feature_outlines",
+        "source": "Hinojos 2008 official annual report; Hinojos project retrospective; 2010 WorleyParsons report; IGN historical orthophotos",
+        "status": "rejected_as_ancient_city_evidence",
+        "negative_results": [
+          "no dated central prehistoric building tied to a claimed outline; isolated brick and a separate mixed scatter reported",
+          "R-1 no earlier than Islamic-medieval",
+          "ambiguous tomography anomalies at R-8, C-1 and A-4 are compatible with sedimentary processes",
+          "the Cabannas I radar traverse reached only a few decimetres in saline sediment",
+          "Tartessian or older deposits too deep to create surface marks",
+          "official 1956-2022 orthophotos do not reproduce stable claimed foundations or a centered engineered ring-capital"
+        ],
+        "scope_limit": "The combined evidence rejects a persistent visible city pattern. It does not exclude deeper or spatially separate archaeology.",
+        "published_rectangle_center_wgs84": [-6.382778, 36.956944],
+        "author_datum": null,
+        "reported_plus_minus_arcsec_lat_lon": [6, 8],
+        "locator_role": "2004 nominal point under assumed WGS84. Later locator and ED50 sensitivity recorded separately.",
+        "later_locator_review": "research/phase2/hinojos-relief.md",
+        "claim_and_data_footprints": "spatial/phase2/hinojos-relief/map-handoff.geojson",
+        "relief_result": "Recurring patch with terrain high at 2011 WGS84 interpretation. Construction and date unresolved.",
+        "claimed_rectangle_size_m": [230, 140],
+        "derived_quadratic_locator_wgs84": [-6.386757, 36.953765],
+        "derived_locator_warning": "500 m southwest analyst locator, not an exact published second coordinate",
+        "historical_imagery_origin_family": "OF-IB-PNOA-HIST",
+        "historical_imagery_test": "research/phase2/hinojos-historical-imagery-persistence-test.json",
+        "googleMapsLink": "https://www.google.com/maps/@36.950695,-6.378472,14z",
+        "fieldwork_authorized": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-6.394444, 36.940278],
+            [-6.3625, 36.940278],
+            [-6.3625, 36.961111],
+            [-6.394444, 36.961111],
+            [-6.394444, 36.940278]
+          ]
+        ]
+      }
+    }
+  ]
+}

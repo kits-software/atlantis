@@ -1,0 +1,233 @@
+{
+  "parametersSha256": "67a1f949a74048bf7c0ea3065f3859666a95bccc18fd81ab79f1ee8d372535b9",
+  "inventory": {
+    "platonic": {
+      "commit": "790c84289edbdbe289dd7b752bfea29f0af4299d",
+      "treeSha256": "6dba3945d66540320039f1067c140dd219851da16dfa7d1364285b5c9c4c0b97"
+    },
+    "additional": {
+      "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "treeSha256": "7ca4490489a5523eb9e05344c8d57c31e247f74eb1d4dedda6300ca097283054"
+    },
+    "comparison": {
+      "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+      "treeSha256": "620285ac6f073e2d5b1c9a8766ce1e66ed66bae6f00a53ed6597f02dd011b326"
+    }
+  },
+  "tokenUnit": "maximal normalized alpha-to-omega sequence",
+  "resultFields": [
+    "file",
+    "wordIndex0",
+    "reference",
+    "form",
+    "narrow",
+    "purposeDistance",
+    "purposeRef"
+  ],
+  "panels": {
+    "comparison": {
+      "works": 62,
+      "tokens": 890907,
+      "allBroad": 8,
+      "allNarrow": 1,
+      "widths": {
+        "narrow": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "broad": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "words": {
+        "tlg0003.tlg001.perseus-grc2.xml": 150157,
+        "tlg0006.tlg001.perseus-grc2.xml": 4406,
+        "tlg0006.tlg002.perseus-grc2.xml": 6918,
+        "tlg0006.tlg003.perseus-grc2.xml": 8280,
+        "tlg0006.tlg004.perseus-grc2.xml": 6460,
+        "tlg0006.tlg005.perseus-grc2.xml": 8511,
+        "tlg0006.tlg006.perseus-grc2.xml": 7620,
+        "tlg0006.tlg007.perseus-grc2.xml": 7570,
+        "tlg0006.tlg008.perseus-grc2.xml": 7344,
+        "tlg0006.tlg009.perseus-grc2.xml": 8239,
+        "tlg0006.tlg010.perseus-grc2.xml": 9834,
+        "tlg0006.tlg011.perseus-grc2.xml": 7434,
+        "tlg0006.tlg012.perseus-grc2.xml": 8087,
+        "tlg0006.tlg013.perseus-grc2.xml": 8838,
+        "tlg0006.tlg014.perseus-grc2.xml": 10436,
+        "tlg0006.tlg015.perseus-grc2.xml": 10334,
+        "tlg0006.tlg016.perseus-grc2.xml": 10597,
+        "tlg0006.tlg017.perseus-grc2.xml": 7997,
+        "tlg0006.tlg018.perseus-grc2.xml": 9879,
+        "tlg0006.tlg019.perseus-grc2.xml": 5648,
+        "tlg0010.tlg001.perseus-grc2.xml": 1095,
+        "tlg0010.tlg002.perseus-grc2.xml": 3563,
+        "tlg0010.tlg003.perseus-grc2.xml": 1121,
+        "tlg0010.tlg004.perseus-grc2.xml": 2901,
+        "tlg0010.tlg005.perseus-grc2.xml": 3370,
+        "tlg0010.tlg006.perseus-grc2.xml": 2928,
+        "tlg0010.tlg007.perseus-grc2.xml": 2893,
+        "tlg0010.tlg008.perseus-grc2.xml": 1324,
+        "tlg0010.tlg009.perseus-grc2.xml": 3729,
+        "tlg0010.tlg010.perseus-grc2.xml": 2748,
+        "tlg0010.tlg011.perseus-grc2.xml": 10779,
+        "tlg0010.tlg012.perseus-grc2.xml": 3191,
+        "tlg0010.tlg013.perseus-grc2.xml": 2994,
+        "tlg0010.tlg014.perseus-grc2.xml": 3736,
+        "tlg0010.tlg015.perseus-grc2.xml": 4601,
+        "tlg0010.tlg016.perseus-grc2.xml": 6129,
+        "tlg0011.tlg001.perseus-grc2.xml": 7568,
+        "tlg0011.tlg002.perseus-grc2.xml": 7659,
+        "tlg0011.tlg003.perseus-grc2.xml": 8225,
+        "tlg0011.tlg004.perseus-grc2.xml": 9748,
+        "tlg0011.tlg005.perseus-grc2.xml": 9127,
+        "tlg0011.tlg006.perseus-grc2.xml": 9246,
+        "tlg0011.tlg007.perseus-grc2.xml": 10947,
+        "tlg0011.tlg008.perseus-grc2.xml": 2578,
+        "tlg0012.tlg001.perseus-grc2.xml": 111895,
+        "tlg0012.tlg002.perseus-grc2.xml": 87189,
+        "tlg0012.tlg003.perseus-grc1.xml": 735,
+        "tlg0016.tlg001.perseus-grc2.xml": 184943,
+        "tlg0020.tlg001.perseus-grc2.xml": 7040,
+        "tlg0020.tlg002.perseus-grc2.xml": 5860,
+        "tlg0020.tlg003.perseus-grc2.xml": 3298,
+        "tlg0033.tlg001.perseus-grc2.xml": 5928,
+        "tlg0033.tlg002.perseus-grc2.xml": 7465,
+        "tlg0033.tlg003.perseus-grc2.xml": 4980,
+        "tlg0033.tlg004.perseus-grc2.xml": 2931,
+        "tlg0085.tlg001.perseus-grc2.xml": 5215,
+        "tlg0085.tlg002.perseus-grc2.xml": 5434,
+        "tlg0085.tlg003.perseus-grc2.xml": 6156,
+        "tlg0085.tlg004.perseus-grc2.xml": 5342,
+        "tlg0085.tlg005.perseus-grc2.xml": 8497,
+        "tlg0085.tlg006.perseus-grc2.xml": 5695,
+        "tlg0085.tlg007.perseus-grc2.xml": 5515
+      },
+      "results": [
+        [
+          "tlg0003.tlg001.perseus-grc2.xml",
+          109611,
+          "6.78.2",
+          "σωφρονισθωμεν",
+          true,
+          1,
+          "6.78.2"
+        ]
+      ]
+    },
+    "platonic": {
+      "works": 36,
+      "tokens": 574550,
+      "allBroad": 24,
+      "allNarrow": 2,
+      "widths": {
+        "narrow": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "broad": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "words": {
+        "tlg0059.tlg001.perseus-grc1.xml": 5413,
+        "tlg0059.tlg002.perseus-grc2.xml": 8752,
+        "tlg0059.tlg003.perseus-grc2.xml": 4278,
+        "tlg0059.tlg004.perseus-grc2.xml": 22449,
+        "tlg0059.tlg005.perseus-grc2.xml": 19034,
+        "tlg0059.tlg006.perseus-grc2.xml": 23550,
+        "tlg0059.tlg007.perseus-grc2.xml": 17211,
+        "tlg0059.tlg008.perseus-grc2.xml": 18316,
+        "tlg0059.tlg009.perseus-grc2.xml": 15261,
+        "tlg0059.tlg010.perseus-grc2.xml": 18861,
+        "tlg0059.tlg011.perseus-grc2.xml": 17355,
+        "tlg0059.tlg012.perseus-grc2.xml": 17020,
+        "tlg0059.tlg013.perseus-grc2.xml": 11181,
+        "tlg0059.tlg014.perseus-grc2.xml": 4366,
+        "tlg0059.tlg015.perseus-grc2.xml": 2403,
+        "tlg0059.tlg016.perseus-grc2.xml": 2393,
+        "tlg0059.tlg017.perseus-grc2.xml": 3604,
+        "tlg0059.tlg018.perseus-grc2.xml": 8322,
+        "tlg0059.tlg019.perseus-grc2.xml": 7948,
+        "tlg0059.tlg020.perseus-grc2.xml": 6955,
+        "tlg0059.tlg021.perseus-grc2.xml": 12576,
+        "tlg0059.tlg022.perseus-grc2.xml": 17620,
+        "tlg0059.tlg023.perseus-grc2.xml": 27386,
+        "tlg0059.tlg024.perseus-grc2.xml": 10273,
+        "tlg0059.tlg025.perseus-grc2.xml": 8811,
+        "tlg0059.tlg026.perseus-grc2.xml": 4417,
+        "tlg0059.tlg027.perseus-grc2.xml": 4025,
+        "tlg0059.tlg028.perseus-grc2.xml": 4856,
+        "tlg0059.tlg029.perseus-grc2.xml": 1558,
+        "tlg0059.tlg030.perseus-grc2.xml": 88265,
+        "tlg0059.tlg031.perseus-grc2.xml": 23790,
+        "tlg0059.tlg032.perseus-grc2.xml": 4973,
+        "tlg0059.tlg033.perseus-grc2.xml": 3019,
+        "tlg0059.tlg034.perseus-grc2.xml": 104980,
+        "tlg0059.tlg035.perseus-grc2.xml": 6362,
+        "tlg0059.tlg036.perseus-grc2.xml": 16967
+      },
+      "results": [
+        [
+          "tlg0059.tlg032.perseus-grc2.xml",
+          4948,
+          "121c",
+          "σωφρονισθεντεσ",
+          true,
+          3,
+          "121c"
+        ],
+        [
+          "tlg0059.tlg034.perseus-grc2.xml",
+          69221,
+          "854d",
+          "σωφρονισθεισ",
+          true,
+          null,
+          null
+        ]
+      ]
+    },
+    "additional": {
+      "works": 2,
+      "tokens": 66961,
+      "allBroad": 2,
+      "allNarrow": 0,
+      "widths": {
+        "narrow": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "broad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "words": {
+        "tlg0032.tlg001.perseus-grc2.xml": 66528,
+        "tlg0540.tlg033.perseus-grc2.xml": 433
+      },
+      "results": []
+    }
+  }
+}

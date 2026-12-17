@@ -1,0 +1,369 @@
+{
+  "caseId": "bar",
+  "asOf": "2026-12-12",
+  "files": {
+    "arch.pdf": {
+      "sha256": "cdf54517b5647490a5d8dbfb283a53e4070f40c39799493d508d02db2d5f9b81",
+      "url": "https://www.puertodesevilla.com/images/transparencia/optimizacion/Estudio-Impacto-Ambiental/Anexos/AX.%20Patrimonio%20Arqueol%C3%B3gico.pdf",
+      "bytes": 4087629
+    },
+    "barra.jpg": {
+      "sha256": "033f4827e118bc0ea3a0c91b1e3559e9ed546e19c65e6818c4f96fdf80d98f0b",
+      "url": "https://www.ign.es/web/BibliotecaIGN/S1-35-N-28_01.jpg",
+      "bytes": 30846476
+    },
+    "references.json": {
+      "sha256": "0e8d623bc362dc962ab505a616994e875dcb6317ff9f1aad5ed875927faba1fe",
+      "url": "https://ows.emodnet-bathymetry.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet%3Asource_references&outputFormat=application%2Fjson&srsName=CRS%3A84&bbox=-6.52,36.70,-6.29,36.85,CRS%3A84",
+      "bytes": 9750184
+    },
+    "cruise.pdf": {
+      "sha256": "2c6e2a51fcd1b31ef7e3dc792128b4fe8570bf3d80fdbc948c5ca8f4e7c3c408",
+      "url": "https://oceanrep.geomar.de/id/eprint/28929/1/Cruise_report_POS482_high%20res.pdf",
+      "bytes": 9304771
+    },
+    "soundings.dat": {
+      "sha256": "d4fe3d77daf29d4d0a01bf125100e352db4769b74fb28f9109b8ed1c4c10caec",
+      "url": "https://www.bibliotecadigitaldeandalucia.es/catalogo/es/catalogo_imagenes/grupo.do?path=1005585&posicion=1",
+      "bytes": 126350548
+    },
+    "galibo.pdf": {
+      "sha256": "79f7c4e7c3acb849ae99cf94543ae698959f7351992a253ec89764e191aac67e",
+      "url": "https://aammb.cat/wp-content/uploads/2023/01/Sanlucar-y-el-galibo-maestro-de-Gaztaneta-1712-y-1720-Version-modif-26-marzo-2014-Cayetano-Hormaechea-AAMMB-associacio-amics-museu-maritim-barcelona.pdf",
+      "bytes": 3513541
+    },
+    "river2025.pdf": {
+      "sha256": "92547b7cc6d6239ec39143313295b03e4fe127c045cfa079277b2960ea959704",
+      "url": "https://idus.us.es/server/api/core/bitstreams/1a6abce0-8486-4734-8c70-1cf9b0338780/content",
+      "bytes": 1475633
+    },
+    "card.pdf": {
+      "sha256": "6cb16b0052cd4e1df284131bd2303fe4afaf89f3818462e9b696ecd2c7137e6b",
+      "url": "https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card009350.pdf",
+      "bytes": 1321435
+    },
+    "historia.pdf": {
+      "sha256": "8aefcc316589e9f542b1d4d8b5f56fcea5526c9599ca4f4ad3fa1b350a49f9e5",
+      "url": "https://repositorio.iaph.es/bitstream/11532/330117/1/Paisaje%20Cultural%20Maritimo%20Sanlucar%20Marquez_Alonso_Magallinica_2019.pdf",
+      "bytes": 1116237
+    },
+    "mbar.pdf": {
+      "sha256": "31d1ed206ad74a09f117a3551ee29f0937cfbcba791b07cd133a5c2341db241b",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/20282/03-Menanteau-OK.pdf?isAllowed=y&sequence=1",
+      "bytes": 456654
+    },
+    "chart.html": {
+      "sha256": "c6adc0530d85308cc216e080facb46e77dcdd632b898c1f83d42c4ca9df8e2ba",
+      "url": "https://www.ign.es/web/catalogo-cartoteca/resources/html/000436.html",
+      "bytes": 61656
+    },
+    "ign-license.pdf": {
+      "sha256": "48b745c62276e4d5ae8870922b9db89d276e9b339f66e3d1f9eea6379f2957d9",
+      "url": "https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf",
+      "bytes": 145381
+    },
+    "lights.pdf": {
+      "sha256": "94f587f6a470215f0d8991a791a0fa8d7d536c33c017878c0aff280f1c509e07",
+      "url": "https://www.puertodesevilla.com/images/via-navegable/senales_martimas_febrero_2021.pdf",
+      "bytes": 3535473
+    },
+    "barwcs.xml": {
+      "sha256": "b6a39b095449318c751783d6f36509a95f85731ee766079a1b6a15ee950fcd2d",
+      "url": "https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCapabilities",
+      "bytes": 15688
+    },
+    "barwms.xml": {
+      "sha256": "ab190eaf0d9d15bd6fa1994e25b82a700d6b49769e1cdf3db693b2a411f2657d",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+      "bytes": 52180
+    },
+    "mean.tif": {
+      "sha256": "825eda2b926a4fd19c9064673cfe426c5c89f04db619030e712b62a797d75a0d",
+      "url": "https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean&subset=Lat(36.70,36.85)&subset=Long(-6.52,-6.29)&format=image/tiff",
+      "bytes": 129408
+    },
+    "mean_2022.tif": {
+      "sha256": "9aa67ac7ebd0c6c65c100b8c6c15130833afd0ce2e5fba5d3ff3bf8c8178dc1a",
+      "url": "https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean_2022&subset=Lat(36.70,36.85)&subset=Long(-6.52,-6.29)&format=image/tiff",
+      "bytes": 129408
+    },
+    "mean_2018.tif": {
+      "sha256": "be9157528c495d1f9d7a87e28f17d30dde007bddc806ce8815f17e0d7ef266c8",
+      "url": "https://ows.emodnet-bathymetry.eu/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=emodnet__mean_2018&subset=Lat(36.70,36.85)&subset=Long(-6.52,-6.29)&format=image/tiff",
+      "bytes": 129429
+    },
+    "AMS_1956-1957.png": {
+      "sha256": "83066257732e76bb12a8efa1b922579ceb5b7cfaeba566e74b944b190c466982",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE",
+      "bytes": 998535
+    },
+    "AMS_1956-1957.txt": {
+      "sha256": "cee59e25f660cac60bdbec796dbdb7011a0477efec44a6a7a239ae4963a9f487",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=AMS_1956-1957&I=427&J=239&INFO_FORMAT=text/plain",
+      "bytes": 135
+    },
+    "PNOA2004.png": {
+      "sha256": "ec4f2bfc30f8a96d40863f6bed7b6680fe02bb4a809b216048375cb28e84c09d",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE",
+      "bytes": 1119489
+    },
+    "PNOA2004.txt": {
+      "sha256": "aa110e44d174f5557a566e80dff1fb2a7779ab168d69fbda2638d7a9ff26d13f",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2004&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2004&I=427&J=239&INFO_FORMAT=text/plain",
+      "bytes": 132
+    },
+    "PNOA2022.png": {
+      "sha256": "109bf7322bff8cb3abf2bea1dfa2aab5606e5deac1982c740dca77700ec16df7",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE",
+      "bytes": 1097225
+    },
+    "PNOA2022.txt": {
+      "sha256": "b1b657f20ddb3851b44899d0a47ef2668e66bc6223b6805eb1dfe83e98ea52f6",
+      "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2022&STYLES=&CRS=EPSG:25829&BBOX=732800,4073650,734800,4075650&WIDTH=1000&HEIGHT=1000&FORMAT=image/png&TRANSPARENT=FALSE&QUERY_LAYERS=PNOA2022&I=427&J=239&INFO_FORMAT=text/plain",
+      "bytes": 132
+    },
+    "g1-src.json": {
+      "sha256": "23a7fbf29c3089e894ec9c7a07ceaef88f6290954ffc52c385c63801b870abd9",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=112&J=68&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "g2-src.json": {
+      "sha256": "0268f69f60e3ae8b1bc9e00e806c1e81eb97ce3a2a14e0204148f7fac4637067",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=119&J=64&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "g3-src.json": {
+      "sha256": "9548113958c830a685dcb2f9a1a1abe0ecd1f1d5c736fb57d171f48668ef1982",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=125&J=60&INFO_FORMAT=application%2Fjson",
+      "bytes": 968
+    },
+    "g4-src.json": {
+      "sha256": "c9edb45e7958d97342edd0ca59e522bf9faea3ad7b4c02a80d6178a96057e95d",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=132&J=54&INFO_FORMAT=application%2Fjson",
+      "bytes": 968
+    },
+    "s1-src.json": {
+      "sha256": "b9eeb79c8eac9b6cbe6b817d007693119e16e24a476eb4f66b59a6b186e10d75",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=113&J=69&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "s2-src.json": {
+      "sha256": "3d67c0ae4f575f49720461fe4afe1c2c20d5aa757a005d20616f734fae750799",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=121&J=67&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "s3-src.json": {
+      "sha256": "3c91f443882fe26e44630cb051fc23d00572b707ccb714aac740401ef3c0fd28",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=127&J=65&INFO_FORMAT=application%2Fjson",
+      "bytes": 771
+    },
+    "s4-src.json": {
+      "sha256": "f2aa293e68f410a04ff99c01bdbb5377465a95947bfa90b9969409a2396a4529",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.519791666666663,36.70,-6.2895833333333,36.85&WIDTH=221&HEIGHT=144&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=136&J=62&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "g1-fine.json": {
+      "sha256": "05ae9f214ad5a390d733165b19f487c765e9a2b99d4f18dc4fa36fead82f76f6",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.403109166666663,36.77814083333334,-6.4020991666666625,36.77915083333333&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "g2-fine.json": {
+      "sha256": "3e90457be6bc651cc9c03775368a84bb36136afb31eb1593ae4e671ffaa38f21",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.395817499999997,36.7823075,-6.394807499999996,36.783317499999995&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "g3-fine.json": {
+      "sha256": "115f4df184a5722195e3c3dd709f8bc391c23dc409103a03a40ab90b0ebee643",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.3895674999999965,36.78647416666667,-6.388557499999996,36.787484166666665&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 968
+    },
+    "g4-fine.json": {
+      "sha256": "be5914945803613a5b6385827a1f5f107f7e8106ccd7e4843915b9addbabd507",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.38227583333333,36.79272416666667,-6.381265833333329,36.79373416666667&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 137
+    },
+    "s1-fine.json": {
+      "sha256": "6e18178c1b26fb2d2ebaa2f116adbe162430be9fca0fc1b1f491eb2304360b38",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.402067499999997,36.77709916666667,-6.401057499999996,36.77810916666667&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "s2-fine.json": {
+      "sha256": "48fbc62963a288c741c75c3f4476953ae2bec3992849318a8917a02c4f7eb7d0",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.393734166666663,36.779182500000005,-6.392724166666662,36.7801925&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "s3-fine.json": {
+      "sha256": "747b827475e2819911e326146e8195bfd4518473177eebb23e7b7efd73ccc401",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.387484166666663,36.781265833333336,-6.3864741666666625,36.78227583333333&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    },
+    "s4-fine.json": {
+      "sha256": "f5669aeb0a9cedf4f7107f1386299e09b1c14f95c5c56ca51a73c7631057dffc",
+      "url": "https://ows.emodnet-bathymetry.eu/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=emodnet%3Asource_references&STYLES=&CRS=CRS:84&BBOX=-6.378109166666663,36.78439083333334,-6.377099166666662,36.785400833333334&WIDTH=101&HEIGHT=101&FORMAT=image%2Fpng&QUERY_LAYERS=emodnet%3Asource_references&I=50&J=50&INFO_FORMAT=application%2Fjson",
+      "bytes": 8304
+    }
+  },
+  "roles": {
+    "historical": "1720 measurements in a later compilation; 1923 survey on 1942 impression of 1925 chart. Two different baselines, neither ancient.",
+    "modern": "2021 port publication; official lighthouse coordinates and five paired buoy positions, not historical endpoints or current sailing instructions.",
+    "independence": "Two historical alignments share Chipiona. Three grid releases overlap; repeated IDs and geometry count as one source family.",
+    "risk": "Exploratory post-inspection comparison, no passage or wreck locations inferred. No field or navigation use."
+  },
+  "sensitivity": "public",
+  "chart": {
+    "size": [
+      10240,
+      6907
+    ],
+    "sourcePixelFrame": [
+      4520,
+      1540,
+      2750,
+      1620
+    ],
+    "pixelConvention": "Coordinates measured in the full scan, origin top left, x right y down. Digitized to approximately 3–8 pixels; the map/ground error is substantially larger.",
+    "lampDots": {
+      "chip": [
+        2681,
+        5799
+      ],
+      "bon": [
+        9011,
+        1094
+      ],
+      "jer": [
+        9509,
+        931
+      ]
+    },
+    "references": {
+      "chip": [
+        -6.442183333333333,
+        36.73791666666666
+      ],
+      "bon": [
+        -6.336033333333333,
+        36.80278333333333
+      ],
+      "jer": [
+        -6.327165733991,
+        36.805981025465
+      ]
+    },
+    "secondaryLocator": "https://es.wikipedia.org/wiki/Faro_de_San_Jer%C3%B3nimo",
+    "oldGates": {
+      "G1": [
+        [
+          5048,
+          2781
+        ],
+        [
+          5068,
+          2884
+        ]
+      ],
+      "G2": [
+        [
+          5493,
+          2450
+        ],
+        [
+          5491,
+          2569
+        ]
+      ],
+      "G3": [
+        [
+          5827,
+          2189
+        ],
+        [
+          5913,
+          2261
+        ]
+      ],
+      "G4": [
+        [
+          6270,
+          1648
+        ],
+        [
+          6386,
+          1841
+        ]
+      ]
+    },
+    "gateLabels": [
+      "7 / 10",
+      "9 / 12",
+      "11 / 14",
+      "13 / 16"
+    ],
+    "modernPairMinutes": [
+      [
+        [
+          46.662,
+          24.192
+        ],
+        [
+          46.577,
+          24.142
+        ]
+      ],
+      [
+        [
+          46.879,
+          23.486
+        ],
+        [
+          46.792,
+          23.448
+        ]
+      ],
+      [
+        [
+          47.047,
+          22.948
+        ],
+        [
+          46.962,
+          22.908
+        ]
+      ],
+      [
+        [
+          47.21,
+          22.422
+        ],
+        [
+          47.125,
+          22.384
+        ]
+      ],
+      [
+        [
+          47.395,
+          21.828
+        ],
+        [
+          47.312,
+          21.785
+        ]
+      ]
+    ],
+    "minutes": "2021 latitude 36° N and longitude 6° W plus minutes; pairs 8/7 through 16/15."
+  },
+  "ortho25829": [
+    732800,
+    4073650,
+    734800,
+    4075650
+  ],
+  "levels": {
+    "mean": -1,
+    "mean_2022": -1,
+    "mean_2018": 1
+  },
+  "cores": [{"id":"GeoB19518-3","anchor":"GeoB19518-3 GC 19.03.15 10:09:00 36°33.962´N 6°38.011´W 72.4","lat":36.56603333,"lon":-6.63351667,"depth":72.4},{"id":"GeoB19519-3","anchor":"GeoB19519-3 GC 19.03.15 11:20:00 36°36.618´N 6°32.336´W 40","lat":36.6103,"lon":-6.53893333,"depth":40},{"id":"GeoB19520-3","anchor":"GeoB19520-3 GC 19.03.15 12:42:00 36°42.515´N 6°34.151´W 22.4","lat":36.70858333,"lon":-6.56918333,"depth":22.4},{"id":"GeoB19522-3","anchor":"GeoB19522-3 GC 21.03.15 08:17:00 37°8.480´N 7°16.780´W 13.9","lat":37.14133333,"lon":-7.27966667,"depth":13.9}],
+  "stationScope": "POS482 Table 2 target classes and Table 3 entries for 19518–20 and 19522-3; only the named cores are positioned."
+}

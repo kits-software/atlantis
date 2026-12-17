@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-08-13",
+  "goalStatus": "active",
+  "title": "Pre-Platonic Egyptian and Near-Eastern adversarial controls",
+  "question": "Does one reviewed pre-Platonic witness join outer-west geography, an engineered center or plain, imperial war, marine loss or submergence, and archival transmission around the same polity and event?",
+  "decision": "No complete joined witness was located in the bounded source set. Sennacherib 223 is a strong external false-positive control: a document-level motif union looks unusually complete, but typed actors, places, mechanisms, and events separate Nineveh engineering, Halule battle, deliberate destruction of Babylon, and Bavian future-reader commemoration.",
+  "claimBoundary": "This is a source-bounded non-observation and adversarial instrument test. It is not proof that no lost or unindexed Egyptian, Phoenician, or Mesopotamian witness existed, and it does not establish Plato's access to any reviewed text.",
+  "diagnosticRelations": [
+    "west-or-outside geography",
+    "engineered center or plain",
+    "imperial war",
+    "marine loss or submergence",
+    "archival or custody transmission"
+  ],
+  "controls": [
+    {
+      "id": "sennacherib-223-bavian",
+      "originFamilyId": "OF-NE-RINAP-SENNACHERIB-BAVIAN",
+      "date": "circa 688 BCE, after the 689 BCE conquest of Babylon",
+      "source": {
+        "title": "Grayson and Novotny, The Royal Inscriptions of Sennacherib, Part 2, RINAP 3/2",
+        "url": "https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf",
+        "locators": [
+          "printed pp. 307-309, lines 5b-30a: Nineveh enlargement, walls, eighteen canals, irrigated plain",
+          "printed p. 310, lines 34b-43a: battle of Halule",
+          "printed pp. 310-311, lines 43b-54a: conquest and deliberate water-leveling of Babylon",
+          "printed p. 311, lines 54b-57a: six Bavian steles and future royal readers"
+        ],
+        "sourceClass": "official scholarly edition of a royal inscription"
+      },
+      "relationAssessment": {
+        "westOrOutside": "imperial sea-to-sea horizon only; no joined western outside polity",
+        "engineeredCenterOrPlain": "present at Nineveh",
+        "imperialWar": "present at Halule and Babylon",
+        "marineLossOrSubmergence": "absent; Babylon is deliberately destroyed with river water and canals, not submerged by a marine catastrophe",
+        "archivalTransmission": "present as royal steles left for future kings, not a cross-cultural custody chain"
+      },
+      "joinFailure": "The superficially matching relations attach to different cities, actions, mechanisms, and purposes. Same-document membership does not make them one polity-event dossier.",
+      "adversarialUse": "Required external negative control for document-union scoring and typed coreference, causal, and temporal joins."
+    },
+    {
+      "id": "sargon-ii-103-cyprus-stele",
+      "originFamilyId": "OF-NE-RINAP-SARGON-CYPRUS",
+      "date": "707 BCE or later",
+      "source": {
+        "title": "Frame, The Royal Inscriptions of Sargon II, RINAP 2",
+        "url": "https://oracc.museum.upenn.edu/rinap/downloads/Frame_RINAP_2.pdf",
+        "locators": [
+          "printed pp. 408-409, column iv lines 28-42: seven Cyprus kings in the Western Sea bring gifts after hearing of Sargon's deeds",
+          "printed pp. 408-409, column iv lines 43-62: stele inscription and instruction for a later prince to read it"
+        ],
+        "sourceClass": "official scholarly edition of a royal inscription"
+      },
+      "relationAssessment": {
+        "westOrOutside": "present structurally: distant Cyprus in the Western Sea",
+        "engineeredCenterOrPlain": "absent",
+        "imperialWar": "imperial conquest exists in the wider inscription, but the Cyprus episode is fearful tribute rather than a Cyprus war",
+        "marineLossOrSubmergence": "absent",
+        "archivalTransmission": "present as a stele intended for later rulers, not an Atlantis-like custody chain"
+      },
+      "joinFailure": "Western geography and future-reader commemoration cohere, but engineering and catastrophe are absent and the Cyprus episode is not the required war."
+    },
+    {
+      "id": "ramesses-iii-medinet-habu-year-8",
+      "originFamilyId": "OF-EGY-MEDINET-HABU-Y8",
+      "date": "twelfth century BCE",
+      "source": {
+        "title": "Edgerton and Wilson, Historical Records of Ramses III, SAOC 12",
+        "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-12-historical-records-ramses-iii-texts-medinet-habu-volumes-1-and-2",
+        "locators": [
+          "Plate 46, lines 16-26, printed pp. 53-56",
+          "naval relief translations, Plates 37-39, printed pp. 41-42"
+        ],
+        "sourceClass": "official university edition of a temple inscription program"
+      },
+      "relationAssessment": {
+        "westOrOutside": "isles are named without an outer-west route",
+        "engineeredCenterOrPlain": "absent; Nile-mouth defenses are not an engineered capital",
+        "imperialWar": "present as a transregional coalition and Egyptian land-sea defense",
+        "marineLossOrSubmergence": "absent; martial devastation and ships or goods in water do not describe land or city submergence",
+        "archivalTransmission": "absent as a custody relation; carving a royal program on a temple wall is not transmission through named custodians"
+      },
+      "joinFailure": "War and island language do not join the required built center, catastrophe, or transmission chain."
+    },
+    {
+      "id": "shipwrecked-sailor-p-hermitage-1115",
+      "originFamilyId": "OF-EGY-PHERM1115-SHIPWRECKED",
+      "date": "Middle Kingdom manuscript, probably early Twelfth Dynasty",
+      "source": {
+        "title": "Bibliotheca Alexandrina, The Tale of the Shipwrecked Sailor",
+        "url": "https://inscriptionslibrary.bibalex.org/Presentation/Monument.aspx?INS_ID=13&Lang=en&MON_ID=2871",
+        "locators": [
+          "catalogue identification and date",
+          "translation: sea island and shipwreck",
+          "translation: prediction that the island will become waves"
+        ],
+        "sourceClass": "institutional manuscript catalogue and transcription"
+      },
+      "relationAssessment": {
+        "westOrOutside": "remote sea island, not west",
+        "engineeredCenterOrPlain": "absent",
+        "imperialWar": "absent",
+        "marineLossOrSubmergence": "present only as a magical literary prediction that the island will become waves",
+        "archivalTransmission": "oral frame and manuscript survival, not a claimed archive-to-family custody chain"
+      },
+      "joinFailure": "The sea-island disappearance motif is literary and lacks the political, built, geographic, and custody relations."
+    },
+    {
+      "id": "hanno-extant-greek-recension",
+      "originFamilyId": "OF-PUNIC-HANNO-GREEK-RECENSION",
+      "date": "pre-Platonic attribution disputed; extant Greek transmission later and insecure",
+      "source": {
+        "title": "Hair, The Periplus of Hanno in the History and Historiography of Black Africa",
+        "url": "https://doi.org/10.2307/3171832",
+        "locators": ["extant recension sections 1-8", "peer-reviewed authenticity assessment"],
+        "sourceClass": "later Greek recension with peer-reviewed transmission assessment"
+      },
+      "relationAssessment": {
+        "westOrOutside": "present beyond the Pillars",
+        "engineeredCenterOrPlain": "colonies and a plain, not Atlantis's engineered center",
+        "imperialWar": "absent",
+        "marineLossOrSubmergence": "absent",
+        "archivalTransmission": "title claims temple deposit, but the surviving text and pre-Platonic date are insecure"
+      },
+      "joinFailure": "Western settlement geography does not join war or catastrophe, and the custody/date claim is insecure."
+    }
+  ],
+  "instrumentDecision": {
+    "externalAdversarialControls": [
+      "sennacherib-223-bavian",
+      "sargon-ii-103-cyprus-stele"
+    ],
+    "requiredComparisons": [
+      "same-document motif union",
+      "same-ruler relation union",
+      "same-polity and same-event typed joins",
+      "mechanism-compatible causal joins",
+      "source-origin-family blocked score"
+    ],
+    "frozenGreekPacketImpact": "Do not add these controls to or alter the already frozen Greek confirmatory packet. Version them as an external adversarial-control set."
+  },
+  "effectOnAtlantisModels": {
+    "unitaryPrePlatonicDossier": "not supported in the reviewed source set",
+    "inheritedComposite": "not distinguished from literary construction by this result",
+    "literaryConstructionNull": "not rejected",
+    "mostImportantCalibration": "A high motif count inside one inscription can be a false positive unless actors, places, events, temporal order, and causal mechanisms are joined explicitly."
+  },
+  "coverage": {
+    "reviewed": [
+      "two exact RINAP royal inscriptions",
+      "one Medinet Habu royal inscription program",
+      "one Egyptian literary manuscript",
+      "the existing Hanno transmission lane"
+    ],
+    "notExhaustive": true,
+    "nonObservationStrength": "weak and corpus-bounded"
+  }
+}

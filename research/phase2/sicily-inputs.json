@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-12",
+  "scope": "Known-source control. No search location proposed. Reading editions and PDFs for verification; do not redistribute local snapshots. PerseusDL Greek repositories and revisions in sicily-hits.json. Same-work passages are not independent. See sicily-route.md for access and limits.",
+  "files": {
+    "diod.html": {"url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/13E%2A.html","sha256":"664d98435af099b3eee84c803ed4c5e22191065275519dcfbeb6cb3aa53b0292"},
+    "strabo.html": {"sha256":"7d364ff060eec2b28e67e461e702c209ada1997cdda94e820f5f6abaf802f6c8","url":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13B%2A.html"},
+    "steinbock.pdf": {"sha256":"54785d960784bef2b3bfb183b86672ac7ebc8c62393e92c03c6c24db9ffce0c5","url":"https://histos.org/index.php/histos/article/download/725/721"},
+    "pliny1.html": {
+      "sha256": "b51349bc53dfb61f0b5376a05f9d154dce7ab683b9578a0762e14d1a3f101048",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/1%2A.html"
+    },
+    "pliny2.html": {
+      "sha256": "42f8050a36f843e65902a183248a1ac427bc0294a1e0d99c6312245aaed952bb",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/2%2A.html"
+    },
+    "pliny4.html": {
+      "sha256": "a631690e111ad1ce58846f7a0f5e0e95a6443cc12356a02a81bc071bf06837b2",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/4%2A.html"
+    },
+    "stele.html": {
+      "sha256": "08145031623cb42d2f9e09399a992b8c4aa01ff3f8a42d637c8efe9fe49e02b2",
+      "url": "https://atticinscriptions.com/inscription/Lawton/8"
+    },
+    "kane.pdf": {
+      "sha256": "be317b58f0999a2138a9ee93753a207c77e2a755afe705833f361adb35749e6d",
+      "url": "https://publications.dainst.org/journals/aa/article/download/1937/5968"
+    },
+    "per.html": {
+      "sha256": "69c75cfa8028322c064dd1c5ee27514752971281abecaad087fda51a5c0981ae",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pericles%2A.html"
+    },
+    "rackham.pdf": {
+      "sha256": "067eebc27d4ceb0d0b84d1668ab8258e040b66c2c18a2bce0283870900128d0e",
+      "url": "https://archive.org/download/naturalhistory02plinuoft/naturalhistory02plinuoft.pdf"
+    },
+    "roller.pdf": {
+      "sha256": "0fcd2d078afcb5f71ef70c97346b28df3df423851bce9f46ee669c4302ca682c",
+      "url": "https://assets.cambridge.org/97811084/81809/index/9781108481809_index.pdf"
+    },
+    "sy-drama.pdf": {
+      "sha256": "5434ce3e36c6b40139748c41d5d57941597dd756f623de571f41024188d62b69",
+      "url": "https://pure.unamur.be/ws/portalfiles/portal/69605492/16699_22099_1_PB.pdf"
+    },
+    "mezq.pdf": {
+      "sha256": "bf50f183e7599130ccc944e64d4ac441fd58f3d459226dd7d76ea30a571b1fe7",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/01/52/07mezquiriz.pdf"
+    },
+    "barbano.pdf": {
+      "sha256": "b92dbefafa39e03a419370e8e709fe0bae6974415ee55d733fce01a23cd2546d",
+      "url": "https://www.earth-prints.org/bitstreams/4942318c-406d-449b-9a8d-36c761b34f71/download"
+    },
+    "mirisola2015.pdf": {
+      "sha256": "c960d8863b595baba76743baf10526147686707aaf33b0dd1bdcc21b44c2755e",
+      "url": "https://www.antoniorandazzo.it/archeologia/files/arsenali-porto-piccolo-mirisola.pdf"
+    },
+    "voza2017.pdf": {
+      "sha256": "70647bb19cf0f11ba8112625b0e6c3f3bd14e4f56fc971f088eb9379fd2edb06",
+      "url": "https://www.antoniorandazzo.it/archeologia/files/ortigia-topografia-voza-giuseppe.pdf"
+    },
+    "proclus-taylor-vol-1.pdf": {
+      "sha256": "8767753178c3dad3742fffa89d392408b82fcee948e93d6533be07023d3ba421",
+      "url": "https://resources.warburg.sas.ac.uk/pdf/akh780b32559604v.1.pdf"
+    }
+  },
+  "pageChecks": [
+    ["steinbock", 18, "naval victory at Arginusae"],
+    [
+      "sy-drama",
+      4,
+      "Hermocrates of Syracuse"
+    ],
+    [
+      "proclus-taylor-vol-1",
+      78,
+      "Syracusan general"
+    ],
+    [
+      "proclus-taylor-vol-1",
+      185,
+      "Hermocrates"
+    ],
+    [
+      "rackham",
+      228,
+      "ab Ephoro et Philistide"
+    ],
+    [
+      "rackham",
+      229,
+      "Ephorus and Philistus"
+    ],
+    [
+      "rackham",
+      675,
+      "Philistides"
+    ],
+    [
+      "roller",
+      16,
+      "Philistides of Mallos"
+    ],
+    [
+      "mezq",
+      11,
+      "Plinio"
+    ],
+    [
+      "barbano",
+      7,
+      "Tyndaris"
+    ],
+    [
+      "mirisola2015",
+      7,
+      "circa 40 m"
+    ],
+    [
+      "voza2017",
+      13,
+      "10 m presente su un fronte di m 23"
+    ],
+    [
+      "kane",
+      56,
+      "Meeresnähe"
+    ]
+  ],
+  "core": {
+    "id": "Bad 1",
+    "location": "research/phase2/kane-control.geojson",
+    "source": "Kane, Table 1, Figures 59–61. Depth below ground in cm, UBA, radiocarbon BP and 1-sigma, published 2-sigma cal BCE outer endpoints; some ages have disconnected ranges. Not recalibrated.",
+    "fillBoundaryCm": 155,
+    "samples": [
+      [
+        165,
+        31261,
+        2586,
+        27,
+        813,
+        672
+      ],
+      [
+        170,
+        31263,
+        2515,
+        25,
+        790,
+        543
+      ],
+      [
+        176,
+        31262,
+        2682,
+        26,
+        895,
+        803
+      ],
+      [
+        195,
+        31260,
+        2726,
+        55,
+        995,
+        802
+      ],
+      [
+        243,
+        31264,
+        3457,
+        28,
+        1879,
+        1692
+      ]
+    ],
+    "material": "Wood except charcoal UBA 31260. The published 1.55 m boundary is not independently dated.",
+    "eventYear": null
+  },
+  "plato": {
+    "002": {
+      "32b": [
+        "δέκα στρατηγοὺς",
+        "ἁθρόους κρίνειν",
+        "μόνος τῶν πρυτάνεων"
+      ]
+    },
+    "022": {
+      "324a": [
+        "κολάζει"
+      ],
+      "324b": [
+        "ἀποτροπῆς"
+      ]
+    },
+    "023": {
+      "525b": [
+        "δίκην",
+        "ἰάσιμα"
+      ]
+    },
+    "028": {
+      "236b": [
+        "Περικλῆς",
+        "Ἀσπασία"
+      ],
+      "242e": [
+        "Σικελίαν"
+      ],
+      "243a": [
+        "Λεοντίνων ἐλευθερίας"
+      ],
+      "243b": [
+        "συναθροῖσαι",
+        "Ἕλληνάς τε καὶ βαρβάρους"
+      ],
+      "243c": [
+        "ἐκφανὴς ἐγένετο",
+        "ῥώμη τε καὶ ἀρετή",
+        "ἑξήκοντα ναυσίν",
+        "Μυτιλήνῃ",
+        "οὐκ ἀναιρεθέντες ἐκ τῆς θαλάττης"
+      ],
+      "245d": [
+        "ἐμονώθημεν πάλιν"
+      ]
+    },
+    "030": {
+      "471a": [
+        "σωφρονιοῦσιν",
+        "οὐδʼ ἐπʼ ὀλέθρῳ"
+      ]
+    },
+    "031": {
+      "20d": [
+        "λόγον εἰσηγήσατο",
+        "λέγε, ὦ Κριτία"
+      ],
+      "25b": [
+        "συναθροισθεῖσα",
+        "διαφανὴς ἀρετῇ τε καὶ ῥώμῃ ἐγένετο"
+      ],
+      "25c": [
+        "μονωθεῖσα",
+        "τρόπαιον ἔστησεν",
+        "ὑστέρῳ δὲ χρόνῳ"
+      ],
+      "25d": [
+        "ἔδυ κατὰ γῆς",
+        "Ἀτλαντὶς νῆσος",
+        "δῦσα ἠφανίσθη"
+      ]
+    },
+    "032": {
+      "108c": [
+        "τρόπαιον ἔστησαν",
+        "ὑμνεῖν"
+      ],
+      "121b": [
+        "δίκην αὐτοῖς"
+      ],
+      "121c": [
+        "γένοιντο ἐμμελέστεροι σωφρονισθέντες",
+        "εἶπεν"
+      ]
+    },
+    "034": {
+      "854d": [
+        "δίκην",
+        "βελτίων σωφρονισθείς"
+      ],
+      "854e": [
+        "ἀνίατον",
+        "θάνατος"
+      ],
+      "855a": [
+        "παράδειγμα"
+      ]
+    },
+    "036": {
+      "315e": [
+        "Φιλιστίδου",
+        "Συρακουσίων"
+      ]
+    }
+  },
+  "thuc": {
+    "2.34.3": ["κλίνη κενὴ", "τῶν ἀφανῶν"],
+    "1.22.1": [
+      "χαλεπὸν τὴν ἀκρίβειαν"
+    ],
+    "6.2.2": [
+      "Ἰβηρ"
+    ],
+    "6.3.2": [
+      "οὐκέτι περικλυζομένῃ"
+    ],
+    "6.6.1": [
+      "τῆς πάσης ἄρξαι"
+    ],
+    "6.32.3": [
+      "Ἑρμοκράτης ὁ Ἕρμωνος"
+    ],
+    "6.33.2": [
+      "Λεοντίνων"
+    ],
+    "6.33.6": [
+      "Μήδου",
+      "Ἀθήνας"
+    ],
+    "6.34.2": [
+      "Καρχηδόνα",
+      "χρυσὸν γὰρ καὶ ἄργυρον"
+    ],
+    "6.75.4": [
+      "Ἑρμοκράτης",
+      "Καμαριναίων"
+    ],
+    "6.78.2": [
+      "ἵνα σωφρονισθῶμεν",
+      "περιγενέσθαι"
+    ],
+    "6.87.3": [
+      "ὡς σωφρονισταί"
+    ],
+    "6.88.1": [
+      "Εὔφημος"
+    ],
+    "6.88.6": [
+      "Καρχηδόνα τριήρη"
+    ],
+    "6.90.2": [
+      "Καρχηδονίων"
+    ],
+    "6.90.3": [
+      "εἰ δὲ προχωρήσειε",
+      "Πελοποννήσῳ",
+      "Ἴβηρας"
+    ],
+    "7.87.6": [
+      "πανωλεθρίᾳ",
+      "πεζὸς καὶ νῆες"
+    ],
+    "8.101.2": [
+      "Ἀργινούσαις τῆς ἠπείρου"
+    ]
+  },
+  "xen": {
+    "1.6.24": [
+      "ἑκατὸν καὶ δέκα"
+    ],
+    "1.6.27": [
+      "Ἀργινούσαις"
+    ],
+    "1.6.33": [
+      "Καλλικρατίδας",
+      "εἰς τὴν θάλατταν ἠφανίσθη"
+    ],
+    "1.6.34": [
+      "πέντε καὶ εἴκοσιν"
+    ],
+    "1.6.35": [
+      "Μυτιλήνῃ",
+      "ἄνεμος καὶ χειμὼν διεκώλυσεν"
+    ],
+    "1.6.38": [
+      "ἐκ τῶν Ἀργινουσῶν"
+    ],
+    "1.7.2": [
+      "τῶν δὲ ἓξ",
+      "Περικλέους"
+    ],
+    "1.7.15": [
+      "πλὴν Σωκράτους τοῦ Σωφρονίσκου"
+    ],
+    "1.7.34": [
+      "μιᾷ ψήφῳ ἅπαντας κρίνειν"
+    ],
+    "7.1.20": [
+      "Λακεδαιμονίοις",
+      "Κελτούς τε καὶ Ἴβηρας"
+    ],
+    "7.1.22": [
+      "Σικυῶνα",
+      "ἀπέπλευσεν εἰς Συρακούσας"
+    ]
+  },
+  "fragmentSource": "tyre-inputs.json:philistus.html",
+  "fragmentPattern": "(?:ιβηρ|ελβεστ|μαστιην|καρχηδ|τυριω|ατλαν|ταρτη|γαδει|ερυθει|νησο|νησω|σεισμ|εγκλυσ|επικλυσ|κατακλ|καταποντ|αφανι|ηφανι|καταδυ|ωκεαν|πελαγ|κυματα|θαλασσ|θαλαττ|ocean|atlanti|hispan|gadi|insul|carthagin|terrae? mot|submers|naufrag)\\w*"
+}

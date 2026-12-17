@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-08-23",
+  "status": "one_noaa_origin_family_in_5km_aoi_none_in_summit_track_query",
+  "question": "Which current NOAA/NCEI multibeam survey records intersect the five-kilometre research AOI or the one-kilometre published-summit envelope?",
+  "claimBoundary": "This is a current NOAA catalogue and geometry audit. It does not enumerate surveys absent from NOAA, and generalized catalogue footprints do not establish ping or beam coverage.",
+  "geometry": {
+    "researchAoi": {"center": {"lon": -5.966667, "lat": 35.916667}, "radiusKm": 5},
+    "publishedSummit": {"center": {"lon": -5.98058, "lat": 35.90786}, "radiusKm": 1, "sourceGeometrySha256": "73ab974616844a7cc6424ed9c7322ed109e922514296e57115983d79927fbf83"}
+  },
+  "officialLayers": {
+    "trackline": "https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/FeatureServer/0",
+    "footprint": "https://gis.ngdc.noaa.gov/arcgis/rest/services/multibeam_footprints/MapServer/0"
+  },
+  "queries": [
+    {
+      "id": "aoi-track-5km",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/FeatureServer/0/query?f=geojson&where=1%3d1&geometry=-5.966667%2c35.916667&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=5&units=esriSRUnit_Kilometer&outFields=%2a&returnGeometry=true&outSR=4326",
+      "sha256": "fc8e203c9374537f60ec3cd1f819b6a7750a45c01adb730330a080fc7364faa1",
+      "featureCount": 1,
+      "surveyIds": ["EW0107"],
+      "objectIds": [233658]
+    },
+    {
+      "id": "aoi-footprint-5km",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/multibeam_footprints/MapServer/0/query?f=geojson&where=1%3d1&geometry=-5.966667%2c35.916667&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=5&units=esriSRUnit_Kilometer&outFields=%2a&returnGeometry=true&outSR=4326",
+      "sha256": "908ad2bd42686aed488d61d2f81e91c4b82bcd3eba1902c588256f6470917501",
+      "featureCount": 1,
+      "surveyIds": ["EW0107"],
+      "nceiIds": ["NEW550"],
+      "objectIds": [974]
+    },
+    {
+      "id": "summit-track-1km",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/FeatureServer/0/query?f=geojson&where=1%3d1&geometry=-5.98058%2c35.90786&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=1&units=esriSRUnit_Kilometer&outFields=%2a&returnGeometry=true&outSR=4326",
+      "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
+      "featureCount": 0,
+      "surveyIds": []
+    },
+    {
+      "id": "summit-footprint-1km",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/multibeam_footprints/MapServer/0/query?f=geojson&where=1%3d1&geometry=-5.98058%2c35.90786&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=1&units=esriSRUnit_Kilometer&outFields=%2a&returnGeometry=true&outSR=4326",
+      "sha256": "908ad2bd42686aed488d61d2f81e91c4b82bcd3eba1902c588256f6470917501",
+      "featureCount": 1,
+      "surveyIds": ["EW0107"],
+      "nceiIds": ["NEW550"],
+      "objectIds": [974],
+      "interpretation": "overinclusive generalized footprint; contradicted as exact coverage by track, FNV, raw swath, and decoded beams"
+    },
+    {
+      "id": "aoi-track-10km-positive-control",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/FeatureServer/0/query?f=geojson&where=1%3d1&geometry=-5.966667%2c35.916667&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=10&units=esriSRUnit_Kilometer&outFields=%2a&returnGeometry=true&outSR=4326",
+      "sha256": "5b1ccbb805acd334cd22f84d85f51ed3922d407c106163a6d66313dc115c181e",
+      "featureCount": 3,
+      "surveyIds": ["RC2508", "OPRP001", "EW0107"],
+      "objectIds": [565, 276, 233658]
+    },
+    {
+      "id": "aoi-footprint-10km-positive-control",
+      "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/multibeam_footprints/MapServer/0/query?f=geojson&where=1%3d1&geometry=-5.966667%2c35.916667&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=10&units=esriSRUnit_Kilometer&outFields=%2a&returnGeometry=true&outSR=4326",
+      "sha256": "b489bbb3b63eab1c0f0ab9e189477808ff376ce18cd2ade7bb2f757c9ab2203a",
+      "featureCount": 3,
+      "surveyIds": ["RC2508", "OPRP001", "EW0107"],
+      "nceiIds": ["17120019", "03090003", "NEW550"],
+      "objectIds": [53, 483, 974]
+    }
+  ],
+  "surveyInventory": [
+    {
+      "surveyId": "EW0107",
+      "nceiId": "NEW550",
+      "insideFiveKilometreAoi": true,
+      "insideOneKilometreSummitByExactTrack": false,
+      "originFamily": "EW0107-Maurice-Ewing-Hydrosweep-2001",
+      "anonymousMeasurementBytes": "https://data.ngdc.noaa.gov/platforms/ocean/ships/maurice_ewing/EW0107/multibeam/data/version1/MB/0107hs.d194.mb21.gz",
+      "independence": "independent acquisition from TV-GIB; same observation lineage as EW0107-derived GMRT cells"
+    }
+  ],
+  "controls": {
+    "positive": "Expanding the same official queries from 5 km to 10 km recovers RC2508 and OPRP001 as well as EW0107.",
+    "negative": "The 1 km summit track query returns zero, while the generalized footprint still returns EW0107; raw/FNV geometry resolves the conflict against exact coverage.",
+    "passed": true
+  },
+  "silentDog": {
+    "expectation": "A survey represented by the current NOAA trackline layer whose simplified track intersects the declared radius should be returned by the exact spatial query.",
+    "basis": "The server executes the same geometry predicate at 1, 5, and 10 km, and the 10 km positive control adds two nearby surveys.",
+    "preservation": "Not applicable to the existence of unindexed surveys; returned catalogue geometries and responses were hash-recorded.",
+    "detectability": "High for surveys indexed in these NOAA layers, but generalized geometry can overinclude or omit exact beam coverage.",
+    "coverage": "Current NOAA/NCEI multibeam trackline and footprint layers only; not SeaDataNet, SHOM, IEO, Ifremer, or other catalogues.",
+    "missingness": ["survey absent from NOAA", "catalogue generalization", "incorrect cruise geometry", "survey under a different identifier"],
+    "inference": "supports NOAA-catalogue-bounded non-observation of another five-kilometre origin family; does not support global survey absence",
+    "claimedStrength": "moderate"
+  },
+  "decision": "NOAA contributes one five-kilometre measurement origin family, EW0107, and no exact summit-track crossing. Its footprint is not beam evidence. Atlantis is not found and the goal remains active."
+}

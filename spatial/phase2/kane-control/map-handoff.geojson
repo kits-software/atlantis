@@ -1,0 +1,33 @@
+{
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          26.818592,
+          39.034944
+        ],
+        "type": "Point"
+      },
+      "id": "Bad-1",
+      "properties": {
+        "featureRole": "control",
+        "fieldwork_authorized": false,
+        "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=39.034944%2C26.818592",
+        "imageCaption": "Bad 1 core photograph and profile, figures 60 and 61, PDF page 55. Figure 59 locates the borehole on the published 23 May 2015 Pleiades image; reference only.",
+        "imageSourceId": "DAI-AA-2016-2-Fig61",
+        "imageUrl": "https://publications.dainst.org/journals/aa/article/download/1937/5968",
+        "locationClass": "ordinary",
+        "name": "Kane / Bademli \u00b7 Bad 1 former strait borehole",
+        "observation": "One published borehole at the former strait. Not the battle location, an Atlantis candidate or a shoreline reconstruction.",
+        "precision": "Decimal degrees as in Fig. 61, mapped as WGS84; datum and positional accuracy not specified there. Printed precision does not establish surveying accuracy.",
+        "sensitivity": "public",
+        "sourceCredit": "Pirson et al., Pergamon 2015, AA 2016/2, figs. 59\u201361 and Table 1, pp. 187\u2013189.",
+        "sourceUrl": "https://publications.dainst.org/journals/aa/article/download/1937/5968"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

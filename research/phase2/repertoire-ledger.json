@@ -1,0 +1,632 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "repertoire",
+  "question": "Do civic stories or the two port records distinguish a historical source for Atlantis?",
+  "asOf": "2026-12-15",
+  "sources": [
+    {
+      "id": "iso",
+      "originFamily": "Isocrates:4",
+      "originKeys": ["Isocrates:4","praise:Athens"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://topostext.org/work/75",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"4.67–71, 93–97","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Civic advocacy. Separate wars, shared conventions."]
+    },
+    {
+      "id": "men",
+      "originFamily": "Plato:dialogues",
+      "originKeys": ["Plato:dialogues","praise:Athens"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://adfonteslibrary.org/work-plato-menexenus",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Menexenus 239b–d, 240c","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Funeral speech, not outside corroboration."]
+    },
+    {
+      "id": "tim",
+      "originFamily": "Plato:dialogues",
+      "originKeys": ["Plato:dialogues"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://topostext.org/work/552",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Timaeus 25b–d","completeness":"Named entries, dates or passages only."},
+      "limitations": ["The narrative to explain."]
+    },
+    {
+      "id": "cri",
+      "originFamily": "Plato:dialogues",
+      "originKeys": ["Plato:dialogues"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://adfonteslibrary.org/work-plato-critias",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Critias 110a–b, 113c–114a","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Names do not entail roles."]
+    },
+    {
+      "id": "thu",
+      "originFamily": "Thucydides:2",
+      "originKeys": ["Thucydides:2","legend:Erechtheus"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://topostext.org/work/52",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"2.15.1","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Alternative setting within Attica."]
+    },
+    {
+      "id": "ion",
+      "originFamily": "Euripides",
+      "originKeys": ["author:Euripides","legend:Erechtheus"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://adfonteslibrary.org/work-euripides-ion",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Ion 277–282","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Question about chasm; answer on trident."]
+    },
+    {
+      "id": "ere",
+      "originFamily": "Euripides",
+      "originKeys": ["author:Euripides","legend:Erechtheus"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://diotima-doctafemina.org/translations/greek/euripides-erechtheus/",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Erechtheus 360, extract","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Fragment quoted in later oratory."]
+    },
+    {
+      "id": "end",
+      "originFamily": "Euripides",
+      "originKeys": ["author:Euripides","legend:Erechtheus"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://www.scielo.org.mx/scielo.php?lng=pt&nrm=iso&pid=S0185-30582023000200033&script=sci_arttext",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Erechtheus 370.55–60, Greek","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Fragmentary play, supplied letters."]
+    },
+    {
+      "id": "mor",
+      "originFamily": "Morgan:1998",
+      "originKeys": ["Morgan:1998","Isocrates:4","Plato:dialogues"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/designer-history-platos-atlantis-story-and-fourthcentury-ideology/828B7BB540EB710BF9F9D6E3840F2456",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Notes 15, 20","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Modern comparison, not another ancient witness."]
+    },
+    {
+      "id": "her",
+      "originFamily": "Herodotus:6",
+      "originKeys": ["Herodotus:6"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://lexundria.com/hdt/6.111/mcly",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"6.111","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Battle order, not an exhaustive roster."]
+    },
+    {
+      "id": "hue",
+      "originFamily": "Hacienda",
+      "originKeys": ["excavation:Hacienda"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://www.researchgate.net/publication/408792368_Nuevos_datos_para_la_comprension_del_puerto_protohistorico_de_Huelva",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Cano et al. 2026 §3.4.1, fig.10","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Trench I; ceramic dating. Same site as earlier report."]
+    },
+    {
+      "id": "osu",
+      "originFamily": "Huelva-1998",
+      "originKeys": ["excavation:Huelva-1998"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://drac.cultura.gencat.cat/bitstream/handle/20.500.12368/35952/Cer%C3%A0miques%20j%C3%B2nies%20d%27%C3%A8poca%20arcaica.pdf?sequence=1&isAllowed=y",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Osuna et al. p.179, already checked in huelva-records.md","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Separate building from Hacienda."]
+    },
+    {
+      "id": "rey",
+      "originFamily": "Huelva-1998",
+      "originKeys": ["excavation:Huelva-1998"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://www.huelvainformacion.es/opinion/articulos/terremoto-tsunami-Huelva-siglo-VII_0_535446794.html",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Rey 2011 on Méndez Núñez","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Retrospective by co-director; same excavation."]
+    },
+    {
+      "id": "pyr",
+      "originFamily": "Diodorus:15",
+      "originKeys": ["Diodorus:15"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://penelope.uchicago.edu/Thayer/e/roman/texts/diodorus_siculus/15a*.html",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"15.14.3–4","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Retrospective; reports raid, not subsequent soundings."]
+    },
+    {
+      "id": "amb",
+      "originFamily": "Pyrgi:shrine",
+      "originKeys": ["Pyrgi:shrine"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://www.academia.edu/3630404/L_AMBROSINI_L_M_MICHETTI_Lultima_frequentazione_del_santuario_meridionale_testimonianze_dai_contesti_in_M_P_Baglione_M_D_Gentili_a_cura_di_Riflessioni_su_Pyrgi_Scavi_e_ricerche_nelle_aree_del_santuario_Suppl_e_Mon_Archeologia_Classica_11_Roma_2013_pp_123_166",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"Ambrosini & Michetti pp.131–132","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Apparent local restoration, not the harbour mouth."]
+    },
+    {
+      "id": "plq",
+      "originFamily": "Pyrgi:gold",
+      "originKeys": ["Pyrgi:gold"],
+      "kind": "research record",
+      "capability": "direct",
+      "locator": "https://www.museoetru.it/works/lamine-doro-da-pyrgi/",
+      "accessedAt": "2026-12-15",
+      "coverage": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","collection":"ETRU, gold tablets","completeness":"Named entries, dates or passages only."},
+      "limitations": ["Dedication, not a record of navigation."]
+    }
+  ],
+  "claims": [
+    {
+      "id": "pair",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Two civic speeches pair Eumolpus and the Amazons and turn to Persian resistance.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Sequences in civic speeches","source":["iso","men","mor"]},
+      "evidence": [
+        {
+          "sourceId": "iso",
+          "locator": "68–71",
+          "note": "Poseidon parentage; separate attacks; Persian comparison.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "men",
+          "locator": "239b–d",
+          "note": "Paired names, other exploits, Persian transition.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "mor",
+          "locator": "n.15",
+          "note": "380 BCE for Isocrates.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": ["Both select material for praise."],
+      "alternatives": ["Common convention or literary influence."],
+      "whatWouldChange": "A revised text reversing the sequence.",
+      "unsearched": ["Lost exemplars."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Count these as a shared rhetorical tradition."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "sal",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The threat of isolation in Isocrates ends with participation by others.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Naval battle narratives","source":["iso"]},
+      "evidence": [
+        {
+          "sourceId": "iso",
+          "locator": "93–97",
+          "note": "Readiness to fight alone; Peloponnesians join.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": ["Timaeus narrates victory after desertion."],
+      "alternatives": ["Readiness can be praised like action."],
+      "whatWouldChange": "Variant excluding participation.",
+      "unsearched": ["Other naval encomia."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Distinguish intention and outcome."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "ally",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Menexenus presents no timely aid where Herodotus places Plataeans at Marathon.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Competing battle accounts","source":["men","her"]},
+      "evidence": [
+        {
+          "sourceId": "men",
+          "locator": "240c",
+          "note": "Exception arrives too late.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "her",
+          "locator": "6.111",
+          "note": "Plataeans on the left.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": ["Not the same genre."],
+      "alternatives": ["Local convention about whose help counts."],
+      "whatWouldChange": "Contrary reading of the exception.",
+      "unsearched": ["Full range of Marathon narratives."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Compare with battle order, not just another speech."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "king",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Euripides presents one king under earth; the Atlantis narrative has the whole fighting force lost later.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Victim, agent and timing","source":["ere","end","ion","tim"]},
+      "evidence": [
+        {
+          "sourceId": "ere",
+          "locator": "360",
+          "note": "Thracian danger.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "end",
+          "locator": "370.55–60",
+          "note": "Athena rebukes Poseidon over one victim.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "ion",
+          "locator": "281–282",
+          "note": "Chasm in question; trident in answer.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "tim",
+          "locator": "25c–d",
+          "note": "Later, all warriors; island lost at sea.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": ["The play is fragmentary."],
+      "alternatives": ["Thematic transformation, not an identical sequence."],
+      "whatWouldChange": "A variant with later collective loss.",
+      "unsearched": ["Lost portions of the play."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Check victim count and time lag."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "names",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Critias includes Erechtheus among remembered names. Thucydides pairs him against the Eleusinians with Eumolpus.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Actors in mythic war","source":["cri","thu"]},
+      "evidence": [
+        {
+          "sourceId": "cri",
+          "locator": "110a–b",
+          "note": "Several early names.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "thu",
+          "locator": "2.15.1",
+          "note": "War in divided Attica.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": ["A remembered name alone does not specify command."],
+      "alternatives": ["Name reuse to portray antiquity."],
+      "whatWouldChange": "Explicit equation of roles.",
+      "unsearched": ["Indirect lost versions."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Do not equate any other name in the list with a commander either."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "borrow",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "Plato adapted this particular war legend directly into the Atlantis account.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Athenian literary traditions","source":["iso","men","cri","tim"]},
+      "evidence": [
+        {
+          "sourceId": "iso",
+          "locator": "68–71",
+          "note": "Praise fits different invaders.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "men",
+          "locator": "239b–d",
+          "note": "Author knows pairing.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "cri",
+          "locator": "110a–b; 113c–114a",
+          "note": "Name and genealogy separated.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "tim",
+          "locator": "25c–d",
+          "note": "Different disaster.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": ["Other stories use the same structure."],
+      "alternatives": ["Independent construction with familiar material."],
+      "whatWouldChange": "A distinctive linked sequence in an earlier independent version.",
+      "unsearched": ["Lost versions and direct attribution."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Compare separate wars, not a pooled match."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Athenian literary traditions",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "reuse",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The eastern Huelva excavation reports later activity than either proposed date of the earlier destruction at Méndez Núñez.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Published relative sequences at distinct addresses","source":["hue","osu","rey"]},
+      "evidence": [
+        {
+          "sourceId": "hue",
+          "locator": "§3.4.1",
+          "note": "Construction over H1 and late sixth or early fifth end.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "osu",
+          "locator": "p.179",
+          "note": "Early sixth.",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "rey",
+          "locator": "2011",
+          "note": "Seventh.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": ["Changes in structure and possible gaps."],
+      "alternatives": ["Reoccupation after a local interruption."],
+      "whatWouldChange": "Redating the later construction before the proposed event.",
+      "unsearched": ["Original ceramic contexts."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Do not equate later use with uninterrupted shipping."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "huelva",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "A marine event at Méndez Núñez blocked the contemporary port approach.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Urban damage and water access","source":["osu","rey","hue"]},
+      "evidence": [
+        {
+          "sourceId": "osu",
+          "locator": "p.179",
+          "note": "Proposed disturbance.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "rey",
+          "locator": "2011",
+          "note": "Same excavation.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "hue",
+          "locator": "§3.4.1",
+          "note": "Later activity at another address.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": ["No matched approaches in these building records."],
+      "alternatives": ["Local damage without closure, or a temporary restriction."],
+      "whatWouldChange": "Dated sealing bed and independent navigational threshold.",
+      "unsearched": ["Contemporary entrance and original sample register."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["One excavation does not count twice."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Urban damage and water access",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "raid",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Diodorus narrates arrival, a raid and return at Pyrgi.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Reported fleet action","source":["pyr"]},
+      "evidence": [
+        {
+          "sourceId": "pyr",
+          "locator": "15.14.3–4",
+          "note": "Landing and return.",
+          "relation": "supports"
+        }
+      ],
+      "counterEvidence": ["Much later witness."],
+      "alternatives": ["Embellished account."],
+      "whatWouldChange": "A materially different reading of entry.",
+      "unsearched": ["Independent near-contemporary accounts."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Do not assign a cause to the access after the raid."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      }
+    },
+    {
+      "id": "pyrgi",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The Pyrgi raid was associated with physical loss of maritime passage before 347 BCE.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"D004 port disruption","source":["pyr","amb","plq"]},
+      "evidence": [
+        {
+          "sourceId": "pyr",
+          "locator": "15.14",
+          "note": "Entry during raid.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "amb",
+          "locator": "pp.131–132",
+          "note": "Later local repairs.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "plq",
+          "locator": "Dedication",
+          "note": "Earlier inscription; not a harbour record.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": ["No probative coverage of the entrance after the attack."],
+      "alternatives": ["Military damage and continuing use."],
+      "whatWouldChange": "Dated cross-section at an identified entrance.",
+      "unsearched": ["Full harbour sequence including other entrances."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["Dedication is not expected to report a later raid."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "D004 port disruption",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "These texts and port events identify a specific real source of Atlantis.",
+      "scope": {"spatial":"Athens, Huelva and Pyrgi","temporal":"Archaic and Classical questions, later witnesses and scholarship to 2026","population":"Historical source attribution","source":["tim","iso","hue","pyr"]},
+      "evidence": [
+        {
+          "sourceId": "tim",
+          "locator": "25b–d",
+          "note": "Target sequence.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "iso",
+          "locator": "68–71, 97",
+          "note": "Parallels and contrary ending.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "hue",
+          "locator": "§3.4.1",
+          "note": "Later occupation.",
+          "relation": "context"
+        },
+        {
+          "sourceId": "pyr",
+          "locator": "15.14",
+          "note": "Military episode.",
+          "relation": "context"
+        }
+      ],
+      "counterEvidence": ["Wrong sequences and no historical link from these losses to Plato."],
+      "alternatives": ["Civic rhetoric, composite, or independent invention."],
+      "whatWouldChange": "A named early account joined to a dated loss of access at the same occupied site.",
+      "unsearched": ["Pre-dialogue transmission."],
+      "selection": {
+        "predeclared": false,
+        "targetLabelsWithheld": false,
+        "controls": ["No promotion on shared motifs."],
+        "stoppingRule": "Check the specified records including counterexamples; do not extend a failure beyond their scope."
+      },
+      "referenceClass": "Historical source attribution",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "chronology",
+          "state": "not-supported"
+        },
+        {
+          "id": "settlement",
+          "state": "not-supported"
+        },
+        {
+          "id": "cause",
+          "state": "not-supported"
+        },
+        {
+          "id": "transmission",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Direct dependence.",
+    "Dated physical loss of access at either port.",
+    "Transmission of a specific loss."
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "chain",
+        "state": "not-supported",
+        "evidenceClaimIds": ["identity"]
+      }
+    ]
+  }
+}

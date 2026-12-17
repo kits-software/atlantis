@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 2,
+    "fileName": "AMS_1956-1957.json",
+    "sha256": "3e4236578adb23788fac0d736a64db3781b850c93f8532dbc5ef7d846084a839",
+    "statuses": [
+      "observed"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "AMS_1956-1957.png",
+    "height": 2112,
+    "leftViewType": "derived-visualization",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "137ad48484ff7dd7bdb69d7c679fd47ff6fff350d7171b16519806d6e508a3ef",
+    "width": 3144
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "1956\u20131957",
+    "attribution": "\u00a9 Instituto Geogr\u00e1fico Nacional de Espa\u00f1a \u00b7 scne.es \u00b7 Ortofotograf\u00edas IGN",
+    "imageFileName": "AMS_1956-1957.png",
+    "imageSha256": "4512389b47989c9538ef31bfcd9d574d3e1641bc9e053d78402ebb15e42f0f98",
+    "license": "CC BY 4.0",
+    "locator": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "product": "AMS_1956-1957",
+    "provider": "IGN Spain",
+    "resolution": "1 m source GSD at A4",
+    "sensor": "Orthophotography",
+    "sourceId": "sill-AMS_1956-1957",
+    "sourceRole": "analysis"
+  },
+  "title": "Parcels already surround the A4 reference"
+}

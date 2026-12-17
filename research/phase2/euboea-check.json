@@ -1,0 +1,95 @@
+{
+  "inputSha256": "fcf47ad631bd8be50c3a002686b3f68504e59848bc0e0152b90de48560f4d2d1",
+  "Thucydides": {
+    "sha256": "0565b20acd3fa78e5738ba33853a34abad616c93c8dc89804dd282ae25fec976",
+    "words": 150157,
+    "atalantStem": [["2.32.1", "αταλαντη"], ["2.100.3", "αταλαντην"], ["3.89.3", "αταλαντην"], ["5.18.7", "αταλαντην"]],
+    "atlanStem": [],
+    "sections": {
+      "2.8.3": {"anchors": ["δηλος εκινηθη", "προτερον ουπω σεισθεισα"], "startTokens0": [2, 7], "textSha256": "289ef09e7c0ac853b71b60200615a50bada8ece0058a52c9af0b0d0a2af5f768"},
+      "2.32.1": {"anchors": ["αταλαντη", "νησος ερημη προτερον ουσα"], "startTokens0": [3, 16], "textSha256": "a15707246dff3d3fed718b2f73f5cbe59b494d5b1f7a9924f684bf61b71549a5"},
+      "2.100.3": {"anchors": ["γορτυνιαν", "αταλαντην"], "startTokens0": [23, 26], "textSha256": "bc9e539d3a5139b141eb66182b955d0a766acfa14b225307e7ab486016dfa541"},
+      "2.102.3": {"anchors": ["εχιναδων", "προσχοι", "ηπειρωνται"], "startTokens0": [6, 22, 29], "textSha256": "7ce4539c144b426611ababee1922f4ce92d4b909b22ba75ac4dd33f082cedb55"},
+      "3.89.2": {"anchors": ["οροβιαις", "πολεως μερος τι", "θαλασσα νυν εστι προτερον ουσα γη", "ανθρωπους διεφθειρεν"], "startTokens0": [11, 24, 35, 42], "textSha256": "87fbeba3eadb586070ff78b5a18cd1474c1dd5e2103891617644d2a853a71922"},
+      "3.89.3": {"anchors": ["περι αταλαντην", "νησον", "του τε φρουριου", "δυο νεων", "την ετεραν"], "startTokens0": [1, 8, 13, 20, 23], "textSha256": "08a2be5a559665bcad42a4e9c345922156b74917853a1b9cee757a3934c31bba"},
+      "3.89.4": {"anchors": ["πεπαρηθω", "ου μεντοι επεκλυσε", "πρυτανειον"], "startTokens0": [4, 8, 20], "textSha256": "ecd6c5fbe55cb45870b229d1f5eb5582f9ae5664b65b4372edc432837a0d083e"},
+      "3.89.5": {"anchors": ["αιτιον δ εγωγε νομιζω", "ανευ δε σεισμου"], "startTokens0": [0, 25], "textSha256": "8583aa07bb296c9949c7cab5c8477fb9ca63f58f28460a49c13aab9e313cca9f"},
+      "5.18.7": {"anchors": ["αποδοντων", "αταλαντην"], "startTokens0": [0, 21], "textSha256": "ea448e4a93a247041926e4187f9abd6b8980d0dd8acf993857cd115676bf501c"},
+      "5.35.4": {"anchors": ["ουτε πυλον", "τα τε αλλα χωρια ειχον"], "startTokens0": [15, 29], "textSha256": "2d55771716ffb8e7c427989c1b223b03f5ec411e58b89fc5f3509633cce17ef5"}
+    }
+  },
+  "Plato": {
+    "031": {
+      "sha256": "9280b741ab6e430b710d3cea58979e0b2b117b1762074798ece640e099858289",
+      "words": 23790,
+      "atalantStem": [],
+      "atlanStem": [["24e", "ατλαντικου"], ["25a", "ατλαντιδι"], ["25d", "ατλαντισ"]],
+      "sections": {
+        "24e": {"anchors": ["τοτε γαρ πορευσιμον"], "startTokens0": [31], "textSha256": "94535673336a8e3879be4d35731d31d976b2ac60d38bf550a1a1ea4992c30ef3"},
+        "25d": {"anchors": ["ατλαντις νησος", "δυσα ηφανισθη", "απορον", "πηλου"], "startTokens0": [17, 23, 28, 34], "textSha256": "792663edba8abd6d6070f7193355b69b777d066af045f3b3f6e7adff93500c06"}
+      }
+    },
+    "032": {
+      "sha256": "381a66b13e409af620225f86f57c04b919cdd5856c6d931243522dc30911291e",
+      "words": 4973,
+      "atalantStem": [],
+      "atlanStem": [["108e", "ατλαντιδοσ"], ["113c", "ατλαντιδα"], ["113e", "ατλαντιδα"], ["114a", "ατλαντικον"], ["114d", "ατλαντοσ"], ["120d", "ατλαντικω"]],
+      "sections": {"108e": {"anchors": ["ατλαντιδος νησου", "υπο σεισμων δυσαν απορον πηλον"], "startTokens0": [47, 63], "textSha256": "3413b19d6d64f8f848f1b3348d312afd5ceb24e0d5dd2ada61f1c0347d39685e"}}
+    }
+  },
+  "largeWitnessChecks": {
+    "chronicleIndices": {"Latin": [12248, 12640], "English": [13219, 13735], "mirror": [13251, 13767]},
+    "Strabo": {
+      "sha256": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a",
+      "words": 285571,
+      "atalantStem": [["1.3.20", "αταλαντησ"], ["9.1.14", "αταλαντη"], ["9.4.2", "αταλαντη"]],
+      "atlanStem": [["1.1.8", "ατλαντικον"], ["1.1.9", "ατλαντικον"], ["1.2.18", "ατλαντοσ"], ["1.2.18", "ατλαντικω"], ["1.2.26", "ατλαντικη"], ["1.3.5", "ατλαντικω"], ["1.4.6", "ατλαντικου"], ["1.4.6", "ατλαντικου"], ["2.3.6", "ατλαντιδοσ"], ["2.5.6", "ατλαντικον"], ["2.5.27", "ατλαντικη"], ["2.5.32", "ατλαντικησ"], ["3.1.7", "ατλαντικον"], ["3.4.4", "ατλαντικω"], ["7.2.4", "ατλαντικησ"], ["8.3.19", "ατλαντιδασ"], ["15.1.11", "ατλαντικον"], ["16.4.2", "ατλαντικου"], ["17.3.2", "ατλαντα"]],
+      "sections": {
+        "1.3.20": {"anchors": ["λεγουσι δε και της αταλαντης", "ρηγματος γενομενου διαπλουν δεξασθαι"], "startTokens0": [203, 213], "textSha256": "9085d85d8bb75b60c7752d1463696a73bf00c47206d39c1ffec734e219c7b449"},
+        "9.1.14": {"anchors": ["αταλαντη", "ομωνυμος", "λοκρους"], "startTokens0": [35, 36, 41], "textSha256": "34c2b842311ac66fb27df9ef52bf2447666cb66bfa0efc09364c996537dad10b"},
+        "9.4.2": {"anchors": ["αταλαντη", "νησος κατα οπουντα", "ομωνυμος", "αττικης"], "startTokens0": [131, 133, 137, 141], "textSha256": "c8c3afdb195e12a795a6c45bd4c5b512cb6fb4dc44d04b25148050bf27625e18"}
+      }
+    }
+  },
+  "localEditions": {
+    "RoviesCatalogueIndices": [4339, 4472, 6932, 7081, 7306],
+    "Diodorus12": {
+      "anchors": ["προκειμενην της λοκριδος νησον", "ονομαζομενην αταλαντην", "χερρονησου καθεστωσης", "τον ισθμον", "ποιησαι δε νησον", "την ονομαζομενην αταλαντην"],
+      "startTokens0": [9671, 9675, 12980, 12984, 12986, 12989],
+      "textSha256": "ed81996ceb2b8ac8e23e2d8ce0ae3d117e382e70d5f73c56a891dc434ea2ce8a"
+    },
+    "Livy35": [66022, 68119, 68251],
+    "Seneca6": [40384, 40422, 42979],
+    "Orosius2": [47548, 47638],
+    "PL027": [14517]
+  },
+  "folios": [
+    {
+      "shelfmark": "Bodleian Library MS. Auct. T. 2. 26",
+      "leaf": "fol. 86v",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/7bf11118-6da7-4fad-8558-dce57a4aeff5.json",
+      "cropXYWH": [1770, 2820, 2780, 740],
+      "cityInManualReading": false,
+      "nameNotAtlantis": true
+    },
+    {
+      "shelfmark": "Merton College MS 315",
+      "leaf": "fol. 100r",
+      "canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/7e3af1fd-5b7a-4a23-9344-302052f94481.json",
+      "cropXYWH": [930, 540, 1490, 695],
+      "cityInManualReading": true,
+      "nameNotAtlantis": true
+    }
+  ],
+  "X2": {
+    "markChainageM": [8.3, 114.4],
+    "approxDistanceM": 106.1,
+    "minimumGapBetweenShownWindowsM": 80,
+    "earliestAminus426IfSecure": 426,
+    "earliestB1minus105IfSecure": 96,
+    "TtoB1SameVerticalExposureDemonstrated": false,
+    "eventDateEstablished": false
+  },
+  "identity": false,
+  "demonstratedTransmission": false
+}

@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "count": 1,
+    "fileName": "I-marks.json",
+    "sha256": "4d47334f8f14d775b9e190c7b336b5e256d13aa2e06c5c51e7e46e9fe4f30656",
+    "statuses": [
+      "derived"
+    ]
+  },
+  "artifactType": "paired-archaeological-evidence-plate",
+  "claimBoundary": "Candidate evidence plate; not a confirmed archaeological identification.",
+  "containsPreciseCoordinates": false,
+  "disclosure": "public",
+  "renderedOutput": {
+    "fileName": "I-marks.png",
+    "height": 766,
+    "leftViewType": "source-measurement",
+    "metadataStripped": true,
+    "pairedSourceAndAnnotatedViews": true,
+    "sha256": "c911a5aeb77eb1d4a88b65eb84b837262a6b09b84c2bd48be15a5e121a9012f8",
+    "width": 1108
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "acquiredAt": "2025-04-02",
+    "attribution": "Contains modified Copernicus Sentinel data 2025",
+    "imageFileName": "I1.png",
+    "imageSha256": "22d807938ebc3b194bf64d6538d852cf6cf29cc7579789138e6a42a6176538d0",
+    "license": "Copernicus Sentinel Data Legal Notice",
+    "locator": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2A_T30TWT_20250402T111240_L2A",
+    "product": "Sentinel-2 C1",
+    "provider": "Copernicus via Earth Search",
+    "resolution": "10 m",
+    "sensor": "MSI",
+    "sourceId": "I-first",
+    "sourceRole": "analysis"
+  },
+  "title": "I   /   Vilaine estuary, France"
+}

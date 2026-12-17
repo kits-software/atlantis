@@ -1,0 +1,267 @@
+{
+  "caseId": "tahaddart",
+  "asOf": "2026-12-13",
+  "files": {
+    "antique.pdf": {
+      "bytes": 1248931,
+      "sha256": "1d554864549b346d04ad4d43a3a81eefa5ddab7743b474096525ae3a62b0193e",
+      "url": "https://cinumedpub.mmsh.fr/ArchiveMarocaines/AM-1912-V18-04.pdf"
+    },
+    "atlas.pdf": {
+      "bytes": 58318826,
+      "sha256": "e8a31ffdebe11071ab8b82af0451d317087427a4795dfc2c5fff119e48635612",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Carayon/Carayon%202008-Ports%20ph%C3%A9niciens%20%26%20Puniques.pdf"
+    },
+    "brayech.pdf": {
+      "bytes": 1105435,
+      "sha256": "ef4d0707245360e43e0885ae5d1a63c717d2b291fde74995be5f57d5fe3923c6",
+      "url": "https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36745%2F015-Annexe-1.pdf_0171819245877.pdf"
+    },
+    "fr.pdf": {
+      "bytes": 48798112,
+      "sha256": "d001d69c3d4a79f4b522e949fe135cd092a99f4a475fbbb24bc7013f73a16a4a",
+      "url": "https://omekas.mom.fr/files/original/1bf0b68abf66117430eb3a7f03011e65e808f2c9.pdf"
+    },
+    "nyu.pdf": {
+      "bytes": 16062226,
+      "sha256": "1ef16ad83fd2a4c4e7af88f29de39ba7bbd56b983b48197c26b890b334421ccc",
+      "url": "https://mc.dlib.nyu.edu/files/books/nyu_aco001134/nyu_aco001134_lo.pdf"
+    },
+    "reefs.pdf": {
+      "bytes": 1329250,
+      "sha256": "e697e5b6e8c9c0482b70a9d7e77da24a58094bb01321c10ff38f053b2603f026",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Mauro/Mauro2022a-Skylax.pdf"
+    },
+    "soulet.pdf": {
+      "bytes": 2250074,
+      "sha256": "24a1c3fa64af80d1364f8082e8ea8a320db7089ebf8c4dc1ec5c267287deeb13",
+      "url": "https://gchron.copernicus.org/articles/5/345/2023/gchron-5-345-2023.pdf"
+    },
+    "thesis.pdf": {
+      "bytes": 23064844,
+      "sha256": "9a5322a46417cb3667359109bd97bad64d543e159f30037e1e0b2f6755e933c3",
+      "url": "https://theses.hal.science/tel-03619449v1/document"
+    },
+    "tiss.pdf": {
+      "bytes": 3735992,
+      "sha256": "091b47b221b331696259009710b4365e5905efcbd7028718ee85f2416694cce0",
+      "url": "https://cinumedpub.mmsh.fr/ArchiveMarocaines/AM-1904-V01-11.pdf"
+    },
+    "trak.pdf": {
+      "bytes": 52587275,
+      "sha256": "29dd718754aa43a383e676dcd9acf8e2a944c04ca4bc2f1fc2d16d2cb87c8136",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/NorthAfrica/Maghreb-Trakadas2015.pdf"
+    },
+    "trench.pdf": {
+      "bytes": 1513426,
+      "sha256": "16dcf59141da4d21cd790527fcb57283cfeb22e4ae9ceb18536db37a57d29578",
+      "url": "https://wp-test.insap.ac.ma/wp-content/uploads/2021/07/012-CHAPITRE-6.pdf"
+    },
+    "plants.pdf": {
+      "bytes": 1306806,
+      "sha256": "4a05d3fe086c084633c2b4f15815fd1fc91fd89c58dd8f10487e10e0f66e7dfe",
+      "url": "https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36746%2F018-Annexe-4.pdf_0171819254272.pdf"
+    },
+    "house.pdf": {
+      "bytes": 114769,
+      "sha256": "34d9a52b52a67b20edcd600a8e950eeb9b60512b50f22117134bb4700d33af20",
+      "url": "https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36745%2F015-Annexe-1.pdf_0171819245877.pdf",
+      "excerpt": "pp. 416-418"
+    },
+    "wheat.pdf": {
+      "bytes": 24255,
+      "sha256": "6b468a4352ba80e82ca7d04b3c6ca4d7db2a4143cc597c1c950c584732fb749a",
+      "url": "https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36745%2F015-Annexe-1.pdf_0171819245877.pdf",
+      "excerpt": "p. 407"
+    },
+    "crossing.pdf": {
+      "bytes": 69046,
+      "sha256": "f4a2870d2159332d610f80416f6555bf63e92bd82defd2cfdcddacda2d1e10d9",
+      "url": "https://mc.dlib.nyu.edu/files/books/nyu_aco001134/nyu_aco001134_lo.pdf",
+      "excerpt": "p. 113"
+    },
+    "entry.pdf": {
+      "bytes": 72127,
+      "sha256": "f0e5523d279efe18f92481554542f28d061b18bd52b6d0ba8f7e42f525a08e95",
+      "url": "https://mc.dlib.nyu.edu/files/books/nyu_aco001134/nyu_aco001134_lo.pdf",
+      "excerpt": "p. 107"
+    },
+    "gap.pdf": {
+      "bytes": 12672,
+      "sha256": "d7cf6a13460cb725eafef1c958aafb04e1045621edde2dc6127676ee7c836e87",
+      "url": "https://hal.science/hal-04016212v1/document",
+      "excerpt": "p. 30"
+    },
+    "upper.pdf": {
+      "bytes": 257833,
+      "sha256": "fd75738b32e81f73dd8f79d808aeee4757523fa92878c4c1581cfe833d31e68f",
+      "url": "https://hal.science/hal-04016212v1/document",
+      "excerpt": "Fig. 10"
+    },
+    "older.pdf": {
+      "bytes": 76410,
+      "sha256": "155e92cb969570e1e559da46d2737def547e5020a433b6f973e0c4ad23154672",
+      "url": "https://theses.hal.science/tel-03619449v1/document",
+      "excerpt": "Table IV.1"
+    },
+    "f6.pdf": {
+      "bytes": 332741,
+      "sha256": "f998053769a0d7d394d377fc8bee04ed7cca38aace5e51da3408e2fa171f10c0",
+      "url": "https://hal.science/hal-04016212v1/document",
+      "excerpt": "Fig. 6"
+    },
+    "coast.pdf": {
+      "bytes": 357118,
+      "sha256": "0030ad8a43f7c26fb4d4194d3097f83090de8a146940e2e56ea3c8d90341429a",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Geographi_graeci_minores.E_codicibus_recognovit_prolegomenis_annotatione_..._%28IA_geographigraeci00unkngoog%29.pdf",
+      "excerpt": "pp. 91-92"
+    },
+    "trace.png": {
+      "bytes": 421832,
+      "sha256": "8c6723900f5bb024562410d99a2576ca8fef2dc2a2c6ed6c516bcb6cc3310e61",
+      "url": "https://doi.org/10.1186/s40677-020-00169-5",
+      "excerpt": "2020 Fig. 3"
+    },
+    "rub.png": {
+      "bytes": 57350,
+      "sha256": "a6678a224ef66f5ba38b0844b0c219da6fd030e16d919d8f7501f8e62bcf09b5",
+      "url": "https://doi.org/10.1186/s40677-020-00169-5",
+      "excerpt": "2020 Fig. 3"
+    },
+    "fos.png": {
+      "bytes": 110869,
+      "sha256": "bdbeaa440b2affc98cf08e574d30868ee90197ef72cc3cfb9507c5a0c91a67b6",
+      "url": "https://hal.science/hal-04016212v1/document",
+      "excerpt": "Fig. 6"
+    },
+    "mission.pdf": {
+      "bytes": 375771,
+      "sha256": "293405b5abcea1652c5f1e6909149786309de3b2cf4f1d262d583078f88be12b",
+      "url": "https://archeo.ens.fr/wp-content/uploads/2026/09/hceres2023-2024_activites_axe2.pdf"
+    },
+    "soulet.zip": {
+      "bytes": 330405,
+      "sha256": "c7c028de0de5a8317bfb7c9ac6d412c0079ed84597cb57d80b852bc342f3efc2",
+      "url": "https://gchron.copernicus.org/articles/5/345/2023/gchron-5-345-2023-supplement.zip"
+    },
+    "historiography.html": {
+      "bytes": 211797,
+      "sha256": "13eef06238c61c4571e3689195324efc92c2cb325f2237cc9e57eb7eebbe26e1",
+      "url": "https://al-qantara.revistas.csic.es/index.php/al-qantara/article/download/673/749"
+    },
+    "akerraz.pdf": {
+      "bytes": 419050,
+      "sha256": "cd42918dd2a3216b73653f5b1a897528c53120d342df984582a569d30f809da1",
+      "url": "https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36385%2F20-Akerraz-et-al.-13_07_20.pdf_0171759074192.pdf"
+    },
+    "toponym.pdf": {
+      "bytes": 342768,
+      "sha256": "26cdd871195b7831f8866545bf76b4e1808a15b6d1944044e1cb2c1ac35aa0cd",
+      "url": "https://app.wadi.dev/api/media/image?download=&path=stores%2F45%2Fcontenu_de_publication%2F36306%2F005-abdellatif-rhoufi.pdf_0171751210875.pdf"
+    },
+    "scyeng.pdf": {
+      "bytes": 53778,
+      "sha256": "20ee27c06dbf390ced6607232bed4c42c3c24bfa5e39d65debfa0f3004c770ed",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Scylax-GB2002.pdf"
+    },
+    "rebuffat.pdf": {
+      "bytes": 622064,
+      "sha256": "79005f0848f9cb29e7ce733e0c76982f7a1064d8ddfa3b140d7888dda82def81",
+      "url": "https://app.wadi.dev/api/media/image?inline=&path=stores%2F45%2Fcontenu_de_publication%2F36082%2F009-R.REBUFFAT.pdf_0171743005898.pdf"
+    },
+    "phyto.pdf": {
+      "bytes": 940635,
+      "sha256": "2c3165b1b3460bd8f37a202ddedcd05bce741400926c35d09469e41e88a40c4e",
+      "url": "https://wp-test.insap.ac.ma/wp-content/uploads/2021/07/019-Annexe-5.pdf"
+    },
+    "fauna.pdf": {
+      "bytes": 477559,
+      "sha256": "26f92ea2cbdf37ae79ac6934b8189e7374fc561280f1606dce197081034d6e97",
+      "url": "https://wp-test.insap.ac.ma/wp-content/uploads/2021/07/017-Annexe-3.pdf"
+    },
+    "toc.html": {
+      "bytes": 130395,
+      "sha256": "d46bae178e272fe075a81470c5a4dc5cec2fad9a344689938bc5d8011ba03b21",
+      "url": "https://wp-test.insap.ac.ma/sommaire-vesam-viii/"
+    }
+  },
+  "reportedCharcoal": [
+    [
+      "FC1 US 1",
+      562,
+      403,
+      71.4
+    ],
+    [
+      "FC1 US 6a",
+      595,
+      411,
+      53.2
+    ]
+  ],
+  "reportedCore5": {
+    "lab": "Poz-122926",
+    "figures4and10cm": 117
+  },
+  "figure6": {
+    "zeroX": 177,
+    "at400X": 296,
+    "depthYRightX": [
+      [
+        210,
+        455,
+        193
+      ],
+      [
+        234,
+        492,
+        216
+      ],
+      [
+        255,
+        525,
+        241
+      ],
+      [
+        277,
+        559,
+        265
+      ],
+      [
+        297,
+        588,
+        286
+      ],
+      [
+        317,
+        619,
+        276
+      ],
+      [
+        324,
+        629,
+        257
+      ],
+      [
+        333,
+        644,
+        247
+      ],
+      [
+        369,
+        699,
+        254
+      ],
+      [
+        439,
+        809,
+        234
+      ],
+      [
+        483,
+        870,
+        240
+      ]
+    ]
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "inputs": {
+    "port-inputs.json": "f4c08834a30a3dc060a2852764f3a409380e7ac8ee1ae223361c3b48b59c148f",
+    "huelva-inputs.json": "32c88ca6571abbaa1253be23e16b654570067e3936a05dac4855a94f846202a5",
+    "donana_calibration.py": "9b12dab4f3032614acb2c2c15731c6be07a61e299b33b76749921b1930d262ab"
+  },
+  "foraminifera": {
+    "coreCount": 9,
+    "sampleColumns": 38,
+    "sameLengthWindows": [
+      {
+        "core": 3,
+        "startColumn": 1,
+        "pairsMatching": 4,
+        "richnessMatching": 5
+      },
+      {
+        "core": 4,
+        "startColumn": 1,
+        "pairsMatching": 0,
+        "richnessMatching": 1
+      },
+      {
+        "core": 5,
+        "startColumn": 1,
+        "pairsMatching": 0,
+        "richnessMatching": 1
+      },
+      {
+        "core": 5,
+        "startColumn": 2,
+        "pairsMatching": 0,
+        "richnessMatching": 0
+      },
+      {
+        "core": 6,
+        "startColumn": 1,
+        "pairsMatching": 0,
+        "richnessMatching": 0
+      },
+      {
+        "core": 6,
+        "startColumn": 2,
+        "pairsMatching": 0,
+        "richnessMatching": 2
+      }
+    ],
+    "printedTotals": [
+      15,
+      37,
+      38,
+      12,
+      21
+    ],
+    "recomputedTotals": [
+      15,
+      37,
+      38,
+      11,
+      21
+    ],
+    "scaledLaterDensities": [
+      15.0,
+      37.0,
+      38.0,
+      11.0,
+      21.0
+    ],
+    "recomputedRichness": [
+      7,
+      8,
+      6,
+      5,
+      2
+    ],
+    "laterRichness": [
+      7,
+      8,
+      6,
+      5,
+      2
+    ],
+    "prefixesUsingPrintedTotals": {
+      "equal": 23,
+      "compared": 28,
+      "differences": [
+        [
+          "1",
+          4,
+          41.7,
+          45.5
+        ],
+        [
+          "3",
+          4,
+          8.3,
+          9.1
+        ],
+        [
+          "9",
+          2,
+          8.3,
+          9.1
+        ],
+        [
+          "21",
+          4,
+          16.7,
+          18.2
+        ],
+        [
+          "23",
+          2,
+          16.7,
+          18.2
+        ]
+      ]
+    },
+    "prefixesUsingSums": {
+      "equal": 28,
+      "compared": 28,
+      "differences": []
+    },
+    "taxonLabelChange": [
+      "Ammonia inflata",
+      "Ammonia tepida"
+    ],
+    "interpretation": "Numerical dependency test, not taxon synonymy or a proof of specimen identity."
+  },
+  "urban": {
+    "figure10": {
+      "328": [
+        "I",
+        22
+      ],
+      "329": [
+        "I",
+        22
+      ],
+      "330": [
+        "I",
+        22
+      ],
+      "339": [
+        "I",
+        23
+      ],
+      "340": [
+        "I",
+        23
+      ],
+      "299": [
+        "II",
+        20
+      ],
+      "308": [
+        "II",
+        21
+      ]
+    },
+    "palacioFieldLabel": "P/04/II/121/2003",
+    "physicalInventoryJoin": null,
+    "bedToWallJoin": null,
+    "transmission": "not-supported"
+  },
+  "dates": {
+    "windowCalBP": {
+      "broad": [
+        2449,
+        2650
+      ],
+      "seventh": [
+        2550,
+        2650
+      ],
+      "earlySixth": [
+        2525,
+        2550
+      ]
+    },
+    "pairedRangesOverlappingBroad": 0,
+    "curves": {
+      "Marine04": {
+        "url": "https://intcal.org/curves/marine04.14c",
+        "sha256": "8da32e9908264f887eddbccac2ce093efe34ddc40f9692552b59e396774985f2"
+      },
+      "Marine13": {
+        "url": "https://intcal.org/curves/marine13.14c",
+        "sha256": "28f520cbc5d5ff882b4f27cf2d925cce534d7d6cb4434193c9a06cc25627fb17"
+      },
+      "Marine20": {
+        "url": "https://intcal.org/curves/marine20.14c",
+        "sha256": "3ce3741050016b6febeced357c334df39cf75356c28d4ae8e1c935be5ee3f168"
+      }
+    },
+    "cellsYears": [
+      0.25,
+      1.0
+    ],
+    "targetMass": 0.9544997361036416,
+    "rows": [
+      {
+        "input": "geom",
+        "reportedBP": [
+          3090,
+          60
+        ],
+        "scenario": "legacy04",
+        "curve": "Marine04",
+        "deltaR": [
+          100,
+          100
+        ],
+        "medianCalBP": 2766.1,
+        "hpdCalBPYoungFirst": [
+          [
+            2426.75,
+            3069.25
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          -3.25,
+          -0.75
+        ],
+        "windowMass": {
+          "broad": 0.1834762,
+          "seventh": 0.1130525,
+          "earlySixth": 0.02255549
+        },
+        "maxMassStepDifference": 4.18e-07
+      },
+      {
+        "input": "geom",
+        "reportedBP": [
+          3090,
+          60
+        ],
+        "scenario": "alternative13",
+        "curve": "Marine13",
+        "deltaR": [
+          100,
+          100
+        ],
+        "medianCalBP": 2766.2,
+        "hpdCalBPYoungFirst": [
+          [
+            2431.0,
+            3061.5
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          1.0,
+          -8.5
+        ],
+        "windowMass": {
+          "broad": 0.1808778,
+          "seventh": 0.110675,
+          "earlySixth": 0.02256382
+        },
+        "maxMassStepDifference": 4.286e-07
+      },
+      {
+        "input": "geom",
+        "reportedBP": [
+          3090,
+          60
+        ],
+        "scenario": "andalusian_all",
+        "curve": "Marine20",
+        "deltaR": [
+          -216,
+          38
+        ],
+        "medianCalBP": 2968.5,
+        "hpdCalBPYoungFirst": [
+          [
+            2753.0,
+            3191.75
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          323.0,
+          121.75
+        ],
+        "windowMass": {
+          "broad": 0.0005713518,
+          "seventh": 0.0005235264,
+          "earlySixth": 2.661916e-05
+        },
+        "maxMassStepDifference": 1.129e-08
+      },
+      {
+        "input": "geom",
+        "reportedBP": [
+          3090,
+          60
+        ],
+        "scenario": "andalusian_low",
+        "curve": "Marine20",
+        "deltaR": [
+          -270,
+          43
+        ],
+        "medianCalBP": 3036.0,
+        "hpdCalBPYoungFirst": [
+          [
+            2792.25,
+            3267.75
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          362.25,
+          197.75
+        ],
+        "windowMass": {
+          "broad": 8.552901e-05,
+          "seventh": 7.992525e-05,
+          "earlySixth": 3.251883e-06
+        },
+        "maxMassStepDifference": 2.096e-09
+      },
+      {
+        "input": "geom",
+        "reportedBP": [
+          3090,
+          60
+        ],
+        "scenario": "andalusian_high",
+        "curve": "Marine20",
+        "deltaR": [
+          -23,
+          81
+        ],
+        "medianCalBP": 2744.2,
+        "hpdCalBPYoungFirst": [
+          [
+            2437.0,
+            3032.0
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          7.0,
+          -38.0
+        ],
+        "windowMass": {
+          "broad": 0.2239082,
+          "seventh": 0.147996,
+          "earlySixth": 0.02618751
+        },
+        "maxMassStepDifference": 4.342e-07
+      },
+      {
+        "input": "basal",
+        "reportedBP": [
+          3490,
+          60
+        ],
+        "scenario": "legacy04",
+        "curve": "Marine04",
+        "deltaR": [
+          100,
+          100
+        ],
+        "medianCalBP": 3245.3,
+        "hpdCalBPYoungFirst": [
+          [
+            2937.5,
+            3538.0
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          -2.5,
+          -2.0
+        ],
+        "windowMass": {
+          "broad": 3.8552e-06,
+          "seventh": 3.07618e-06,
+          "earlySixth": 3.586229e-07
+        },
+        "maxMassStepDifference": 1.121e-10
+      },
+      {
+        "input": "basal",
+        "reportedBP": [
+          3490,
+          60
+        ],
+        "scenario": "alternative13",
+        "curve": "Marine13",
+        "deltaR": [
+          100,
+          100
+        ],
+        "medianCalBP": 3242.3,
+        "hpdCalBPYoungFirst": [
+          [
+            2939.25,
+            3536.75
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          -0.75,
+          -3.25
+        ],
+        "windowMass": {
+          "broad": 3.228445e-06,
+          "seventh": 2.532761e-06,
+          "earlySixth": 3.180765e-07
+        },
+        "maxMassStepDifference": 7.321e-11
+      },
+      {
+        "input": "basal",
+        "reportedBP": [
+          3490,
+          60
+        ],
+        "scenario": "andalusian_all",
+        "curve": "Marine20",
+        "deltaR": [
+          -216,
+          38
+        ],
+        "medianCalBP": 3459.9,
+        "hpdCalBPYoungFirst": [
+          [
+            3242.0,
+            3685.5
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          302.0,
+          145.5
+        ],
+        "windowMass": {
+          "broad": 1.923814e-14,
+          "seventh": 1.918122e-14,
+          "earlySixth": 4.415313e-17
+        },
+        "maxMassStepDifference": 1.932e-18
+      },
+      {
+        "input": "basal",
+        "reportedBP": [
+          3490,
+          60
+        ],
+        "scenario": "andalusian_low",
+        "curve": "Marine20",
+        "deltaR": [
+          -270,
+          43
+        ],
+        "medianCalBP": 3524.4,
+        "hpdCalBPYoungFirst": [
+          [
+            3310.75,
+            3772.25
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          370.75,
+          232.25
+        ],
+        "windowMass": {
+          "broad": 7.996002e-16,
+          "seventh": 7.976166e-16,
+          "earlySixth": 1.550487e-18
+        },
+        "maxMassStepDifference": 8.504e-20
+      },
+      {
+        "input": "basal",
+        "reportedBP": [
+          3490,
+          60
+        ],
+        "scenario": "andalusian_high",
+        "curve": "Marine20",
+        "deltaR": [
+          -23,
+          81
+        ],
+        "medianCalBP": 3224.1,
+        "hpdCalBPYoungFirst": [
+          [
+            2923.5,
+            3493.0
+          ]
+        ],
+        "edgeDiffVsPrinted": [
+          -16.5,
+          -47.0
+        ],
+        "windowMass": {
+          "broad": 7.451859e-06,
+          "seventh": 6.81689e-06,
+          "earlySixth": 3.4547e-07
+        },
+        "maxMassStepDifference": 1.605e-10
+      }
+    ],
+    "model": "Independent analytical replay: linear interpolation, Gaussian ages, age minus delta R, summed variances, flat calendar prior. No averaging of alternatives.",
+    "scope": "Conditional age of shell, assuming conventional marine age. Not a probability of deposition, wall damage, a tsunami or identity."
+  }
+}

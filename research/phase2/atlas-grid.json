@@ -1,0 +1,130 @@
+{
+  "inputSha256": "a3ce16a55c7bc309136f333e328549e3b485e8474d1959072ab23bcf17d9ae27",
+  "grid": "Ancient angular coordinates, not modern geography. Stades throughout.",
+  "scope": "A finite stress test within two coastal island lists and the Fortunate Isles. L94 is the comparison anchor, not available as the other island. No sailing routes inferred.",
+  "passages": {
+    "Pliny5.10": {"anchors": ["Theon Ochema", "Hesperu", "dierum ac noctium decem", "in medio eo spatio"], "startTokens0": [49, 55, 57, 61], "textSha256": "40f6aacce35044e4db2faf8ddfa78314f6019f71c4aee9c4a6e47ff1f7101fe1"},
+    "Pliny6.197": {"anchors": ["Theon Ochema", "quadridui", "Hesperu Ceras"], "startTokens0": [26, 33, 36], "textSha256": "cffac2a148a1e9225edfa1cfb2db5b41bc1812feca5a58b879e3056e422a4973"},
+    "Pliny6.199": {"anchors": ["Cernen", "alia insula", "Atlantis appellata", "ab ea V", "Hesperu Ceras"], "startTokens0": [34, 51, 58, 60, 73], "textSha256": "91b7ca4d52156be547bb2086cd806af5575efea80e4bcb6d703efbdcd8915b98"},
+    "Pliny6.201": {"anchors": ["incerta", "praenavigatione Atlantis", "Autololum", "Iuba"], "startTokens0": [11, 19, 46, 48], "textSha256": "c176fb6cb1955b8069bce0d500e49fb41a006f588f837a734ff7d7cae2f8e2a7"},
+    "Hanno14": {"anchors": ["ημερας πεντε", "μεγαν κολπον", "Εσπερου Κερας"], "startTokens0": [7, 14, 21], "textSha256": "7167feac447aa231ed0f594759e109e59c508571780b60417be9b0df8d0783d9"},
+    "Hanno15": {"anchors": ["παρημειβομεθα", "διαπυρον"], "startTokens0": [4, 6], "textSha256": "b9611f6fb975148ba724d478f6897961363b4271edcfeef3d40abd146397ef10"},
+    "Hanno16": {"anchors": ["απεπλευσαμεν", "τετταρας", "θεων οχημα"], "startTokens0": [5, 6, 37], "textSha256": "bd43611cabc8731a8c01157de8c68ec42dac02e53149d0378a75d3df46139adb"},
+    "Strabo17.3.2": {"anchors": ["Ατλαντα", "Δυριν", "Κωτεις"], "startTokens0": [60, 65, 77], "textSha256": "71e329c879c74e22fe0979e6987bead88d41469017d7715ec16c40ad034240d2"},
+    "Mela": {
+      "anchors": ["Hoc Hanno", "Theon", "Gorgades", "Hesperu ceras", "mari Atlantico", "Hesperidas", "mons est Atlas", "Contra Fortunatae"],
+      "startTokens0": [4494, 4514, 4738, 4748, 4762, 4786, 4791, 4830],
+      "textSha256": "2940dea5c7b35133d4bcf5cc23b05c67362a48d67e1acad0015565e6e2cb03cb"
+    }
+  },
+  "reproduction": {
+    "controls": [["GadMarx", "L95", 6287, 6286.593], ["L95", "L98", 5820, 5819.795], ["L98", "L101", 1875, 1875.0], ["L95", "L96", 5113, 5113.085]],
+    "gadesAlternative": 6412.496,
+    "chariotVariants": [
+      {"sequence": ["L23", "L29"], "stades": 3336.533, "timeAt1000": 3.3365, "requiredFor4": 834.13, "requiredFor10": 333.65},
+      {"sequence": ["L23", "L24", "L29"], "stades": 3453.739, "timeAt1000": 3.4537, "requiredFor4": 863.43, "requiredFor10": 345.37},
+      {"sequence": ["L23", "L25", "L29"], "stades": 3955.066, "timeAt1000": 3.9551, "requiredFor4": 988.77, "requiredFor10": 395.51},
+      {"sequence": ["L23", "L24", "L25", "L29"], "stades": 4032.345, "timeAt1000": 4.0323, "requiredFor4": 1008.09, "requiredFor10": 403.23}
+    ]
+  },
+  "positions": {
+    "M9": [6.0, 33.166666666666664],
+    "M24": [8.0, 26.5],
+    "M44": [10.0, 29.5],
+    "L26": [14.0, 19.0],
+    "L27": [20.333333333333332, 22.0],
+    "L2": [14.0, 4.0],
+    "L22": [13.5, 9.0],
+    "L23": [13.0, 8.0],
+    "L24": [14.0, 6.666666666666667],
+    "L25": [14.0, 5.25],
+    "L29": [19.0, 5.0],
+    "M68": [5.0, 32.0],
+    "M69": [6.0, 29.0],
+    "L94": [5.0, 25.666666666666668],
+    "L95": [8.0, 23.833333333333332],
+    "L96": [1.0, 16.0],
+    "L97": [1.0, 15.25],
+    "L98": [1.0, 14.25],
+    "L99": [1.0, 12.5],
+    "L100": [1.0, 11.0],
+    "L101": [1.0, 10.5],
+    "Gad": [5.666666666666667, 36.5],
+    "GadMarx": [5.166666666666667, 36.166666666666664]
+  },
+  "screen": {
+    "one": {
+      "islands": {
+        "M68": {"M9": 719.56, "M24": 3045.1, "L23": 12563.24, "L2": 14622.88},
+        "M69": {"M9": 2083.33, "M24": 1531.49, "L23": 11004.53, "L2": 13063.72},
+        "L94": {"M9": 3775.14, "M24": 1410.15, "L23": 9619.54, "L2": 11662.21},
+        "L95": {"M9": 4748.35, "M24": 1333.33, "L23": 8270.88, "L2": 10330.47},
+        "L96": {"M9": 8875.71, "M24": 6177.23, "L23": 7097.52, "L2": 8763.94},
+        "L97": {"M9": 9240.23, "M24": 6502.62, "L23": 6900.85, "L2": 8518.27},
+        "L98": {"M9": 9727.47, "M24": 6944.13, "L23": 6662.0, "L2": 8205.49},
+        "L99": {"M9": 10582.89, "M24": 7733.61, "L23": 6316.55, "L2": 7704.42},
+        "L100": {"M9": 11318.38, "M24": 8423.48, "L23": 6103.86, "L2": 7329.58},
+        "L101": {"M9": 11563.94, "M24": 8655.6, "L23": 6051.69, "L2": 7217.34}
+      },
+      "trials": [
+        {"atlas": "M24", "endpoint": "L23", "factor": 1, "radius": 1410.15, "latitudeMinutes": 50, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 8139.64, "nearOthers": ["L95"], "nearestToEndpoint": "L95", "shortest": 8270.88, "days": {"2": {"minRequiredStadesPerDay": 4135.44, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 1654.18, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M24", "endpoint": "L23", "factor": 2, "radius": 2820.29, "latitudeMinutes": 100, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 6729.5, "nearOthers": ["M69", "L95"], "nearestToEndpoint": "L95", "shortest": 8270.88, "days": {"2": {"minRequiredStadesPerDay": 4135.44, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 1654.18, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M24", "endpoint": "L2", "factor": 1, "radius": 1410.15, "latitudeMinutes": 50, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 10200.5, "nearOthers": ["L95"], "nearestToEndpoint": "L95", "shortest": 10330.47, "days": {"2": {"minRequiredStadesPerDay": 5165.23, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2066.09, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M24", "endpoint": "L2", "factor": 2, "radius": 2820.29, "latitudeMinutes": 100, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 8790.35, "nearOthers": ["M69", "L95"], "nearestToEndpoint": "L95", "shortest": 10330.47, "days": {"2": {"minRequiredStadesPerDay": 5165.23, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2066.09, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L23", "factor": 1, "radius": 3775.14, "latitudeMinutes": 450, "latitudeOthers": ["M68", "M69"], "latitudeMaxFit": [], "triangleLowerBound": 9218.21, "nearOthers": ["M68", "M69"], "nearestToEndpoint": "M69", "shortest": 11004.53, "days": {"2": {"minRequiredStadesPerDay": 5502.27, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2200.91, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L23", "factor": 2, "radius": 7550.27, "latitudeMinutes": 900, "latitudeOthers": ["M68", "M69", "L95"], "latitudeMaxFit": [], "triangleLowerBound": 5443.07, "nearOthers": ["M68", "M69", "L95"], "nearestToEndpoint": "L95", "shortest": 8270.88, "days": {"2": {"minRequiredStadesPerDay": 4135.44, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 1654.18, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L2", "factor": 1, "radius": 3775.14, "latitudeMinutes": 450, "latitudeOthers": ["M68", "M69"], "latitudeMaxFit": [], "triangleLowerBound": 11278.99, "nearOthers": ["M68", "M69"], "nearestToEndpoint": "M69", "shortest": 13063.72, "days": {"2": {"minRequiredStadesPerDay": 6531.86, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2612.74, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L2", "factor": 2, "radius": 7550.27, "latitudeMinutes": 900, "latitudeOthers": ["M68", "M69", "L95"], "latitudeMaxFit": [], "triangleLowerBound": 7503.85, "nearOthers": ["M68", "M69", "L95"], "nearestToEndpoint": "L95", "shortest": 10330.47, "days": {"2": {"minRequiredStadesPerDay": 5165.23, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2066.09, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}}
+      ],
+      "withoutAtlas": {
+        "L23": {"2": {"500": [], "800": [], "896": [], "1000": [], "1300": []}, "5": {"500": [], "800": [], "896": [], "1000": [], "1300": ["L99", "L100", "L101"]}},
+        "L2": {"2": {"500": [], "800": [], "896": [], "1000": [], "1300": []}, "5": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}
+      },
+      "jointUnion": {"M24-L23-x1": [], "M24-L23-x2": [], "M24-L2-x1": [], "M24-L2-x2": [], "M9-L23-x1": [], "M9-L23-x2": [], "M9-L2-x1": [], "M9-L2-x2": []},
+      "inlandMaxCape": {
+        "M44": {"fixed1": {"radius": 1410.15, "bandMinutes": 50, "radialFit": [], "latitudeFit": []}, "fixed2": {"radius": 2820.29, "bandMinutes": 100, "radialFit": [], "latitudeFit": []}, "moving1": {"radius": 2929.09, "bandMinutes": 230, "radialFit": [], "latitudeFit": []}, "moving2": {"radius": 5858.19, "bandMinutes": 460, "radialFit": [], "latitudeFit": []}},
+        "L26": {"fixed1": {"radius": 1410.15, "bandMinutes": 50, "radialFit": [], "latitudeFit": []}, "fixed2": {"radius": 2820.29, "bandMinutes": 100, "radialFit": [], "latitudeFit": []}, "moving1": {"radius": 5329.4, "bandMinutes": 400, "radialFit": [], "latitudeFit": ["L99"]}, "moving2": {"radius": 10658.79, "bandMinutes": 800, "radialFit": ["L100", "L101", "L99"], "latitudeFit": ["L100", "L101", "L99"]}},
+        "L27": {"fixed1": {"radius": 1410.15, "bandMinutes": 50, "radialFit": [], "latitudeFit": []}, "fixed2": {"radius": 2820.29, "bandMinutes": 100, "radialFit": [], "latitudeFit": []}, "moving1": {"radius": 7243.4, "bandMinutes": 220, "radialFit": [], "latitudeFit": []}, "moving2": {"radius": 14486.81, "bandMinutes": 440, "radialFit": ["L100", "L101", "L99"], "latitudeFit": []}}
+      },
+      "minimumAddedStadesOnBothRadiiGreaterAtlas": 1770.88,
+      "minimaxIsland": "L95"
+    },
+    "mixed": {
+      "islands": {
+        "M68": {"M9": 719.56, "M24": 3045.1, "L23": 12563.24, "L2": 14622.88},
+        "M69": {"M9": 2083.33, "M24": 1531.49, "L23": 11004.53, "L2": 13063.72},
+        "L94": {"M9": 3775.14, "M24": 1410.15, "L23": 9619.54, "L2": 11662.21},
+        "L95": {"M9": 4748.35, "M24": 1333.33, "L23": 8270.88, "L2": 10330.47},
+        "L96": {"M9": 9001.32, "M24": 6434.37, "L23": 7506.09, "L2": 9128.25},
+        "L97": {"M9": 9240.23, "M24": 6502.62, "L23": 6900.85, "L2": 8518.27},
+        "L98": {"M9": 9843.54, "M24": 7176.18, "L23": 7098.67, "L2": 8595.91},
+        "L99": {"M9": 10690.83, "M24": 7944.62, "L23": 6778.35, "L2": 8121.26},
+        "L100": {"M9": 11318.38, "M24": 8423.48, "L23": 6103.86, "L2": 7329.58},
+        "L101": {"M9": 11663.95, "M24": 8846.55, "L23": 6535.23, "L2": 7663.16}
+      },
+      "trials": [
+        {"atlas": "M24", "endpoint": "L23", "factor": 1, "radius": 1410.15, "latitudeMinutes": 50, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 8139.64, "nearOthers": ["L95"], "nearestToEndpoint": "L95", "shortest": 8270.88, "days": {"2": {"minRequiredStadesPerDay": 4135.44, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 1654.18, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M24", "endpoint": "L23", "factor": 2, "radius": 2820.29, "latitudeMinutes": 100, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 6729.5, "nearOthers": ["M69", "L95"], "nearestToEndpoint": "L95", "shortest": 8270.88, "days": {"2": {"minRequiredStadesPerDay": 4135.44, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 1654.18, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M24", "endpoint": "L2", "factor": 1, "radius": 1410.15, "latitudeMinutes": 50, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 10200.5, "nearOthers": ["L95"], "nearestToEndpoint": "L95", "shortest": 10330.47, "days": {"2": {"minRequiredStadesPerDay": 5165.23, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2066.09, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M24", "endpoint": "L2", "factor": 2, "radius": 2820.29, "latitudeMinutes": 100, "latitudeOthers": [], "latitudeMaxFit": [], "triangleLowerBound": 8790.35, "nearOthers": ["M69", "L95"], "nearestToEndpoint": "L95", "shortest": 10330.47, "days": {"2": {"minRequiredStadesPerDay": 5165.23, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2066.09, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L23", "factor": 1, "radius": 3775.14, "latitudeMinutes": 450, "latitudeOthers": ["M68", "M69"], "latitudeMaxFit": [], "triangleLowerBound": 9218.21, "nearOthers": ["M68", "M69"], "nearestToEndpoint": "M69", "shortest": 11004.53, "days": {"2": {"minRequiredStadesPerDay": 5502.27, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2200.91, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L23", "factor": 2, "radius": 7550.27, "latitudeMinutes": 900, "latitudeOthers": ["M68", "M69", "L95"], "latitudeMaxFit": [], "triangleLowerBound": 5443.07, "nearOthers": ["M68", "M69", "L95"], "nearestToEndpoint": "L95", "shortest": 8270.88, "days": {"2": {"minRequiredStadesPerDay": 4135.44, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 1654.18, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L2", "factor": 1, "radius": 3775.14, "latitudeMinutes": 450, "latitudeOthers": ["M68", "M69"], "latitudeMaxFit": [], "triangleLowerBound": 11278.99, "nearOthers": ["M68", "M69"], "nearestToEndpoint": "M69", "shortest": 13063.72, "days": {"2": {"minRequiredStadesPerDay": 6531.86, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2612.74, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}},
+        {"atlas": "M9", "endpoint": "L2", "factor": 2, "radius": 7550.27, "latitudeMinutes": 900, "latitudeOthers": ["M68", "M69", "L95"], "latitudeMaxFit": [], "triangleLowerBound": 7503.85, "nearOthers": ["M68", "M69", "L95"], "nearestToEndpoint": "L95", "shortest": 10330.47, "days": {"2": {"minRequiredStadesPerDay": 5165.23, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}, "5": {"minRequiredStadesPerDay": 2066.09, "survivesBySpeed": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}}}
+      ],
+      "withoutAtlas": {
+        "L23": {"2": {"500": [], "800": [], "896": [], "1000": [], "1300": []}, "5": {"500": [], "800": [], "896": [], "1000": [], "1300": ["L100"]}},
+        "L2": {"2": {"500": [], "800": [], "896": [], "1000": [], "1300": []}, "5": {"500": [], "800": [], "896": [], "1000": [], "1300": []}}
+      },
+      "jointUnion": {"M24-L23-x1": [], "M24-L23-x2": [], "M24-L2-x1": [], "M24-L2-x2": [], "M9-L23-x1": [], "M9-L23-x2": [], "M9-L2-x1": [], "M9-L2-x2": []},
+      "inlandMaxCape": {
+        "M44": {"fixed1": {"radius": 1410.15, "bandMinutes": 50, "radialFit": [], "latitudeFit": []}, "fixed2": {"radius": 2820.29, "bandMinutes": 100, "radialFit": [], "latitudeFit": []}, "moving1": {"radius": 2929.09, "bandMinutes": 230, "radialFit": [], "latitudeFit": []}, "moving2": {"radius": 5858.19, "bandMinutes": 460, "radialFit": [], "latitudeFit": []}},
+        "L26": {"fixed1": {"radius": 1410.15, "bandMinutes": 50, "radialFit": [], "latitudeFit": []}, "fixed2": {"radius": 2820.29, "bandMinutes": 100, "radialFit": [], "latitudeFit": []}, "moving1": {"radius": 5329.4, "bandMinutes": 400, "radialFit": [], "latitudeFit": []}, "moving2": {"radius": 10658.79, "bandMinutes": 800, "radialFit": ["L100"], "latitudeFit": ["L100"]}},
+        "L27": {"fixed1": {"radius": 1410.15, "bandMinutes": 50, "radialFit": [], "latitudeFit": []}, "fixed2": {"radius": 2820.29, "bandMinutes": 100, "radialFit": [], "latitudeFit": []}, "moving1": {"radius": 7243.4, "bandMinutes": 220, "radialFit": [], "latitudeFit": []}, "moving2": {"radius": 14486.81, "bandMinutes": 440, "radialFit": ["L100"], "latitudeFit": []}}
+      },
+      "minimumAddedStadesOnBothRadiiGreaterAtlas": 1770.88,
+      "minimaxIsland": "L95"
+    }
+  },
+  "tested": ["M68", "M69", "L95", "L96", "L97", "L98", "L99", "L100", "L101"]
+}

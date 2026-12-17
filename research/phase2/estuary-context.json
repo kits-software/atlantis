@@ -1,0 +1,73 @@
+{
+  "sourceRegisterSha256": "fe9887e2dce0c148e5ee7904f2e378943045f6a1e8c7e686308018e0135161bc",
+  "lebrija": {
+    "source": "fauna.pdf pp. 147–149, Tables 3, 4 and 7; 1986.pdf p. 173",
+    "layerIV": {
+      "fieldLevel": 28,
+      "thicknessCm": [
+        7,
+        20
+      ],
+      "table7Label": "Estéril",
+      "table7AssignedBCE": [
+        1200,
+        1000
+      ],
+      "eventDate": null
+    },
+    "fauna": {
+      "II": {
+        "totalRemainsNRT": 31,
+        "minimumIndividualsNMI": 4,
+        "volumeM3": 3.49,
+        "publishedNRTperM3": 8.9,
+        "publishedNMIperM3": 1.2,
+        "fromPrintedInputsNRTperM3": 8.883,
+        "fromPrintedInputsNMIperM3": 1.146
+      },
+      "III": {
+        "totalRemainsNRT": 106,
+        "minimumIndividualsNMI": 10,
+        "volumeM3": 6.19,
+        "publishedNRTperM3": 17.2,
+        "publishedNMIperM3": 1.6,
+        "fromPrintedInputsNRTperM3": 17.124,
+        "fromPrintedInputsNMIperM3": 1.616
+      },
+      "IV": {
+        "totalRemainsNRT": 41,
+        "minimumIndividualsNMI": 6,
+        "volumeM3": 1.88,
+        "publishedNRTperM3": 21.8,
+        "publishedNMIperM3": 3.2,
+        "fromPrintedInputsNRTperM3": 21.809,
+        "fromPrintedInputsNMIperM3": 3.191
+      },
+      "V": {
+        "totalRemainsNRT": 575,
+        "minimumIndividualsNMI": 7,
+        "volumeM3": 6.45,
+        "publishedNRTperM3": 89.2,
+        "publishedNMIperM3": 1.1,
+        "fromPrintedInputsNRTperM3": 89.147,
+        "fromPrintedInputsNMIperM3": 1.085
+      }
+    },
+    "limit": "Volume differs. Counts and assigned periods are not dated occupancies or marine events."
+  },
+  "survey": {
+    "sameNameDifferentEntries": [
+      29,
+      86
+    ],
+    "majadaViejaProse": 86,
+    "monteagudo": 91,
+    "tiesToMT2": null
+  },
+  "huelva": {
+    "1997authorizedM2": 24,
+    "1997proposedM2": 500,
+    "lotM2": 2145,
+    "limit": "1997 permission footprint only. Not the 1998 exposure or area of wave deposits."
+  }
+}

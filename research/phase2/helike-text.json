@@ -1,0 +1,38 @@
+{
+  "inputSha256": "e35ab30c2a86d484f2a27faaf0c1c062d08f1f157cd2cd49f303567e63d481e6",
+  "scope": "Ordered anchor checks, not an automatic test of transmission, authorship or literal truth.",
+  "meteorology": {
+    "met.xml": {
+      "1.6": {"tokenCount": 789, "orderedOffsets0": [440, 445, 463, 580, 596], "sha256": "46c1736d66a1a3c24152b1e6b268f2984ae703c0f945a8c3102cb08064809a2c", "explicitForms": []},
+      "2.1": {"tokenCount": 687, "orderedOffsets0": [377, 563], "sha256": "afc2f6353320486064d1eb02324946e0594898e3205379984387bed631bee45a", "explicitForms": []},
+      "2.8": {"tokenCount": 2128, "orderedOffsets0": [1761], "sha256": "31744ed7184d4959c58662002f7198337560ec742dc2a1ff16d079c894ab6dea", "explicitForms": []}
+    },
+    "metold.xml": {
+      "1.6": {"tokenCount": 791, "orderedOffsets0": [441, 446, 464, 581, 597], "sha256": "371a7d7a24189fd188f8b5ff5fd10193f8b033be8dd316b7569038719bc176b1", "explicitForms": []},
+      "2.1": {"tokenCount": 687, "orderedOffsets0": [376, 563], "sha256": "55ace3ccdb35b54a1ad4dc20149516a754e2c30144fb91e599bcaf6acfa64a3a", "explicitForms": []},
+      "2.8": {"tokenCount": 2125, "orderedOffsets0": [1754], "sha256": "47900450dcfb2305bff0a9fa466cfce3dd1976eec9eb0e3bfd6c2db547c3cac8", "explicitForms": []}
+    }
+  },
+  "explicitFormsTested": ["βουρα", "βουραν", "βουρασ", "βουρη", "βουρην", "βουρησ", "ελικη", "ελικην", "ελικησ"],
+  "GreekAnchors": {
+    "1.6": ["εν αχαια σεισμον", "του κυματοσ εφοδον", "ευκλεουσ", "μεγασ αστηρ", "αστειου αρχοντοσ"],
+    "2.1": ["εξω στηλων", "βραχεα μεν δια τον πηλον"],
+    "2.8": ["εγενετο δε τουτο και περι αχαιαν"],
+    "Strabo 8.7.2": ["αυτοσ ιδειν φησι τον τοπον", "τουσ πορθμεασ λεγειν", "ποσειδων χαλκεοσ", "τοισ δικτυευσιν", "ηρακλειδησ δε φησι", "το παθοσ νυκτωρ"]
+  },
+  "Strabo": {
+    "fileSha256": "69d7a3865c633e8c85008ed8e6ec211cc664ddbed9d15d6e4ea31458937ef95a",
+    "commit": "91595f89e15b4d3000cd93efcf8990720c8be2b9",
+    "8.7.2": {"tokenCount": 303, "orderedOffsets0": [163, 169, 178, 187, 189, 195], "sha256": "2b57eef39c421513f64a1092681e0d6fc8052030e953deac3145659fc60e1072"},
+    "translation": {"tokenCount": 442, "orderedOffsets0": [231, 237, 263, 267, 275, 285], "sha256": "ee60ccf420070e9b5d6d5be4e1d569cd29eb92dc6cc1225747304d7d8dd08d6b"}
+  },
+  "Diodorus": {
+    "15.48": {"tokenCount": 362, "orderedOffsets0": [3, 131, 182, 218, 246], "sha256": "5a17b0de487e4b996c8706f7b3cfba6e8b86a43645cb066850d70bf048f4e2b4"},
+    "15.49": {"tokenCount": 488, "orderedOffsets0": [22, 198, 250], "sha256": "ed35b8c77f27a7eebad98561b41bc754fb7bfaeaeffb882ed1a44793d814f36b"},
+    "15.50": {"tokenCount": 516, "orderedOffsets0": [3, 93], "sha256": "f123039eed24801f5a531e4efd0f14582d5c1816c45a8dbd9b41f65653057019"}
+  },
+  "Seneca": {
+    "6.23.4": {"tokenCount": 93, "orderedOffsets0": [1, 7, 16], "sha256": "4811979af9172d60b4485cdefc605d71f4f02a3cc05c9d957beb63892c0cab46"},
+    "6.32.8": {"tokenCount": 85, "orderedOffsets0": [22, 32], "sha256": "93c27cb960ee828e6ceb7281fa05c72d976764ea9792b81268d9bb09af88800b"}
+  }
+}

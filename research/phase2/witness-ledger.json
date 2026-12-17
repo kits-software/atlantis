@@ -1,0 +1,449 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "atlantis-witness-route",
+  "question": "Do inscription, island and navigation witnesses discriminate a transmitted western loss from literary construction?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"pal","originFamily":"Palacio-7-9","originKeys":["Palacio:P/04/II/121/2003"],"kind":"excavators' account","capability":"direct","locator":"https://uhu.es/editorial/get/?libros/3/1343/3-70-1343-eBOOK.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port and adjacent exposures","temporal":"Archaic occupation, seventh to sixth centuries BCE and later disturbance","collection":"De Haro Ordóñez, López Domínguez & Lobo Arteaga 2024, Cognoscere terram pp.231–240","completeness":"Named entries or sections only; not a census of offline material."},"limitations":["Prose associates a graffito with abandonment. Fig.3 covers phases, not a single sealed bed."]},
+    {"id":"hep","originFamily":"Palacio-7-9","originKeys":["Huelva:DJ8108/1"],"kind":"publication","capability":"authoritative-record","locator":"https://www.ucm.es/data/cont/docs/1813-2020-01-13-Interiores-HEp2013.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva port and adjacent exposures","temporal":"Sixth century BCE","collection":"Hispania Epigraphica 2013 no.243 pp.140–141, PDF 172–173","completeness":"Named entries or sections only; not a census of offline material."},"limitations":["Restoration; no physical accession-to-field join or identity of writer."]},
+    {"id":"cig","originFamily":"Palacio-7-9","originKeys":["Huelva:DJ8108/1"],"kind":"publication","capability":"authoritative-record","locator":"https://www.bd.iberiagraeca.net/pdf/13518","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Calle Palacio / Palacios","temporal":"Archaic use and modern reports","collection":"CIG 13518 p.1, caption after González de Canales and Llompart 2023 p.509 pl.155 no.579","completeness":"Selected passages only. No inference to lost records."},"limitations":["Public catalogue link, not a depositional unit sheet."]},
+    {"id":"gonz","originFamily":"Palacio-7-9","originKeys":["Huelva:DJ8108/1"],"kind":"publication","capability":"authoritative-record","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/HuelvaTartessos-Gonzalez2014.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Calle Palacio / Palacios","temporal":"Archaic use and modern reports","collection":"González de Canales, Tarshish-Tartessos, p.563 nn.25–26","completeness":"Selected passages only. No inference to lost records."},"limitations":["Kerschner identification based on a photograph via Domínguez; no direct context age."]},
+    {"id":"hoz","originFamily":"Palacio-7-9","originKeys":["Huelva:DJ8108/1"],"kind":"publication","capability":"authoritative-record","locator":"https://ifc-ojs.es/index.php/palaeohispanica/article/download/530/611/5386","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Calle Palacio / Palacios","temporal":"Archaic use and modern reports","collection":"M. P. de Hoz, Palaeohispanica 23 (2023), pp.176–177, §1","completeness":"Selected passages only. No inference to lost records."},"limitations":["Publisher text via public web index, interpretation not new autopsy."]},
+    {"id":"tosc","originFamily":"Palacio-7-9","originKeys":["Palacio:P/04/II/121/2003"],"kind":"publication","capability":"authoritative-record","locator":"https://ariasmontano.uhu.es/bitstreams/092bbf29-8bf3-4765-9684-4e4c351da478/download","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Calle Palacio / Palacios","temporal":"Archaic use and modern reports","collection":"Toscano Pérez thesis pp.424–426, PDF 414–416","completeness":"Selected passages only. No inference to lost records."},"limitations":["Relays Castilla et al. 2004 and plate VIII, not independent entry."]},
+    {"id":"sum","originFamily":"Palacio-7-9","originKeys":["Palacio:Castilla7"],"kind":"publication","capability":"authoritative-record","locator":"https://www.juntadeandalucia.es/export/drupaljda/Anuario-arqueologico/Anuario-2003/Sumario.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Calle Palacio / Palacios","temporal":"Archaic use and modern reports","collection":"AAA 2003 summary p.44 item 3","completeness":"Selected passages only. No inference to lost records."},"limitations":["Year of volume alone cannot date field label."]},
+    {"id":"nine","originFamily":"Palacios9-2005","originKeys":["Palacios9:2005:121"],"kind":"publication","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/27115/1/AAA_2005_497_morarodriguezmcarmen_callepalacios_huelva.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Huelva, Calle Palacio / Palacios","temporal":"Archaic use and modern reports","collection":"Mora Rodríguez et al., AAA_2005_497, pp.3–5, 13 and 16","completeness":"Selected passages only. No inference to lost records."},"limitations":["Adjacent plot and different campaign, common team. Unit numbers local."]},
+    {"id":"kam","originFamily":"Kamiros-178","originKeys":["PHI:193509"],"kind":"publication","capability":"authoritative-record","locator":"https://epigraphy.packhum.org/text/193509","accessedAt":"2026-12-12","coverage":{"spatial":"Rhodes","temporal":"Sixth century BCE","collection":"Tit. Cam. 178, IG XII.1 718","completeness":"Selected passages only. No inference to lost records."},"limitations":["Parallels one expression, not every letter."]},
+    {"id":"nauk","originFamily":"IKnidos-215","originKeys":["PHI:258572"],"kind":"publication","capability":"authoritative-record","locator":"https://change.csad.ox.ac.uk/inscriptions/item/item-7.2353","accessedAt":"2026-12-12","coverage":{"spatial":"Naukratis","temporal":"570–540 BCE","collection":"Oxford CSAD, I.Knidos 215 / PHI 258572","completeness":"Selected passages only. No inference to lost records."},"limitations":["Metadata not a biography. Fragmentary inscription."]},
+    {"id":"sal","originFamily":"Saltes-407","originKeys":["Saltes:UE407"],"kind":"publication","capability":"authoritative-record","locator":"https://uhu.es/editorial/get/?libros/21/1377/21-18-1377-eBOOK.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Saltés, Huelva","temporal":"Seventh–fifth centuries BCE","collection":"Toscano Pérez 2026 §3.3 pp.90–92","completeness":"Selected passages only. No inference to lost records."},"limitations":["Mixed evidentiary quality: context and chance find are different."]},
+    {"id":"strabo","originFamily":"Strabo-Onoba","originKeys":["Strabo:3.5.5"],"kind":"publication","capability":"authoritative-record","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3E*.html","accessedAt":"2026-12-12","coverage":{"spatial":"Onoba and Gades","temporal":"Post-Platonic","collection":"Strabo 3.5.4–5","completeness":"Selected passages only. No inference to lost records."},"limitations":["Later account of a claimed tradition, not a Bronze or Iron Age deposition."]},
+    {"id":"pos","originFamily":"Strabo-Atlantis","originKeys":["Plato:dialogues"],"kind":"publication","capability":"context","locator":"https://topostext.org/work/144","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Post-Platonic","collection":"Strabo 2.3.6","completeness":"Selected passages only. No inference to lost records."},"limitations":["Reception of Plato, not independent confirmation."]},
+    {"id":"ono","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/7.6/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 7.6; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"ery","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/4.8/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 4.8; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"sata","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/4.43/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 4.43; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"ses","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/2.102/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 2.102; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"gene","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/2.143/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 2.143; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"athens","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/7.139/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 7.139; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"malis","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/7.198/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 7.198; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"travel","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/4.152/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 4.152; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"tim","originFamily":"Plato","originKeys":["Plato:dialogues"],"kind":"ancient text","capability":"direct","locator":"https://topostext.org/work/552","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Timaeus 21e–25d; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["Internal Platonic control, not independent testimony."]},
+    {"id":"cri","originFamily":"Plato","originKeys":["Plato:dialogues"],"kind":"ancient text","capability":"direct","locator":"https://topostext.org/work/553","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Critias 108e–109a; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["Internal Platonic control, not independent testimony."]},
+    {"id":"pha","originFamily":"Plato","originKeys":["Plato:dialogues"],"kind":"ancient text","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg004.perseus-eng2%3A109/","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Phaedo 109b–110a; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["Internal Platonic control, not independent testimony."]},
+    {"id":"sta","originFamily":"Plato","originKeys":["Plato:dialogues"],"kind":"ancient text","capability":"direct","locator":"https://adfonteslibrary.org/work-plato-statesman","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Statesman 269a, 270c–d; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["Internal Platonic control, not independent testimony."]},
+    {"id":"law","originFamily":"Plato","originKeys":["Plato:dialogues"],"kind":"ancient text","capability":"direct","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg034.perseus-eng2%3A3/","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Laws 677a–c, 680a; compare pinned Greek grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["Internal Platonic control, not independent testimony."]},
+    {"id":"pin","originFamily":"Pindar","originKeys":["Perseus:tlg0033.tlg003"],"kind":"publication","capability":"direct","locator":"https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0033.tlg003.perseus-eng2%3A2.1-3.43/","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Pindar Nemean 3.20–26","completeness":"Selected passages only. No inference to lost records."},"limitations":["Poetry of limits; not hydrography."]},
+    {"id":"thu","originFamily":"Thucydides","originKeys":["Perseus:tlg0003.tlg001"],"kind":"publication","capability":"direct","locator":"https://topostext.org/work/52","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Thucydides 2.102 and 3.89","completeness":"Selected passages only. No inference to lost records."},"limitations":["Non-western process controls."]},
+    {"id":"sky","originFamily":"PseudoSkylax","originKeys":["Perseus:tlg0065.tlg001"],"kind":"publication","capability":"authoritative-record","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0065.tlg001.1st1K-grc1%3A3/","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Pseudo-Skylax, Periplous final African section, Müller text","completeness":"Selected passages only. No inference to lost records."},"limitations":["Current form may be later than Plato; no relocation of Kerne."]},
+    {"id":"date","originFamily":"Shipley","originKeys":["Shipley:2012"],"kind":"publication","capability":"authoritative-record","locator":"https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/pseudoskylax-and-the-natural-philosophers/E1184FCE5F28921075CABB56BFF977AB","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"2012","collection":"Shipley, JHS 132 abstract","completeness":"Selected passages only. No inference to lost records."},"limitations":["Proposed date of compilation, not a date of every underlying source."]},
+    {"id":"ar","originFamily":"Aristotle","originKeys":["Perseus:tlg0086.tlg026"],"kind":"publication","capability":"authoritative-record","locator":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg026.1st1K-grc1%3A2/","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century BCE","collection":"Meteorologica 2.1, 354a22","completeness":"Selected passages only. No inference to lost records."},"limitations":["Chronological priority not established."]},
+    {"id":"avi","originFamily":"Avienus","originKeys":["Avienus:Ora"],"kind":"publication","capability":"authoritative-record","locator":"https://www.thelatinlibrary.com/avienus.ora.html","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fourth century CE","collection":"Ora Maritima 114–129, 401–415","completeness":"Selected passages only. No inference to lost records."},"limitations":["Late attribution to Himilco, not an original Punic document."]},
+    {"id":"dio","originFamily":"Diodorus","originKeys":["Diodorus:3.52–55"],"kind":"publication","capability":"authoritative-record","locator":"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/3D*.html","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"First century BCE","collection":"Bibliotheca 3.52–55","completeness":"Selected passages only. No inference to lost records."},"limitations":["Post-Platonic account explicitly credits Dionysius. No backdating."]},
+    {"id":"scan","originFamily":"Comparison-screen","originKeys":["review:shoals"],"kind":"computed comparison","capability":"direct","locator":"research/phase2/disappearance-hits.json","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Selected texts","collection":"Two Greek search outputs, unchanged roster","completeness":"Selected passages only. No inference to lost records."},"limitations":["The screens index existing works and add no ancient witnesses. Form matching misses the Critias retelling."]},
+    {"id":"ky","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"ancient text","capability":"direct","locator":"https://lexundria.com/hdt/7.235/mcly","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Fifth century BCE","collection":"Herodotus 7.235.2; pinned grc2","completeness":"Selected passages only. No inference to lost records."},"limitations":["One work; verify speaker, geography and reported status."]},
+    {"id":"dance","originFamily":"Herodotus-Histories","originKeys":["Perseus:tlg0016.tlg001"],"kind":"interpretation","capability":"secondary-summary","locator":"https://www.academia.edu/840389/The_dance_of_the_islands_insularity_networks_the_Athenian_empire_and_the_Aegean_world","accessedAt":"2026-12-12","coverage":{"spatial":"Greek Mediterranean and Atlantic approaches","temporal":"Modern commentary on Greek material","collection":"Constantakopoulou, The Dance of the Islands, discussion of dangerous and disappearing islands, pp.115ff.","completeness":"Selected passages only. No inference to lost records."},"limitations":["Interpretation of the same Greek passages, not another ancient source."]}
+  ],
+  "claims": [
+    {
+      "id": "cig-link",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The field and museum identifiers appear together in one published caption for the inscribed Palacio 7 cup.",
+      "scope": {"spatial":"Huelva and its approaches","temporal":"Archaic through Classical; modern records","population":"Catalogue identity only","source":["cig","pal","hep"]},
+      "evidence": [
+        {"sourceId":"cig","locator":"p.1 photograph caption","note":"Both P/04/II/121/2003 and A/DJ 8108/1, context indeterminate.","relation":"supports"},
+        {"sourceId":"pal","locator":"p.237 fig.3","note":"Drawing label.","relation":"supports"},
+        {"sourceId":"hep","locator":"no.243","note":"Museum identifier and 2004 discovery.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Public records need not be immune to shared transcription errors."
+      ],
+      "alternatives": [
+        "Common source or later cataloguing correction."
+      ],
+      "whatWouldChange": "An erratum or object inventory showing a misidentified photograph.",
+      "unsearched": [
+        "Current object and accession ledger."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Require the two exact identifiers in the caption, not two press accounts."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "unit-collision",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "The 2005 Palacios 9 phase XVI entry is itself a record of the 2004 Palacios 7 excavation.",
+      "scope": {"spatial":"Huelva and its approaches","temporal":"Archaic through Classical; modern records","population":"Different parcels and interventions","source":["nine","cig"]},
+      "evidence": [
+        {"sourceId":"nine","locator":"pp.3–5 and 13","note":"Different parcel, year and sequence; deposits 118 and 121 over wall 122.","relation":"contradicts"},
+        {"sourceId":"cig","locator":"p.1","note":"Field label refers to 7, not 9.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "The block shares architecture; both records feature 121."
+      ],
+      "alternatives": [
+        "Survey-local numbering."
+      ],
+      "whatWouldChange": "Primary field matrix explicitly transferring identifiers across schemes.",
+      "unsearched": [
+        "Numbered 2004 field report."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["No dictionary join by integer alone."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "palacio-horizon",
+      "type": "identity",
+      "state": "unknown",
+      "proposition": "The sherd was present on the last floor at the instant of a marine collapse.",
+      "scope": {"spatial":"Huelva and its approaches","temporal":"Archaic through Classical; modern records","population":"Relation between object and event","source":["cig","pal","tosc","sum"]},
+      "evidence": [
+        {"sourceId":"cig","locator":"context","note":"Indeterminate.","relation":"context"},
+        {"sourceId":"pal","locator":"p.234","note":"Abandonment phase named.","relation":"context"},
+        {"sourceId":"tosc","locator":"pp.424–426","note":"First abandonment then several episodes.","relation":"context"},
+        {"sourceId":"sum","locator":"p.44, no.3","note":"Broad sequence only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The field team associates it with the building’s abandonment."
+      ],
+      "alternatives": [
+        "Residual item in fill after disuse."
+      ],
+      "whatWouldChange": "Numbered unit sheet, sections and sediment analysis connecting the last surface, object and marine signature.",
+      "unsearched": [
+        "Original appendix and sample logs."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Early profile and later reconstruction not equivalent."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Relation between object and event",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "catalogue-link",
+          "state": "supported"
+        },
+        {
+          "id": "sealed-contact",
+          "state": "unknown"
+        },
+        {
+          "id": "marine-emplacement",
+          "state": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "cup-clock",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "Published assignments differ on the date of the cup and allow more than one function for its inscription.",
+      "scope": {"spatial":"Huelva and its approaches","temporal":"Archaic through Classical; modern records","population":"Object type and epigraphic interpretation","source":["cig","gonz","hoz"]},
+      "evidence": [
+        {"sourceId":"cig","locator":"ceramic type, context and label","note":"600–550 BCE, A2, Knidian script proposal.","relation":"supports"},
+        {"sourceId":"gonz","locator":"p.563 nn.25–26","note":"Photo-based type 5/6 proposal, 670–610 BCE.","relation":"supports"},
+        {"sourceId":"hoz","locator":"§1 p.177","note":"Votive or ownership possible at 338 and 340.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The directed dedication is favored by several descriptions."
+      ],
+      "alternatives": [
+        "Different typologies or a vessel kept before incision."
+      ],
+      "whatWouldChange": "Fabric and shape autopsy, full text or revised corpus entry.",
+      "unsearched": [
+        "Unverified first catalogue spread and conservation record."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep manufacture, incision and deposition separate."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "hand-route",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The formula establishes a Knidian traveller delivering a disaster account to Naucratis.",
+      "scope": {"spatial":"Huelva and its approaches and Naucratis","temporal":"Archaic through Classical; modern records","population":"Script, person, and itinerary","source":["hep","kam","nauk","cig"]},
+      "evidence": [
+        {"sourceId":"hep","locator":"no.243","note":"Proposed script, alternative linguistic distribution.","relation":"context"},
+        {"sourceId":"kam","locator":"line 1","note":"Parallel on Rhodes.","relation":"context"},
+        {"sourceId":"nauk","locator":"CSAD entry and epigraphic reference","note":"Knidian parallel in Egypt.","relation":"context"},
+        {"sourceId":"cig","locator":"mark 1","note":"Inscription on a cup, not a travel document.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Regional literacy and network connections are plausible."
+      ],
+      "alternatives": [
+        "Borrowed spelling, mobile vessel or resident writer."
+      ],
+      "whatWouldChange": "Independent dated text or prosopographic link with traceable content.",
+      "unsearched": [
+        "Individual writer and full parallel set."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Script and findspot are not an itinerary."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Script, person, and itinerary",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "onoba-fate",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "In Strabo’s founding narrative the expedition to the sacred island at Onoba founds Gades there.",
+      "scope": {"spatial":"Huelva and its approaches","temporal":"Later foundation story","population":"Second versus third landing","source":["strabo","pos","sal"]},
+      "evidence": [
+        {"sourceId":"strabo","locator":"3.5.5","note":"Second expedition returns after adverse sacrifices. Third founds the city.","relation":"contradicts"},
+        {"sourceId":"pos","locator":"2.3.6","note":"Explicit Platonic reception elsewhere.","relation":"context"},
+        {"sourceId":"sal","locator":"pp.90–92 UE407","note":"Early use at Saltés does not resolve the unnamed island.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The same deity and search for the Pillars recur."
+      ],
+      "alternatives": [
+        "A regional cult network and a later foundation legend."
+      ],
+      "whatWouldChange": "A textual variant changing the narrative sequence.",
+      "unsearched": [
+        "Lost sources and full variant apparatus."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["The name Onoba locates the city near the island."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "shoal-join",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "All four lexical groups converge within 250 tokens only at Herodotus 7.198 in this roster.",
+      "scope": {"spatial":"Selected Greek witnesses","temporal":"Fifth to fourth centuries BCE","population":"62 selected editions","source":["scan","malis"]},
+      "evidence": [
+        {"sourceId":"scan","locator":"shoals-hits.json, group all","note":"One 79-token span.","relation":"supports"},
+        {"sourceId":"malis","locator":"7.198.1–2","note":"Daily tide, mountains and Heracles concern different things.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Both Plato target controls have all families and are excluded from the comparator pool."
+      ],
+      "alternatives": [
+        "Stem coincidences and unrelated actions."
+      ],
+      "whatWouldChange": "Corrected segmentation or a second hit in the specified run.",
+      "unsearched": [
+        "Unselected editions and wordings."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["The Malian Gulf is not west of the Pillars."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "lemnos-formula",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "The compact island, vanish and under-the-sea formula matches Herodotus 7.6.3 in the selected editions.",
+      "scope": {"spatial":"Selected Greek witnesses","temporal":"Fifth to fourth centuries BCE","population":"Phrase test, one work at a time","source":["scan","ono","tim","ky","dance"]},
+      "evidence": [
+        {"sourceId":"scan","locator":"disappearance-hits.json","note":"One five-token comparator span at all five limits.","relation":"supports"},
+        {"sourceId":"ono","locator":"7.6.3–4","note":"Reported oracle about islands near Lemnos, not an observed loss.","relation":"supports"},
+        {"sourceId":"tim","locator":"25d","note":"A related expression, with different grammar and narrative function.","relation":"context"},
+        {"sourceId":"ky","relation":"context","locator":"7.235.2","note":"Same prepositional formula but a different verb. Wish for a submerged Kythera, not an observation."},
+        {"sourceId":"dance","relation":"context","locator":"Discussion of the dangerous island, pp.115ff.","note":"Prior reading of Kythera and the Lemnos oracle together."}
+      ],
+      "counterEvidence": [
+        "A second match to the prepositional phrase in 7.235.2 uses a different verb. A close parallel may fail the narrow search."
+      ],
+      "alternatives": [
+        "Shared idiom rather than direct borrowing."
+      ],
+      "whatWouldChange": "Other examples, corrected text or manuscript evidence altering the relation.",
+      "unsearched": [
+        "Variants, lost works, oral material."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Timaeus recovered, Critias retelling missed."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "erytheia-subject",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "Herodotus 4.8.2–3 says the island of Erytheia disappeared.",
+      "scope": {"spatial":"Selected Greek witnesses","temporal":"Fifth to fourth centuries BCE","population":"A single passage crossing a change of scene","source":["ery","scan"]},
+      "evidence": [
+        {"sourceId":"ery","locator":"4.8.2–3","note":"The disappearing subject is the grazing mares in Scythia.","relation":"contradicts"},
+        {"sourceId":"scan","locator":"broader sea+vanish+island","note":"Lexical overlap only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "The passage really does name a western island."
+      ],
+      "alternatives": [
+        "A place cue and a later unrelated predicate."
+      ],
+      "whatWouldChange": "Different manuscript syntax changing the referent.",
+      "unsearched": [
+        "Full critical apparatus."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check the grammatical subject even in a short span."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "island-search",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "Neither of the two broad island/sea/disappearance matches supplied a narrated western island loss.",
+      "scope": {"spatial":"Selected Greek witnesses","temporal":"Fifth to fourth centuries BCE","population":"Two matches returned at 250 tokens, not all traditions","source":["scan","ery","ono","cri"]},
+      "evidence": [
+        {"sourceId":"scan","locator":"disappearance-hits.json sea+vanish+island","note":"Both spans inspected, no such link in these matches.","relation":"fails-to-find"},
+        {"sourceId":"ery","locator":"4.8.2–3","note":"Wrong subject.","relation":"context"},
+        {"sourceId":"ono","locator":"7.6.3","note":"Wrong geography and modality.","relation":"context"},
+        {"sourceId":"cri","locator":"108e–109a","note":"Positive semantic control missed by the lexical rule.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A genuine retelling can omit the selected verb."
+      ],
+      "alternatives": [
+        "Traditional account exists in different words or outside roster."
+      ],
+      "whatWouldChange": "A matching subject and location on re-reading either passage.",
+      "unsearched": [
+        "Unsampled, paraphrased or lost testimony."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["A known semantic false negative prevents general exclusion."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "A western island is itself the disappearing subject.",
+        "expectationBasis": "A passage reporting a loss using the selected words should survive as the same subject and event.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "adequate",
+        "missingnessMechanisms": [
+          "Different verbs as in Critias",
+          "Words split by editing",
+          "Lost works or different editions"
+        ],
+        "contrast": {
+          "target": "A western disaster story circulated",
+          "rival": "Later construction without this specific historical memory",
+          "ifTarget": "Preservation and a matching phrase are uncertain.",
+          "ifRival": "Separate sea and disappearance episodes are still plausible.",
+          "opportunity": "One post-selected stem filter; two positive snippets and manual context.",
+          "basis": "A known Platonic retelling fails this filter.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "attempts": [
+          {
+            "sourceId": "scan",
+            "date": "2026-12-12",
+            "operation": "Run two published patterns and inspect both broad three-part matches against the Greek.",
+            "coverage": "62 selected editions, not all candidates or historical testimony",
+            "outcome": "no-match", "result": "No narrated disappearance of the western island in either matched passage.",
+            "limitations": "Exploratory; no tested recall on the range of possible paraphrases."
+          }
+        ],
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "hazards",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The comparanda describe distinct kinds and locations of navigational difficulty.",
+      "scope": {"spatial":"Selected Greek witnesses","temporal":"Archaic verse through late reception","population":"Comparative passages","source":["pin","ses","sata","sky","date","ar","avi"]},
+      "evidence": [
+        {"sourceId":"pin","locator":"Nemean 3.20–26","note":"Difficulty and shoal currents near the heroic limit.","relation":"supports"},
+        {"sourceId":"ses","locator":"2.102.2","note":"Eastern limit caused by shoals.","relation":"supports"},
+        {"sourceId":"sata","locator":"4.43.3–6","note":"Vessel stuck is the traveller’s explanation.","relation":"supports"},
+        {"sourceId":"sky","locator":"112","note":"Shallow water, mud and weed beyond Kerne.","relation":"supports"},
+        {"sourceId":"date","locator":"abstract","note":"Dating proposal ca.338–337 BCE.","relation":"context"},
+        {"sourceId":"ar","locator":"354a22","note":"Mud outside pillars.","relation":"supports"},
+        {"sourceId":"avi","locator":"114–129, 401–415","note":"Late testimony attributed to Himilco.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Shared terms could reflect transmitted reports."
+      ],
+      "alternatives": [
+        "Coastal hazards and literary limits."
+      ],
+      "whatWouldChange": "Early witness attaching the same obstruction to the same destroyed polity.",
+      "unsearched": [
+        "Lost Punic originals and direct route correlation."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not relocate the obstacle at Kerne to Iberia."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "composition-control",
+      "type": "observation",
+      "state": "supported",
+      "proposition": "The priestly contrast, a saving Athens and losses of memory have parallels outside the Atlantis story.",
+      "scope": {"spatial":"Selected Greek witnesses","temporal":"Fifth to fourth centuries BCE","population":"Literary construction controls","source":["gene","athens","law","sta","pha","tim"]},
+      "evidence": [
+        {"sourceId":"gene","locator":"2.142–143","note":"Thebes and a challenge to Hecataeus’s genealogy.","relation":"supports"},
+        {"sourceId":"athens","locator":"7.139.5","note":"Hellas preserved free.","relation":"supports"},
+        {"sourceId":"law","locator":"677a–c; 680a","note":"Hypothetical flood, herders and absence of writing.","relation":"supports"},
+        {"sourceId":"sta","locator":"269a, 270c–d","note":"Cosmic reversal and losses.","relation":"supports"},
+        {"sourceId":"pha","locator":"109b and 110a","note":"Inhabited basin and seabed mud.","relation":"supports"},
+        {"sourceId":"tim","locator":"21e–25d","note":"Sais frame and loss by water.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "None provides a common western submergence narrative."
+      ],
+      "alternatives": [
+        "Shared traditions rather than one author’s invention."
+      ],
+      "whatWouldChange": "A contemporary document attesting the same complete account.",
+      "unsearched": [
+        "Independent assessors and lost literary intermediates."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Count the same author only once per origin family."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "source-discrimination",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The documentary matches establish Huelva as the historical loss behind Plato rather than a constructed story.",
+      "scope": {"spatial":"Huelva and its approaches and Selected Greek witnesses","temporal":"Archaic through Classical; modern records","population":"Same place, event and transmitted content","source":["cig","sal","ono","travel","dio","thu","tim"]},
+      "evidence": [
+        {"sourceId":"cig","locator":"caption","note":"Object linkage.","relation":"context"},
+        {"sourceId":"sal","locator":"§3.3","note":"Early occupation traces.","relation":"context"},
+        {"sourceId":"ono","locator":"7.6.3","note":"Lemnos disappearance motif.","relation":"context"},
+        {"sourceId":"travel","locator":"4.152","note":"Western voyage and profit.","relation":"context"},
+        {"sourceId":"dio","locator":"3.52–55","note":"City captured in battle versus marsh lost by earthquake.","relation":"context"},
+        {"sourceId":"thu","locator":"3.89","note":"Greek quake and coastal change outside the west.","relation":"context"},
+        {"sourceId":"tim","locator":"24e–25d","note":"Target only.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "A real port with reported damage and exchange remains worth testing."
+      ],
+      "alternatives": [
+        "Literary assembly from familiar voyages, flood stories and Athenian memory."
+      ],
+      "whatWouldChange": "Independent early account or securely correlated archaeological and narrative record linking the diagnostic sequence.",
+      "unsearched": [
+        "Field matrix, same-event dating and evidence for a recipient."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not build a single witness by stitching episodes."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Same place, event and transmitted content",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    }
+  ],
+  "knownUnknowns": [
+    "Exact field association",
+    "Original catalogue and ancient manuscript variants",
+    "Transmission and source dependence"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "archaeological-event",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "palacio-horizon"
+        ]
+      },
+      {
+        "id": "identity-and-transmission",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "source-discrimination",
+          "hand-route"
+        ]
+      }
+    ]
+  }
+}

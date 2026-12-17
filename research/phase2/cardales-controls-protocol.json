@@ -1,0 +1,57 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "One public claim at Pacil de Cardales B (2011 coordinates under WGS84), not a new-site survey. Test the reference class of the previously observed height contrast and whether B behaves like a seasonal dry patch. No site or protected-find targeting. Regional control locations are not candidates.",
+  "selection": "Original 3 km surface, prior B score, four orthophotos, hydro metadata and class schema are known. Controls and annual arrays not yet enumerated or inspected. Freeze before reading the wider terrain or local hydro values. Explicitly exploratory; no calibration or p-value.",
+  "inputs": {
+    "originalDesign": "42a4583777170a6c8d687664df9b4505866ca6bd35cccc24f0e3269286239e49",
+    "elevationService": "https://servicios.idee.es/wcs-inspire/mdt",
+    "coverageId": "Elevacion25830_5",
+    "terrainBbox25830": [
+      194100,
+      4091000,
+      203100,
+      4100000
+    ],
+    "fallback": "If the service cannot return a 9 km square at native spacing, try a single concentric 6 km square; otherwise retain the existing 3 km square and explicitly report lost coverage. No mosaicking.",
+    "hydroService": "https://geoserver.icts-donana.es/geoserver/hidroperiodov2/wcs",
+    "hydroTargetWindow32629": [
+      732210,
+      4092750,
+      733440,
+      4093980
+    ],
+    "hydroCyclesStart": [
+      1984,
+      1989,
+      1994,
+      1999,
+      2004,
+      2009,
+      2014,
+      2016,
+      2017,
+      2019,
+      2024
+    ],
+    "hydroSeries": "Every fifth cycle from 1984 through 2024 inclusive plus both 2017 options because the secondary layer names a reference year only. Use v2 first; v1 same selected years where available as processing sensitivity, not new independent observations. One small native crop per sampled year/path, no upsampling or repeat on failure unless resolving an input or delivery issue. No unconditional day interpretation if units uncertain.",
+    "hydroLayerCheck": "Use unmodified 30 m WCS pixel centres in nearest-cell crosswalk to 5 m MDT. The 2017 derivative has seven intervals despite a six-range guide. It and LAST deliveries share an observation family. Do not mix the 2003 ponds dataset with the marsh."
+  },
+  "controls": {
+    "unit": "One detached high component of the whole-metre WCS grid at >=2 m, not individual grid cells. Four-connectivity primary, eight sensitivity. No closing. Exclude components touching raster perimeter or invalid cells (incomplete footprints).",
+    "sizeM2": [
+      8425,
+      33700
+    ],
+    "sizeBasis": "Half to twice 16850 square metres, B’s pre-existing footprint. Also retain a size-only wider band from one quarter to four times (inclusive).",
+    "marsh": "Use the 2017 marsh layer only for outline coverage (ignore class) to limit samples to mapped marsh. Require at least 90 in 100 of the member cell centres covered. Preserve all-land counts separately.",
+    "placement": "Arithmetic centroid of member cell centres for every object, including B. Also test B at its published locator to reproduce the prior result. No optimizing the centre. Keep all eligible neighbours without spatial thinning and show counts outside the original 3 km domain as transfer sensitivity.",
+    "score": "Reuse the original 230 x 140 m template at all 18 angles. At each component centroid, count orientations with interior median at least 0.30 m above every strip median. Full 18-angle opportunity required. Count equal or better than B, then count any pass. Descriptive only.",
+    "shape": "Compare each patch with the fixed rectangle and two ellipses, best intersection over union across the same angles about its own centroid. Show object-level distributions, no new sites."
+  },
+  "flood": {
+    "interior": "WGS84-interpretation B's connected 5 m component sampled at the 30 m product's native cell centres. Outside comparator is all 1 m cells within 200 m radius of B excluding the high. Require observations on at least 8 interior, 40 exterior and at least 80 in 100 of each expected sample. Mask missing or invalid values; keep zeros. Report failures.",
+    "prediction": "If B is relatively high in a seasonal marsh, mapped inundation should be lower on the patch than on adjacent lower ground in wet cycles. Compare per-cycle exterior minus interior medians. Repeat with native sample points shifted by one half-cell along each cardinal axis on the terrain only. Report effect sign and tails by year. Drought can yield ties.",
+    "rival": "Raised structures, vegetation and classifier masking can also yield a drier zone. No flood duration can date or diagnose construction. A repeated negative difference challenges the simple high/dry interpretation."
+  },
+  "stop": "One bounded terrain coverage and specified years. Trace project methods and historical records. Record any external invalidity without inferring absence. No excavation, contact or accounts."
+}

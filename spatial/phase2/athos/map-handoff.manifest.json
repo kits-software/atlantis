@@ -1,0 +1,39 @@
+{
+  "areaCount": 0,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "featureCount": 1,
+  "features": [
+    {
+      "featureId": "feature-001",
+      "featureRole": "control",
+      "sensitivity": "public",
+      "fieldwork_authorized": false,
+      "precisionNote": "Rounded regional reference Q974205, 0.01 degree; not a measured canal.",
+      "geometry": {
+        "coordinates": [
+          23.92,
+          40.37
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.370000%2C23.920000",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Athos crossing \u00b7 regional reference Q974205, 0.01 degree rounding, not a surveyed axis"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.370000%2C23.920000",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=40.370000%2C23.920000"
+  ],
+  "imageLinkedFeatureCount": 0,
+  "kml": "map-handoff.kml",
+  "pointCount": 1,
+  "precisionClass": "exact-point",
+  "schemaVersion": "2.0",
+  "title": "Athos crossing \u00b7 regional reference Q974205, 0.01 degree rounding, not a surveyed axis"
+}

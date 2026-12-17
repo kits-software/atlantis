@@ -1,0 +1,441 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "cadiz-inner-crossing",
+  "question": "Did an independently dated event obstruct a previously open passage at central Cádiz before Plato?",
+  "asOf": "2026-12-12",
+  "sources": [
+    {"id":"cad","originFamily":"campaign:cad01","originKeys":["campaign:cad01"],"kind":"Field logs","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/9004/31260937.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Multiple periods","collection":"19 soundings","completeness":"Named readings only."},"limitations":["Depth is below local starts."]},
+    {"id":"de","originFamily":"campaign:cad01","originKeys":["campaign:cad01"],"kind":"Same fieldwork","capability":"direct","locator":"https://www.marum.de/Binaries/Binary3361/arteaga-et-al-MM-2004.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Multiple periods","collection":"Fig. 2 and German logs","completeness":"Named readings only."},"limitations":["Not replication."]},
+    {"id":"grid","originFamily":"grid:MDT05","originKeys":["grid:MDT05"],"kind":"LiDAR terrain","capability":"direct","locator":"https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(203850,205350)&SUBSET=y(4047470,4048170)&FORMAT=image/tiff","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Modern ground","collection":"5 m whole metres","completeness":"Named readings only."},"limitations":["Not an ancient dated surface."]},
+    {"id":"street","originFamily":"ign:locator","originKeys":["ign:locator"],"kind":"Contemporary street map","capability":"direct","locator":"https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/png","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Modern ground","collection":"Street labels","completeness":"Named readings only."},"limitations":["Not an ancient dated surface."]},
+    {"id":"air","originFamily":"ign:locator","originKeys":["ign:locator"],"kind":"PNOA June 2025","capability":"direct","locator":"https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=203850,4047470,205350,4048170&WIDTH=3000&HEIGHT=1400&FORMAT=image/jpeg","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Modern ground","collection":"Orthophoto","completeness":"Named readings only."},"limitations":["Not an ancient dated surface."]},
+    {"id":"tide","originFamily":"station:NGZ442","originKeys":["station:NGZ442"],"kind":"Station sheet","capability":"direct","locator":"https://armada.defensa.gob.es/ihm/Documentacion/Mareas/Mareografos/Cadiz0.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Modern ground","collection":"Cádiz port benchmarks","completeness":"Named readings only."},"limitations":["Not tied to the drill elevations."]},
+    {"id":"marsh","originFamily":"synthesis:rsl","originKeys":["synthesis:rsl","campaign:val18"],"kind":"Sea level synthesis","capability":"direct","locator":"https://www.vliz.be/imisdocs/publications/408890.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Bay of Cádiz","temporal":"Holocene","collection":"Table 3, Fig. 7","completeness":"Named readings only."},"limitations":["Variable substrate; marine bounds vs marsh index points."]},
+    {"id":"model","originFamily":"model:Lopez","originKeys":["model:Lopez"],"kind":"GIS reconstruction","capability":"direct","locator":"https://www.archaeopress.com/Archaeopress/download/9781803277400","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Before 350 BCE","collection":"Elevation workflow","completeness":"Named readings only."},"limitations":["Model, not new drilling."]},
+    {"id":"update","originFamily":"model:Lopez","originKeys":["model:Lopez"],"kind":"GIS reconstruction","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/39137/A4--CATALOGO2-NG_FINAL.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Before 350 BCE","collection":"Beach count","completeness":"Named readings only."},"limitations":["Model, not new drilling."]},
+    {"id":"beach","originFamily":"review:saez","originKeys":["review:saez"],"kind":"Review","capability":"direct","locator":"https://repositorio.iaph.es/bitstream/11532/380592/3/Templo%20Melaqr.%20Lucentum_44_%20SaezRam.2025.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Before 350 BCE","collection":"Teatro Andalucía","completeness":"Named readings only."},"limitations":["Imperfect water indicator."]},
+    {"id":"well","originFamily":"works:1851","originKeys":["works:1851"],"kind":"Archival report","capability":"direct","locator":"https://cadizilustrada.wordpress.com/wp-content/uploads/2011/04/asentamientofenicio.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"1851–52","collection":"Municipal well","completeness":"Named readings only."},"limitations":["Original minutes unverified."]},
+    {"id":"shop","originFamily":"works:simago","originKeys":["works:simago"],"kind":"Reported engineering sequence","capability":"direct","locator":"https://cadizilustrada.wordpress.com/wp-content/uploads/2011/04/asentamientofenicio.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"1973 works","collection":"INTEMAC hole 1, oral account","completeness":"Named readings only."},"limitations":["No common sample number."]},
+    {"id":"deep","originFamily":"works:desamparados6","originKeys":["works:desamparados6"],"kind":"Works report citation","capability":"direct","locator":"https://www.academia.edu/38711080/EL_SEGUNDO_PUENTE_ROMANO_DE_C%C3%81DIZ","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"2003 work","collection":"Arcotierra and Sánchez Aragón","completeness":"Named readings only."},"limitations":["No primary sheet."]},
+    {"id":"repeat","originFamily":"works:desamparados6","originKeys":["works:desamparados6"],"kind":"Review","capability":"direct","locator":"https://rodin.uca.es/bitstream/handle/10498/25695/2021_653.pdf?isAllowed=y&sequence=1","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"2003 work","collection":"Reported depth","completeness":"Named readings only."},"limitations":["Separate project repeated in context."]},
+    {"id":"mud","originFamily":"works:othernumbers","originKeys":["works:othernumbers"],"kind":"Retrospective report","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/5228","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"Modern report","collection":"Nos. 15 and 17","completeness":"Named readings only."},"limitations":["No redirection to 6–8 assumed."]},
+    {"id":"basement","originFamily":"works:mercado08","originKeys":["works:mercado08"],"kind":"Excavation synthesis","capability":"direct","locator":"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Spain-Portugal/Gades-Bernal2012.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"Late Roman","collection":"Belizón context 6","completeness":"Named readings only."},"limitations":["Different from an engineering sounding."]},
+    {"id":"edge","originFamily":"works:libertad98","originKeys":["works:libertad98"],"kind":"Excavation","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/16785/1/AAA_1998_008_herrerolapaz_libertad2y3_cadiz.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"Roman","collection":"Libertad 2–3","completeness":"Named readings only."},"limitations":["Partial exposure."]},
+    {"id":"geo","originFamily":"survey:llave","originKeys":["survey:llave"],"kind":"Seismic profiles","capability":"direct","locator":"https://repositorio.iaph.es/bitstream/11532/328298/1/1999_Llave_et-al_Geogaceta_26_Art11.pdf","accessedAt":"2026-12-12","coverage":{"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Quaternary","collection":"Fig. 4","completeness":"Named readings only."},"limitations":["Offshore and inferred city portions differ."]},
+    {"id":"archive","originFamily":"catalogue:tabula","originKeys":["catalogue:tabula"],"kind":"Publication index","capability":"direct","locator":"https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/123/simple-search?query=Desamparados","accessedAt":"2026-12-12","coverage":{"spatial":"Cádiz market and adjacent streets","temporal":"2003","collection":"2003 collection","completeness":"Named readings only."},"limitations":["Not a complete project inventory."]},
+    {"id":"tim","originFamily":"Plato","originKeys":["author:Plato","work:tlg0059.tlg031.perseus-grc2.xml"],"kind":"Greek TEI","capability":"direct","locator":"https://github.com/PerseusDL/canonical-greekLit/blob/790c84289edbdbe289dd7b752bfea29f0af4299d/data/tlg0059/tlg031/tlg0059.tlg031.perseus-grc2.xml","accessedAt":"2026-12-12","coverage":{"spatial":"Narrative western geography","temporal":"Fifth and fourth centuries BCE and later reception","collection":"Timaeus 24e–25d","completeness":"Specified text, edition or trenches only."},"limitations":["Not independent event testimony."]}
+  ],
+  "claims": [
+    {
+      "id": "datum",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "Among 18 paired starts, A exceeds B by 0.30–1.80 m; median 1.35 m.",
+      "scope": {"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Modern ground","population":"CAD 601–619","source":["cad","de"]},
+      "evidence": [
+        {"sourceId":"cad","locator":"pp.356–371","note":"Two maps; absent A at 612.","relation":"supports"},
+        {"sourceId":"de","locator":"pp.184–185, 201–210","note":"Same soundings.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "Surveyors prefer B."
+      ],
+      "alternatives": [
+        "Interpolation or mixed vertical origins."
+      ],
+      "whatWouldChange": "Surveyed elevations.",
+      "unsearched": [
+        "Original benchmarks."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep 616 flagged and 612 A missing."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "terrain",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "B is closer to present 20 m medians at nine of ten chosen references.",
+      "scope": {"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Modern ground","population":"Ten design proxies","source":["grid","cad","street","air"]},
+      "evidence": [
+        {"sourceId":"grid","locator":"cadiz5.tif","note":"Cell-centre medians.","relation":"supports"},
+        {"sourceId":"cad","locator":"pp.357–371","note":"Printed starts.","relation":"supports"},
+        {"sourceId":"street","locator":"cadiz-design sites","note":"Local proxy positions.","relation":"context"},
+        {"sourceId":"air","locator":"cadiz-design pixels","note":"Modern crosscheck.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "At 606 A fits better."
+      ],
+      "alternatives": [
+        "Common offset, reconstruction and urban ground changes."
+      ],
+      "whatWouldChange": "Measured collars supersede neighbourhoods.",
+      "unsearched": [
+        "Nine other localities."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Omit 616, the market pair and test other radii; offset analysis post hoc."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "zero",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The modern station offsets identify the 1911 zero.",
+      "scope": {"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Modern ground","population":"NGZ 442 and maps","source":["tide","cad"]},
+      "evidence": [
+        {"sourceId":"tide","locator":"Vertical references","note":"Separate benchmark distances.","relation":"context"},
+        {"sourceId":"cad","locator":"pp.356–357","note":"Map tie uncertain.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Offsets do exist."
+      ],
+      "alternatives": [
+        "Interpolation, different bench or survey epoch."
+      ],
+      "whatWouldChange": "Direct levelling link.",
+      "unsearched": [
+        "Horizontal and vertical control sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Difference is not a datum identifier."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "NGZ 442 and maps",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "rock",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "At CAD 615 the top of hard rock is +0.50 m on A and −0.20 m on B.",
+      "scope": {"spatial":"Plaza de la Libertad and Cruz Verde","temporal":"Modern ground","population":"CAD 615","source":["cad","de"]},
+      "evidence": [
+        {"sourceId":"cad","locator":"pp.367–368","note":"5.50 m below starts 6.00 and 5.30 m.","relation":"supports"},
+        {"sourceId":"de","locator":"p.208","note":"Same log.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "The prose gives an approximate half metre below sea."
+      ],
+      "alternatives": [
+        "Approximate statement or different reference."
+      ],
+      "whatWouldChange": "Original column relevelled.",
+      "unsearched": [
+        "Original survey."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Use rock top and not log end."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "contact",
+      "type": "observation",
+      "state": "contradicted",
+      "proposition": "CAD 613 recovered a continuous sample through the last half metre to rock.",
+      "scope": {"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"2001","population":"CAD 613","source":["cad"]},
+      "evidence": [
+        {"sourceId":"cad","locator":"p.367","note":"Terminal core loss and inference from resistance.","relation":"contradicts"}
+      ],
+      "counterEvidence": [
+        "The authors infer substrate."
+      ],
+      "alternatives": [
+        "Contact deeper or drilling obstruction."
+      ],
+      "whatWouldChange": "Archived continuous core and run sheet.",
+      "unsearched": [
+        "Field notes."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check log rather than synthesis."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "shallow",
+      "type": "inference",
+      "state": "unknown",
+      "proposition": "The two market-edge observations mark the controlling passage depth before Plato.",
+      "scope": {"spatial":"Plaza de la Libertad and Cruz Verde","temporal":"Before 350 BCE","population":"Candidate route","source":["cad","shop","geo"]},
+      "evidence": [
+        {"sourceId":"cad","locator":"CAD 605, 606, 615","note":"Different terminal classes and depths.","relation":"context"},
+        {"sourceId":"shop","locator":"n.68","note":"Deep course remains possible nearby.","relation":"context"},
+        {"sourceId":"geo","locator":"fig. 4","note":"Thickness offshore not city draft.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Local shallow rock is real."
+      ],
+      "alternatives": [
+        "Side shoal with deeper flank or inlet ending farther west."
+      ],
+      "whatWouldChange": "Dated continuous cross section across all plausible branches.",
+      "unsearched": [
+        "Intermediate floor and tides."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not join separate borehole contacts."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Candidate route",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "water",
+      "type": "derivation",
+      "state": "supported",
+      "proposition": "At CAD 615 the nominal B head rises from 0.20 to 2.37 m when the assumed surface rises from zero to +2.17 m.",
+      "scope": {"spatial":"Plaza de la Libertad and Cruz Verde","temporal":"Before 350 BCE","population":"Counterfactual water levels","source":["cad","model","update"]},
+      "evidence": [
+        {"sourceId":"cad","locator":"p.368","note":"Local contact depth.","relation":"supports"},
+        {"sourceId":"model","locator":"p.180","note":"Proposed value.","relation":"supports"},
+        {"sourceId":"update","locator":"pp.21–23","note":"29 beach reports.","relation":"supports"}
+      ],
+      "counterEvidence": [
+        "A lower reconstruction is also published."
+      ],
+      "alternatives": [
+        "Nearby shore at a different height."
+      ],
+      "whatWouldChange": "Co-eval local sea-level indicators.",
+      "unsearched": [
+        "Original table and calibration of tidal range."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Repeat with A and −0.50 m."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."}
+    },
+    {
+      "id": "regional",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The salt-marsh index points or averaged beaches measure the ancient sea level at this market.",
+      "scope": {"spatial":"Plaza de la Libertad and Cruz Verde","temporal":"Before 350 BCE","population":"Local water indicators","source":["marsh","update","beach"]},
+      "evidence": [
+        {"sourceId":"marsh","locator":"pp.8–11","note":"Baywide markers, settlement and compaction effects.","relation":"context"},
+        {"sourceId":"update","locator":"pp.21–23","note":"Averaged input.","relation":"context"},
+        {"sourceId":"beach","locator":"pp.101–103","note":"Shore context not a fixed tide marker.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Nearby conditions might be similar."
+      ],
+      "alternatives": [
+        "Different subsidence, dating, sediment or water regime."
+      ],
+      "whatWouldChange": "Local coeval indicators with common vertical geometry.",
+      "unsearched": [
+        "Underlying proxy inventory."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Separate index and limiting points."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Local water indicators",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "shop",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The 8 m ceramic report dates the 9.60–14.60 m interval at INTEMAC 1.",
+      "scope": {"spatial":"Plaza de la Libertad and Cruz Verde","temporal":"Before 350 BCE","population":"Simago","source":["shop","well"]},
+      "evidence": [
+        {"sourceId":"shop","locator":"pp.76–77 and 152 n.68","note":"Oral report and separately numbered log.","relation":"context"},
+        {"sourceId":"well","locator":"p.76","note":"Another work, another time.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Shared commercial building."
+      ],
+      "alternatives": [
+        "Different piling positions and deposits."
+      ],
+      "whatWouldChange": "Identified specimen, hole, layer and date.",
+      "unsearched": [
+        "1973 drawings and assemblage."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not conflate an 1850s well."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Simago",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "addresses",
+      "type": "inference",
+      "state": "not-supported",
+      "proposition": "The 16 m mud and 14 m pottery observations form one dated column.",
+      "scope": {"spatial":"Cádiz market and adjacent streets","temporal":"Before 350 BCE","population":"Desamparados","source":["deep","repeat","mud"]},
+      "evidence": [
+        {"sourceId":"deep","locator":"Conclusions n.30","note":"6–8, pottery.","relation":"context"},
+        {"sourceId":"repeat","locator":"p.26","note":"Citation chain.","relation":"context"},
+        {"sourceId":"mud","locator":"p.3","note":"15 and 17.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Both in the same street."
+      ],
+      "alternatives": [
+        "Separate numbers, works and units."
+      ],
+      "whatWouldChange": "Contemporary plan and stratigraphic correlation.",
+      "unsearched": [
+        "Original drill sheets."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Keep footnote 30 distinct from a house number."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Desamparados",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "search",
+      "type": "non-observation",
+      "state": "supported",
+      "proposition": "The 2003 TABULA collection query did not locate the Sánchez Aragón report.",
+      "scope": {"spatial":"Cádiz market and adjacent streets","temporal":"2003","population":"Catalogue only","source":["archive"]},
+      "evidence": [
+        {"sourceId":"archive","locator":"2003 collection Desamparados","note":"No returned entry.","relation":"fails-to-find"}
+      ],
+      "counterEvidence": [
+        "The later author cites an unpublished report."
+      ],
+      "alternatives": [
+        "A deposit never indexed as a public article."
+      ],
+      "whatWouldChange": "A title or identifier match.",
+      "unsearched": [
+        "Unpublished archive and consultant files."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check alias Virgen de los Desamparados separately."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "silence": {
+        "expectedObservation": "Indexed project title or location",
+        "expectationBasis": "A public indexed version might name this street.",
+        "preservation": "variable",
+        "detectability": "low",
+        "coverage": "partial",
+        "access": "partial",
+        "missingnessMechanisms": [
+          "Unpublished deposit",
+          "Index or collection assignment",
+          "Street alias"
+        ],
+        "attempts": [
+          {
+            "sourceId": "archive",
+            "date": "2026-12-12",
+            "operation": "Search TABULA 2003 collection for Desamparados.",
+            "coverage": "Public title and metadata route only",
+            "result": "no-match",
+            "limitations": "No complete list of works files."
+          }
+        ],
+        "contrast": {
+          "target": "A filed works report exists",
+          "rival": "No such report filed",
+          "ifTarget": "An unpublished report may not be indexed",
+          "ifRival": "No index entry expected",
+          "opportunity": "Public publication catalogue",
+          "basis": "Archival holding and publication are different.",
+          "traceMoreLikelyUnder": "unknown"
+        },
+        "inference": "supports-non-observation",
+        "claimedStrength": "weak"
+      }
+    },
+    {
+      "id": "roman",
+      "type": "inference",
+      "state": "contradicted",
+      "proposition": "Under the reported associations, Sótano 1 UE 6 was deposited before Plato.",
+      "scope": {"spatial":"Plaza de la Libertad and Cruz Verde","temporal":"Before 350 BCE","population":"Market archaeological trench","source":["basement","edge"]},
+      "evidence": [
+        {"sourceId":"basement","locator":"p.231","note":"Late Roman material and older residual pottery.","relation":"contradicts"},
+        {"sourceId":"edge","locator":"UE 4","note":"Separate site and sand.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Intrusion could change assignment."
+      ],
+      "alternatives": [
+        "Later infill or a later high-energy event."
+      ],
+      "whatWouldChange": "Proven intrusive ceramics and direct earlier age.",
+      "unsearched": [
+        "Primary matrix."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Check underlying UE 7."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Market archaeological trench",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      }
+    },
+    {
+      "id": "identity",
+      "type": "identity",
+      "state": "not-supported",
+      "proposition": "A pre-dialogue loss at the market interrupted navigation and supplied Plato's account.",
+      "scope": {"spatial":"Bahía–Caleta corridor, Cádiz","temporal":"Before 350 BCE","population":"Causal source and westward passage","source":["tim","cad","basement","deep"]},
+      "evidence": [
+        {"sourceId":"tim","locator":"25c–d","note":"Literary sequence.","relation":"context"},
+        {"sourceId":"cad","locator":"pp.374–378","note":"Competing early closure model.","relation":"context"},
+        {"sourceId":"basement","locator":"p.231","note":"Later episode.","relation":"context"},
+        {"sourceId":"deep","locator":"n.30","note":"No event date.","relation":"context"}
+      ],
+      "counterEvidence": [
+        "Real maritime setting and variable shoreline."
+      ],
+      "alternatives": [
+        "Gradual aggradation, tidal change or literary combination."
+      ],
+      "whatWouldChange": "One dated city-loss sequence, crossing and independent carrier.",
+      "unsearched": [
+        "Sill geometry, process and transmission."
+      ],
+      "selection": {"predeclared":false,"targetLabelsWithheld":false,"controls":["Do not infer identity from geography."],"stoppingRule":"Check the specified records including counterexamples; do not extend a failure beyond their scope."},
+      "referenceClass": "Causal source and westward passage",
+      "baseRate": {
+        "status": "unknown",
+        "basis": "Purposive check of named records, no representative series.",
+        "implication": "No population rate or probability of historical identity."
+      },
+      "identityGates": [
+        {
+          "id": "crossing",
+          "state": "unknown"
+        },
+        {
+          "id": "date",
+          "state": "not-supported"
+        },
+        {
+          "id": "catastrophic-loss",
+          "state": "not-supported"
+        },
+        {
+          "id": "specific-carrier",
+          "state": "not-supported"
+        }
+      ]
+    }
+  ],
+  "knownUnknowns": [
+    "Original levelling",
+    "Age of infill",
+    "Route width",
+    "Pre-Platonic carrier"
+  ],
+  "completion": {
+    "asserted": false,
+    "requirements": [
+      {
+        "id": "specific-source",
+        "state": "not-supported",
+        "evidenceClaimIds": [
+          "identity"
+        ]
+      },
+      {
+        "id": "passage",
+        "state": "unknown",
+        "evidenceClaimIds": [
+          "shallow"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "caseId": "cartare",
+  "asOf": "2026-12-12",
+  "files": {
+    "legacy.pdf": {"sha256":"083ddc3900fec019a070d1ab0e741f642a6ea609394c341e5194c72b7235d113","url":"https://diposit.ub.edu/server/api/core/bitstreams/41bf1c20-c4a9-4304-ba34-ac328555996b/content"},
+    "soares.pdf": {"sha256":"9eafcc1368c42bb61ae1055b6bfbe710c6e0c2fb9a243b0da26eac79dcc8b0d3","url":"https://recyt.fecyt.es/index.php/CUGEO/article/download/117029/85880"},
+    "frontiers-2024-appendix-ora-maritima.pdf": {"sha256":"c4a4ac42a9758e4c8871e2d82b56f729ad444ef8d760f416450bab0339f74927","url":"https://public-pages-files-2025.frontiersin.org/articles/1379920/file/presentation_1.pdf/1379920_supplementary-materials_presentations_1_pdf/1"},
+    "pisanus-1488-bpl-n105.jpg": {"sha256":"0b715fb1b8a913db7001591120e36bbbb7f7ac2dcb2bc418cc23fef372c1506a","url":"https://archive.org/download/hiccodexauieniic00avie/page/n105.jpg"},
+    "csic.pdf": {
+      "sha256": "e324eade2f7eb3000c350d496f33f9f1d731d53629110ae561cea58aebc8a52a",
+      "url": "https://digital.csic.es/bitstream/10261/309929/1/Geomorphological.pdf"
+    },
+    "abril.pdf": {
+      "sha256": "9f161f1480265582c2dd20c9ad06493f255277e000d014c67e6d34d4183f3894",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Tsunamis/TsunamisTartessos-Abril2013.pdf"
+    },
+    "wcs.xml": {
+      "sha256": "30c95575991611cd15924369d2a3ad5066aa9a81ff68f8e549c71bdc6c638d3f",
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCapabilities"
+    },
+    "mdt.xml": {
+      "sha256": "da3b2638ecceb52eeb837fc5d020e6573489fdfb2ce0435872e34e1f5876421a",
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=DescribeCoverage&COVERAGEID=Elevacion25830_5"
+    },
+    "context.tif": {
+      "sha256": "cc9e396c688e7c8e42503393c37569be31d699e22d25c6754b829a2ca3aad990",
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(201500,209500)&SUBSET=y(4078500,4089500)&FORMAT=image/tiff"
+    },
+    "front.pdf": {
+      "sha256": "a17a0cc274ecf31ab85b7f73a3c595a05be5ec9dd0ee56c68d748fe574d2aa2b",
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1379920/pdf"
+    },
+    "malta.pdf": {
+      "sha256": "2c6523bb601f1531c60efc83b32ad56ffbdffaa3dc6721a42724f77bcf14e0cb",
+      "url": "https://www.um.edu.mt/media/um/docs/events/xippc2026/XIPPCCongressprogrammeandabstractsbook_FINAL_reduced.pdf"
+    },
+    "ruiz.pdf": {
+      "sha256": "0c1869ecbb7f7aa5490b21ac7806c0c2a7cbe99037533705d35e592371c58b16",
+      "url": "https://www.uhu.es/publicaciones/ojs/index.php/onoba/es/article/download/7670/6638/25366"
+    },
+    "giles.pdf": {
+      "sha256": "371786e922927466824bd86d4a3e8acc557994ffaf9d1227682441b741b9040e",
+      "url": "https://rodin.uca.es/bitstream/handle/10498/24827/Rampas%202020%29%2022%2C%2011-41.pdf"
+    }
+  },
+  "scope": "Public geological boreholes and model reference T5. No field target or survey authority. Reading inconsistencies are not silently harmonized.",
+  "cores": {
+    "A1": [
+      36,
+      51,
+      42.85,
+      6,
+      18,
+      38.47
+    ],
+    "A2": [
+      36,
+      52,
+      27,
+      6,
+      17,
+      28
+    ],
+    "A3": [
+      36,
+      52,
+      57.34,
+      6,
+      16,
+      56.79
+    ],
+    "A4": [
+      36,
+      49,
+      51.05,
+      6,
+      19,
+      12.56
+    ]
+  },
+  "assumptions": [
+    "West for A4's unsigned longitude; consistent with regional text and Figure 2.",
+    "WGS84 for published degrees. An unreported datum is not accuracy.",
+    "Figure 3 vertical positions approximate, not a resurvey.",
+    "Abril et al. Figure 2 read directly on both printed axes, not a solver log."
+  ],
+  "modelFields": [
+    "Table 1 latitude deg",
+    "lat min",
+    "west deg",
+    "west min",
+    "x1",
+    "y1",
+    "x2",
+    "y2"
+  ],
+  "model": {
+    "T3": [
+      37,
+      53.4,
+      6,
+      23.53,
+      356,
+      518,
+      1443,
+      518
+    ],
+    "T4": [
+      37,
+      57.42,
+      6,
+      22.97,
+      362,
+      463,
+      1449,
+      463
+    ],
+    "T5": [
+      37,
+      51.33,
+      6,
+      18.41,
+      413,
+      546,
+      1501,
+      547
+    ],
+    "T6": [
+      37,
+      47.28,
+      6,
+      10.35,
+      505,
+      603,
+      1591,
+      602
+    ],
+    "T8": [
+      37,
+      17.24,
+      6,
+      2.96,
+      588,
+      189,
+      1672,
+      191
+    ]
+  },
+  "frames": [
+    [
+      75,
+      9,
+      957,
+      757
+    ],
+    [
+      1163,
+      11,
+      2041,
+      755
+    ]
+  ],
+  "frameBounds": [
+    -6.8,
+    36.6,
+    -5.5,
+    37.5
+  ],
+  "shellFields": [
+    "locality",
+    "tableDepth_m",
+    "identifierAsPrintedNumericSuffixForDAMS",
+    "C14BP",
+    "sigma",
+    "pMC",
+    "sigmaPMC",
+    "printedOlderCalBP",
+    "printedYoungerCalBP"
+  ],
+  "shells": [
+    [
+      "A1",
+      -6,
+      "",
+      1955,
+      52,
+      78.4,
+      0.5,
+      1804,
+      1501
+    ],
+    [
+      "A1",
+      -12,
+      "033548",
+      3647,
+      54,
+      63.51,
+      0.42,
+      3723,
+      3146
+    ],
+    [
+      "A1",
+      -21.5,
+      "033549",
+      5032,
+      64,
+      53.45,
+      0.42,
+      5628,
+      5316
+    ],
+    [
+      "A2",
+      -3,
+      "033668",
+      3255,
+      58,
+      66.68,
+      0.48,
+      3249,
+      2706
+    ],
+    [
+      "A2",
+      -13.5,
+      "033669",
+      3417,
+      52,
+      65.35,
+      0.42,
+      3424,
+      2860
+    ],
+    [
+      "A2",
+      -18.5,
+      "033670",
+      3806,
+      54,
+      62.26,
+      0.42,
+      3918,
+      3357
+    ],
+    [
+      "A2",
+      -21,
+      "033671",
+      3834,
+      64,
+      62.05,
+      0.5,
+      3966,
+      3373
+    ],
+    [
+      "A2",
+      -23,
+      "033672",
+      4211,
+      56,
+      59.2,
+      0.42,
+      4454,
+      3849
+    ],
+    [
+      "Q1",
+      -0.6,
+      "B-88022",
+      2487,
+      70,
+      null,
+      null,
+      2484,
+      2057
+    ],
+    [
+      "Q2",
+      -0.5,
+      "R-2284",
+      2233,
+      29,
+      null,
+      null,
+      2092,
+      1854
+    ],
+    [
+      "Q4",
+      -0.4,
+      "R-2262",
+      1865,
+      35,
+      null,
+      null,
+      1662,
+      1399
+    ],
+    [
+      "Q5",
+      -0.3,
+      "B-88021",
+      1530,
+      70,
+      null,
+      null,
+      1337,
+      1014
+    ],
+    [
+      "Q8",
+      -0.4,
+      "R-88020",
+      1450,
+      70,
+      null,
+      null,
+      1265,
+      950
+    ],
+    [
+      "Q9",
+      -0.2,
+      "B-88019",
+      1340,
+      60,
+      null,
+      null,
+      1170,
+      859
+    ]
+  ]
+}

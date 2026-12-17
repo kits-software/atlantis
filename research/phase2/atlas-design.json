@@ -1,0 +1,229 @@
+{
+  "question": "Does Hera/Autolala fit both the near-Atlas and the onward journey constraints better than other enumerated island positions?",
+  "artifact": "atlas-grid.json",
+  "sha256": "bf694e478c6182e68a259be9aad0c26f387c041a7f7089261003e274122a4b41",
+  "target": "L95",
+  "alternatives": [
+    "M68",
+    "M69",
+    "L95",
+    "L96",
+    "L97",
+    "L98",
+    "L99",
+    "L100",
+    "L101"
+  ],
+  "runs": [
+    {
+      "id": "one-M24-L23-x1",
+      "basis": "one longitude reading; Greater Atlas to cape; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M24-L23-x1"
+      ]
+    },
+    {
+      "id": "one-M24-L23-x2",
+      "basis": "one longitude reading; Greater Atlas to cape; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M24-L23-x2"
+      ]
+    },
+    {
+      "id": "one-M24-L2-x1",
+      "basis": "one longitude reading; Greater Atlas to gulf boundary; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M24-L2-x1"
+      ]
+    },
+    {
+      "id": "one-M24-L2-x2",
+      "basis": "one longitude reading; Greater Atlas to gulf boundary; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M24-L2-x2"
+      ]
+    },
+    {
+      "id": "one-M9-L23-x1",
+      "basis": "one longitude reading; Lesser Atlas to cape; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M9-L23-x1"
+      ]
+    },
+    {
+      "id": "one-M9-L23-x2",
+      "basis": "one longitude reading; Lesser Atlas to cape; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M9-L23-x2"
+      ]
+    },
+    {
+      "id": "one-M9-L2-x1",
+      "basis": "one longitude reading; Lesser Atlas to gulf boundary; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M9-L2-x1"
+      ]
+    },
+    {
+      "id": "one-M9-L2-x2",
+      "basis": "one longitude reading; Lesser Atlas to gulf boundary; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "one",
+        "jointUnion",
+        "M9-L2-x2"
+      ]
+    },
+    {
+      "id": "mixed-M24-L23-x1",
+      "basis": "mixed longitude reading; Greater Atlas to cape; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M24-L23-x1"
+      ]
+    },
+    {
+      "id": "mixed-M24-L23-x2",
+      "basis": "mixed longitude reading; Greater Atlas to cape; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M24-L23-x2"
+      ]
+    },
+    {
+      "id": "mixed-M24-L2-x1",
+      "basis": "mixed longitude reading; Greater Atlas to gulf boundary; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M24-L2-x1"
+      ]
+    },
+    {
+      "id": "mixed-M24-L2-x2",
+      "basis": "mixed longitude reading; Greater Atlas to gulf boundary; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M24-L2-x2"
+      ]
+    },
+    {
+      "id": "mixed-M9-L23-x1",
+      "basis": "mixed longitude reading; Lesser Atlas to cape; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M9-L23-x1"
+      ]
+    },
+    {
+      "id": "mixed-M9-L23-x2",
+      "basis": "mixed longitude reading; Lesser Atlas to cape; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M9-L23-x2"
+      ]
+    },
+    {
+      "id": "mixed-M9-L2-x1",
+      "basis": "mixed longitude reading; Lesser Atlas to gulf boundary; 1 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M9-L2-x1"
+      ]
+    },
+    {
+      "id": "mixed-M9-L2-x2",
+      "basis": "mixed longitude reading; Lesser Atlas to gulf boundary; 2 times the Kerne separation. Union over both day readings and five rates.",
+      "tested": [
+        "tested"
+      ],
+      "compatible": [
+        "screen",
+        "mixed",
+        "jointUnion",
+        "M9-L2-x2"
+      ]
+    }
+  ],
+  "declared": "inconclusive-empty-run",
+  "limitations": "Two explicit coastal Atlas entries only. All choices fail the joint test, so this cannot identify an island. Separate tests of other mountain referents are recorded outside this gate."
+}

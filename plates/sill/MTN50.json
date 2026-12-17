@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "title": "The same name on the first edition",
+  "disclosure": "public",
+  "coordinateSpace": "pixel",
+  "source": {
+    "sourceId": "sill-MTN50",
+    "provider": "IGN Spain",
+    "product": "MTN50",
+    "sensor": "Cartographic scan",
+    "acquiredAt": "1942 at well",
+    "resolution": "1:50,000; sheet 1033 at the well",
+    "license": "CC BY 4.0",
+    "attribution": "© Instituto Geográfico Nacional de España · ign.es",
+    "locator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "publicLocator": "https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=MTN50&STYLES=&CRS=EPSG:25830&BBOX=202400,4079950,205400,4082950&WIDTH=1500&HEIGHT=1500&FORMAT=image/png&TRANSPARENT=FALSE",
+    "sourceRole": "analysis",
+    "derivativeUseAuthorized": true
+  },
+  "frame": {
+    "viewType": "derived-visualization",
+    "orientation": "Grid north up",
+    "locationLabel": "La Algaida | ETRS89 / UTM 30N | x 202400–205400 m, y 4079950–4082950 m",
+    "processing": [
+      "IGN WMS derivative, 2 m output pixels, unmodified left frame",
+      "Right: hand annotation, not a feature boundary or dating test"
+    ]
+  },
+  "annotations": [
+    {
+      "id": "1",
+      "kind": "ellipse",
+      "points": [
+        [
+          615,
+          534
+        ],
+        [
+          667,
+          586
+        ]
+      ],
+      "label": "Well symbol",
+      "observation": "Blue ring west of a track. The lettered location is not a new field survey.",
+      "status": "observed",
+      "sensitivity": "public",
+      "color": "#d44322"
+    }
+  ]
+}

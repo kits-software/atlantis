@@ -1,0 +1,20 @@
+{
+  "A": [
+    "A pale triangle keeps its lower corner where two straight lines meet, even in 2018. A clearing between tracks is sufficient.",
+    "Dark bands reappear in the estuary, but the distinct narrow bend is not fixed in place. Water movement is a better lead than a mapped structure."
+  ],
+  "B": [
+    "The dark margin borders a high cultivated tableland. In 1956–57 tree rows covered much of the interior; in 2022 strips of trees follow the edge. That is a land-use change, not a closed ring.",
+    "The tip stays in place. The earlier aerial shows regular planting in the long strip. Brightness alone is a poor clock."
+  ],
+  "C": [
+    "The grid repeats on the same meander in 2018 and 2025. A regional map puts saltworks here. Shifted controls also pass the junction test: use the mapped setting, not a claim of exact alignment."
+  ],
+  "D": [
+    "The fork around a dark tongue recurs in the older marsh. Both water width and nearby banks change. This supports an inherited channel pattern, not a fixed depth.",
+    "Branching creek ground in the two early flights gives way to divided basins by 2004. The partitions change again by 2022. Look southwest for older cells already present in the first photograph."
+  ],
+  "E": [
+    "The hooked line follows a visible creek in both aerials. The bend persists despite large changes nearby. Grey steps are pixels excluded by the satellite mask, not a bank."
+  ]
+}

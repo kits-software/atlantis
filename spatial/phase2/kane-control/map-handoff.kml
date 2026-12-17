@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Kane: one documented former-strait core</name>
+    <Style id="evidence-point">
+      <IconStyle><color>ff476fff</color><scale>1.1</scale></IconStyle>
+    </Style>
+    <Style id="evidence-area">
+      <LineStyle><color>ff2a6fdb</color><width>3</width></LineStyle>
+      <PolyStyle><color>332a6fdb</color></PolyStyle>
+    </Style>
+    <Placemark id="Bad-1">
+      <name>Kane / Bademli · Bad 1 former strait borehole</name>
+      <description><![CDATA[<a href="https://www.google.com/maps/search/?api=1&amp;query=39.034944%2C26.818592">Open in Google Maps</a><br/>Feature role: control<br/>Location class: ordinary<br/>Image URL: https://publications.dainst.org/journals/aa/article/download/1937/5968<br/>Image source: DAI-AA-2016-2-Fig61<br/>Image caption: Bad 1 core photograph and profile, figures 60 and 61, PDF page 55. Figure 59 locates the borehole on the published 23 May 2015 Pleiades image; reference only.<br/>Observation: One published borehole at the former strait. Not the battle location, an Atlantis candidate or a shoreline reconstruction.]]></description>
+      <styleUrl>#evidence-point</styleUrl>
+      <Point><coordinates>26.81859200,39.03494400,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

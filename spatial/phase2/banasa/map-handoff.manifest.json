@@ -1,0 +1,180 @@
+{
+  "areaCount": 1,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 8,
+  "features": [
+    {
+      "featureId": "banasa",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.1154,
+          34.6019
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.601900%2C-6.115400",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Banasa"
+    },
+    {
+      "featureId": "BAN",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.113055,
+          34.602992
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.602992%2C-6.113055",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 BAN"
+    },
+    {
+      "featureId": "BANQS",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.117196,
+          34.600047
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.600047%2C-6.117196",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Gharb \u00b7 BANQS"
+    },
+    {
+      "featureId": "BANC",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.11550204,
+          34.60221155
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.602212%2C-6.115502",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Secondary cardo"
+    },
+    {
+      "featureId": "control",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.11872213,
+          34.60765625
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.607656%2C-6.118722",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Dry-image river control"
+    },
+    {
+      "featureId": "ksiri",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -5.9566,
+          34.5734
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.573400%2C-5.956600",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Mechra Bel Ksiri"
+    },
+    {
+      "featureId": "kenitra",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -6.64487,
+          34.27151
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.271510%2C-6.644870",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Port of Kenitra"
+    },
+    {
+      "featureId": "scene",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -6.17709596,
+              34.56115686
+            ],
+            [
+              -6.04645513,
+              34.55806367
+            ],
+            [
+              -6.04326209,
+              34.64812368
+            ],
+            [
+              -6.17404368,
+              34.65122723
+            ],
+            [
+              -6.17709596,
+              34.56115686
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@34.604645,-6.110179,12z",
+      "image": {
+        "imageCaption": "Dry and February observations; cloud excluded in counts.",
+        "imagePath": "plates/banasa/flood.png",
+        "imageSourceId": "29SQU-20250808-20260214-20260224"
+      },
+      "locationClass": "ordinary",
+      "name": "Banasa \u00b7 Sentinel-2 analysis window"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=34.601900%2C-6.115400",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=34.601900%2C-6.115400",
+    "https://www.google.com/maps/search/?api=1&query=34.602992%2C-6.113055",
+    "https://www.google.com/maps/search/?api=1&query=34.600047%2C-6.117196",
+    "https://www.google.com/maps/search/?api=1&query=34.602212%2C-6.115502",
+    "https://www.google.com/maps/search/?api=1&query=34.607656%2C-6.118722",
+    "https://www.google.com/maps/search/?api=1&query=34.573400%2C-5.956600",
+    "https://www.google.com/maps/search/?api=1&query=34.271510%2C-6.644870",
+    "https://www.google.com/maps/@34.604645,-6.110179,12z"
+  ],
+  "imageLinkedFeatureCount": 1,
+  "kml": "map-handoff.kml",
+  "pointCount": 7,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Banasa and the Sebou: coverage and context"
+}

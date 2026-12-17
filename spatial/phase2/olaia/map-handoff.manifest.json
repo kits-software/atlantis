@@ -1,0 +1,632 @@
+{
+  "areaCount": 10,
+  "claimBoundary": "Points and AOIs preserve the reported spatial evidence. A mapped location does not by itself confirm an archaeological interpretation or authorize entry, collection, detecting, excavation, or disturbance.",
+  "containsPreciseCoordinates": true,
+  "disclosure": "public",
+  "sensitivity": "public",
+  "featureCount": 24,
+  "features": [
+    {
+      "featureId": "ola",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.7212672,
+          40.1705675
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.170567%2C-8.721267",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Santa Olaia \u00b7 CNS 118"
+    },
+    {
+      "featureId": "neck",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.71898342,
+          40.17135524
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.171355%2C-8.718983",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Modern limiting cell"
+    },
+    {
+      "featureId": "exclude",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.7185092,
+          40.17081729
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.170817%2C-8.718509",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "First 4-neighbour alternative after road buffer"
+    },
+    {
+      "featureId": "centre",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.72045743,
+          40.17075338
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.170753%2C-8.720457",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Chapel roof reference"
+    },
+    {
+      "featureId": "bend",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.72134069,
+          40.17107536
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.171075%2C-8.721341",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Western access bend"
+    },
+    {
+      "featureId": "rescue",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.72099235,
+          40.17129254
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.171293%2C-8.720992",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "North slope \u00b7 area reference"
+    },
+    {
+      "featureId": "axis",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.7188515,
+          40.17133349
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.171333%2C-8.718851",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Proposed 1969 alignment"
+    },
+    {
+      "featureId": "upper",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.71883183,
+          40.17113091
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.171131%2C-8.718832",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Broad curved crossing"
+    },
+    {
+      "featureId": "lower",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.71860777,
+          40.17087637
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.170876%2C-8.718608",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Southern return crossing"
+    },
+    {
+      "featureId": "log20",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.709583049912464,
+          40.132279169312405
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.132279%2C-8.709583",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Verride 1"
+    },
+    {
+      "featureId": "log21",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.730213839853612,
+          40.14500417899396
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.145004%2C-8.730214",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Verride 2"
+    },
+    {
+      "featureId": "log3031",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.67770799942892,
+          40.18502999926935
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.185030%2C-8.677708",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Montemor-o-Velho 1 (MoV-1)"
+    },
+    {
+      "featureId": "log3044",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.833123000234856,
+          40.198063999018636
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.198064%2C-8.833123",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Brenha 1 (Bre-1)"
+    },
+    {
+      "featureId": "log3048",
+      "featureRole": "control",
+      "geometry": {
+        "coordinates": [
+          -8.833028000374496,
+          40.1980279991985
+        ],
+        "type": "Point"
+      },
+      "geometryType": "Point",
+      "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.198028%2C-8.833028",
+      "image": null,
+      "locationClass": "known-public",
+      "name": "Brenha 2 (Bre-2)"
+    },
+    {
+      "featureId": "frame",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.72476891,
+              40.16839891
+            ],
+            [
+              -8.71537794,
+              40.16844652
+            ],
+            [
+              -8.71541642,
+              40.17294926
+            ],
+            [
+              -8.72480802,
+              40.17290164
+            ],
+            [
+              -8.72476891,
+              40.16839891
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.170674,-8.720093,12z",
+      "image": {
+        "imageCaption": "Road corridor and estimated crossing tests.",
+        "imagePath": "plates/olaia/crossings.png",
+        "imageSourceId": "DGT-1995-2025"
+      },
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 1995 / 2025 paired imagery"
+    },
+    {
+      "featureId": "detail",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.72173241,
+              40.17021556
+            ],
+            [
+              -8.71891504,
+              40.17022985
+            ],
+            [
+              -8.71892743,
+              40.17167073
+            ],
+            [
+              -8.72174486,
+              40.17165644
+            ],
+            [
+              -8.72173241,
+              40.17021556
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.170943,-8.720330,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Chapel and bend"
+    },
+    {
+      "featureId": "close",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.72242896,
+              40.16931143
+            ],
+            [
+              -8.71773341,
+              40.16933524
+            ],
+            [
+              -8.71775659,
+              40.17203688
+            ],
+            [
+              -8.72245233,
+              40.17201307
+            ],
+            [
+              -8.72242896,
+              40.16931143
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.170674,-8.720093,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Quarter-metre check"
+    },
+    {
+      "featureId": "landmarks",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.7224274,
+              40.16913132
+            ],
+            [
+              -8.71655798,
+              40.16916105
+            ],
+            [
+              -8.71658574,
+              40.17240302
+            ],
+            [
+              -8.72245544,
+              40.17237329
+            ],
+            [
+              -8.7224274,
+              40.16913132
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.170767,-8.719507,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Half-metre landmarks"
+    },
+    {
+      "featureId": "west",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.77969269,
+              40.14198822
+            ],
+            [
+              -8.69990038,
+              40.14240627
+            ],
+            [
+              -8.700245,
+              40.18383158
+            ],
+            [
+              -8.78008581,
+              40.18341293
+            ],
+            [
+              -8.77969269,
+              40.14198822
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.162910,-8.739993,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Western context"
+    },
+    {
+      "featureId": "link",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.80772958,
+              40.12922005
+            ],
+            [
+              -8.71387416,
+              40.12972876
+            ],
+            [
+              -8.71430393,
+              40.18015952
+            ],
+            [
+              -8.80822879,
+              40.17964991
+            ],
+            [
+              -8.80772958,
+              40.12922005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.154690,-8.761051,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 A14 / A17 comparison"
+    },
+    {
+      "featureId": "bounds",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.71915315,
+              40.1706159
+            ],
+            [
+              -8.71853098,
+              40.17061905
+            ],
+            [
+              -8.71853864,
+              40.17151059
+            ],
+            [
+              -8.71916082,
+              40.17150744
+            ],
+            [
+              -8.71915315,
+              40.1706159
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.171063,-8.718846,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Crossing sensitivity envelope"
+    },
+    {
+      "featureId": "geology",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.746,
+              40.157
+            ],
+            [
+              -8.694,
+              40.157
+            ],
+            [
+              -8.694,
+              40.186
+            ],
+            [
+              -8.746,
+              40.186
+            ],
+            [
+              -8.746,
+              40.157
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.171500,-8.720000,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Geological map window"
+    },
+    {
+      "featureId": "near",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.732,
+              40.16
+            ],
+            [
+              -8.707,
+              40.16
+            ],
+            [
+              -8.707,
+              40.181
+            ],
+            [
+              -8.732,
+              40.181
+            ],
+            [
+              -8.732,
+              40.16
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.170500,-8.719500,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Local borehole query"
+    },
+    {
+      "featureId": "region",
+      "featureRole": "image-footprint",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -8.85,
+              40.1
+            ],
+            [
+              -8.6,
+              40.1
+            ],
+            [
+              -8.6,
+              40.25
+            ],
+            [
+              -8.85,
+              40.25
+            ],
+            [
+              -8.85,
+              40.1
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "geometryType": "Polygon",
+      "googleMapsLink": "https://www.google.com/maps/@40.175000,-8.725000,12z",
+      "image": null,
+      "locationClass": "ordinary",
+      "name": "Santa Olaia \u00b7 Regional borehole query"
+    }
+  ],
+  "geojson": "map-handoff.geojson",
+  "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=40.170567%2C-8.721267",
+  "googleMapsLinks": [
+    "https://www.google.com/maps/search/?api=1&query=40.170567%2C-8.721267",
+    "https://www.google.com/maps/search/?api=1&query=40.171355%2C-8.718983",
+    "https://www.google.com/maps/search/?api=1&query=40.170817%2C-8.718509",
+    "https://www.google.com/maps/search/?api=1&query=40.170753%2C-8.720457",
+    "https://www.google.com/maps/search/?api=1&query=40.171075%2C-8.721341",
+    "https://www.google.com/maps/search/?api=1&query=40.171293%2C-8.720992",
+    "https://www.google.com/maps/search/?api=1&query=40.171333%2C-8.718851",
+    "https://www.google.com/maps/search/?api=1&query=40.171131%2C-8.718832",
+    "https://www.google.com/maps/search/?api=1&query=40.170876%2C-8.718608",
+    "https://www.google.com/maps/search/?api=1&query=40.132279%2C-8.709583",
+    "https://www.google.com/maps/search/?api=1&query=40.145004%2C-8.730214",
+    "https://www.google.com/maps/search/?api=1&query=40.185030%2C-8.677708",
+    "https://www.google.com/maps/search/?api=1&query=40.198064%2C-8.833123",
+    "https://www.google.com/maps/search/?api=1&query=40.198028%2C-8.833028",
+    "https://www.google.com/maps/@40.170674,-8.720093,12z",
+    "https://www.google.com/maps/@40.170943,-8.720330,12z",
+    "https://www.google.com/maps/@40.170674,-8.720093,12z",
+    "https://www.google.com/maps/@40.170767,-8.719507,12z",
+    "https://www.google.com/maps/@40.162910,-8.739993,12z",
+    "https://www.google.com/maps/@40.154690,-8.761051,12z",
+    "https://www.google.com/maps/@40.171063,-8.718846,12z",
+    "https://www.google.com/maps/@40.171500,-8.720000,12z",
+    "https://www.google.com/maps/@40.170500,-8.719500,12z",
+    "https://www.google.com/maps/@40.175000,-8.725000,12z"
+  ],
+  "imageLinkedFeatureCount": 1,
+  "kml": "map-handoff.kml",
+  "pointCount": 14,
+  "precisionClass": "exact-feature-collection",
+  "schemaVersion": "2.0",
+  "title": "Santa Olaia: the eastern waterway"
+}
